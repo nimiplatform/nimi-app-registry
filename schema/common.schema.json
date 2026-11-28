@@ -358,6 +358,7 @@
             { "type": "object", "properties": { "size": { "type": "integer", "maximum": 1048576 }, "asset_name": { "type": "string", "pattern": "\\.app-info\\.json$" } } }
           ]
         },
+        "payload_root_digest": { "type": "string", "pattern": "^sha256:[a-f0-9]{64}$" },
         "runtime_entry": { "$ref": "#/$defs/relativePath" },
         "provenance_attestation_refs": {
           "type": "array",

@@ -27,7 +27,7 @@ Registry maintainer may add the single finalization commit to this same PR.
   the resolved commit.
 - [ ] The protected annotated tag resolves to the declared commit.
 - [ ] The GitHub Release is immutable and every asset URL, size, and SHA-256 is
-  exact.
+  exact. Each new App package target includes the verified `payload_root_digest` of its expanded content.
 - [ ] For a native submission, the candidate records factual native posture without treating signing as
   Nimi approval or a malware verdict.
 - [ ] This PR contains no artifact bytes, secret, approval claim, or mutable

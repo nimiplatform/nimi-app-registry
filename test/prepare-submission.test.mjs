@@ -99,6 +99,7 @@ test('preparation derives immutable facts and runs the existing complete candida
   assert.deepEqual(Object.keys(submission), ['schema_version', 'candidate']);
   assert.equal(submission.candidate.release.commit_sha, 'b'.repeat(40));
   assert.equal(submission.candidate.targets[0].asset_id, f.assets[1].id);
+  assert.match(submission.candidate.targets[0].payload_root_digest, /^sha256:[0-9a-f]{64}$/u);
   assert.equal(submission.candidate.source.license.files[0].sha256, digest(f.license));
   assert.equal(submission.candidate.targets[0].native_trust.windows_code_signing, 'unsigned');
   assert.ok(f.calls.includes(f.assets[1].browser_download_url), 'existing verifier reads actual archive bytes');

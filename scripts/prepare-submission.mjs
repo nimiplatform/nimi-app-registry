@@ -170,7 +170,11 @@ export async function prepareSubmission({ repository, tag, input, token = '', po
   validateAggregate(aggregateBytes, candidate);
   for (const [index, target] of targets.entries()) validatePublishedAppInfo(information[index].bytes, candidate, target);
   // Reuse the owner verifier for exact source licenses, package bytes and provenance.
-  await validatePublishedGitHubCandidate(candidate, { token });
+  const verified = await validatePublishedGitHubCandidate(candidate, { token });
+  for (const target of targets) {
+    target.payload_root_digest = verified.payloadRootDigests[target.target_id];
+  }
+  await validatePublisherSubmission(submission);
   return submission;
 }
 

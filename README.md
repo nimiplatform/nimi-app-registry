@@ -170,6 +170,9 @@ large `.nimiapp` packages; reuse the successful result unless inputs change.
 Large transfers use bounded byte ranges, with limited retries for interrupted
 transport. Every range must match its declared position and size, and the
 complete package must still match the published SHA-256 before validation.
+Preparation also computes each target’s `payload_root_digest` from the expanded
+package. Both new submission and final admission require this digest and verify
+it against the release. Runtime uses it to reuse an installed copy on disk.
 
 Move the result into its canonical
 `submissions/<publisher>/<app_id>/<version>.json` path for the publisher PR.

@@ -117,6 +117,7 @@ function candidate() {
       asset_url: 'https://github.com/publisher/example-app/releases/download/v1.2.3/publisher.example-app-1.2.3-windows-x86_64.nimiapp',
       size: 2000,
       sha256: 'd'.repeat(64),
+      payload_root_digest: `sha256:${'f'.repeat(64)}`,
       runtime_entry: 'payload/example-app.exe',
       provenance_attestation_refs: [`https://api.github.com/repos/publisher/example-app/attestations/sha256:${'d'.repeat(64)}`],
       execution_profile_ref: 'windows-user-mode-as-invoker-v1',
@@ -289,6 +290,17 @@ test('publisher PR adds one submission from its own fork namespace', async (t) =
     context: { headOwner: 'publisher' },
   });
   assert.deepEqual(result, { mode: 'publisher-submission', submissionPath: submission.submissionPath, declaration: { declared: false, baselines: [{ previousDescriptorId: null, targetIds: ['windows-x86_64'], changes: [] }] } });
+});
+
+test('new submissions require an expanded payload digest for every target', async t => {
+  const { root, baseSha } = repository(t);
+  const value = candidate();
+  delete value.targets[0].payload_root_digest;
+  const submission = addPublisherSubmission(root, value);
+  await assert.rejects(validatePullRequestTransition({
+    root, gitRoot: root, schemaRoot, baseSha, headSha: submission.publisherHeadSha,
+    context: { headOwner: 'publisher' },
+  }), /payload_root_digest/u);
 });
 
 test('publisher PR cannot add approval or index truth', async (t) => {

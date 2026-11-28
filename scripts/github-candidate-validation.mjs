@@ -568,6 +568,29 @@ function assertLocalHeaderMatches(localBuf, meta, label) {
   }
 }
 
+// Same framing as Runtime's verified expanded App package identity.
+// @nimi-authority: rule.nimi.platform.app-ecosystem.p-napp-014a
+function installedTreeHash(targetOS) {
+  const hash = createHash('sha256').update('nimi.app-installed-root.v1\0');
+  if (targetOS === 'macos') hash.update('macos\0');
+  return hash;
+}
+
+function writeInstalledTreeEntry(hash, targetOS, entry) {
+  if (targetOS === 'macos') {
+    const symbolic = entry.mode === SYMBOLIC_LINK_MODE;
+    const posture = Buffer.alloc(5);
+    posture[0] = Number(symbolic);
+    posture.writeUInt32LE(symbolic ? 0o777 : entry.mode & 0o777, 1);
+    hash.update(posture);
+  }
+  const number = Buffer.alloc(8);
+  number.writeBigUInt64LE(BigInt(entry.rawName.length));
+  hash.update(number).update(entry.rawName);
+  number.writeBigUInt64LE(BigInt(entry.uncompSize));
+  hash.update(number);
+}
+
 export function readNimiAppArchive(bytes, label, options = {}) {
   const archive = Buffer.isBuffer(bytes) ? bytes : Buffer.from(bytes);
   const retainPredicate = typeof options.retainPredicate === 'function' ? options.retainPredicate : null;
@@ -634,6 +657,10 @@ export function readNimiAppArchive(bytes, label, options = {}) {
       }
       plain = inflated.buffer;
     }
+    if (options.payloadHash) {
+      writeInstalledTreeEntry(options.payloadHash, options.targetOS, meta);
+      options.payloadHash.update(plain);
+    }
     const retain = meta.mode === SYMBOLIC_LINK_MODE || !retainPredicate || retainPredicate(meta.name, { mode: meta.mode, size: meta.uncompSize });
     entries.set(meta.name, Object.freeze({
       bytes: retain ? Buffer.from(plain) : null,
@@ -672,6 +699,7 @@ async function readStoreEntryFromHandle(handle, meta, retain, budgetState, label
       fail(`${label} exceeds ${budgetState.maxTotal} bytes uncompressed`);
     }
     crc = nativeCrc32(slice, crc);
+    budgetState.payloadHash?.update(slice);
     if (chunks) chunks.push(Buffer.from(slice));
     offset += bytesRead;
   }
@@ -700,6 +728,7 @@ async function readDeflateEntryFromHandle(handle, meta, retain, budgetState, lab
       outLen += chunk.length;
       budgetState.total += chunk.length;
       crc = nativeCrc32(chunk, crc);
+      budgetState.payloadHash?.update(chunk);
       if (chunks) chunks.push(Buffer.from(chunk));
     });
     inf.on('error', (error) => {
@@ -795,8 +824,9 @@ export async function readNimiAppArchiveFromFile(filePath, label, options = {}) 
     }
 
     const entries = new Map();
-    const budgetState = { total: 0, maxTotal: maxTotalUncompressedBytes };
+    const budgetState = { total: 0, maxTotal: maxTotalUncompressedBytes, payloadHash: options.payloadHash };
     for (const meta of parsed) {
+      if (options.payloadHash) writeInstalledTreeEntry(options.payloadHash, options.targetOS, meta);
       const retain = meta.mode === SYMBOLIC_LINK_MODE || !retainPredicate || retainPredicate(meta.name, { mode: meta.mode, size: meta.uncompSize });
       const data = meta.method === ZIP_METHOD_STORE
         ? await readStoreEntryFromHandle(handle, meta, retain, budgetState, label)
@@ -1078,25 +1108,41 @@ function validateNimiAppArchiveEntries(entries, candidate, target, sourceLicense
 
 export function validateNimiAppArchive(bytes, candidate, target, sourceLicenseDigests, infoBytes) {
   const label = `${target.target_id} nimiapp`;
+  const payloadHash = installedTreeHash(target.os);
+  const entries = readNimiAppArchive(bytes, label, targetArchiveOptions(target, payloadHash));
+  const info = validateNimiAppArchiveEntries(entries, candidate, target, sourceLicenseDigests, infoBytes, label);
+  verifyInstalledTreeDigest(target, payloadHash);
+  return info;
+}
+
+function targetArchiveOptions(target, payloadHash) {
   const isManagedWeb = target.os === 'any';
-  const entries = readNimiAppArchive(bytes, label, {
+  return {
     maxArchiveBytes: isManagedWeb ? MANAGED_WEB_MAX_ARCHIVE_BYTES : NATIVE_MAX_ARCHIVE_BYTES,
     maxTotalUncompressedBytes: isManagedWeb ? MANAGED_WEB_MAX_RELEASE_BYTES : NATIVE_MAX_RELEASE_BYTES,
     nimiappLayout: true,
-  });
-  return validateNimiAppArchiveEntries(entries, candidate, target, sourceLicenseDigests, infoBytes, label);
+    targetOS: target.os,
+    payloadHash,
+  };
+}
+
+function verifyInstalledTreeDigest(target, payloadHash) {
+  const digest = `sha256:${payloadHash.digest('hex')}`;
+  if (target.payload_root_digest !== undefined && target.payload_root_digest !== digest) {
+    fail(`${target.target_id} expanded package digest differs from the verified publisher archive`);
+  }
+  return digest;
 }
 
 export async function validateNimiAppArchiveFile(filePath, candidate, target, sourceLicenseDigests, infoBytes) {
   const label = `${target.target_id} nimiapp`;
-  const isManagedWeb = target.os === 'any';
+  const payloadHash = installedTreeHash(target.os);
   const entries = await readNimiAppArchiveFromFile(filePath, label, {
-    maxArchiveBytes: isManagedWeb ? MANAGED_WEB_MAX_ARCHIVE_BYTES : NATIVE_MAX_ARCHIVE_BYTES,
-    maxTotalUncompressedBytes: isManagedWeb ? MANAGED_WEB_MAX_RELEASE_BYTES : NATIVE_MAX_RELEASE_BYTES,
-    nimiappLayout: true,
+    ...targetArchiveOptions(target, payloadHash),
     retainPredicate: (name) => NIMIAPP_CONTROL_LIMITS.has(name),
   });
-  return validateNimiAppArchiveEntries(entries, candidate, target, sourceLicenseDigests, infoBytes, label);
+  const info = validateNimiAppArchiveEntries(entries, candidate, target, sourceLicenseDigests, infoBytes, label);
+  return { info, payloadRootDigest: verifyInstalledTreeDigest(target, payloadHash) };
 }
 
 // @nimi-authority: rule.nimi.platform.app-ecosystem.p-dev-004
@@ -1339,8 +1385,8 @@ export async function validatePublishedGitHubCandidate(candidate, options = {}) 
     try {
       const tempArchivePath = path.join(tempDir, 'target.nimiapp');
       await downloadExactToFile(target.asset_url, target.size, target.sha256, tempArchivePath, target.target_id, maxArchiveBytes);
-      const info = await validateNimiAppArchiveFile(tempArchivePath, candidate, target, sourceLicenseDigests, infoBytes);
-      parsedInfos.push({ targetId: target.target_id, info });
+      const { info, payloadRootDigest } = await validateNimiAppArchiveFile(tempArchivePath, candidate, target, sourceLicenseDigests, infoBytes);
+      parsedInfos.push({ targetId: target.target_id, info, payloadRootDigest });
       const attestationRef = `https://api.github.com/repos/${owner}/${repo}/attestations/sha256:${target.sha256}`;
       if (!sameValue(target.provenance_attestation_refs, [attestationRef])) {
         fail(`${target.target_id} provenance_attestation_refs must bind the exact GitHub digest lookup`);
@@ -1416,6 +1462,7 @@ export async function validatePublishedGitHubCandidate(candidate, options = {}) 
     displayName: firstInfo.display_name,
     summary: firstInfo.summary,
     targets: candidate.targets.length,
+    payloadRootDigests: Object.fromEntries(parsedInfos.map(({ targetId, payloadRootDigest }) => [targetId, payloadRootDigest])),
     storefrontReview,
   });
 }

@@ -133,6 +133,7 @@ function makeNativeCandidate(version, targets = ['windows-x86_64', 'macos-aarch6
       asset_url: `${repo}/releases/download/${tag}/nimi.shijing-demo-${version}-${targetId}.nimiapp`,
       size: 2048,
       sha256: digest,
+      payload_root_digest: `sha256:${digest}`,
       app_info: {
         asset_id: 701 + index * 10,
         asset_name: `nimi.shijing-demo-${version}-${targetId}.app-info.json`,
@@ -246,6 +247,7 @@ function makeManagedWebCandidate(version, safetyOverrides = {}) {
       asset_url: `${repo}/releases/download/${tag}/nimi.shijing-demo-${version}-desktop-universal.nimiapp`,
       size: 4096,
       sha256: digest,
+      payload_root_digest: `sha256:${digest}`,
       app_info: {
         asset_id: 801,
         asset_name: `nimi.shijing-demo-${version}-desktop-universal.app-info.json`,
@@ -451,12 +453,17 @@ test('validateNimiAppArchive and validateAggregate enforce managed-web 0o644 ent
   };
 
   const validZip = buildArchive();
+  // Preparation starts with the release archive before its expanded digest is known.
+  delete candidate.targets[0].payload_root_digest;
   candidate.targets[0].size = validZip.length;
   candidate.targets[0].sha256 = sha256(validZip);
   candidate.targets[0].provenance_attestation_refs = [`https://api.github.com/repos/publisher/shijing-demo/attestations/sha256:${candidate.targets[0].sha256}`];
 
   const licenseDigests = new Set([sha256(Buffer.from(licenseText))]);
   validateNimiAppArchive(validZip, candidate, candidate.targets[0], licenseDigests, infoBytes);
+  const mismatched = { ...candidate.targets[0], payload_root_digest: `sha256:${'0'.repeat(64)}` };
+  assert.throws(() => validateNimiAppArchive(validZip, candidate, mismatched, licenseDigests, infoBytes), /expanded package digest differs/u);
+
 
   const aggregateBytes = Buffer.from(JSON.stringify({
     format: 'nimi.app-release-candidate/v1',

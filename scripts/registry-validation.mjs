@@ -112,7 +112,13 @@ async function loadAdmissionPolicyAt(schemaRoot) {
 // it; the shared schema keeps the field optional so historical records stay
 // valid as undeclared and are never re-evaluated here.
 // @nimi-authority: rule.nimi.platform.app-ecosystem.p-napp-043b
-function requireDeclarationForNewAdmission(candidate, policy, label) {
+// @nimi-authority: rule.nimi.platform.app-ecosystem.p-napp-018a
+function requireNewAdmissionFacts(candidate, policy, label) {
+  for (const target of candidate.targets) {
+    if (!target.payload_root_digest) {
+      fail(`${label} target ${target.target_id} is missing payload_root_digest for new admission`);
+    }
+  }
   if (policy.safetyProfileRequiredForNewAdmission && candidate.safety_profile === undefined) {
     fail(`${label} is missing safety_profile: new public admission requires the complete publisher safety declaration`);
   }
@@ -662,7 +668,7 @@ export async function validatePullRequestTransition(options) {
     if (headOwner.toLowerCase() !== submission.candidate.publisher.github_namespace.toLowerCase()) {
       fail('publisher submission must originate from a fork owned by publisher.github_namespace');
     }
-    requireDeclarationForNewAdmission(submission.candidate, policy, submissionPath);
+    requireNewAdmissionFacts(submission.candidate, policy, submissionPath);
     return Object.freeze({ mode: 'publisher-submission', submissionPath, declaration: declarationReview(gitRoot, baseSha, submission.candidate) });
   }
 
@@ -706,7 +712,7 @@ export async function validatePullRequestTransition(options) {
   if (!isDeepStrictEqual(submission.candidate, descriptor.candidate)) {
     fail('approved descriptor candidate must exactly equal the checked publisher submission candidate');
   }
-  requireDeclarationForNewAdmission(descriptor.candidate, policy, descriptorPath);
+  requireNewAdmissionFacts(descriptor.candidate, policy, descriptorPath);
   const carrierTransition = validateFinalizationIndexScope(
     readJsonAt(gitRoot, baseSha, 'index.json', 'index.json'),
     readJsonAt(gitRoot, headSha, 'index.json', 'index.json'),
