@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "openmontage.studio",
+    "slug": "openmontage",
+    "publisher_id": "nimi-official",
+    "display_name": "OpenMontage",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "从素材与生成媒体制作带旁白的视频，转写、字幕与本地渲染由 Nimi 提供。",
+      "en": "Produce narrated videos from source footage and generated media, with transcription, subtitles, and local rendering powered by Nimi."
+    },
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage"
+    },
+    "distribution_modes": [
+      "desktop",
+      "hosted-web"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.1.4",
+        "size": 452356454,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.1.4",
+        "size": 520251625,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "audio.transcribe",
+      "image.generate",
+      "music.generate",
+      "text.generate",
+      "video.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/nimiplatform/OpenMontage",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.1.4",
+      "app_info": {
+        "asset_id": 782033019,
+        "asset_name": "openmontage.studio-0.1.4-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/OpenMontage/releases/download/v0.1.4/openmontage.studio-0.1.4-macos-aarch64.app-info.json",
+        "size": 364847,
+        "sha256": "b503c5e5a14f0156afe48e2b8333bd8398af85ce3a0bb012b82227cef231defa"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.1.4",
+      "app_info": {
+        "asset_id": 782033057,
+        "asset_name": "openmontage.studio-0.1.4-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/OpenMontage/releases/download/v0.1.4/openmontage.studio-0.1.4-windows-x86_64.app-info.json",
+        "size": 364848,
+        "sha256": "e804e23ffe57fe110e66497956f6eab4d57473fd025fef3f4dcf7a48e39434e0"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "publisher_id": "nimi-official",
+  "github_namespaces": [
+    "nimiplatform"
+  ],
+  "display_name": {
+    "en": "Nimi",
+    "zh": "Nimi 官方"
+  },
+  "bio": {
+    "en": "Apps and open-source adaptations maintained by Nimi.",
+    "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+  },
+  "website_url": "https://nimi.ai",
+  "support_url": "https://github.com/nimiplatform",
+  "verification_tier": "first-party",
+  "avatar": null
+}

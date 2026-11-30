@@ -1,0 +1,94 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "moneyprinterturbo.studio",
+    "slug": "moneyprinterturbo",
+    "publisher_id": "nimi-official",
+    "display_name": "MoneyPrinterTurbo",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "一站式短视频生成工具：串联文案创意、画面素材、AI 配音与字幕排版。",
+      "en": "Make short videos in one place, from script ideas and visuals to AI voiceover and subtitle layout."
+    },
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+    },
+    "distribution_modes": [
+      "desktop",
+      "hosted-web"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "windows-x86_64": {
+        "version": "0.1.2",
+        "size": 340148214,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "audio.transcribe",
+      "image.generate",
+      "music.generate",
+      "text.embed",
+      "text.generate",
+      "video.generate",
+      "voice.create"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/MoneyPrinterTurbo",
+  "native_info": {
+    "windows-x86_64": {
+      "version": "0.1.2",
+      "app_info": {
+        "asset_id": 782028214,
+        "asset_name": "moneyprinterturbo.studio-0.1.2-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.2/moneyprinterturbo.studio-0.1.2-windows-x86_64.app-info.json",
+        "size": 47841,
+        "sha256": "b718cc658253831c88fded210620d92c4fef11dc1c24ad5a576029ed8b18ee2e"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

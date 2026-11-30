@@ -1,0 +1,88 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "nimi.overtone",
+    "slug": "overtone",
+    "publisher_id": "nimi-official",
+    "display_name": "Nimi Overtone",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "整理音乐创作项目、歌词与音频候选，比较和管理创作版本。",
+      "en": "Organize music projects, lyrics, and audio takes, and compare creative versions."
+    },
+    "default_locale": null,
+    "origin": "nimi-official",
+    "upstream": null,
+    "distribution_modes": [
+      "desktop",
+      "hosted-web"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "0.1.10",
+        "size": 5636153,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
+    "capabilities": [
+      "audio.separate",
+      "audio.voice.convert",
+      "music.generate",
+      "music.transcribe",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/nimiapp-overtone",
+  "native_info": {
+    "desktop-universal": {
+      "version": "0.1.10",
+      "app_info": {
+        "asset_id": 778371828,
+        "asset_name": "nimi.overtone-0.1.10-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-overtone/releases/download/v0.1.10/nimi.overtone-0.1.10-desktop-universal.app-info.json",
+        "size": 338585,
+        "sha256": "f1f3be4f602fcf0224ab4ddc715af36d4118293b87af4f2877917a11b08a1d05"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

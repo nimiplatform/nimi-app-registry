@@ -1,0 +1,86 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "nimi.realm-persona-studio",
+    "slug": "realm-persona-studio",
+    "publisher_id": "nimi-official",
+    "display_name": "Realm Persona Studio",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "创建和管理自己的 Realm Persona，维护角色资料与创作草稿。",
+      "en": "Create and manage your own Realm Personas, keeping profiles and drafts in one place."
+    },
+    "default_locale": null,
+    "origin": "nimi-official",
+    "upstream": null,
+    "distribution_modes": [
+      "desktop",
+      "hosted-web"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "0.1.8",
+        "size": 5437259,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "image.generate",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/nimiapp-realm-persona-studio",
+  "native_info": {
+    "desktop-universal": {
+      "version": "0.1.8",
+      "app_info": {
+        "asset_id": 778374590,
+        "asset_name": "nimi.realm-persona-studio-0.1.8-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-realm-persona-studio/releases/download/v0.1.8/nimi.realm-persona-studio-0.1.8-desktop-universal.app-info.json",
+        "size": 184262,
+        "sha256": "bf9ad1a0dde9576cc4178242a6efa12b1bf1043915bd561adb6e9cc4bb6288d5"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

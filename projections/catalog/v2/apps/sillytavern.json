@@ -1,0 +1,111 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "org.nimiplatform.sillytavern",
+    "slug": "sillytavern",
+    "publisher_id": "nimi-official",
+    "display_name": "SillyTavern",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "虚构角色沉浸对话平台：管理多元人设、世界书设定与长文本剧情互动。",
+      "en": "Bring fictional casts to life with multi-character lorebooks, persona profiles, and long-context dialogue."
+    },
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "SillyTavern",
+      "url": "https://github.com/SillyTavern/SillyTavern"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "1.19.7",
+        "size": 957517813,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "1.19.7",
+        "size": 1003510178,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "audio.transcribe",
+      "image.generate",
+      "text.decide",
+      "text.embed",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "AGPL-3.0",
+  "repository": "https://github.com/nimiplatform/SillyTavern",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "1.19.7",
+      "app_info": {
+        "asset_id": 636899108,
+        "asset_name": "org.nimiplatform.sillytavern-1.19.7-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.7/org.nimiplatform.sillytavern-1.19.7-macos-aarch64.app-info.json",
+        "size": 114724,
+        "sha256": "e80cf048ab2d15467d8a3eafe4bfae6a2a6d0f3590a18e2ceabc19d49f3634b1"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "1.19.7",
+      "app_info": {
+        "asset_id": 636899156,
+        "asset_name": "org.nimiplatform.sillytavern-1.19.7-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.7/org.nimiplatform.sillytavern-1.19.7-windows-x86_64.app-info.json",
+        "size": 115047,
+        "sha256": "91026a324dc1b217bb23c8cbcab65dc67c01de8e85ab58424bd8de8195493e19"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

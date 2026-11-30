@@ -1,0 +1,1180 @@
+{
+  "schema_version": 2,
+  "revision": "11821301eb35a38b74c6b7d7a208ab6f57e61235ffcb96fb291e47b209d1866d",
+  "products": [
+    {
+      "app_id": "org.nimiplatform.deeptutor",
+      "slug": "deeptutor",
+      "publisher_id": "nimi-official",
+      "display_name": "DeepTutor",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "围绕专业文献与深度难题展开对话：拆解硬核概念、推演公式并沉淀系统笔记。",
+        "en": "Interrogate technical papers and tough problems: deconstruct concepts, work through derivations, and keep notes."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "DeepTutor",
+        "url": "https://github.com/HKUDS/DeepTutor"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "1.6.22",
+          "size": 439294662,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "1.6.22",
+          "size": 490751362,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "image.generate",
+        "text.embed",
+        "text.generate",
+        "video.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.inscape",
+      "slug": "inscape",
+      "publisher_id": "nimi-official",
+      "display_name": "Inscape",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "面向成年人的本地性格探索与日常反思工具，用认知功能视角理解自己和关系。",
+        "en": "A local tool for adults exploring personality and everyday reflection through a cognitive-function lens."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.9",
+          "size": 5736191,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.jev-search",
+      "slug": "jev-search",
+      "publisher_id": "nimi-official",
+      "display_name": "Jev Search",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "用自然语言搜索全网信息，筛选感兴趣的来源，整理出清晰的参考链接。",
+        "en": "Search the web in plain language, filter for sources that interest you, and organize the links for reference."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "jev-search",
+        "url": "https://github.com/superagents-lab/jev-search"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "windows-x86_64": {
+          "version": "0.1.2",
+          "size": 609443633,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.decide"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.jev-ultrafast",
+      "slug": "jev-ultrafast",
+      "publisher_id": "nimi-official",
+      "display_name": "Jev Ultrafast",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "为浏览器设定目标，让它自主观察网页、做出决策并连续执行自动化操作。",
+        "en": "Set a goal and let your browser read the page, make decisions, and run multi-step workflows."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "jev-ultrafast",
+        "url": "https://github.com/browser-use/jev-ultrafast"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "windows-x86_64": {
+          "version": "0.1.3",
+          "size": 597258740,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.decide",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "moneyprinterturbo.studio",
+      "slug": "moneyprinterturbo",
+      "publisher_id": "nimi-official",
+      "display_name": "MoneyPrinterTurbo",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "一站式短视频生成工具：串联文案创意、画面素材、AI 配音与字幕排版。",
+        "en": "Make short videos in one place, from script ideas and visuals to AI voiceover and subtitle layout."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "MoneyPrinterTurbo",
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+      },
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "windows-x86_64": {
+          "version": "0.1.2",
+          "size": 340148214,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "image.generate",
+        "music.generate",
+        "text.embed",
+        "text.generate",
+        "video.generate",
+        "voice.create"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.next-ai-draw-io",
+      "slug": "next-ai-draw-io",
+      "publisher_id": "nimi-official",
+      "display_name": "Next AI Draw.io",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "用自然语言、图像和文档创建与编辑 draw.io 图表，并可恢复历史或导出成果。",
+        "en": "Create and edit draw.io diagrams with natural language, images, and documents, then restore history or export your work."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "next-ai-draw-io",
+        "url": "https://github.com/DayuanJiang/next-ai-draw-io"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.4.23",
+          "size": 660358029,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.4.23",
+          "size": 722661492,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.odd-bureau",
+      "slug": "odd-bureau",
+      "publisher_id": "nimi-official",
+      "display_name": "奇物局",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "上传一张随手拍下的日常物品照片，让 AI 将它化作充满奇趣的可玩微世界。",
+        "en": "Upload a photo of an everyday object and let AI turn it into a small, playful world you can explore."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.4",
+          "size": 12566921,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "image.generate",
+        "music.generate",
+        "text.generate",
+        "video.generate",
+        "vision.locate",
+        "voice.create"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.open-notebook",
+      "slug": "open-notebook",
+      "publisher_id": "nimi-official",
+      "display_name": "Open Notebook",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "个人研究工作区：将资料文献、问答思索与灵感播客融为一体，沉淀知识网络。",
+        "en": "Weave documents, Q&A reflections, and podcast audio into an interconnected web of knowledge."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "open-notebook",
+        "url": "https://github.com/lfnovo/open-notebook"
+      },
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "1.15.2",
+          "size": 298455847,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "1.15.2",
+          "size": 345279971,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "openmontage.studio",
+      "slug": "openmontage",
+      "publisher_id": "nimi-official",
+      "display_name": "OpenMontage",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "从素材与生成媒体制作带旁白的视频，转写、字幕与本地渲染由 Nimi 提供。",
+        "en": "Produce narrated videos from source footage and generated media, with transcription, subtitles, and local rendering powered by Nimi."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "OpenMontage",
+        "url": "https://github.com/OpenMontageInc/OpenMontage"
+      },
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.1.4",
+          "size": 452356454,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.1.4",
+          "size": 520251625,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "image.generate",
+        "music.generate",
+        "text.generate",
+        "video.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "ai.nimi.openwhispr",
+      "slug": "openwhispr",
+      "publisher_id": "nimi-official",
+      "display_name": "OpenWhispr",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "捕捉口语灵感：通过语音听写，将零碎录音自动提炼为结构化笔记。",
+        "en": "Capture ideas by speaking and turn short recordings into structured notes."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "OpenWhispr",
+        "url": "https://github.com/OpenWhispr/openwhispr"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "windows-x86_64": {
+          "version": "1.10.5",
+          "size": 800049462,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.speaker.embed",
+        "audio.transcribe",
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.overtone",
+      "slug": "overtone",
+      "publisher_id": "nimi-official",
+      "display_name": "Nimi Overtone",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "整理音乐创作项目、歌词与音频候选，比较和管理创作版本。",
+        "en": "Organize music projects, lyrics, and audio takes, and compare creative versions."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.10",
+          "size": 5636153,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "audio.separate",
+        "audio.voice.convert",
+        "music.generate",
+        "music.transcribe",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.parentos",
+      "slug": "parentos",
+      "publisher_id": "nimi-official",
+      "display_name": "ParentOS",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "记录孩子的成长与家庭观察，整理成长档案和阶段提醒。",
+        "en": "Keep a child's growth journal and family observations, organized into records and stage reminders."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.1.11",
+          "size": 146733047,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.1.11",
+          "size": 184977459,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.transcribe",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.polyagent",
+      "slug": "polyagent",
+      "publisher_id": "nimi-official",
+      "display_name": "PolyAgent",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "预测市场研究与模拟交易：观察市场、设定策略约束，在模拟账本中推演想法。",
+        "en": "Observe prediction markets, establish strategic constraints, and track hypotheses in a simulated ledger."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.1.0",
+          "size": 626605730,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.1.0",
+          "size": 688364055,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.presenton",
+      "slug": "presenton",
+      "publisher_id": "nimi-official",
+      "display_name": "Presenton",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "交互式演示文稿助手：将粗略思路转化为结构清晰、设计优雅的幻灯片。",
+        "en": "Turn rough bullet points into well-structured, beautifully typeset slide decks."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "presenton",
+        "url": "https://github.com/presenton/presenton"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.9.12-beta.1",
+          "size": 698608724,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.9.12-beta.1",
+          "size": 780083625,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "image.generate",
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.realm-persona-studio",
+      "slug": "realm-persona-studio",
+      "publisher_id": "nimi-official",
+      "display_name": "Realm Persona Studio",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "创建和管理自己的 Realm Persona，维护角色资料与创作草稿。",
+        "en": "Create and manage your own Realm Personas, keeping profiles and drafts in one place."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.8",
+          "size": 5437259,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.realm-world-studio",
+      "slug": "realm-world-studio",
+      "publisher_id": "nimi-official",
+      "display_name": "Realm World Studio",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "与 AI 共创世界设定与角色构想，审阅草稿，创建并整理自己的 Realm 世界。",
+        "en": "Co-create world settings and character ideas with AI, review drafts, and organize your own Realm worlds."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.8",
+          "size": 4902877,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.shijing",
+      "slug": "shijing",
+      "publisher_id": "nimi-official",
+      "display_name": "时镜 ShiJing",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "结合四柱与节气等确定性排盘，提供个人节律观察与解读。",
+        "en": "A personal rhythm companion built on deterministic traditional calendar charting, with readings to reflect on."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.12",
+          "size": 8232766,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "org.nimiplatform.sillytavern",
+      "slug": "sillytavern",
+      "publisher_id": "nimi-official",
+      "display_name": "SillyTavern",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "虚构角色沉浸对话平台：管理多元人设、世界书设定与长文本剧情互动。",
+        "en": "Bring fictional casts to life with multi-character lorebooks, persona profiles, and long-context dialogue."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "SillyTavern",
+        "url": "https://github.com/SillyTavern/SillyTavern"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "1.19.7",
+          "size": 957517813,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "1.19.7",
+          "size": 1003510178,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "image.generate",
+        "text.decide",
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.storybook",
+      "slug": "storybook",
+      "publisher_id": "nimi-official",
+      "display_name": "Storybook",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "阅读和创作互动故事，让角色、选择与叙事共同推进故事体验。",
+        "en": "Read and create interactive stories where characters, choices, and narrative move together."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.11",
+          "size": 6898293,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimiplatform.vane",
+      "slug": "vane",
+      "publisher_id": "nimi-official",
+      "display_name": "Vane",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "用 Nimi 托管的 AI 搜索、研究与阅读文档。",
+        "en": "Search, research, and read documents with Nimi-managed AI."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Vane",
+        "url": "https://github.com/ItzCrazyKns/Vane"
+      },
+      "distribution_modes": [
+        "desktop",
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.1.10",
+          "size": 819294070,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.1.10",
+          "size": 944872658,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "ai.nimi.videolingo",
+      "slug": "videolingo",
+      "publisher_id": "nimi-official",
+      "display_name": "VideoLingo",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "让视频跨越语言：串联语音转写、翻译、双语字幕校对与配音。",
+        "en": "Bring your videos into new languages with transcription, translation, bilingual subtitle review, and dubbing."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "VideoLingo",
+        "url": "https://github.com/Huanshere/VideoLingo"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "windows-x86_64": {
+          "version": "0.2.0",
+          "size": 388479137,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.separate",
+        "audio.synthesize",
+        "audio.transcribe",
+        "text.annotate",
+        "text.generate",
+        "voice.create"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimiplatform.voicestudio",
+      "slug": "voicestudio",
+      "publisher_id": "nimi-official",
+      "display_name": "VoiceStudio",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "个性化声音设计工坊：为故事、有声书与影视旁白定制独特声线。",
+        "en": "Design a distinctive voice for stories, audiobooks, and cinematic narration."
+      },
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "VoiceStudio",
+        "url": "https://github.com/debpalash/VoiceStudio"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "windows-x86_64": {
+          "version": "0.5.9",
+          "size": 1026108405,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.separate",
+        "audio.synthesize",
+        "audio.transcribe",
+        "text.generate",
+        "voice.create"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.zhiyu",
+      "slug": "zhiyu",
+      "publisher_id": "nimi-official",
+      "display_name": "织羽",
+      "names": {},
+      "taglines": {},
+      "summaries": {
+        "zh": "与 Nimi 伙伴日常相处，延续对话与记忆，体验已配置的语音和形象。",
+        "en": "Spend time with your Nimi companions, pick up past conversations with their existing memories, and use the voices and avatars you’ve set up."
+      },
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    }
+  ]
+}

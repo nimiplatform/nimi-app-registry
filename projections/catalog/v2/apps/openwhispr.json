@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "ai.nimi.openwhispr",
+    "slug": "openwhispr",
+    "publisher_id": "nimi-official",
+    "display_name": "OpenWhispr",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "捕捉口语灵感：通过语音听写，将零碎录音自动提炼为结构化笔记。",
+      "en": "Capture ideas by speaking and turn short recordings into structured notes."
+    },
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "OpenWhispr",
+      "url": "https://github.com/OpenWhispr/openwhispr"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "windows-x86_64": {
+        "version": "1.10.5",
+        "size": 800049462,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.speaker.embed",
+      "audio.transcribe",
+      "text.embed",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/openwhispr",
+  "native_info": {
+    "windows-x86_64": {
+      "version": "1.10.5",
+      "app_info": {
+        "asset_id": 639847493,
+        "asset_name": "ai.nimi.openwhispr-1.10.5-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/openwhispr/releases/download/v1.10.5/ai.nimi.openwhispr-1.10.5-windows-x86_64.app-info.json",
+        "size": 126581,
+        "sha256": "e5c5b11d4bfcd44530817fda34acdaee39b515a1605529aa5607fae23854d31e"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

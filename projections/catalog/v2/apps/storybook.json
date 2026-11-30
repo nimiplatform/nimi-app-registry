@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "nimi.storybook",
+    "slug": "storybook",
+    "publisher_id": "nimi-official",
+    "display_name": "Storybook",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "阅读和创作互动故事，让角色、选择与叙事共同推进故事体验。",
+      "en": "Read and create interactive stories where characters, choices, and narrative move together."
+    },
+    "default_locale": null,
+    "origin": "nimi-official",
+    "upstream": null,
+    "distribution_modes": [
+      "desktop",
+      "hosted-web"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "0.1.11",
+        "size": 6898293,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
+    "capabilities": [
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/nimiplatform/nimiapp-storybook",
+  "native_info": {
+    "desktop-universal": {
+      "version": "0.1.11",
+      "app_info": {
+        "asset_id": 778371464,
+        "asset_name": "nimi.storybook-0.1.11-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-storybook/releases/download/v0.1.11/nimi.storybook-0.1.11-desktop-universal.app-info.json",
+        "size": 308676,
+        "sha256": "fd20e5056463295d1d49f75915b1a92904305a36bfb302ddcc24228be038de4b"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "nimi.realm-world-studio",
+    "slug": "realm-world-studio",
+    "publisher_id": "nimi-official",
+    "display_name": "Realm World Studio",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "与 AI 共创世界设定与角色构想，审阅草稿，创建并整理自己的 Realm 世界。",
+      "en": "Co-create world settings and character ideas with AI, review drafts, and organize your own Realm worlds."
+    },
+    "default_locale": null,
+    "origin": "nimi-official",
+    "upstream": null,
+    "distribution_modes": [
+      "desktop",
+      "hosted-web"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "0.1.8",
+        "size": 4902877,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
+    "capabilities": [
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/nimiapp-realm-world-studio",
+  "native_info": {
+    "desktop-universal": {
+      "version": "0.1.8",
+      "app_info": {
+        "asset_id": 778373395,
+        "asset_name": "nimi.realm-world-studio-0.1.8-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-realm-world-studio/releases/download/v0.1.8/nimi.realm-world-studio-0.1.8-desktop-universal.app-info.json",
+        "size": 246760,
+        "sha256": "b6b58d44eaf27c0a5b1700b4a6f283c791d2eb82bdcfc92e0e7f50345591e094"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
