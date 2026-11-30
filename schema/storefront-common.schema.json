@@ -1,0 +1,556 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://registry.nimi.ai/schema/storefront-common.schema.json",
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 63,
+      "pattern": "^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$"
+    },
+    "language": {
+      "type": "string",
+      "maxLength": 16,
+      "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$"
+    },
+    "nullableDateTime": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "text60": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "text80": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "text90": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 90
+    },
+    "text200": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "text280": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 280
+    },
+    "text500": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "localizedText60": {
+      "type": "object",
+      "minProperties": 2,
+      "maxProperties": 16,
+      "propertyNames": {
+        "$ref": "#/$defs/language"
+      },
+      "required": [
+        "en",
+        "zh"
+      ],
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/text60"
+        },
+        "zh": {
+          "$ref": "#/$defs/text60"
+        }
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/text60"
+      }
+    },
+    "localizedText80": {
+      "type": "object",
+      "minProperties": 2,
+      "maxProperties": 16,
+      "propertyNames": {
+        "$ref": "#/$defs/language"
+      },
+      "required": [
+        "en",
+        "zh"
+      ],
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/text80"
+        },
+        "zh": {
+          "$ref": "#/$defs/text80"
+        }
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/text80"
+      }
+    },
+    "localizedText90": {
+      "type": "object",
+      "minProperties": 2,
+      "maxProperties": 16,
+      "propertyNames": {
+        "$ref": "#/$defs/language"
+      },
+      "required": [
+        "en",
+        "zh"
+      ],
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/text90"
+        },
+        "zh": {
+          "$ref": "#/$defs/text90"
+        }
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/text90"
+      }
+    },
+    "localizedText200": {
+      "type": "object",
+      "minProperties": 2,
+      "maxProperties": 16,
+      "propertyNames": {
+        "$ref": "#/$defs/language"
+      },
+      "required": [
+        "en",
+        "zh"
+      ],
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/text200"
+        },
+        "zh": {
+          "$ref": "#/$defs/text200"
+        }
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/text200"
+      }
+    },
+    "localizedText280": {
+      "type": "object",
+      "minProperties": 2,
+      "maxProperties": 16,
+      "propertyNames": {
+        "$ref": "#/$defs/language"
+      },
+      "required": [
+        "en",
+        "zh"
+      ],
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/text280"
+        },
+        "zh": {
+          "$ref": "#/$defs/text280"
+        }
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/text280"
+      }
+    },
+    "localizedText500": {
+      "type": "object",
+      "minProperties": 2,
+      "maxProperties": 16,
+      "propertyNames": {
+        "$ref": "#/$defs/language"
+      },
+      "required": [
+        "en",
+        "zh"
+      ],
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/text500"
+        },
+        "zh": {
+          "$ref": "#/$defs/text500"
+        }
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/text500"
+      }
+    },
+    "alt": {
+      "$ref": "#/$defs/localizedText200"
+    },
+    "secondaryGenres": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/slug"
+      },
+      "minItems": 0,
+      "maxItems": 2,
+      "uniqueItems": true
+    },
+    "tagIds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/slug"
+      },
+      "minItems": 1,
+      "maxItems": 6,
+      "uniqueItems": true
+    },
+    "brand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "accent_color",
+        "surface_tone"
+      ],
+      "properties": {
+        "accent_color": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "surface_tone": {
+          "enum": [
+            "light",
+            "dark",
+            "vivid"
+          ]
+        }
+      }
+    },
+    "imageRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "media_type",
+        "width",
+        "height",
+        "size",
+        "sha256"
+      ],
+      "properties": {
+        "media_type": {
+          "enum": [
+            "image/webp",
+            "image/png"
+          ]
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2560
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2000
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2097152
+        },
+        "sha256": {
+          "$ref": "common.schema.json#/$defs/sha256"
+        }
+      }
+    },
+    "localeImages": {
+      "type": "object",
+      "minProperties": 0,
+      "maxProperties": 15,
+      "propertyNames": {
+        "$ref": "#/$defs/language"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/imageRef"
+      }
+    },
+    "slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alt",
+        "default"
+      ],
+      "properties": {
+        "alt": {
+          "$ref": "#/$defs/alt"
+        },
+        "default": {
+          "$ref": "#/$defs/imageRef"
+        },
+        "locales": {
+          "$ref": "#/$defs/localeImages"
+        }
+      }
+    },
+    "hero": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alt",
+        "default"
+      ],
+      "properties": {
+        "alt": {
+          "$ref": "#/$defs/alt"
+        },
+        "default": {
+          "$ref": "#/$defs/imageRef"
+        },
+        "locales": {
+          "$ref": "#/$defs/localeImages"
+        },
+        "focal_point": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "x",
+            "y"
+          ],
+          "properties": {
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        }
+      }
+    },
+    "poster": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alt",
+        "default",
+        "id",
+        "kind",
+        "target_carrier",
+        "is_fictional_sample",
+        "title",
+        "caption"
+      ],
+      "properties": {
+        "alt": {
+          "$ref": "#/$defs/alt"
+        },
+        "default": {
+          "$ref": "#/$defs/imageRef"
+        },
+        "locales": {
+          "$ref": "#/$defs/localeImages"
+        },
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "kind": {
+          "const": "poster"
+        },
+        "target_carrier": {
+          "enum": [
+            "desktop",
+            "hosted-web",
+            "bundled",
+            "all"
+          ]
+        },
+        "is_fictional_sample": {
+          "type": "boolean"
+        },
+        "title": {
+          "$ref": "#/$defs/localizedText80"
+        },
+        "caption": {
+          "$ref": "#/$defs/localizedText280"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "icon",
+        "capsule_wide",
+        "hero_banner",
+        "showcase"
+      ],
+      "properties": {
+        "icon": {
+          "$ref": "#/$defs/slot"
+        },
+        "capsule_wide": {
+          "$ref": "#/$defs/slot"
+        },
+        "capsule_portrait": {
+          "$ref": "#/$defs/slot"
+        },
+        "hero_banner": {
+          "$ref": "#/$defs/hero"
+        },
+        "logo_mark": {
+          "$ref": "#/$defs/slot"
+        },
+        "showcase": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/poster"
+          },
+          "minItems": 2,
+          "maxItems": 6
+        }
+      }
+    },
+    "manifestHighlight": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "description"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "title": {
+          "$ref": "#/$defs/text60"
+        },
+        "description": {
+          "$ref": "#/$defs/text200"
+        },
+        "showcase_id": {
+          "$ref": "#/$defs/slug"
+        }
+      }
+    },
+    "manifestLocale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "display_name",
+        "tagline",
+        "summary",
+        "highlights",
+        "introduction_markdown"
+      ],
+      "properties": {
+        "display_name": {
+          "$ref": "#/$defs/text80"
+        },
+        "tagline": {
+          "$ref": "#/$defs/text90"
+        },
+        "summary": {
+          "$ref": "#/$defs/text280"
+        },
+        "highlights": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/manifestHighlight"
+          },
+          "minItems": 1,
+          "maxItems": 4
+        },
+        "introduction_markdown": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 98304
+        }
+      }
+    },
+    "snapshotLocale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "display_name",
+        "tagline",
+        "summary",
+        "highlights_count"
+      ],
+      "properties": {
+        "display_name": {
+          "$ref": "#/$defs/text80"
+        },
+        "tagline": {
+          "$ref": "#/$defs/text90"
+        },
+        "summary": {
+          "$ref": "#/$defs/text280"
+        },
+        "highlights_count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        }
+      }
+    },
+    "releaseAsset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "asset_name",
+        "asset_url",
+        "size",
+        "sha256",
+        "provenance_attestation_refs"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "asset_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "asset_url": {
+          "$ref": "common.schema.json#/$defs/httpsUri"
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "common.schema.json#/$defs/sha256"
+        },
+        "provenance_attestation_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/httpsUri"
+          },
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true
+        }
+      }
+    },
+    "review": {
+      "$ref": "approved-descriptor.schema.json#/properties/admission/properties/review"
+    }
+  }
+}

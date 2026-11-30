@@ -12,7 +12,6 @@
     "owner_id",
     "repository_id",
     "license",
-    "summary",
     "visibility",
     "origin",
     "kill_switch"
@@ -25,7 +24,20 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 63,
-      "pattern": "^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$"
+      "pattern": "^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$",
+      "not": {
+        "enum": [
+          "home",
+          "media",
+          "taxonomy",
+          "publishers",
+          "search",
+          "genres",
+          "new",
+          "featured",
+          "api"
+        ]
+      }
     },
     "display_name": {
       "type": "string",
@@ -84,7 +96,14 @@
       "$ref": "common.schema.json#/$defs/productOrigin"
     },
     "upstream": {
-      "$ref": "common.schema.json#/$defs/productUpstream"
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "common.schema.json#/$defs/productUpstream"
+        }
+      ]
     },
     "kill_switch": {
       "type": "object",
@@ -143,27 +162,226 @@
           }
         }
       ]
+    },
+    "schema_version": {
+      "const": 2
+    },
+    "publisher_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 63,
+      "pattern": "^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$"
+    },
+    "distribution_modes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "desktop",
+          "hosted-web",
+          "bundled"
+        ]
+      },
+      "minItems": 0,
+      "maxItems": 3,
+      "uniqueItems": true
+    },
+    "bundled_target": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "bundled_in",
+            "min_host_version"
+          ],
+          "properties": {
+            "bundled_in": {
+              "const": "nimi-home-desktop"
+            },
+            "min_host_version": {
+              "$ref": "common.schema.json#/$defs/version"
+            }
+          }
+        }
+      ]
     }
   },
   "allOf": [
     {
       "if": {
-        "properties": { "origin": { "const": "open-source-adapted" } },
-        "required": ["origin"]
+        "properties": {
+          "origin": {
+            "const": "open-source-adapted"
+          }
+        },
+        "required": [
+          "origin"
+        ]
       },
       "then": {
-        "properties": { "upstream": { "$ref": "common.schema.json#/$defs/productUpstream" } },
-        "required": ["upstream"]
+        "properties": {
+          "upstream": {
+            "$ref": "common.schema.json#/$defs/productUpstream"
+          }
+        },
+        "required": [
+          "upstream"
+        ]
       }
     },
     {
       "if": {
-        "properties": { "upstream": { "type": "object" } },
-        "required": ["upstream"]
+        "properties": {
+          "upstream": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "upstream"
+        ]
       },
       "then": {
-        "properties": { "origin": { "const": "open-source-adapted" } },
-        "required": ["origin"]
+        "properties": {
+          "origin": {
+            "const": "open-source-adapted"
+          }
+        },
+        "required": [
+          "origin"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "schema_version"
+        ],
+        "type": "object",
+        "properties": {
+          "schema_version": {}
+        }
+      },
+      "then": {
+        "required": [
+          "publisher_id",
+          "distribution_modes"
+        ],
+        "not": {
+          "required": [
+            "summary"
+          ],
+          "type": "object",
+          "properties": {
+            "summary": {}
+          }
+        },
+        "type": "object",
+        "properties": {
+          "publisher_id": {},
+          "distribution_modes": {}
+        }
+      },
+      "else": {
+        "required": [
+          "summary"
+        ],
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "publisher_id"
+              ],
+              "type": "object",
+              "properties": {
+                "publisher_id": {}
+              }
+            },
+            {
+              "required": [
+                "distribution_modes"
+              ],
+              "type": "object",
+              "properties": {
+                "distribution_modes": {}
+              }
+            },
+            {
+              "required": [
+                "bundled_target"
+              ],
+              "type": "object",
+              "properties": {
+                "bundled_target": {}
+              }
+            }
+          ]
+        },
+        "type": "object",
+        "properties": {
+          "summary": {}
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "distribution_modes"
+        ],
+        "properties": {
+          "distribution_modes": {
+            "type": "array",
+            "contains": {
+              "const": "bundled"
+            }
+          }
+        },
+        "type": "object"
+      },
+      "then": {
+        "required": [
+          "bundled_target"
+        ],
+        "properties": {
+          "bundled_target": {
+            "type": "object"
+          }
+        },
+        "type": "object"
+      },
+      "else": {
+        "properties": {
+          "bundled_target": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 2
+          },
+          "visibility": {
+            "const": "public"
+          }
+        },
+        "required": [
+          "schema_version",
+          "visibility"
+        ]
+      },
+      "then": {
+        "properties": {
+          "distribution_modes": {
+            "type": "array",
+            "minItems": 1
+          }
+        }
       }
     }
   ]

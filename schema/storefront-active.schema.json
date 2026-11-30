@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://registry.nimi.ai/schema/storefront-active.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "app_id",
+    "active_revision",
+    "updated_at",
+    "review"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "app_id": {
+      "$ref": "common.schema.json#/$defs/appId"
+    },
+    "active_revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "review": {
+      "$ref": "storefront-common.schema.json#/$defs/review"
+    }
+  }
+}

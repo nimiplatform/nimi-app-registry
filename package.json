@@ -5,14 +5,16 @@
   "type": "module",
   "packageManager": "pnpm@10.34.5",
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=24.22.3 <25.0.0"
   },
   "scripts": {
     "check": "node scripts/validate-registry.mjs --all",
     "test": "node --test test/*.test.mjs",
-    "project:sources": "node scripts/project-sources.mjs --write"
+    "project:sources": "node scripts/project-sources.mjs --write",
+    "project:catalog": "node scripts/project-catalog.mjs --write"
   },
   "dependencies": {
+    "@nimiplatform/app-tools": "0.16.0-rc.18",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
     "pngjs": "7.0.0",

@@ -17,6 +17,7 @@ const reserved = new Set([
   'realm',
   'registry',
   'status',
+  'home', 'media', 'taxonomy', 'publishers', 'search', 'genres', 'new', 'featured',
 ]);
 const productId = /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/u;
 const clientId = /^[a-z][a-z0-9]*(?:[._-][a-z0-9]+)+$/u;
@@ -98,7 +99,7 @@ export async function readProducts(root, validators, { localDevelopment = false 
     const members = await children(directory);
     if (
       members.some((e) =>
-        e.name === 'product.json' ? !e.isFile() : !['sources', 'web'].includes(e.name) || !e.isDirectory(),
+        e.name === 'product.json' ? !e.isFile() : !['sources', 'web', 'storefront'].includes(e.name) || !e.isDirectory(),
       )
     )
       throw new Error('Unexpected product file: ' + entry.name);

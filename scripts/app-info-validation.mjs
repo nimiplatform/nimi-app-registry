@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
 import { PNG } from 'pngjs';
 import { normalizeSafetyProfile } from './safety-profile-validation.mjs';
-import { validateAppInfoStorefront } from './storefront-media-validation.mjs';
+import { STOREFRONT_LOCALE_PATTERN, validateAppInfoStorefront } from './storefront-media-validation.mjs';
 
 // Implements the Platform P-NAPP-042 publisher information contract.
 // @nimi-authority: rule.nimi.platform.app-ecosystem.p-napp-043b
@@ -10,7 +10,7 @@ export function validatePublishedAppInfo(raw, candidate, target) {
   const fail = (field) => { throw new Error(`App info ${field} is invalid or differs from the reviewed candidate`); };
   if (!Buffer.isBuffer(raw) || raw.length === 0 || raw.length > 1048576 || raw.length !== target.app_info.size || createHash('sha256').update(raw).digest('hex') !== target.app_info.sha256) fail('asset bytes');
   const info = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(raw));
-  const allowed = ['format', 'app_id', 'version', 'target_id', 'display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'license', 'app_access', 'capability_contract_refs', 'required_standardized_feature_refs', 'storage_policy', 'author', 'homepage_url', 'support_url', 'safety_profile', 'storefront'];
+  const allowed = ['format', 'app_id', 'version', 'target_id', 'display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'license', 'app_access', 'capability_contract_refs', 'required_standardized_feature_refs', 'storage_policy', 'author', 'homepage_url', 'support_url', 'safety_profile', 'storefront', 'localization'];
   if (Object.keys(info).some((key) => !allowed.includes(key)) || info.format !== 'nimi.app-info/v1' || info.target_id !== target.target_id) fail('format or target');
   // safety_profile is compared as declared: absent on both sides is undeclared,
   // a declared copy must be canonical and identical to the reviewed candidate.
@@ -60,6 +60,25 @@ export function validatePublishedAppInfo(raw, candidate, target) {
   if (info.storefront !== undefined) {
     try { validateAppInfoStorefront(info.storefront); }
     catch (error) { throw new Error(`App info ${error.message}`); }
+  }
+  if (info.localization !== undefined) {
+    const loc = info.localization;
+    const isLocale = (key) => typeof key === 'string' && key.length <= 16 && STOREFRONT_LOCALE_PATTERN.test(key);
+    if (!loc || typeof loc !== 'object' || Array.isArray(loc) || !isLocale(loc.default_locale)
+      || Object.keys(loc).some((key) => !['default_locale', 'locales'].includes(key))
+      || !loc.locales || typeof loc.locales !== 'object' || Array.isArray(loc.locales)) fail('localization');
+    const entries = Object.entries(loc.locales);
+    if (entries.length < 1 || entries.length > 16) fail('localization languages');
+    if (!Object.hasOwn(loc.locales, loc.default_locale)) fail('localization default_locale');
+    for (const [lang, entry] of entries) {
+      if (!isLocale(lang) || !entry || typeof entry !== 'object' || Array.isArray(entry)
+        || Object.keys(entry).some((key) => !['display_name', 'summary', 'introduction_markdown'].includes(key))) fail('localization entry');
+      text(entry.display_name, 'localized display name', 120);
+      text(entry.summary, 'localized summary', 280);
+      if (lang === loc.default_locale || entry.introduction_markdown !== undefined) {
+        text(entry.introduction_markdown, 'localized introduction', 96 * 1024, true);
+      }
+    }
   }
   return info;
 }

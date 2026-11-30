@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://registry.nimi.ai/schema/storefront-home.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "hero_spotlight",
+    "shelves"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "hero_spotlight": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "app_id",
+          "eyebrow",
+          "headline",
+          "subheadline"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "storefront-common.schema.json#/$defs/slug"
+          },
+          "app_id": {
+            "$ref": "common.schema.json#/$defs/appId"
+          },
+          "eyebrow": {
+            "$ref": "storefront-common.schema.json#/$defs/localizedText60"
+          },
+          "headline": {
+            "$ref": "storefront-common.schema.json#/$defs/localizedText90"
+          },
+          "subheadline": {
+            "$ref": "storefront-common.schema.json#/$defs/localizedText200"
+          },
+          "starts_at": {
+            "$ref": "storefront-common.schema.json#/$defs/nullableDateTime"
+          },
+          "ends_at": {
+            "$ref": "storefront-common.schema.json#/$defs/nullableDateTime"
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 6
+    },
+    "shelves": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "layout",
+          "title",
+          "max_items"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "storefront-common.schema.json#/$defs/slug"
+          },
+          "kind": {
+            "enum": [
+              "featured",
+              "editorial-collection",
+              "genre-spotlight",
+              "instant-web-play",
+              "new-releases",
+              "bundled-core"
+            ]
+          },
+          "layout": {
+            "enum": [
+              "capsule-row",
+              "portrait-row",
+              "hero-pair",
+              "grid"
+            ]
+          },
+          "title": {
+            "$ref": "storefront-common.schema.json#/$defs/localizedText80"
+          },
+          "subtitle": {
+            "$ref": "storefront-common.schema.json#/$defs/localizedText200"
+          },
+          "genre_id": {
+            "$ref": "storefront-common.schema.json#/$defs/slug"
+          },
+          "app_ids": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/$defs/appId"
+            },
+            "minItems": 0,
+            "maxItems": 80,
+            "uniqueItems": true
+          },
+          "max_items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 12
+    }
+  }
+}

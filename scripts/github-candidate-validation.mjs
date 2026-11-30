@@ -1358,7 +1358,7 @@ export async function validatePublishedGitHubCandidate(candidate, options = {}) 
 
   const firstInfo = parsedInfos[0].info;
   for (const entry of parsedInfos.slice(1)) {
-    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'safety_profile', 'storefront']) {
+    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'safety_profile', 'storefront', 'localization']) {
       if (!sameValue(entry.info[sharedField], firstInfo[sharedField])) {
         fail(`App info ${sharedField} for ${entry.targetId} differs from ${parsedInfos[0].targetId}; one release shares one presentation`);
       }

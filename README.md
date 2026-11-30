@@ -9,6 +9,14 @@ requests and required deterministic checks. Registry publication records
 admission only; Catalog discovery, installation, and execution belong to their
 separate Nimi Runtime and Desktop lifecycle owners.
 
+## Publish a storefront presentation
+
+An admitted product can update its artwork and bilingual introduction independently of its desktop or hosted Web release. In the publisher repository, run `nimi-app check --storefront` and `nimi-app pack --storefront --rev <revision>`. Publish the approved source commit through the managed storefront release workflow. A single-product repository uses `storefront-v<revision>`. Bundled Zhiyu uses `storefront-zhiyu-v<revision>` in the Nimi monorepo. The tag must be protected against updates and deletion, and the GitHub Release must be immutable.
+
+From a trusted Registry checkout run `node scripts/prepare-storefront.mjs --product <app_id> --rev <revision>`. It verifies the publisher identity, tag, release assets, attestations and image bytes, and prints the candidate record. Put it in `products/<app_id>/storefront/releases/<revision>.json` on a review branch. The read-only preview job can render that candidate before a decision. Its GitHub comment and downloadable contact sheet cover default and translated art, layout dimensions, previous images and visual checks.
+
+A human maintainer reviews the exact source and assets, including the product result on its stated carrier. After approval, add the review to the release record, write the matching `storefront/active.json` with the selected revision, review and update time, and run `pnpm project:catalog` and `pnpm check`. Submit only that product's storefront records and generated catalog projections in the release PR. Keep homepage curation and taxonomy changes in separate PRs. For a desktop or hosted Web update that changes discovery information, regenerate the same catalog projections alongside the normal submission.
+
 ## Remote application sources
 
 Product identities and permanent public slugs are reviewed under `products/<app_id>/product.json`. Per-source records in `sources/<client_id>.json` produce bounded, commit-pinned Realm projections. Development sources, Android association hosts and official management sources retain their exact qualifications. A hosted Web source derives its origin from the approved slug and uses the root callback.
@@ -28,6 +36,7 @@ Product identities and permanent public slugs are reviewed under `products/<app_
    BASE_SHA=$(gh pr view <PR> --repo nimiplatform/nimi-app-registry --json baseRefOid --jq .baseRefOid)
    node "$TOOLS/scripts/finalize-hosted-web.mjs" --product products/<app_id>/product.json --candidate ../candidate.json --review ../review.json --base "$BASE_SHA"
    node "$TOOLS/scripts/project-sources.mjs" --write
+   if [ -f storefront/taxonomy.json ]; then node "$TOOLS/scripts/project-catalog.mjs" --write; fi
    node "$TOOLS/scripts/validate-registry.mjs" --all --schema-root "$TOOLS/schema"
    ```
 

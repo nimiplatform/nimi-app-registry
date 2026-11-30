@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://registry.nimi.ai/schema/storefront-taxonomy.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "genres",
+    "tags"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "genres": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "slug",
+          "label",
+          "description",
+          "icon_token",
+          "display_order"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "storefront-common.schema.json#/$defs/slug"
+          },
+          "slug": {
+            "$ref": "storefront-common.schema.json#/$defs/slug"
+          },
+          "label": {
+            "$ref": "storefront-common.schema.json#/$defs/localizedText80"
+          },
+          "description": {
+            "$ref": "storefront-common.schema.json#/$defs/localizedText280"
+          },
+          "icon_token": {
+            "$ref": "storefront-common.schema.json#/$defs/slug"
+          },
+          "display_order": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 128
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "group"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "storefront-common.schema.json#/$defs/slug"
+          },
+          "label": {
+            "$ref": "storefront-common.schema.json#/$defs/localizedText80"
+          },
+          "group": {
+            "enum": [
+              "experience",
+              "modality",
+              "privacy",
+              "workflow"
+            ]
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 512
+    }
+  }
+}

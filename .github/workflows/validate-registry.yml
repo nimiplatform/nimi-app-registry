@@ -55,7 +55,7 @@ jobs:
             fi
             node --input-type=module -e 'import assert from "node:assert/strict"; import { readFileSync } from "node:fs"; assert.deepEqual(JSON.parse(readFileSync("candidate/index.json", "utf8")), { schema_version: 1, apps: {} });'
             echo 'registry_data=false' >> "$GITHUB_OUTPUT"
-          elif grep -Eq '^(products/|projections/|submissions/|descriptors/|index\.json$|remote-clients\.json$)' <<<"$changed"; then
+          elif grep -Eq '^(products/|projections/|storefront/|publishers/|submissions/|descriptors/|index\.json$|remote-clients\.json$)' <<<"$changed"; then
             echo 'registry_data=true' >> "$GITHUB_OUTPUT"
           else
             echo 'registry_data=false' >> "$GITHUB_OUTPUT"
@@ -100,3 +100,25 @@ jobs:
             --base "$REGISTRY_BASE_SHA" \
             --head "$REGISTRY_HEAD_SHA" \
             --event "$GITHUB_EVENT_PATH"
+
+      - name: Prepare read-only storefront artwork preview
+        if: always() && steps.transition.outputs.registry_data == 'true'
+        id: storefront_preview
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -f validator/scripts/preview-storefront.mjs ]]; then
+            node validator/scripts/preview-storefront.mjs --candidate candidate --base "$BASE_SHA" --head "$HEAD_SHA" --out "$RUNNER_TEMP/storefront-preview"
+            if [[ -f "$RUNNER_TEMP/storefront-preview/summary.json" ]]; then echo "ready=true" >> "$GITHUB_OUTPUT"; fi
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always() && steps.storefront_preview.outputs.ready == 'true'
+        with:
+          name: storefront-preview
+          path: ${{ runner.temp }}/storefront-preview/
+          retention-days: 14
+          if-no-files-found: error

@@ -10,6 +10,8 @@ import parseSpdxExpression from 'spdx-expression-parse';
 import { diffSafetyProfiles } from './safety-profile-validation.mjs';
 import { validateHostedTransition } from './hosted-review.mjs';
 import { readProducts, projectSources } from './hosted-products.mjs';
+import { compileCatalog, projectCatalog } from './storefront-catalog.mjs';
+import { isCatalogProjection, storefrontReviewKind, validateStorefrontTransition } from './storefront-review.mjs';
 
 const moduleRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const submissionPathPattern = /^submissions\/([^/]+)\/([^/]+)\/([^/]+)\.json$/u;
@@ -86,12 +88,19 @@ export async function loadValidators(schemaRoot = path.join(moduleRoot, 'schema'
   addFormats(ajv);
   ajv.addSchema(common);
   ajv.addSchema(descriptor);
+  ajv.addSchema(await readJsonFile(path.join(schemaRoot, 'storefront-common.schema.json')));
   return Object.freeze({
     submission: ajv.compile(submission),
     descriptor: ajv.getSchema(descriptor.$id),
     index: ajv.compile(index),
     remote: ajv.compile(remote),
     product: ajv.compile(await readJsonFile(path.join(schemaRoot, 'product.schema.json'))),
+    publisher: ajv.compile(await readJsonFile(path.join(schemaRoot, 'publisher.schema.json'))),
+    storefrontManifest: ajv.compile(await readJsonFile(path.join(schemaRoot, 'storefront-manifest.schema.json'))),
+    storefrontRelease: ajv.compile(await readJsonFile(path.join(schemaRoot, 'storefront-release.schema.json'))),
+    storefrontActive: ajv.compile(await readJsonFile(path.join(schemaRoot, 'storefront-active.schema.json'))),
+    storefrontHome: ajv.compile(await readJsonFile(path.join(schemaRoot, 'storefront-home.schema.json'))),
+    storefrontTaxonomy: ajv.compile(await readJsonFile(path.join(schemaRoot, 'storefront-taxonomy.schema.json'))),
     webRelease: ajv.compile(await readJsonFile(path.join(schemaRoot, 'web-release.schema.json'))),
   });
 }
@@ -484,6 +493,11 @@ export async function validateRegistryTree(root, options = {}) {
   const index = await readJsonFile(indexPath, 'index.json');
   validateWith(validators.index, index, 'index.json');
   const state = await readProducts(resolvedRoot, validators);
+  if (existsSync(path.join(resolvedRoot, 'storefront/taxonomy.json'))) {
+    await projectCatalog(resolvedRoot, await compileCatalog(resolvedRoot, state, index, validators));
+  } else if ([...state.products.values()].some(({ product }) => product.schema_version === 2)) {
+    fail('Storefront v2 products require a reviewed taxonomy');
+  }
   const frozenFile = path.join(resolvedRoot, 'remote-clients.json');
   if (existsSync(frozenFile)) {
     const frozen = await readJsonFile(frozenFile);
@@ -592,7 +606,19 @@ export async function validatePullRequestTransition(options) {
   const schemaRoot = path.resolve(options.schemaRoot || path.join(moduleRoot, 'schema'));
   const validators = await loadValidators(schemaRoot);
   const policy = await loadAdmissionPolicyAt(schemaRoot);
-  const changes = gitChanges(gitRoot, baseSha, headSha);
+  const allChanges = gitChanges(gitRoot, baseSha, headSha);
+  if (storefrontReviewKind(allChanges.map(c=>c.path))) {
+    const state = await readProducts(root, validators);
+    const index = await readJsonFile(path.join(root,'index.json'));
+    return validateStorefrontTransition(root,allChanges,state,index,validators,context);
+  }
+  const changes = allChanges.filter(c => !isCatalogProjection(c.path));
+  if (changes.length !== allChanges.length) {
+    if (!changes.length) fail('Catalog projections require changes to their reviewed inputs');
+    if (!existsSync(path.join(root, 'storefront/taxonomy.json'))) {
+      fail('Catalog projections require a reviewed taxonomy');
+    }
+  }
   const frozenBase = gitOutput(gitRoot, ['ls-tree', '--name-only', baseSha, '--', 'remote-clients.json']) === 'remote-clients.json';
   const migratedBase = gitOutput(gitRoot, ['ls-tree', '-d', '--name-only', baseSha, '--', 'products']) === 'products';
   if (frozenBase && !migratedBase && changes.some(c=>c.path.startsWith('products/'))) {
@@ -613,6 +639,10 @@ export async function validatePullRequestTransition(options) {
   if (!nativeData && changes.some(c => c.path.startsWith('products/') || c.path.startsWith('projections/'))) {
     const state = await readProducts(root, validators);
     await projectSources(root, state.projections);
+    if (existsSync(path.join(root, 'storefront/taxonomy.json'))) {
+      const index = readJsonAt(gitRoot, headSha, 'index.json', 'index.json');
+      await projectCatalog(root, await compileCatalog(root, state, index, validators));
+    }
     const result = validateHostedTransition(changes, state, context,
       name => readJsonAt(gitRoot, baseSha, name, name), name => readJsonAt(gitRoot, headSha, name, name));
     if (changes.some(c => c.path === 'index.json')) {
@@ -650,10 +680,10 @@ export async function validatePullRequestTransition(options) {
   }
 
   if (!touchesAdmission) {
-    if (changes.length !== 1 || changes[0].status !== 'A' || !submissionPathPattern.test(changes[0].path)) {
+    if (allChanges.length !== 1 || allChanges[0].status !== 'A' || !submissionPathPattern.test(allChanges[0].path)) {
       fail('publisher candidate PR must add exactly one submission file and no other path');
     }
-    const submissionPath = changes[0].path;
+    const submissionPath = allChanges[0].path;
     const submission = readJsonAt(gitRoot, headSha, submissionPath, submissionPath);
     validateWith(validators.submission, submission, submissionPath);
     validateCandidateFacts(submission.candidate, submissionPath);
@@ -692,7 +722,15 @@ export async function validatePullRequestTransition(options) {
   exactChanges(gitChanges(gitRoot, baseSha, publisherHeadSha), [
     { status: 'A', path: submissionPath },
   ], 'checked publisher candidate');
-  exactChanges(gitChanges(gitRoot, publisherHeadSha, headSha), [
+  const finalizationAllChanges = gitChanges(gitRoot, publisherHeadSha, headSha);
+  const finalizationChanges = finalizationAllChanges.filter((change) => !isCatalogProjection(change.path));
+  if (
+    finalizationChanges.length !== finalizationAllChanges.length &&
+    !existsSync(path.join(root, 'storefront/taxonomy.json'))
+  ) {
+    fail('Catalog projections require a reviewed taxonomy');
+  }
+  exactChanges(finalizationChanges, [
     { status: 'D', path: submissionPath },
     { status: 'A', path: descriptorPath },
     { status: 'M', path: 'index.json' },

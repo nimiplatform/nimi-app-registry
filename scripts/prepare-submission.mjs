@@ -158,7 +158,7 @@ export async function prepareSubmission({ repository, tag, input, token = '', po
     ...(firstInfo.safety_profile === undefined ? {} : { safety_profile: firstInfo.safety_profile }),
   };
   for (const [index, entry] of information.entries()) {
-    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'safety_profile', 'storefront']) {
+    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'safety_profile', 'storefront', 'localization']) {
       if (!isDeepStrictEqual(entry.info[sharedField], firstInfo[sharedField])) {
         fail(`App information ${sharedField} for ${targets[index].target_id} differs from ${targets[0].target_id}; one release carries one presentation`);
       }
