@@ -69,4 +69,4 @@ async function save(file, record, current) {
 }
 await save(target, release, currentRelease);
 await save(sourceFile, source, currentSource);
-console.log('Run pnpm run project:sources and pnpm check, then commit and push the finalization to this PR. GitHub validates the actual actor.');
+console.log('Run pnpm project:sources, and pnpm project:catalog if storefront/taxonomy.json exists. Then run pnpm check and push the finalization to this PR. GitHub validates the actual actor.');

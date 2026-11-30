@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://registry.nimi.ai/schema/publisher.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "publisher_id",
+    "github_namespaces",
+    "display_name",
+    "website_url",
+    "support_url",
+    "verification_tier"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "publisher_id": {
+      "$ref": "storefront-common.schema.json#/$defs/slug"
+    },
+    "github_namespaces": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/githubNamespace"
+      },
+      "minItems": 1,
+      "maxItems": 32,
+      "uniqueItems": true
+    },
+    "display_name": {
+      "$ref": "storefront-common.schema.json#/$defs/localizedText80"
+    },
+    "bio": {
+      "$ref": "storefront-common.schema.json#/$defs/localizedText500"
+    },
+    "website_url": {
+      "$ref": "common.schema.json#/$defs/httpsUri"
+    },
+    "support_url": {
+      "$ref": "common.schema.json#/$defs/httpsUri"
+    },
+    "verification_tier": {
+      "enum": [
+        "first-party",
+        "verified-partner",
+        "community"
+      ]
+    },
+    "avatar": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "storefront-common.schema.json#/$defs/imageRef"
+        }
+      ]
+    }
+  }
+}

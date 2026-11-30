@@ -9,6 +9,8 @@ import {
   validateRegistryTree,
 } from './registry-validation.mjs';
 
+import { isCatalogProjection, storefrontReviewKind, verifyStorefrontRelease } from './storefront-review.mjs';
+
 function parseArgs(argv) {
   const options = {};
   const valueOptions = new Map([
@@ -81,6 +83,9 @@ function pullEventContext(event, baseSha, headSha) {
 // maintainer index edit with no descriptor or submission: it needs the actor's
 // maintainer permission but no publisher head, parent-commit or check-run facts.
 export function classifyChangedPaths(changedPaths) {
+  const storefrontKind = storefrontReviewKind(changedPaths);
+  if (storefrontKind) return storefrontKind;
+  changedPaths = changedPaths.filter(p => !isCatalogProjection(p));
   if (changedPaths.includes('remote-clients.json')) return 'hosted-review';
   if (changedPaths.some(p => p.startsWith('products/') || p.startsWith('projections/')) && !changedPaths.some(p => p.startsWith('descriptors/') || p.startsWith('submissions/'))) return 'hosted-review';
   const touchesAdmission = changedPaths.some((entry) => entry === 'index.json' || entry.startsWith('descriptors/'));
@@ -107,7 +112,7 @@ export async function pullRequestContext(options, deps = { githubJson, gitOutput
   );
   // GitHub maps the built-in maintain role to the legacy write permission.
   const finalizerPermission = permission.role_name ?? permission.permission;
-  if (kind === 'maintainer-policy' || kind === 'hosted-review') return { ...context, finalizerPermission, candidateCheckPassed: false, token };
+  if (['maintainer-policy','hosted-review','storefront-release','storefront-curation'].includes(kind)) return { ...context, finalizerPermission, candidateCheckPassed: false, token };
   const parentLine = deps.gitOutput(options.gitRoot, ['rev-list', '--parents', '-n', '1', options.head]).split(/\s+/u);
   if (parentLine.length !== 2) throw new RegistryValidationError('finalization commit must have one parent');
   const checkRuns = await deps.githubJson(
@@ -152,6 +157,10 @@ export async function validatePullRequestCli(
     headSha: head,
     context,
   });
+  if (transition.mode === 'storefront-release' || transition.mode === 'storefront-curation') {
+    if (transition.mode === 'storefront-release') await verifyStorefrontRelease(transition,context.token);
+    return { ok:true, mode:transition.mode };
+  }
   if (transition.mode === 'hosted-review') {
     const { verifyHostedReview } = await import('./hosted-release-verification.mjs');
     await verifyHostedReview(transition, context.token);

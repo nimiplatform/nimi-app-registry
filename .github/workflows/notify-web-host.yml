@@ -2,7 +2,7 @@ name: Notify Nimi Web hosting
 on:
   push:
     branches: [main]
-    paths: ['products/**','projections/**','index.json']
+    paths: ['products/**','projections/**','storefront/**','publishers/**','index.json']
 permissions: {}
 jobs:
   notify:

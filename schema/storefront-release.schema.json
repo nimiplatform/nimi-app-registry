@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://registry.nimi.ai/schema/storefront-release.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "app_id",
+    "revision",
+    "release",
+    "manifest_asset",
+    "media_archive",
+    "summary_snapshot",
+    "review"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "app_id": {
+      "$ref": "common.schema.json#/$defs/appId"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tag",
+        "tag_protection_ref",
+        "commit_sha",
+        "release_id",
+        "release_url",
+        "immutable",
+        "prerelease"
+      ],
+      "properties": {
+        "tag": {
+          "type": "string",
+          "pattern": "^storefront-(?:[a-z0-9-]+-)?v[1-9][0-9]*$"
+        },
+        "tag_protection_ref": {
+          "$ref": "common.schema.json#/$defs/httpsUri"
+        },
+        "commit_sha": {
+          "$ref": "common.schema.json#/$defs/commitSha"
+        },
+        "release_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "release_url": {
+          "$ref": "common.schema.json#/$defs/httpsUri"
+        },
+        "immutable": {
+          "const": true
+        },
+        "prerelease": {
+          "const": false
+        }
+      }
+    },
+    "manifest_asset": {
+      "allOf": [
+        {
+          "$ref": "storefront-common.schema.json#/$defs/releaseAsset"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "size": {
+              "type": "integer",
+              "maximum": 1048576
+            }
+          }
+        }
+      ]
+    },
+    "media_archive": {
+      "allOf": [
+        {
+          "$ref": "storefront-common.schema.json#/$defs/releaseAsset"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "size": {
+              "type": "integer",
+              "maximum": 33554432
+            }
+          }
+        }
+      ]
+    },
+    "summary_snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "default_locale",
+        "primary_genre",
+        "secondary_genres",
+        "tag_ids",
+        "brand",
+        "locales",
+        "media_slots"
+      ],
+      "properties": {
+        "default_locale": {
+          "$ref": "storefront-common.schema.json#/$defs/language"
+        },
+        "primary_genre": {
+          "$ref": "storefront-common.schema.json#/$defs/slug"
+        },
+        "secondary_genres": {
+          "$ref": "storefront-common.schema.json#/$defs/secondaryGenres"
+        },
+        "tag_ids": {
+          "$ref": "storefront-common.schema.json#/$defs/tagIds"
+        },
+        "brand": {
+          "$ref": "storefront-common.schema.json#/$defs/brand"
+        },
+        "locales": {
+          "type": "object",
+          "minProperties": 2,
+          "maxProperties": 16,
+          "propertyNames": {
+            "$ref": "storefront-common.schema.json#/$defs/language"
+          },
+          "required": [
+            "en",
+            "zh"
+          ],
+          "properties": {
+            "en": {
+              "$ref": "storefront-common.schema.json#/$defs/snapshotLocale"
+            },
+            "zh": {
+              "$ref": "storefront-common.schema.json#/$defs/snapshotLocale"
+            }
+          },
+          "additionalProperties": {
+            "$ref": "storefront-common.schema.json#/$defs/snapshotLocale"
+          }
+        },
+        "media_slots": {
+          "$ref": "storefront-common.schema.json#/$defs/media"
+        }
+      }
+    },
+    "review": {
+      "$ref": "storefront-common.schema.json#/$defs/review"
+    }
+  }
+}
