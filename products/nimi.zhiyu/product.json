@@ -1,15 +1,20 @@
 {
+  "schema_version": 2,
   "app_id": "nimi.zhiyu",
   "slug": "zhiyu",
   "display_name": "织羽",
   "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
   "repository": "https://github.com/nimiplatform/nimi",
   "license": "MIT",
-  "summary": {
-    "zh": "与 Nimi 伙伴日常相处，延续对话与记忆，体验已配置的语音和形象。",
-    "en": "Spend time with your Nimi companions, pick up past conversations with their existing memories, and use the voices and avatars you’ve set up."
-  },
   "visibility": "public",
+  "distribution_modes": [
+    "bundled"
+  ],
+  "bundled_target": {
+    "bundled_in": "nimi-home-desktop",
+    "min_host_version": "0.2.5-rc.15"
+  },
   "kill_switch": {
     "active": false,
     "revision": 0,

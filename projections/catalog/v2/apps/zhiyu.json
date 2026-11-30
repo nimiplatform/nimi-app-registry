@@ -7,15 +7,17 @@
     "display_name": "织羽",
     "names": {},
     "taglines": {},
-    "summaries": {
-      "zh": "与 Nimi 伙伴日常相处，延续对话与记忆，体验已配置的语音和形象。",
-      "en": "Spend time with your Nimi companions, pick up past conversations with their existing memories, and use the voices and avatars you’ve set up."
-    },
+    "summaries": {},
     "default_locale": null,
     "origin": "nimi-official",
     "upstream": null,
-    "distribution_modes": [],
-    "bundled_target": null,
+    "distribution_modes": [
+      "bundled"
+    ],
+    "bundled_target": {
+      "bundled_in": "nimi-home-desktop",
+      "min_host_version": "0.2.5-rc.15"
+    },
     "pc_targets": [],
     "pc_target_releases": {},
     "capabilities": [],
