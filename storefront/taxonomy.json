@@ -1,0 +1,271 @@
+{
+  "schema_version": 2,
+  "genres": [
+    {
+      "id": "ai-games",
+      "slug": "ai-games",
+      "label": {
+        "en": "Games & worlds",
+        "zh": "游戏与世界"
+      },
+      "description": {
+        "en": "Explore stories and see how a world reacts to your choices.",
+        "zh": "探索故事，做出选择，看看世界如何回应。"
+      },
+      "icon_token": "gamepad",
+      "display_order": 1
+    },
+    {
+      "id": "companions-chat",
+      "slug": "companions-chat",
+      "label": {
+        "en": "Companions & chat",
+        "zh": "伙伴与对话"
+      },
+      "description": {
+        "en": "Meet companions and return to an ongoing conversation.",
+        "zh": "遇见伙伴，在对话中延续彼此的故事。"
+      },
+      "icon_token": "messages",
+      "display_order": 2
+    },
+    {
+      "id": "creative-studio",
+      "slug": "creative-studio",
+      "label": {
+        "en": "Creation & design",
+        "zh": "创作与设计"
+      },
+      "description": {
+        "en": "Turn an idea into a diagram, a presentation or a finished piece.",
+        "zh": "把点子变成图形、演示或新的作品。"
+      },
+      "icon_token": "palette",
+      "display_order": 3
+    },
+    {
+      "id": "audio-music",
+      "slug": "audio-music",
+      "label": {
+        "en": "Audio & music",
+        "zh": "音频与音乐"
+      },
+      "description": {
+        "en": "Record a voice, arrange music and hear what you have made.",
+        "zh": "录下声音，编排音乐，听见创作的结果。"
+      },
+      "icon_token": "audio",
+      "display_order": 4
+    },
+    {
+      "id": "video-media",
+      "slug": "video-media",
+      "label": {
+        "en": "Film & video",
+        "zh": "视频与影像"
+      },
+      "description": {
+        "en": "Edit, translate and produce videos you can play and share.",
+        "zh": "剪辑、翻译或创作可以播放的影像作品。"
+      },
+      "icon_token": "film",
+      "display_order": 5
+    },
+    {
+      "id": "ai-agents",
+      "slug": "ai-agents",
+      "label": {
+        "en": "Agents",
+        "zh": "智能体"
+      },
+      "description": {
+        "en": "Give an agent a task and inspect what it delivers.",
+        "zh": "交给智能体一项任务，再查看它的交付。"
+      },
+      "icon_token": "bot",
+      "display_order": 6
+    },
+    {
+      "id": "research-learning",
+      "slug": "research-learning",
+      "label": {
+        "en": "Research & learning",
+        "zh": "研究与学习"
+      },
+      "description": {
+        "en": "Turn sources, questions and evidence into understanding.",
+        "zh": "把资料、问题和证据整理成自己的理解。"
+      },
+      "icon_token": "book",
+      "display_order": 7
+    },
+    {
+      "id": "lifestyle",
+      "slug": "lifestyle",
+      "label": {
+        "en": "Life & personal",
+        "zh": "生活与个人"
+      },
+      "description": {
+        "en": "Keep a record, reflect and revisit meaningful moments.",
+        "zh": "记录生活，整理思绪，回顾重要片段。"
+      },
+      "icon_token": "leaf",
+      "display_order": 8
+    }
+  ],
+  "tags": [
+    {
+      "id": "interactive-fiction",
+      "label": {
+        "en": "Interactive fiction",
+        "zh": "互动叙事"
+      },
+      "group": "experience"
+    },
+    {
+      "id": "companions",
+      "label": {
+        "en": "Companions",
+        "zh": "伙伴"
+      },
+      "group": "experience"
+    },
+    {
+      "id": "conversation",
+      "label": {
+        "en": "Conversation",
+        "zh": "对话"
+      },
+      "group": "experience"
+    },
+    {
+      "id": "creativity",
+      "label": {
+        "en": "Creative work",
+        "zh": "创作"
+      },
+      "group": "experience"
+    },
+    {
+      "id": "family",
+      "label": {
+        "en": "Family",
+        "zh": "家庭"
+      },
+      "group": "experience"
+    },
+    {
+      "id": "self-reflection",
+      "label": {
+        "en": "Self-reflection",
+        "zh": "自我探索"
+      },
+      "group": "experience"
+    },
+    {
+      "id": "learning",
+      "label": {
+        "en": "Learning",
+        "zh": "学习"
+      },
+      "group": "experience"
+    },
+    {
+      "id": "local-first",
+      "label": {
+        "en": "Local first",
+        "zh": "本地优先"
+      },
+      "group": "privacy"
+    },
+    {
+      "id": "text",
+      "label": {
+        "en": "Text",
+        "zh": "文字"
+      },
+      "group": "modality"
+    },
+    {
+      "id": "voice",
+      "label": {
+        "en": "Voice",
+        "zh": "语音"
+      },
+      "group": "modality"
+    },
+    {
+      "id": "audio",
+      "label": {
+        "en": "Audio",
+        "zh": "音频"
+      },
+      "group": "modality"
+    },
+    {
+      "id": "video",
+      "label": {
+        "en": "Video",
+        "zh": "视频"
+      },
+      "group": "modality"
+    },
+    {
+      "id": "image",
+      "label": {
+        "en": "Images",
+        "zh": "图像"
+      },
+      "group": "modality"
+    },
+    {
+      "id": "research",
+      "label": {
+        "en": "Research",
+        "zh": "研究"
+      },
+      "group": "workflow"
+    },
+    {
+      "id": "automation",
+      "label": {
+        "en": "Automation",
+        "zh": "自动化"
+      },
+      "group": "workflow"
+    },
+    {
+      "id": "notes",
+      "label": {
+        "en": "Notes",
+        "zh": "笔记"
+      },
+      "group": "workflow"
+    },
+    {
+      "id": "diagrams",
+      "label": {
+        "en": "Diagrams",
+        "zh": "制图"
+      },
+      "group": "workflow"
+    },
+    {
+      "id": "editing",
+      "label": {
+        "en": "Editing",
+        "zh": "编辑"
+      },
+      "group": "workflow"
+    },
+    {
+      "id": "translation",
+      "label": {
+        "en": "Translation",
+        "zh": "翻译"
+      },
+      "group": "workflow"
+    }
+  ]
+}

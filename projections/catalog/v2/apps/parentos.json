@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "nimi.parentos",
+    "slug": "parentos",
+    "publisher_id": "nimi-official",
+    "display_name": "ParentOS",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "记录孩子的成长与家庭观察，整理成长档案和阶段提醒。",
+      "en": "Keep a child's growth journal and family observations, organized into records and stage reminders."
+    },
+    "default_locale": null,
+    "origin": "nimi-official",
+    "upstream": null,
+    "distribution_modes": [
+      "desktop",
+      "hosted-web"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.1.11",
+        "size": 146733047,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.1.11",
+        "size": 184977459,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.transcribe",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/nimiapp-parentos",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.1.11",
+      "app_info": {
+        "asset_id": 780562210,
+        "asset_name": "nimi.parentos-0.1.11-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.11/nimi.parentos-0.1.11-macos-aarch64.app-info.json",
+        "size": 162162,
+        "sha256": "520f2aa7fea145f6818539acae05057fb0f872c0551aacea1a2b206edeb20c95"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.1.11",
+      "app_info": {
+        "asset_id": 780562279,
+        "asset_name": "nimi.parentos-0.1.11-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.11/nimi.parentos-0.1.11-windows-x86_64.app-info.json",
+        "size": 162163,
+        "sha256": "245d8953b208b5c74e504a521464b06d7c2bd62f80764b08ca38761b7e9083d8"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

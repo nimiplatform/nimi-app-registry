@@ -1,0 +1,86 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.jev-search",
+    "slug": "jev-search",
+    "publisher_id": "nimi-official",
+    "display_name": "Jev Search",
+    "names": {},
+    "taglines": {},
+    "summaries": {
+      "zh": "用自然语言搜索全网信息，筛选感兴趣的来源，整理出清晰的参考链接。",
+      "en": "Search the web in plain language, filter for sources that interest you, and organize the links for reference."
+    },
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "jev-search",
+      "url": "https://github.com/superagents-lab/jev-search"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "windows-x86_64": {
+        "version": "0.1.2",
+        "size": 609443633,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "text.decide"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/jev-search",
+  "native_info": {
+    "windows-x86_64": {
+      "version": "0.1.2",
+      "app_info": {
+        "asset_id": 641811172,
+        "asset_name": "io.github.nimiplatform.jev-search-0.1.2-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/jev-search/releases/download/v0.1.2/io.github.nimiplatform.jev-search-0.1.2-windows-x86_64.app-info.json",
+        "size": 73189,
+        "sha256": "b8dd9d4fe2db6b0f8ae2b6db46b41086da5312497d047e2a32ad50716613e4da"
+      },
+      "trust_tier": "community",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
