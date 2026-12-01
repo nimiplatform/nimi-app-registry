@@ -1,0 +1,11 @@
+{
+  "client_id": "io.github.nimiplatform.airi.web.dev",
+  "kind": "web",
+  "origin": "https://airi.localhost:4488",
+  "redirect_uri": "https://airi.localhost:4488/",
+  "source_revision": 1,
+  "role": "app",
+  "app_access": ["runtime.consume"],
+  "capability_contract_refs": ["text.generate", "audio.synthesize", "audio.transcribe"],
+  "status": "active"
+}
