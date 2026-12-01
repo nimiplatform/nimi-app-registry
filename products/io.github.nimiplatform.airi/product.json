@@ -1,0 +1,25 @@
+{
+  "app_id": "io.github.nimiplatform.airi",
+  "slug": "airi",
+  "display_name": "AIRI",
+  "publisher": "nimiplatform",
+  "repository": "https://github.com/nimiplatform/airi",
+  "license": "MIT",
+  "summary": {
+    "zh": "和动画角色进行文字或语音对话。",
+    "en": "Chat with an animated character using text or voice."
+  },
+  "visibility": "public",
+  "kill_switch": {
+    "active": false,
+    "reason": null,
+    "revision": 0
+  },
+  "repository_id": 1479181298,
+  "owner_id": 263632129,
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "AIRI",
+    "url": "https://github.com/moeru-ai/airi"
+  }
+}
