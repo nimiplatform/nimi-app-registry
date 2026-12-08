@@ -300,3 +300,33 @@ test('verifyHostedBundle enforces v2 web bundle metadata, shell_bootstrap parity
     /spa routing_mode/u,
   );
 });
+
+test('reserved hosted Web slug sandbox is rejected during product registration', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'nimi-hosted-reserved-slug-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const validators = await loadValidators(schemaRoot);
+  const productDir = path.join(root, 'products', 'acme.sandbox');
+  await mkdir(path.join(productDir, 'sources'), { recursive: true });
+  await mkdir(path.join(productDir, 'web', 'releases'), { recursive: true });
+  await writeFile(
+    path.join(productDir, 'product.json'),
+    JSON.stringify({
+      app_id: 'acme.sandbox',
+      slug: 'sandbox',
+      display_name: 'Sandbox App',
+      publisher: 'publisher',
+      owner_id: 1,
+      repository_id: 5,
+      repository: 'https://github.com/publisher/sandbox',
+      summary: { en: 'Sandbox', zh: '沙箱' },
+      visibility: 'public',
+      origin: 'community',
+      license: 'MIT',
+      kill_switch: { active: false, reason: null, revision: 0 },
+    }),
+  );
+  await assert.rejects(
+    () => readProducts(root, validators),
+    /Invalid or occupied product slug: sandbox/u,
+  );
+});

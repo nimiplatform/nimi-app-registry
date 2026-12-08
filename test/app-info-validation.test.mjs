@@ -177,4 +177,35 @@ test('v2 app-info enforces ai_slots, remote_access, required release_notes_markd
     });
     assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /forbidden or empty segment/u);
   }
+
+  // Mid-segment colons (e.g. Google AIP custom methods like /api/items:batchGet) are accepted,
+  // while malformed :param segments remain rejected.
+  {
+    const { raw, candidate, target } = fixture({
+      declaration: { app_access: ['runtime.consume', 'remote.tunnel'] },
+      info: {
+        remote_access: {
+          mode: 'pc-app-tunnel',
+          routes: [
+            { path: '/api/items:batchGet', methods: ['POST'], kind: 'http' },
+            { path: '/api/items/:id/state:sync', methods: ['POST'], kind: 'http' },
+          ],
+        },
+      },
+    });
+    const validated = validatePublishedAppInfo(raw, candidate, target);
+    assert.equal(validated.remote_access.routes[0].path, '/api/items:batchGet');
+    assert.equal(validated.remote_access.routes[1].path, '/api/items/:id/state:sync');
+  }
+  for (const invalidPath of ['/api/:bad*param', '/api/:', '/api/:bad:param']) {
+    const { raw, candidate, target } = fixture({
+      declaration: { app_access: ['runtime.consume', 'remote.tunnel'] },
+      info: { remote_access: { mode: 'pc-app-tunnel', routes: [{ path: invalidPath, methods: ['GET'], kind: 'http' }] } },
+    });
+    assert.throws(
+      () => validatePublishedAppInfo(raw, candidate, target),
+      /forbidden or empty segment|invalid :param segment/u,
+      `expected rejection for ${invalidPath}`,
+    );
+  }
 });

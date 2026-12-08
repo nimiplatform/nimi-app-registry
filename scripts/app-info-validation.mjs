@@ -167,7 +167,7 @@ export function validateV2TunnelRoutePath(routePath, label = 'remote_access rout
     if (!seg || seg === '.' || seg === '..' || seg.includes('*')) {
       throw new Error(`${label} contains forbidden or empty segment: ${routePath}`);
     }
-    if (seg.includes(':') && !TUNNEL_PARAM_SEGMENT_PATTERN.test(seg)) {
+    if (seg.startsWith(':') && !TUNNEL_PARAM_SEGMENT_PATTERN.test(seg)) {
       throw new Error(`${label} contains invalid :param segment: ${routePath}`);
     }
     let decoded;

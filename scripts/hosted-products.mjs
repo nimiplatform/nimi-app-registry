@@ -17,7 +17,7 @@ const reserved = new Set([
   'realm',
   'registry',
   'status',
-  'home', 'media', 'taxonomy', 'publishers', 'search', 'genres', 'new', 'featured',
+  'home', 'media', 'taxonomy', 'publishers', 'search', 'genres', 'new', 'featured', 'sandbox',
 ]);
 const productId = /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/u;
 const clientId = /^[a-z][a-z0-9]*(?:[._-][a-z0-9]+)+$/u;
