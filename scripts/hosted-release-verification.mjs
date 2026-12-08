@@ -58,7 +58,7 @@ function validateBundleShellBootstrap(info, product, release) {
   if (bootstrap.slug !== product.slug) {
     throw new Error('Hosted Web shell_bootstrap.slug mismatch');
   }
-  if (bootstrap.clientId !== undefined && bootstrap.clientId !== release.client_id) {
+  if (bootstrap.clientId !== release.client_id) {
     throw new Error('Hosted Web shell_bootstrap.clientId mismatch');
   }
   if (typeof bootstrap.displayName !== 'string' || !bootstrap.displayName.trim()) {

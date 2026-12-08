@@ -316,9 +316,7 @@ export function validatePublishedAppInfo(raw, candidate, target) {
   text(info.display_name, 'display_name', 120);
   text(info.summary, 'summary', 280);
   text(info.readme_markdown, 'readme', 96 * 1024, true);
-  if (info.release_notes_markdown !== undefined && info.release_notes_markdown !== '') {
-    text(info.release_notes_markdown, 'release_notes', 32 * 1024, true);
-  }
+  text(info.release_notes_markdown, 'release_notes', 32 * 1024, true);
   text(info.license?.text, 'license text', 128 * 1024, true);
   if (info.license.identifier !== candidate.source.license.spdx_expression) fail('license identifier');
   if (info.author) text(info.author, 'author', 200);

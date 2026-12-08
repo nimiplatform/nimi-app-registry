@@ -53,6 +53,8 @@ test('review rejects incomplete or invisible artwork and missing documentation e
   for (const change of [
     (info) => { info.summary = ''; },
     (info) => { info.readme_markdown = ''; },
+    (info) => { info.release_notes_markdown = ''; },
+    (info) => { delete info.release_notes_markdown; },
     (info) => { info.icon.data_base64 = Buffer.from('invalid PNG').toString('base64'); },
     (info) => { info.icon.data_base64 = PNG.sync.write({ width: 128, height: 128, data: Buffer.alloc(128 * 128 * 4) }).toString('base64'); },
   ]) {
@@ -108,10 +110,10 @@ test('a declared safety_profile must be canonical and identical to the reviewed 
   }
 });
 
-test('v2 app-info enforces ai_slots, remote_access, optional release_notes_markdown, and rejects retired v1 fields', () => {
-  // Valid v2 app-info with ai_slots, derived capability_contract_refs, remote_access tunnel, and omitted release_notes_markdown.
+test('v2 app-info enforces ai_slots, remote_access, required release_notes_markdown, and rejects retired v1 fields', () => {
+  // Valid v2 app-info with ai_slots, derived capability_contract_refs, remote_access tunnel, and release_notes_markdown.
   {
-    const { info, candidate, target } = fixture({
+    const { raw, candidate, target } = fixture({
       declaration: {
         app_access: ['runtime.consume', 'remote.tunnel'],
         capability_contract_refs: ['text.generate'],
@@ -125,12 +127,22 @@ test('v2 app-info enforces ai_slots, remote_access, optional release_notes_markd
         },
       },
     });
-    delete info.release_notes_markdown;
-    const raw = Buffer.from(JSON.stringify(info));
-    target.app_info = { size: raw.length, sha256: createHash('sha256').update(raw).digest('hex') };
     const validated = validatePublishedAppInfo(raw, candidate, target);
     assert.equal(validated.remote_access.mode, 'pc-app-tunnel');
-    assert.equal(validated.release_notes_markdown, undefined);
+    assert.equal(validated.release_notes_markdown, 'Initial release.');
+  }
+
+  // Omitted or empty release_notes_markdown fails closed per P-NAPP-042a.
+  for (const mutate of [
+    (info) => { delete info.release_notes_markdown; },
+    (info) => { info.release_notes_markdown = ''; },
+    (info) => { info.release_notes_markdown = '   \n  '; },
+  ]) {
+    const { info, candidate, target } = fixture();
+    mutate(info);
+    const raw = Buffer.from(JSON.stringify(info));
+    target.app_info = { size: raw.length, sha256: createHash('sha256').update(raw).digest('hex') };
+    assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /release_notes/u);
   }
 
   // Retired v1 fields (required_standardized_feature_refs / storefront) fail closed.

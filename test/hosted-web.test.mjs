@@ -266,6 +266,16 @@ test('verifyHostedBundle enforces v2 web bundle metadata, shell_bootstrap parity
     /shell_bootstrap/u,
   );
 
+  // Missing shell_bootstrap.clientId fails closed (must equal release.client_id).
+  {
+    const bootstrapWithoutClientId = { ...makeBundleInfo().shell_bootstrap };
+    delete bootstrapWithoutClientId.clientId;
+    assert.throws(
+      () => verifyHostedBundle(makeZip({ shell_bootstrap: bootstrapWithoutClientId }), product, source, release),
+      /shell_bootstrap\.clientId mismatch/u,
+    );
+  }
+
   // Mismatched shell_bootstrap.remoteAccess fails closed.
   assert.throws(
     () => verifyHostedBundle(makeZip({
