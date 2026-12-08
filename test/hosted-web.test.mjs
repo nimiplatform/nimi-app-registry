@@ -5,8 +5,10 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { crc32 } from 'node:zlib';
 import { loadValidators, validatePullRequestTransition } from '../scripts/registry-validation.mjs';
 import { readProducts, projectSources, projectionPath } from '../scripts/hosted-products.mjs';
+import { verifyHostedBundle } from '../scripts/hosted-release-verification.mjs';
 
 const schemaRoot = fileURLToPath(new URL('../schema/', import.meta.url));
 const context = { finalizerPermission: 'maintain', actorLogin: 'reviewer', actorId: 12 };
@@ -151,4 +153,140 @@ test('the same PR can admit a typed hosted source and its first version; later r
   await write(stem + 'product.json', { ...product, slug: 'different' });
   await project();
   await assert.rejects(check(paused, commit()), /reassigned/);
+});
+
+function buildHostedZip(entries) {
+  const locals = [];
+  const central = [];
+  let offset = 0;
+  for (const [name, content] of Object.entries(entries).sort(([a], [b]) => (a < b ? -1 : 1))) {
+    const bytes = Buffer.from(content);
+    const filename = Buffer.from(name, 'utf8');
+    const local = Buffer.alloc(30);
+    const directory = Buffer.alloc(46);
+    local.writeUInt32LE(0x04034b50, 0);
+    local.writeUInt16LE(20, 4);
+    local.writeUInt16LE(0x0800, 6);
+    local.writeUInt32LE(crc32(bytes), 14);
+    local.writeUInt32LE(bytes.length, 18);
+    local.writeUInt32LE(bytes.length, 22);
+    local.writeUInt16LE(filename.length, 26);
+    directory.writeUInt32LE(0x02014b50, 0);
+    directory.writeUInt16LE(0x0314, 4);
+    directory.writeUInt16LE(20, 6);
+    directory.writeUInt16LE(0x0800, 8);
+    directory.writeUInt32LE(crc32(bytes), 16);
+    directory.writeUInt32LE(bytes.length, 20);
+    directory.writeUInt32LE(bytes.length, 24);
+    directory.writeUInt16LE(filename.length, 28);
+    directory.writeUInt32LE(((0o100000 | 0o644) << 16) >>> 0, 38);
+    directory.writeUInt32LE(offset, 42);
+    locals.push(local, filename, bytes);
+    central.push(directory, filename);
+    offset += local.length + filename.length + bytes.length;
+  }
+  const end = Buffer.alloc(22);
+  end.writeUInt32LE(0x06054b50, 0);
+  end.writeUInt16LE(Object.keys(entries).length, 8);
+  end.writeUInt16LE(Object.keys(entries).length, 10);
+  end.writeUInt32LE(Buffer.concat(central).length, 12);
+  end.writeUInt32LE(offset, 16);
+  return Buffer.concat([...locals, ...central, end]);
+}
+
+test('verifyHostedBundle enforces v2 web bundle metadata, shell_bootstrap parity, and reserved path blocks', () => {
+  const product = { app_id: '3d.studio', slug: 'studio', display_name: 'Studio' };
+  const source = { origin: 'https://studio.nimi.app', redirect_uri: 'https://studio.nimi.app/__nimi/auth/callback' };
+  const release = {
+    version: '1.0.0',
+    client_id: 'publisher.studio.web',
+    app_access: ['runtime.consume', 'remote.tunnel'],
+    capability_contract_refs: ['text.generate'],
+  };
+  const makeBundleInfo = (overrides = {}) => ({
+    format: 'nimi.web-bundle/v1',
+    app_id: product.app_id,
+    slug: product.slug,
+    version: release.version,
+    client_id: release.client_id,
+    origin: source.origin,
+    redirect_uri: source.redirect_uri,
+    official_web_url: 'https://nimi.ai',
+    realm_environment_id: 'production',
+    entry: 'index.html',
+    routing_mode: 'spa',
+    carriers: ['managed-web', 'web'],
+    surface_tone: 'dark',
+    access_mode: 'auth-required',
+    app_access: release.app_access,
+    ai_slots: [{ slot_id: 'chat', capability_contract: 'text.generate', required: true }],
+    capability_contract_refs: release.capability_contract_refs,
+    remote_access: {
+      mode: 'pc-app-tunnel',
+      routes: [{ path: '/api/chat', methods: ['POST'], kind: 'http' }],
+    },
+    shell_bootstrap: {
+      appId: product.app_id,
+      slug: product.slug,
+      displayName: 'Studio',
+      clientId: release.client_id,
+      officialWebBaseUrl: 'https://nimi.ai',
+      realmEnvironmentId: 'production',
+      accessMode: 'auth-required',
+      surfaceTone: 'dark',
+      aiSlots: [{ slotId: 'chat', capabilityContract: 'text.generate', required: true }],
+      remoteAccess: {
+        mode: 'pc-app-tunnel',
+        routes: [{ path: '/api/chat', methods: ['POST'], kind: 'http' }],
+      },
+    },
+    ...overrides,
+  });
+  const baseHtml = '<!doctype html><html><script type="module" src="/_releases/1.0.0/assets/index.js"></script></html>';
+  const makeZip = (infoOverrides = {}, extraFiles = {}) =>
+    buildHostedZip({
+      'index.html': baseHtml,
+      '_releases/1.0.0/assets/index.js': 'console.log("ok");',
+      'nimi-web-bundle.json': JSON.stringify(makeBundleInfo(infoOverrides)),
+      ...extraFiles,
+    });
+
+  // Valid v2 hosted Web bundle passes.
+  verifyHostedBundle(makeZip(), product, source, release);
+
+  // Missing shell_bootstrap fails closed.
+  const withoutBootstrap = makeBundleInfo();
+  delete withoutBootstrap.shell_bootstrap;
+  assert.throws(
+    () => verifyHostedBundle(buildHostedZip({
+      'index.html': baseHtml,
+      '_releases/1.0.0/assets/index.js': 'console.log("ok");',
+      'nimi-web-bundle.json': JSON.stringify(withoutBootstrap),
+    }), product, source, release),
+    /shell_bootstrap/u,
+  );
+
+  // Mismatched shell_bootstrap.remoteAccess fails closed.
+  assert.throws(
+    () => verifyHostedBundle(makeZip({
+      shell_bootstrap: { ...makeBundleInfo().shell_bootstrap, remoteAccess: { mode: 'direct' } },
+    }), product, source, release),
+    /remoteAccess disagrees/u,
+  );
+
+  // Reserved __nimi/ and _releases/*.html entries fail closed.
+  assert.throws(
+    () => verifyHostedBundle(makeZip({}, { '__nimi/shell.js': 'evil()' }), product, source, release),
+    /Invalid hosted static file/u,
+  );
+  assert.throws(
+    () => verifyHostedBundle(makeZip({}, { '_releases/1.0.0/extra.html': '<html/>' }), product, source, release),
+    /Invalid hosted static file/u,
+  );
+
+  // SPA routing_mode with exported HTML page fails closed.
+  assert.throws(
+    () => verifyHostedBundle(makeZip({}, { 'about.html': '<!doctype html>' }), product, source, release),
+    /spa routing_mode/u,
+  );
 });

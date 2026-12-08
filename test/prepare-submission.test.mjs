@@ -39,8 +39,43 @@ function fixture(t, change = () => {}, options = {}) {
   const repository = 'https://github.com/publisher/example-app', tag = 'v1.2.3';
   const api = 'https://api.github.com/repos/publisher/example-app';
   const license = 'MIT fixture license';
-  const declaration = { app_id: 'publisher.example-app', display_name: 'Example', version: '1.2.3', app_access: [], capability_contract_refs: [], required_standardized_feature_refs: [], storage_policy: { kind: 'nimi-mediated-default', os_storage_disclosure: null }, ...(options.safetyProfile ? { safety_profile: options.safetyProfile } : {}) };
-  const info = { ...declaration, format: 'nimi.app-info/v1', target_id: 'windows-x86_64', summary: 'A test App.', icon: { media_type: 'image/png', data_base64: PNG.sync.write({ width: 128, height: 128, data: Buffer.alloc(128 * 128 * 4, 255) }).toString('base64') }, readme_markdown: 'Use the App.', release_notes_markdown: 'Initial release.', license: { identifier: 'MIT', text: license } };
+  const declaration = {
+    schema_version: 2,
+    app_id: 'publisher.example-app',
+    version: '1.2.3',
+    carriers: ['native'],
+    locales: {
+      en: { display_name: 'Example', summary: 'A test App.' },
+    },
+    display_name: 'Example',
+    surface_tone: 'dark',
+    access_mode: 'auth-required',
+    app_access: [],
+    ai_slots: [],
+    capability_contract_refs: [],
+    storage_policy: { kind: 'nimi-mediated-default' },
+    ...(options.safetyProfile ? { safety_profile: options.safetyProfile } : {}),
+  };
+  const info = {
+    format: 'nimi.app-info/v1',
+    app_id: declaration.app_id,
+    version: declaration.version,
+    target_id: 'windows-x86_64',
+    display_name: declaration.display_name,
+    summary: 'A test App.',
+    icon: { media_type: 'image/png', data_base64: PNG.sync.write({ width: 128, height: 128, data: Buffer.alloc(128 * 128 * 4, 255) }).toString('base64') },
+    readme_markdown: 'Use the App.',
+    release_notes_markdown: 'Initial release.',
+    license: { identifier: 'MIT', text: license },
+    carriers: declaration.carriers,
+    surface_tone: declaration.surface_tone,
+    access_mode: declaration.access_mode,
+    app_access: declaration.app_access,
+    ai_slots: declaration.ai_slots,
+    capability_contract_refs: declaration.capability_contract_refs,
+    storage_policy: { kind: 'nimi-mediated-default', os_storage_disclosure: null },
+    ...(options.safetyProfile ? { safety_profile: options.safetyProfile } : {}),
+  };
   const nativeTrust = { posture: 'production-unsigned', windows_authenticode: 'unsigned', certificate_subject: null };
   const execution = { requested_execution_level: 'asInvoker', ui_access: false };
   const manifest = { format: 'nimi.app-package/v2', app_id: declaration.app_id, version: declaration.version, target_id: info.target_id, os: 'windows', arch: 'x86_64', runtime_entry: 'payload/example.exe', native_trust: nativeTrust, execution_profile: execution };

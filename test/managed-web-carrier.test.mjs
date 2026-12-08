@@ -205,7 +205,6 @@ function makeNativeCandidate(version, targets = ['windows-x86_64', 'macos-aarch6
     },
     app_access: ['runtime.consume'],
     capability_contract_refs: ['text.generate'],
-    required_standardized_feature_refs: [],
     storage_policy: {
       kind: 'nimi-mediated-default',
       os_storage_disclosure: null,
@@ -404,9 +403,12 @@ test('validateNimiAppArchive and validateAggregate enforce managed-web 0o644 ent
     readme_markdown: '# Shijing Demo\nRun it.\n',
     release_notes_markdown: 'v0.1.12',
     license: { identifier: 'MIT', text: licenseText },
+    carriers: ['managed-web'],
+    surface_tone: 'dark',
+    access_mode: 'auth-required',
     app_access: candidate.app_access,
+    ai_slots: [{ slot_id: 'chat', capability_contract: 'text.generate' }],
     capability_contract_refs: candidate.capability_contract_refs,
-    required_standardized_feature_refs: candidate.required_standardized_feature_refs,
     storage_policy: candidate.storage_policy,
     author: 'Nimi',
     homepage_url: '',
@@ -417,7 +419,7 @@ test('validateNimiAppArchive and validateAggregate enforce managed-web 0o644 ent
   candidate.targets[0].app_info.size = infoBytes.length;
   candidate.targets[0].app_info.sha256 = sha256(infoBytes);
 
-  const buildArchive = ({ indexMode = 0o644, desktop = { window: { width: 1320, height: 900, min_width: 390, min_height: 620, title_bar_style: 'hidden' } }, extraEntries = [] } = {}) => {
+  const buildArchive = ({ indexMode = 0o644, desktop = { window: { width: 1320, height: 900, min_width: 390, min_height: 620, title_bar_style: 'hidden' } }, extraEntries = [], extraDeclaration = {} } = {}) => {
     const manifestJson = JSON.stringify({
       format: 'nimi.app-package/v2',
       app_id: candidate.app_id,
@@ -430,15 +432,23 @@ test('validateNimiAppArchive and validateAggregate enforce managed-web 0o644 ent
       execution_profile: { launch_mode: 'nimi-managed-web-v1' },
     });
     const declarationYaml = stringifyYaml({
+      schema_version: 2,
       app_id: candidate.app_id,
-      display_name: candidate.display_name,
       version: candidate.version,
+      carriers: ['managed-web'],
+      locales: {
+        en: { display_name: candidate.display_name, summary: 'Managed-web test app' },
+      },
+      display_name: candidate.display_name,
+      surface_tone: 'dark',
+      access_mode: 'auth-required',
       app_access: candidate.app_access,
+      ai_slots: [{ slot_id: 'chat', capability_contract: 'text.generate' }],
       capability_contract_refs: candidate.capability_contract_refs,
-      required_standardized_feature_refs: candidate.required_standardized_feature_refs,
-      storage_policy: candidate.storage_policy,
+      storage_policy: { kind: 'nimi-mediated-default' },
       safety_profile: candidate.safety_profile,
       ...(desktop !== undefined ? { desktop } : {}),
+      ...extraDeclaration,
     });
     return buildZip([
       { name: 'LICENSE', bytes: Buffer.from(licenseText), mode: 0o644 },
@@ -497,6 +507,17 @@ test('validateNimiAppArchive and validateAggregate enforce managed-web 0o644 ent
       { name: 'payload/app.js', bytes: Buffer.from('b'), mode: 0o644 },
     ],
   }), candidate, candidate.targets[0], licenseDigests, infoBytes), /collision/u);
+  // Reject reserved __nimi/ and _releases/*.html paths in managed-web archive
+  assert.throws(() => validateNimiAppArchive(buildArchive({
+    extraEntries: [{ name: 'payload/__nimi/shell.js', bytes: Buffer.from('x'), mode: 0o644 }],
+  }), candidate, candidate.targets[0], licenseDigests, infoBytes), /forbidden platform path/u);
+  assert.throws(() => validateNimiAppArchive(buildArchive({
+    extraEntries: [{ name: 'payload/_releases/0.1.12/leak.html', bytes: Buffer.from('<html/>'), mode: 0o644 }],
+  }), candidate, candidate.targets[0], licenseDigests, infoBytes), /forbidden platform path/u);
+  // Reject retired v1 field in packaged nimi.app.yaml
+  assert.throws(() => validateNimiAppArchive(buildArchive({
+    extraDeclaration: { required_standardized_feature_refs: [] },
+  }), candidate, candidate.targets[0], licenseDigests, infoBytes), /retired field/u);
 });
 
 test('LIFE-3: cross-carrier hard cutover replaces pointers only on strictly higher SemVer, preserves safety_profile diff baseline, and reports dropped platforms on reverse cutover', async () => {
@@ -725,9 +746,12 @@ test('Registry enforces strict SemVer, Unicode full case folding, integer YAML w
     readme_markdown: '# Shijing Demo\nRun it.\n',
     release_notes_markdown: 'v0.1.12',
     license: { identifier: 'MIT', text: licenseText },
+    carriers: ['managed-web'],
+    surface_tone: 'dark',
+    access_mode: 'auth-required',
     app_access: candidate.app_access,
+    ai_slots: [{ slot_id: 'chat', capability_contract: 'text.generate' }],
     capability_contract_refs: candidate.capability_contract_refs,
-    required_standardized_feature_refs: candidate.required_standardized_feature_refs,
     storage_policy: candidate.storage_policy,
     author: 'Nimi',
     homepage_url: '',
@@ -749,23 +773,33 @@ test('Registry enforces strict SemVer, Unicode full case folding, integer YAML w
     execution_profile: { launch_mode: 'nimi-managed-web-v1' },
   })}\n`);
   const baseDeclYaml = [
+    'schema_version: 2',
     `app_id: ${candidate.app_id}`,
-    `display_name: ${candidate.display_name}`,
     `version: ${candidate.version}`,
+    'carriers:',
+    '  - managed-web',
+    'locales:',
+    '  en:',
+    `    display_name: ${candidate.display_name}`,
+    '    summary: Managed-web test app',
+    `display_name: ${candidate.display_name}`,
+    'surface_tone: dark',
+    'access_mode: auth-required',
     'app_access:',
     '  - runtime.consume',
+    'ai_slots:',
+    '  - slot_id: chat',
+    '    capability_contract: text.generate',
     'capability_contract_refs:',
     '  - text.generate',
-    'required_standardized_feature_refs: []',
     'storage_policy:',
     '  kind: nimi-mediated-default',
-    '  os_storage_disclosure: null',
     'safety_profile:',
     '  intended_audience: general',
     '  content_descriptors: []',
     '  ai:',
-    '    direct_interaction: true',
-    '    interaction_notice: absent',
+    '    direct_interaction: false',
+    '    interaction_notice: not-applicable',
     '    risk_features: []',
     '    subject_notice: not-applicable',
     '    outputs: []',

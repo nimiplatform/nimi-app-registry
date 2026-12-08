@@ -92,7 +92,6 @@ function candidate() {
     },
     app_access: ['runtime.consume'],
     capability_contract_refs: ['text.generate'],
-    required_standardized_feature_refs: [],
     storage_policy: {
       kind: 'nimi-mediated-default',
       os_storage_disclosure: null,

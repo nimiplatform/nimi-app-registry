@@ -191,7 +191,6 @@ function nativeCandidate(appId = 'publisher.example-app', version = '1.2.3') {
     },
     app_access: ['runtime.consume'],
     capability_contract_refs: ['text.generate'],
-    required_standardized_feature_refs: [],
     storage_policy: {
       kind: 'nimi-mediated-default',
       os_storage_disclosure: null,
@@ -531,7 +530,7 @@ test('real Git native release finalization PR allows regenerated catalog project
   );
 });
 
-test('app-info localization requires default_locale in locales and allows optional non-default introduction_markdown', () => {
+test('app-info localization requires canonical en default_locale in locales and allows optional non-default introduction_markdown', () => {
   function buildAppInfo(localization) {
     const declaration = {
       app_id: 'publisher.example-app',
@@ -539,7 +538,6 @@ test('app-info localization requires default_locale in locales and allows option
       display_name: 'Example',
       app_access: [],
       capability_contract_refs: [],
-      required_standardized_feature_refs: [],
       storage_policy: { kind: 'nimi-mediated-default', os_storage_disclosure: null },
     };
     const info = {
@@ -547,6 +545,10 @@ test('app-info localization requires default_locale in locales and allows option
       format: 'nimi.app-info/v1',
       target_id: 'macos-aarch64',
       summary: 'An example application.',
+      carriers: ['native'],
+      surface_tone: 'dark',
+      access_mode: 'auth-required',
+      ai_slots: [],
       icon: {
         media_type: 'image/png',
         data_base64: PNG.sync.write({ width: 128, height: 128, data: Buffer.alloc(128 * 128 * 4, 255) }).toString('base64'),
@@ -568,21 +570,33 @@ test('app-info localization requires default_locale in locales and allows option
     return { raw, candidate, target };
   }
 
-  // Non-default locale may omit introduction_markdown while default_locale includes it.
+  // Non-default locale may omit introduction_markdown while canonical en includes it.
   {
     const { raw, candidate, target } = buildAppInfo({
-      default_locale: 'zh',
+      default_locale: 'en',
       locales: {
-        zh: { display_name: '示例应用', summary: '中文简介', introduction_markdown: '完整中文介绍。' },
-        en: { display_name: 'Example App', summary: 'English summary' },
+        en: { display_name: 'Example App', summary: 'English summary', introduction_markdown: 'Full English intro.' },
+        zh: { display_name: '示例应用', summary: '中文简介' },
       },
     });
     const parsed = validatePublishedAppInfo(raw, candidate, target);
-    assert.equal(parsed.localization.default_locale, 'zh');
-    assert.equal(parsed.localization.locales.en.introduction_markdown, undefined);
+    assert.equal(parsed.localization.default_locale, 'en');
+    assert.equal(parsed.localization.locales.zh.introduction_markdown, undefined);
   }
 
   // Non-default locale may also supply a valid introduction_markdown.
+  {
+    const { raw, candidate, target } = buildAppInfo({
+      default_locale: 'en',
+      locales: {
+        en: { display_name: 'Example App', summary: 'English summary', introduction_markdown: 'Full English intro.' },
+        zh: { display_name: '示例应用', summary: '中文简介', introduction_markdown: '完整中文介绍。' },
+      },
+    });
+    assert.equal(validatePublishedAppInfo(raw, candidate, target).localization.locales.zh.introduction_markdown, '完整中文介绍。');
+  }
+
+  // Non-en default_locale must be rejected under v2 single-track localization.
   {
     const { raw, candidate, target } = buildAppInfo({
       default_locale: 'zh',
@@ -591,10 +605,10 @@ test('app-info localization requires default_locale in locales and allows option
         en: { display_name: 'Example App', summary: 'English summary', introduction_markdown: 'Full English intro.' },
       },
     });
-    assert.equal(validatePublishedAppInfo(raw, candidate, target).localization.locales.en.introduction_markdown, 'Full English intro.');
+    assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /App info localization is invalid/u);
   }
 
-  // Missing default_locale key in locales must be rejected.
+  // Missing en key in locales must be rejected.
   {
     const { raw, candidate, target } = buildAppInfo({
       default_locale: 'en',
@@ -605,13 +619,13 @@ test('app-info localization requires default_locale in locales and allows option
     assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /localization default_locale/u);
   }
 
-  // Default locale missing introduction_markdown must be rejected.
+  // Default en locale missing introduction_markdown must be rejected.
   {
     const { raw, candidate, target } = buildAppInfo({
-      default_locale: 'zh',
+      default_locale: 'en',
       locales: {
-        zh: { display_name: '示例应用', summary: '中文简介' },
-        en: { display_name: 'Example App', summary: 'English summary', introduction_markdown: 'Full English intro.' },
+        en: { display_name: 'Example App', summary: 'English summary' },
+        zh: { display_name: '示例应用', summary: '中文简介', introduction_markdown: '完整中文介绍。' },
       },
     });
     assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /localized introduction/u);
@@ -620,10 +634,10 @@ test('app-info localization requires default_locale in locales and allows option
   // Invalid (empty or null) non-default introduction_markdown must still be rejected.
   for (const badIntro of ['', null]) {
     const { raw, candidate, target } = buildAppInfo({
-      default_locale: 'zh',
+      default_locale: 'en',
       locales: {
-        zh: { display_name: '示例应用', summary: '中文简介', introduction_markdown: '完整中文介绍。' },
-        en: { display_name: 'Example App', summary: 'English summary', introduction_markdown: badIntro },
+        en: { display_name: 'Example App', summary: 'English summary', introduction_markdown: 'Full English intro.' },
+        zh: { display_name: '示例应用', summary: '中文简介', introduction_markdown: badIntro },
       },
     });
     assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /localized introduction/u);

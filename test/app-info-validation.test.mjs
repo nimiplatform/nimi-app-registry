@@ -4,9 +4,37 @@ import test from 'node:test';
 import { PNG } from 'pngjs';
 import { validatePublishedAppInfo } from '../scripts/app-info-validation.mjs';
 
-function fixture() {
-  const declaration = { app_id: 'publisher.example-app', version: '1.2.3', display_name: 'Example', app_access: [], capability_contract_refs: [], required_standardized_feature_refs: [], storage_policy: { kind: 'nimi-mediated-default', os_storage_disclosure: null } };
-  const info = { ...declaration, format: 'nimi.app-info/v1', target_id: 'macos-aarch64', summary: 'An example application.', icon: { media_type: 'image/png', data_base64: PNG.sync.write({ width: 128, height: 128, data: Buffer.alloc(128 * 128 * 4, 255) }).toString('base64') }, readme_markdown: 'Use the App.', release_notes_markdown: 'Initial release.', license: { identifier: 'MIT', text: 'MIT license text' }, author: '', homepage_url: '', support_url: '' };
+function fixture(overrides = {}) {
+  const declaration = {
+    app_id: 'publisher.example-app',
+    version: '1.2.3',
+    display_name: 'Example',
+    app_access: [],
+    capability_contract_refs: [],
+    storage_policy: { kind: 'nimi-mediated-default', os_storage_disclosure: null },
+    ...overrides.declaration,
+  };
+  const info = {
+    ...declaration,
+    format: 'nimi.app-info/v1',
+    target_id: 'macos-aarch64',
+    summary: 'An example application.',
+    carriers: ['native'],
+    surface_tone: 'dark',
+    access_mode: 'auth-required',
+    ai_slots: [],
+    icon: {
+      media_type: 'image/png',
+      data_base64: PNG.sync.write({ width: 128, height: 128, data: Buffer.alloc(128 * 128 * 4, 255) }).toString('base64'),
+    },
+    readme_markdown: 'Use the App.',
+    release_notes_markdown: 'Initial release.',
+    license: { identifier: 'MIT', text: 'MIT license text' },
+    author: '',
+    homepage_url: '',
+    support_url: '',
+    ...overrides.info,
+  };
   const raw = Buffer.from(JSON.stringify(info));
   const candidate = { ...declaration, source: { license: { spdx_expression: 'MIT' } } };
   const target = { target_id: 'macos-aarch64', app_info: { size: raw.length, sha256: createHash('sha256').update(raw).digest('hex') } };
@@ -77,5 +105,64 @@ test('a declared safety_profile must be canonical and identical to the reviewed 
     const invalid = { ...profile, intended_audience: 'everyone' };
     const { raw, candidate, target } = build((info) => { info.safety_profile = invalid; }, (candidate) => { candidate.safety_profile = invalid; });
     assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /safety_profile\.intended_audience must be one of/u);
+  }
+});
+
+test('v2 app-info enforces ai_slots, remote_access, optional release_notes_markdown, and rejects retired v1 fields', () => {
+  // Valid v2 app-info with ai_slots, derived capability_contract_refs, remote_access tunnel, and omitted release_notes_markdown.
+  {
+    const { info, candidate, target } = fixture({
+      declaration: {
+        app_access: ['runtime.consume', 'remote.tunnel'],
+        capability_contract_refs: ['text.generate'],
+      },
+      info: {
+        carriers: ['managed-web', 'web'],
+        ai_slots: [{ slot_id: 'chat', capability_contract: 'text.generate', required: true, local_only: false, allowed_routes: ['local', 'cloud'] }],
+        remote_access: {
+          mode: 'pc-app-tunnel',
+          routes: [{ path: '/api/session/:id', methods: ['GET', 'POST'], kind: 'http' }],
+        },
+      },
+    });
+    delete info.release_notes_markdown;
+    const raw = Buffer.from(JSON.stringify(info));
+    target.app_info = { size: raw.length, sha256: createHash('sha256').update(raw).digest('hex') };
+    const validated = validatePublishedAppInfo(raw, candidate, target);
+    assert.equal(validated.remote_access.mode, 'pc-app-tunnel');
+    assert.equal(validated.release_notes_markdown, undefined);
+  }
+
+  // Retired v1 fields (required_standardized_feature_refs / storefront) fail closed.
+  for (const retired of [{ required_standardized_feature_refs: [] }, { storefront: { category: 'lifestyle' } }]) {
+    const { info, candidate, target } = fixture({ info: retired });
+    const raw = Buffer.from(JSON.stringify(info));
+    target.app_info = { size: raw.length, sha256: createHash('sha256').update(raw).digest('hex') };
+    assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /format or target/u);
+  }
+
+  // Mismatched capability_contract_refs vs ai_slots fails closed.
+  {
+    const { raw, candidate, target } = fixture({
+      declaration: { capability_contract_refs: ['text.generate'] },
+      info: { ai_slots: [] },
+    });
+    assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /capability_contract_refs/u);
+  }
+
+  // pc-app-tunnel without remote.tunnel or with wildcard path fails closed.
+  {
+    const { raw, candidate, target } = fixture({
+      declaration: { app_access: ['runtime.consume'] },
+      info: { remote_access: { mode: 'pc-app-tunnel', routes: [{ path: '/api/chat', methods: ['POST'], kind: 'http' }] } },
+    });
+    assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /requires remote\.tunnel/u);
+  }
+  {
+    const { raw, candidate, target } = fixture({
+      declaration: { app_access: ['runtime.consume', 'remote.tunnel'] },
+      info: { remote_access: { mode: 'pc-app-tunnel', routes: [{ path: '/api/*', methods: ['GET'], kind: 'http' }] } },
+    });
+    assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /forbidden or empty segment/u);
   }
 });
