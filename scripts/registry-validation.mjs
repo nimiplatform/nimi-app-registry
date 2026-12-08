@@ -429,16 +429,6 @@ function validateCandidateFacts(candidate, label) {
   const targetIds = new Set();
   const assetIds = new Set([candidate.aggregate.asset_id]);
   const assetNames = new Set([candidate.aggregate.asset_name]);
-  if (candidate.storefront_media !== undefined) {
-    const sm = candidate.storefront_media;
-    const expectedName = `${candidate.app_id}-${candidate.version}-storefront-media.zip`;
-    if (sm.asset_name !== expectedName || sm.size > 8388608 || assetIds.has(sm.asset_id) || assetNames.has(sm.asset_name)) {
-      fail(`${label} has an invalid or colliding storefront_media asset`);
-    }
-    assetIds.add(sm.asset_id);
-    assetNames.add(sm.asset_name);
-    validateTaggedReleaseAsset(candidate, sm, `${label} storefront_media`);
-  }
   for (const target of candidate.targets) {
     if (targetIds.has(target.target_id)) fail(`${label} contains duplicate target_id ${target.target_id}`);
     if (assetIds.has(target.asset_id)) fail(`${label} contains duplicate asset_id ${target.asset_id}`);

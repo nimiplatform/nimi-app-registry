@@ -1,5 +1,4 @@
 import { validatePublishedAppInfo } from './app-info-validation.mjs';
-import { validateStorefrontMediaArchiveEntries } from './storefront-media-validation.mjs';
 import { isUtf8 } from 'node:buffer';
 import childProcess from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -20,7 +19,6 @@ export const MANAGED_WEB_MAX_ARCHIVE_BYTES = 72 * 1024 * 1024;
 export const MANAGED_WEB_MAX_RELEASE_BYTES = 64 * 1024 * 1024;
 export const MANAGED_WEB_MAX_RELEASE_ENTRIES = 10_000;
 export const HOSTED_WEB_MAX_ARCHIVE_BYTES = 256 * 1024 * 1024;
-export const STOREFRONT_MEDIA_MAX_BYTES = 8 * 1024 * 1024;
 export const AGGREGATE_MAX_BYTES = 1024 * 1024;
 export const APP_INFO_MAX_BYTES = 1024 * 1024;
 export const MAX_LICENSE_BYTES = 128 * 1024;
@@ -1033,7 +1031,12 @@ function validateNimiAppArchiveEntries(entries, candidate, target, sourceLicense
     if (entries.get(target.runtime_entry).mode !== 0o644) fail(`${label} managed-web runtime_entry must have mode 0644`);
     if (entries.size > MANAGED_WEB_MAX_RELEASE_ENTRIES) fail(`${label} exceeds ${MANAGED_WEB_MAX_RELEASE_ENTRIES} entries`);
     let totalUncompressed = 0;
-    for (const entry of entries.values()) totalUncompressed += entry.size;
+    for (const [entryName, entry] of entries) {
+      totalUncompressed += entry.size;
+      if (/^payload\/__nimi(?:\/|$)/iu.test(entryName) || /^payload\/_releases\/.*\.html$/iu.test(entryName)) {
+        fail(`${label} managed-web archive contains forbidden platform path: ${entryName}`);
+      }
+    }
     if (totalUncompressed > MANAGED_WEB_MAX_RELEASE_BYTES) fail(`${label} exceeds ${MANAGED_WEB_MAX_RELEASE_BYTES} bytes uncompressed`);
   } else {
     if (candidate.package?.runtime_kind !== 'native') fail(`${label} native archive requires package.runtime_kind=native`);
@@ -1060,15 +1063,40 @@ function validateNimiAppArchiveEntries(entries, candidate, target, sourceLicense
   } catch (error) {
     fail(`${label} nimi.app.yaml is invalid: ${error instanceof Error ? error.message : String(error)}`);
   }
-  if (!declaration || declaration.app_id !== candidate.app_id || declaration.version !== candidate.version) {
+  if (!declaration || typeof declaration !== 'object' || Array.isArray(declaration)) {
+    fail(`${label} nimi.app.yaml must be a YAML mapping`);
+  }
+  if (declaration.schema_version !== 2) {
+    fail(`${label} nimi.app.yaml requires schema_version 2`);
+  }
+  for (const retiredKey of ['permissions', 'platform', 'storage', 'required_standardized_feature_refs', 'ai_config_ui', 'summary', 'appId', 'displayName']) {
+    if (Object.hasOwn(declaration, retiredKey)) {
+      fail(`${label} nimi.app.yaml contains retired field: ${retiredKey}`);
+    }
+  }
+  if (declaration.remote_access && typeof declaration.remote_access === 'object' && Object.hasOwn(declaration.remote_access, 'wake_on_demand')) {
+    fail(`${label} nimi.app.yaml contains retired field: remote_access.wake_on_demand`);
+  }
+  if (declaration.app_id !== candidate.app_id || declaration.version !== candidate.version) {
     fail(`${label} nimi.app.yaml identity does not match the candidate`);
+  }
+  if (declaration.locales?.en?.display_name !== undefined && declaration.locales.en.display_name !== declaration.display_name) {
+    fail(`${label} nimi.app.yaml locales.en.display_name differs from display_name`);
   }
   validateDeclarationDesktop(declaration.desktop, `${label} nimi.app.yaml`, declarationYamlText);
   if (!sameValue(declaration.app_access || [], candidate.app_access)) fail(`${label} App Access declaration does not match the candidate`);
   if (!Buffer.isBuffer(infoBytes) || !entries.get('app-info.json').bytes.equals(infoBytes)) fail(`${label} App info sidecar differs from archive`);
   const info = validatePublishedAppInfo(infoBytes, candidate, target);
   if (entries.get('LICENSE').bytes.toString('utf8') !== info.license.text) fail(`${label} App info license differs from LICENSE`);
-  for (const field of ['display_name', 'capability_contract_refs', 'required_standardized_feature_refs', 'storage_policy', 'safety_profile']) {
+  const normalizeStoragePolicy = (policy) => (
+    policy?.kind === 'nimi-mediated-default' && policy.os_storage_disclosure == null
+      ? { kind: 'nimi-mediated-default', os_storage_disclosure: null }
+      : policy
+  );
+  if (!sameValue(normalizeStoragePolicy(declaration.storage_policy), normalizeStoragePolicy(info.storage_policy))) {
+    fail(`${label} App info differs from declaration storage_policy`);
+  }
+  for (const field of ['display_name', 'carriers', 'surface_tone', 'access_mode', 'ai_slots', 'capability_contract_refs', 'remote_access', 'safety_profile']) {
     if (!sameValue(declaration[field], info[field])) fail(`${label} App info differs from declaration ${field}`);
   }
   const archivedLicenseSha = createHash('sha256').update(entries.get('LICENSE').bytes).digest('hex');
@@ -1263,15 +1291,8 @@ export function validateAggregate(bytes, candidate) {
   ) {
     fail('aggregate asset identity does not match the candidate');
   }
-  const expectedStorefrontMedia = candidate.storefront_media === undefined
-    ? undefined
-    : {
-      asset_name: candidate.storefront_media.asset_name,
-      size: candidate.storefront_media.size,
-      sha256: candidate.storefront_media.sha256,
-    };
-  if (!sameValue(aggregate.storefront_media, expectedStorefrontMedia)) {
-    fail('aggregate storefront_media does not match the candidate');
+  if (Object.hasOwn(aggregate, 'storefront_media')) {
+    fail('aggregate storefront_media is retired; publish Storefront v2 independently');
   }
   for (const target of candidate.targets) {
     const aggregateTarget = aggregate.targets.find((item) => item.target_id === target.target_id);
@@ -1358,56 +1379,12 @@ export async function validatePublishedGitHubCandidate(candidate, options = {}) 
 
   const firstInfo = parsedInfos[0].info;
   for (const entry of parsedInfos.slice(1)) {
-    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'safety_profile', 'storefront', 'localization']) {
+    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'carriers', 'surface_tone', 'access_mode', 'ai_slots', 'remote_access', 'safety_profile', 'localization']) {
       if (!sameValue(entry.info[sharedField], firstInfo[sharedField])) {
         fail(`App info ${sharedField} for ${entry.targetId} differs from ${parsedInfos[0].targetId}; one release shares one presentation`);
       }
     }
   }
-  const hasDeclaredMedia = Boolean(firstInfo.storefront?.media);
-  const hasMediaArchive = candidate.storefront_media !== undefined;
-  if (hasDeclaredMedia !== hasMediaArchive) {
-    fail('storefront.media manifest in app-info.json and candidate.storefront_media archive must both be present or both be absent');
-  }
-  let storefrontImageCount = 0;
-  if (hasMediaArchive) {
-    releaseAsset(release, candidate.storefront_media, 'storefront_media');
-    if (candidate.storefront_media.size > STOREFRONT_MEDIA_MAX_BYTES) {
-      fail('storefront_media exceeds 8 MiB budget');
-    }
-    const mediaZipBytes = await downloadExact(
-      candidate.storefront_media.asset_url,
-      candidate.storefront_media.size,
-      candidate.storefront_media.sha256,
-      'storefront_media',
-      STOREFRONT_MEDIA_MAX_BYTES,
-    );
-    const mediaEntries = readNimiAppArchive(mediaZipBytes, 'storefront_media', {
-      maxArchiveBytes: STOREFRONT_MEDIA_MAX_BYTES,
-      maxTotalUncompressedBytes: STOREFRONT_MEDIA_MAX_BYTES,
-    });
-    storefrontImageCount = validateStorefrontMediaArchiveEntries(mediaEntries, firstInfo.storefront.media);
-  }
-
-  const storefrontReview = firstInfo.storefront
-    ? Object.freeze({
-      category: firstInfo.storefront.category,
-      defaultLocale: firstInfo.storefront.default_locale,
-      locales: Object.fromEntries(
-        Object.entries(firstInfo.storefront.locales || {}).map(([locale, entry]) => [
-          locale,
-          Object.freeze({
-            displayName: entry.display_name ?? null,
-            summary: entry.summary ?? null,
-            tags: entry.tags || [],
-            highlights: (entry.highlights || []).map((h) => h.title),
-            hasLocalizedIntroduction: Boolean(entry.introduction_markdown),
-          }),
-        ]),
-      ),
-      mediaImageCount: storefrontImageCount,
-    })
-    : null;
 
   return Object.freeze({
     repository: `${owner}/${repo}`,
@@ -1416,6 +1393,6 @@ export async function validatePublishedGitHubCandidate(candidate, options = {}) 
     displayName: firstInfo.display_name,
     summary: firstInfo.summary,
     targets: candidate.targets.length,
-    storefrontReview,
+    storefrontReview: null,
   });
 }
