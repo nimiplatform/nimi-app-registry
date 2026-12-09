@@ -1,4 +1,4 @@
-import { validatePublishedAppInfo } from './app-info-validation.mjs';
+import { validatePublishedAppInfo, validateSharedTargetAppInfo } from './app-info-validation.mjs';
 import { isUtf8 } from 'node:buffer';
 import childProcess from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -1087,6 +1087,10 @@ function validateNimiAppArchiveEntries(entries, candidate, target, sourceLicense
   if (!sameValue(declaration.app_access || [], candidate.app_access)) fail(`${label} App Access declaration does not match the candidate`);
   if (!Buffer.isBuffer(infoBytes) || !entries.get('app-info.json').bytes.equals(infoBytes)) fail(`${label} App info sidecar differs from archive`);
   const info = validatePublishedAppInfo(infoBytes, candidate, target);
+  const { accepts_pc_work_handoff: acceptsHandoff = false } = declaration;
+  if (acceptsHandoff !== (info.accepts_pc_work_handoff === true)) {
+    fail(`${label} App info differs from declaration accepts_pc_work_handoff`);
+  }
   if (entries.get('LICENSE').bytes.toString('utf8') !== info.license.text) fail(`${label} App info license differs from LICENSE`);
   const normalizeStoragePolicy = (policy) => (
     policy?.kind === 'nimi-mediated-default' && policy.os_storage_disclosure == null
@@ -1385,14 +1389,7 @@ export async function verifyCandidateTargets(candidate, release, sourceLicenseDi
     }
   }
 
-  const firstInfo = parsedInfos[0].info;
-  for (const entry of parsedInfos.slice(1)) {
-    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'carriers', 'surface_tone', 'access_mode', 'ai_slots', 'remote_access', 'safety_profile', 'localization']) {
-      if (!sameValue(entry.info[sharedField], firstInfo[sharedField])) {
-        fail(`App info ${sharedField} for ${entry.targetId} differs from ${parsedInfos[0].targetId}; one release shares one presentation`);
-      }
-    }
-  }
+  const firstInfo = validateSharedTargetAppInfo(parsedInfos);
 
   return Object.freeze({
     repository: `${owner}/${repo}`,

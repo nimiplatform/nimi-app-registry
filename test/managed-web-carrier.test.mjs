@@ -470,6 +470,11 @@ test('validateNimiAppArchive and validateAggregate enforce managed-web 0o644 ent
 
   const licenseDigests = new Set([sha256(Buffer.from(licenseText))]);
   validateNimiAppArchive(validZip, candidate, candidate.targets[0], licenseDigests, infoBytes);
+  validateNimiAppArchive(buildArchive({ extraDeclaration: { accepts_pc_work_handoff: false } }), candidate, candidate.targets[0], licenseDigests, infoBytes);
+  for (const value of [true, null, 'false']) {
+    const wrongReceiver = buildArchive({ extraDeclaration: { accepts_pc_work_handoff: value } });
+    assert.throws(() => validateNimiAppArchive(wrongReceiver, candidate, candidate.targets[0], licenseDigests, infoBytes), /accepts_pc_work_handoff/);
+  }
 
   const aggregateBytes = Buffer.from(JSON.stringify({
     format: 'nimi.app-release-candidate/v1',

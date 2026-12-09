@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import test from 'node:test';
 import { PNG } from 'pngjs';
-import { validatePublishedAppInfo } from '../scripts/app-info-validation.mjs';
+import { validatePublishedAppInfo, validateSharedTargetAppInfo } from '../scripts/app-info-validation.mjs';
 
 function fixture(overrides = {}) {
   const declaration = {
@@ -208,4 +208,29 @@ test('v2 app-info enforces ai_slots, remote_access, required release_notes_markd
       `expected rejection for ${invalidPath}`,
     );
   }
+});
+
+test('PC work handoff is an optional boolean declaration from an installable PC body', () => {
+  const check = (declaration, info = {}) => {
+    const f = fixture({ declaration, info });
+    return validatePublishedAppInfo(f.raw, f.candidate, f.target);
+  };
+  for (const carrier of ['native', 'managed-web']) {
+    assert.equal(check({ app_access: ['agent.body.pc'] }, { carriers: [carrier], accepts_pc_work_handoff: true }).accepts_pc_work_handoff, true);
+  }
+  assert.equal(check({}, { accepts_pc_work_handoff: false }).accepts_pc_work_handoff, false);
+  for (const value of [null, 1, 'true']) {
+    assert.throws(() => check({ app_access: ['agent.body.pc'] }, { accepts_pc_work_handoff: value }), /accepts_pc_work_handoff/);
+  }
+  assert.throws(() => check({}, { accepts_pc_work_handoff: true }), /accepts_pc_work_handoff/);
+  assert.throws(() => check({ app_access: ['agent.body.pc'] }, { carriers: ['web'], accepts_pc_work_handoff: true }), /accepts_pc_work_handoff/);
+});
+
+test('one release cannot advertise PC work handoff on only one desktop target', () => {
+  const info = fixture({ declaration: { app_access: ['agent.body.pc'] }, info: { accepts_pc_work_handoff: true } }).info;
+  const linux = { targetId: 'linux-x86_64', info: { ...info, target_id: 'linux-x86_64' } };
+  const mac = { targetId: info.target_id, info };
+  validateSharedTargetAppInfo([mac, linux]);
+  delete linux.info.accepts_pc_work_handoff;
+  assert.throws(() => validateSharedTargetAppInfo([mac, linux]), /accepts_pc_work_handoff/);
 });

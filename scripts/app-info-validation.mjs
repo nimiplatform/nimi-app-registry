@@ -279,6 +279,7 @@ export function validatePublishedAppInfo(raw, candidate, target) {
     'surface_tone',
     'access_mode',
     'app_access',
+    'accepts_pc_work_handoff',
     'ai_slots',
     'capability_contract_refs',
     'remote_access',
@@ -296,6 +297,9 @@ export function validatePublishedAppInfo(raw, candidate, target) {
     if (!isDeepStrictEqual(info[field], candidate[field])) fail(field);
   }
   validateV2Carriers(info.carriers);
+  if (info.accepts_pc_work_handoff !== undefined && typeof info.accepts_pc_work_handoff !== 'boolean') fail('accepts_pc_work_handoff');
+  if (info.accepts_pc_work_handoff && (!info.carriers.some((carrier) => carrier === 'native' || carrier === 'managed-web')
+    || !Array.isArray(info.app_access) || !info.app_access.includes('agent.body.pc'))) fail('accepts_pc_work_handoff');
   validateV2SurfaceTone(info.surface_tone);
   validateV2AccessMode(info.access_mode);
   validateV2AiSlots(info.ai_slots);
@@ -363,4 +367,16 @@ export function validatePublishedAppInfo(raw, candidate, target) {
     }
   }
   return info;
+}
+
+export function validateSharedTargetAppInfo(parsedInfos) {
+  const firstInfo = parsedInfos[0].info;
+  for (const entry of parsedInfos.slice(1)) {
+    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'carriers', 'surface_tone', 'access_mode', 'accepts_pc_work_handoff', 'ai_slots', 'remote_access', 'safety_profile', 'localization']) {
+      if (!isDeepStrictEqual(entry.info[sharedField], firstInfo[sharedField])) {
+        throw new Error(`App info ${sharedField} differs between ${parsedInfos[0].targetId} and ${entry.targetId}`);
+      }
+    }
+  }
+  return firstInfo;
 }
