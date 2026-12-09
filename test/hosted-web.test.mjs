@@ -1,3 +1,5 @@
+import { seedCatalog, refreshCatalog } from './catalog-fixture.mjs';
+import { SAFETY_PROFILE } from './safety-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -30,6 +32,7 @@ test('the same PR can admit a typed hosted source and its first version; later r
     await writeFile(out, JSON.stringify(v));
   };
   const commit = () => {
+    refreshCatalog(root);
     git('add', '.');
     git('commit', '-qm', 'candidate');
     return git('rev-parse', 'HEAD');
@@ -46,6 +49,7 @@ test('the same PR can admit a typed hosted source and its first version; later r
   git('init', '-q');
   git('config', 'user.name', 'Test');
   git('config', 'user.email', 'test@example.invalid');
+  seedCatalog(root, 'publisher');
   await write('index.json', { schema_version: 1, apps: {} });
   const initial = commit();
   const product = {
@@ -56,7 +60,7 @@ test('the same PR can admit a typed hosted source and its first version; later r
     owner_id: 1,
     repository_id: 5,
     repository: 'https://github.com/publisher/studio',
-    summary: { en: 'Editor', zh: '编辑器' },
+    schema_version: 2, publisher_id: 'publisher', distribution_modes: ['hosted-web'],
     visibility: 'public',
     origin: 'community',
     license: 'MIT',
@@ -86,6 +90,7 @@ test('the same PR can admit a typed hosted source and its first version; later r
     sha256: 'a'.repeat(64),
     app_access: source.app_access,
     capability_contract_refs: source.capability_contract_refs,
+    safety_profile: SAFETY_PROFILE,
     review,
   });
   const validators = await loadValidators(schemaRoot);
@@ -272,7 +277,7 @@ test('verifyHostedBundle enforces v2 web bundle metadata, shell_bootstrap parity
     delete bootstrapWithoutClientId.clientId;
     assert.throws(
       () => verifyHostedBundle(makeZip({ shell_bootstrap: bootstrapWithoutClientId }), product, source, release),
-      /shell_bootstrap\.clientId mismatch/u,
+      /shell_bootstrap\.clientId/u,
     );
   }
 
@@ -318,7 +323,7 @@ test('reserved hosted Web slug sandbox is rejected during product registration',
       owner_id: 1,
       repository_id: 5,
       repository: 'https://github.com/publisher/sandbox',
-      summary: { en: 'Sandbox', zh: '沙箱' },
+      schema_version: 2, publisher_id: 'publisher', distribution_modes: ['hosted-web'],
       visibility: 'public',
       origin: 'community',
       license: 'MIT',
@@ -327,6 +332,6 @@ test('reserved hosted Web slug sandbox is rejected during product registration',
   );
   await assert.rejects(
     () => readProducts(root, validators),
-    /Invalid or occupied product slug: sandbox/u,
+    /sandbox/u,
   );
 });

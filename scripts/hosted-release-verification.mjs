@@ -1,3 +1,5 @@
+import { normalizeReleaseShellBootstrap } from '@nimiplatform/app-tools/web/bootstrap';
+import { normalizeSafetyProfile } from '@nimiplatform/app-tools/safety-profile';
 import { isDeepStrictEqual } from 'node:util';
 import {
   SUPPORTED_ACCESS_MODES,
@@ -21,7 +23,6 @@ import {
 
 const HOSTED_WEB_MAX_ARCHIVE_BYTES = 256 * 1024 * 1024;
 const HOSTED_WEB_MAX_UNCOMPRESSED_BYTES = 256 * 1024 * 1024;
-const MAX_SHELL_BOOTSTRAP_BYTES = 64 * 1024;
 const ALLOWED_WEB_BUNDLE_KEYS = new Set([
   'format',
   'app_id',
@@ -42,28 +43,14 @@ const ALLOWED_WEB_BUNDLE_KEYS = new Set([
   'capability_contract_refs',
   'remote_access',
   'shell_bootstrap',
+  'safety_profile',
 ]);
 
 function validateBundleShellBootstrap(info, product, release) {
+  normalizeReleaseShellBootstrap(info, {
+    product, web: release, officialRealm: { webOrigin: 'https://nimi.ai', environmentId: 'production' },
+  });
   const bootstrap = info.shell_bootstrap;
-  if (!bootstrap || typeof bootstrap !== 'object' || Array.isArray(bootstrap)) {
-    throw new Error('Missing or invalid hosted Web shell_bootstrap metadata');
-  }
-  if (Buffer.byteLength(JSON.stringify(bootstrap), 'utf8') > MAX_SHELL_BOOTSTRAP_BYTES) {
-    throw new Error('Hosted Web shell_bootstrap exceeds maximum size (64 KiB)');
-  }
-  if (bootstrap.appId !== product.app_id) {
-    throw new Error('Hosted Web shell_bootstrap.appId mismatch');
-  }
-  if (bootstrap.slug !== product.slug) {
-    throw new Error('Hosted Web shell_bootstrap.slug mismatch');
-  }
-  if (bootstrap.clientId !== release.client_id) {
-    throw new Error('Hosted Web shell_bootstrap.clientId mismatch');
-  }
-  if (typeof bootstrap.displayName !== 'string' || !bootstrap.displayName.trim()) {
-    throw new Error('Missing or invalid hosted Web shell_bootstrap.displayName');
-  }
   if (typeof bootstrap.accessMode !== 'string' || !SUPPORTED_ACCESS_MODES.includes(bootstrap.accessMode) || bootstrap.accessMode !== info.access_mode) {
     throw new Error('Invalid or mismatched hosted Web shell_bootstrap.accessMode');
   }
@@ -147,6 +134,7 @@ export function verifyHostedBundle(bytes, product, source, release) {
     realm_environment_id: 'production',
     entry: 'index.html',
     app_access: release.app_access,
+    safety_profile: release.safety_profile,
     capability_contract_refs: release.capability_contract_refs,
   };
   for (const [key, value] of Object.entries(expectedCore)) {
@@ -160,6 +148,9 @@ export function verifyHostedBundle(bytes, product, source, release) {
   if (info.routing_mode === 'spa' && hasExportedPages) {
     throw new Error('Hosted Web bundle declares spa routing_mode but contains exported HTML pages');
   }
+  if (info.safety_profile !== undefined && !isDeepStrictEqual(info.safety_profile, normalizeSafetyProfile(info.safety_profile))) {
+    throw new Error('Hosted Web safety_profile differs from the canonical publisher declaration');
+  }
   validateV2Carriers(info.carriers, 'Hosted Web bundle carriers');
   if (!info.carriers.includes('web')) {
     throw new Error('Hosted Web bundle carriers must include web');
@@ -172,6 +163,8 @@ export function verifyHostedBundle(bytes, product, source, release) {
   }
   validateV2RemoteAccess(info.remote_access, info.app_access, 'Hosted Web bundle remote_access');
   validateBundleShellBootstrap(info, product, release);
+  if (info.shell_bootstrap.iconUrl && !entries.has(info.shell_bootstrap.iconUrl.slice(1)))
+    throw new Error('Hosted Web release lacks its declared icon asset');
   for (const match of html.matchAll(/<script\b[^>]*\bsrc\s*=\s*["']([^"']+)["']/giu)) {
     if (!match[1].startsWith('/_releases/' + release.version + '/') || !entries.has(match[1].slice(1)))
       throw new Error('Invalid HTML script entry: ' + match[1]);

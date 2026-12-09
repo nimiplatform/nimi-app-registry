@@ -58,6 +58,9 @@
     },
     "review": {
       "$ref": "approved-descriptor.schema.json#/properties/admission/properties/review"
+    },
+    "safety_profile": {
+      "$ref": "common.schema.json#/$defs/safetyProfile"
     }
   }
 }

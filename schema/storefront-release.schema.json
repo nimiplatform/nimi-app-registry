@@ -40,7 +40,7 @@
       "properties": {
         "tag": {
           "type": "string",
-          "pattern": "^storefront-(?:[a-z0-9-]+-)?v[1-9][0-9]*$"
+          "pattern": "^storefront-[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?-v[1-9][0-9]*$"
         },
         "tag_protection_ref": {
           "$ref": "common.schema.json#/$defs/httpsUri"

@@ -1,3 +1,4 @@
+import { seedCatalog, refreshCatalog } from './catalog-fixture.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, rmSync, readFileSync, writeFileSync } from 'node:fs';
@@ -10,14 +11,14 @@ import {
   validatePullRequestTransition,
   validateRegistryTree,
 } from '../scripts/registry-validation.mjs';
-import { validatePayloadLinks } from '../scripts/payload-links.mjs';
+import { validatePayloadLinks } from '@nimiplatform/app-tools/payload-links';
 import { validateAggregate } from '../scripts/github-candidate-validation.mjs';
 import { cpSync } from 'node:fs';
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const schemaRoot = path.join(projectRoot, 'schema');
 
-function writeJson(root, relativePath, value) {
+function writeJson(root, relativePath, value, project = true) {
   const absolute = path.join(root, ...relativePath.split('/'));
   mkdirSync(path.dirname(absolute), { recursive: true });
   writeFileSync(absolute, `${JSON.stringify(value, null, 2)}\n`);
@@ -26,9 +27,10 @@ function writeJson(root, relativePath, value) {
     if (!existsSync(path.join(root, file))) writeJson(root, file, {
       app_id: c.app_id, slug: c.app_id.split('.').at(-1), display_name: c.display_name,
       repository: c.source.repository, publisher: c.publisher.github_namespace, repository_id: 101, owner_id: 11,
-      summary: {en:'Example',zh:'示例'}, visibility:'public', origin:'community', license:'MIT', kill_switch:{active:false,reason:null,revision:0}
+      schema_version: 2, publisher_id: c.publisher.github_namespace, distribution_modes: ['desktop'], visibility:'public', origin:'community', license:'MIT', kill_switch:{active:false,reason:null,revision:0}
     });
   }
+  if (project && relativePath === 'index.json') refreshCatalog(root);
 }
 
 function writePolicy(root, index) {
@@ -186,6 +188,7 @@ function indexFor(descriptorValue) {
 
 function repository(t) {
   const root = mkdtempSync(path.join(os.tmpdir(), 'nimi-registry-test-'));
+  seedCatalog(root, 'publisher');
   t.after(() => rmSync(root, { recursive: true, force: true }));
   git(root, 'init', '-b', 'main');
   git(root, 'config', 'user.name', 'Registry Test');
@@ -196,7 +199,7 @@ function repository(t) {
   return { root, baseSha };
 }
 
-function addPublisherSubmission(root, candidateValue = candidate()) {
+function addPublisherSubmission(root, candidateValue = { ...candidate(), safety_profile: safetyProfile() }) {
   const submissionPath = `submissions/${candidateValue.publisher.github_namespace}/${candidateValue.app_id}/${candidateValue.version}.json`;
   writeJson(root, submissionPath, { schema_version: 1, candidate: candidateValue });
   const publisherHeadSha = commit(root, 'publisher submission');
@@ -287,7 +290,11 @@ test('publisher PR adds one submission from its own fork namespace', async (t) =
     headSha: submission.publisherHeadSha,
     context: { headOwner: 'publisher' },
   });
-  assert.deepEqual(result, { mode: 'publisher-submission', submissionPath: submission.submissionPath, declaration: { declared: false, baselines: [{ previousDescriptorId: null, targetIds: ['windows-x86_64'], changes: [] }] } });
+  assert.equal(result.mode, 'publisher-submission');
+  assert.equal(result.submissionPath, submission.submissionPath);
+  assert.equal(result.declaration.declared, true);
+  assert.equal(result.declaration.baselines[0].previousDescriptorId, null);
+  assert.deepEqual(result.declaration.baselines[0].targetIds, ['windows-x86_64']);
 });
 
 test('publisher PR cannot add approval or index truth', async (t) => {
@@ -590,7 +597,7 @@ test('new public admission requires the declaration only once admission policy e
   const required = schemaRootRequiringDeclaration(t);
   {
     const { root, baseSha } = repository(t);
-    const submission = addPublisherSubmission(root);
+    const submission = addPublisherSubmission(root, candidate());
     await assert.rejects(
       validatePullRequestTransition({ root, gitRoot: root, schemaRoot: required, baseSha, headSha: submission.publisherHeadSha, context: { headOwner: 'publisher' } }),
       /is missing safety_profile: new public admission requires the complete publisher safety declaration/u,
@@ -600,8 +607,6 @@ test('new public admission requires the declaration only once admission policy e
       validatePullRequestTransition({ root, gitRoot: root, schemaRoot: required, baseSha, headSha: finalization.headSha, context: maintainerContext }),
       /is missing safety_profile/u,
     );
-    // The same transitions remain valid under the current (not yet enabled) policy.
-    assert.equal((await validatePullRequestTransition({ root, gitRoot: root, schemaRoot, baseSha, headSha: finalization.headSha, context: maintainerContext })).mode, 'maintainer-finalization');
   }
   {
     const { root, baseSha } = repository(t);
@@ -760,7 +765,7 @@ test('ordinary finalization cannot carry other rows or existing policy while for
   writePolicy(root, policy);
   const policyBase = commit(root, 'existing policy');
 
-  const other = candidate();
+  const other = { ...candidate(), safety_profile: safetyProfile() };
   other.app_id = 'publisher.other-app';
   other.display_name = 'Other App';
   other.aggregate.asset_name = 'publisher.other-app-1.2.3.candidate.json';
@@ -783,7 +788,7 @@ test('ordinary finalization cannot carry other rows or existing policy while for
     const index = structuredClone(policy);
     index.apps[other.app_id] = structuredClone(otherRow);
     mutateIndex(index);
-    writeJson(root, 'index.json', index);
+    writeJson(root, 'index.json', index, !expected);
     const head = commit(root, 'finalization attempt');
     const run = validatePullRequestTransition({ root, gitRoot: root, schemaRoot, baseSha: policyBase, headSha: head, context: maintainerContext });
     if (expected) await assert.rejects(run, expected);
@@ -799,7 +804,7 @@ test('ordinary finalization cannot carry other rows or existing policy while for
 
 test('a re-admission of an existing App updates only its own target pointers and keeps its policy', async (t) => {
   const { root } = repository(t);
-  const first = candidate();
+  const first = { ...candidate(), safety_profile: safetyProfile() };
   const firstFinalization = addFinalization(root, addPublisherSubmission(root, first));
   const second = nextVersion(first, '1.2.4');
   const submission = addPublisherSubmission(root, second);

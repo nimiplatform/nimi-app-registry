@@ -27,15 +27,10 @@ function archive(entries) {
   return Buffer.concat([...locals, ...central, end]);
 }
 
-const SAFETY_PROFILE = {
-  ai: { direct_interaction: true, interaction_notice: 'absent', outputs: [{ export_visible_marking: 'absent', exposure: 'exportable', in_product_notice: 'absent', machine_readable_marking: 'absent', modality: 'text', publication_control: 'not-applicable' }], risk_features: [], subject_notice: 'not-applicable' },
-  content_descriptors: [],
-  data_practices: { commercial_features: [], publisher_direct_external_network: false, sensitive_data_categories: [], telemetry: [], third_party_account: 'none', user_content_sharing: 'none' },
-  high_impact_decision_uses: [],
-  intended_audience: 'general',
-};
+import { SAFETY_PROFILE } from './safety-fixture.mjs';
 
-function fixture(t, change = () => {}, options = {}) {
+
+function fixture(t, change = () => {}, options = { safetyProfile: SAFETY_PROFILE }) {
   const repository = 'https://github.com/publisher/example-app', tag = 'v1.2.3';
   const api = 'https://api.github.com/repos/publisher/example-app';
   const license = 'MIT fixture license';
@@ -210,7 +205,7 @@ test('a claimed push predicate cannot substitute for the verified certificate tr
 });
 
 test('the declaration enters the candidate only from the immutable information asset and is required once policy enables it', async (t) => {
-  const undeclared = fixture(t);
+  const undeclared = fixture(t, () => {}, {});
   const optional = { safetyProfileRequiredForNewAdmission: false };
   const required = { safetyProfileRequiredForNewAdmission: true };
   assert.equal('safety_profile' in (await prepareSubmission({ ...undeclared, policy: optional })).candidate, false);

@@ -1,3 +1,4 @@
+import { SAFETY_PROFILE } from './safety-fixture.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -52,7 +53,7 @@ function imageRef(hexChar, width, height, mediaType = 'image/webp') {
 }
 
 function storefrontReleaseRecord(product, { revision = 1, genre = 'lifestyle', tag = 'gardening', withLogo = true } = {}) {
-  const tagName = `storefront-v${revision}`;
+  const tagName = `storefront-${product.slug}-v${revision}`;
   const prefix = `${product.app_id}-storefront-${revision}`;
   const repoPath = new URL(product.repository).pathname.slice(1);
   const manifestSha = '1'.repeat(64);
@@ -149,7 +150,7 @@ function storefrontReleaseRecord(product, { revision = 1, genre = 'lifestyle', t
 
 function nativeCandidate(appId = 'publisher.example-app', version = '1.2.3') {
   return {
-    app_id: appId,
+    app_id: appId, safety_profile: SAFETY_PROFILE,
     display_name: 'Example App',
     version,
     publisher: {
@@ -426,7 +427,7 @@ test('real Git native release finalization PR allows regenerated catalog project
     repository_id: 101,
     owner_id: 11,
     license: 'MIT',
-    summary: { en: 'Example app', zh: '示例应用' },
+    schema_version: 2, publisher_id: 'publisher', distribution_modes: ['desktop'],
     visibility: 'public',
     origin: 'community',
     kill_switch: { active: false, reason: null, revision: 0 },
@@ -507,7 +508,7 @@ test('real Git native release finalization PR allows regenerated catalog project
     repository_id: 101,
     owner_id: 11,
     license: 'MIT',
-    summary: { en: 'Example app', zh: '示例应用' },
+    schema_version: 2, publisher_id: 'publisher', distribution_modes: ['desktop'],
     visibility: 'public',
     origin: 'community',
     kill_switch: { active: false, reason: null, revision: 0 },

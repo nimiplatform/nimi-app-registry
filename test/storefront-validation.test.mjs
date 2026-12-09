@@ -1,3 +1,4 @@
+import { seedCatalog, refreshCatalog } from './catalog-fixture.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { cp, mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
@@ -19,7 +20,7 @@ test('product and index schemas require origin and enforce origin and upstream p
     owner_id: 1,
     repository_id: 2,
     license: 'MIT',
-    summary: { en: 'Rhythm', zh: '节律' },
+    schema_version: 2, publisher_id: 'nimi-official', distribution_modes: ['desktop'],
     visibility: 'public',
     kill_switch: { active: false, reason: null, revision: 0 },
   };
@@ -44,7 +45,7 @@ test('product and index schemas require origin and enforce origin and upstream p
   );
 });
 
-test('hosted review supports controlled multi-product origin projection and blocks native product summary edits', () => {
+test('hosted review supports controlled multi-product origin projection and blocks native product summary edits', async () => {
   const prodBase = {
     app_id: 'nimi.shijing',
     slug: 'shijing',
@@ -54,7 +55,7 @@ test('hosted review supports controlled multi-product origin projection and bloc
     owner_id: 1,
     repository_id: 2,
     license: 'MIT',
-    summary: { en: 'Rhythm', zh: '节律' },
+    schema_version: 2, publisher_id: 'nimi-official', distribution_modes: ['desktop'],
     visibility: 'public',
     kill_switch: { active: false, reason: null, revision: 0 },
   };
@@ -88,19 +89,9 @@ test('hosted review supports controlled multi-product origin projection and bloc
   assert.equal(result.mode, 'attribution-projection');
   assert.deepEqual(result.attributed, ['nimi.shijing']);
 
-  // Independent summary edit on a product with an admitted native release must fail closed.
-  const summaryEdited = { ...prodBase, summary: { en: 'Tampered', zh: '篡改' } };
-  const badState = { products: new Map([['nimi.shijing', { product: summaryEdited, sources: new Map(), releases: new Map() }]]) };
-  assert.throws(
-    () => validateHostedTransition(
-      [{ status: 'M', path: 'products/nimi.shijing/product.json' }],
-      badState,
-      context,
-      (name) => (name === 'index.json' ? structuredClone(idxBase) : structuredClone(prodBase)),
-      (name) => (name === 'index.json' ? structuredClone(idxBase) : structuredClone(summaryEdited)),
-    ),
-    /cannot edit product\.json summary independently/,
-  );
+  // The product schema alone owns this boundary; presentation copy belongs to the reviewed revision.
+  const validators = await loadValidators();
+  assert.equal(validators.product({ ...prodNext, summary: { en: 'Independent edit' } }), false);
 });
 
 test('validatePullRequestCli dispatches attribution-projection without reading a candidate or hitting GitHub Releases', async (t) => {
@@ -117,6 +108,7 @@ test('validatePullRequestCli dispatches attribution-projection without reading a
   git('init', '-qb', 'main');
   git('config', 'user.name', 'Maintainer');
   git('config', 'user.email', 'maintainer@nimi.ai');
+  seedCatalog(repoDir, 'nimiplatform');
   await cp(schemaSrc, path.join(repoDir, 'schema'), { recursive: true });
 
   const prodBase = {
@@ -128,8 +120,8 @@ test('validatePullRequestCli dispatches attribution-projection without reading a
     owner_id: 1,
     repository_id: 2,
     license: 'MIT',
-    summary: { en: 'Rhythm', zh: '节律' },
-    visibility: 'public',
+    schema_version: 2, publisher_id: 'nimiplatform', distribution_modes: [],
+    visibility: 'hidden',
     origin: 'community',
     kill_switch: { active: false, reason: null, revision: 0 },
   };
@@ -138,6 +130,7 @@ test('validatePullRequestCli dispatches attribution-projection without reading a
     schema_version: 1,
     apps: {},
   });
+  refreshCatalog(repoDir);
   git('add', '.');
   git('commit', '-qm', 'base');
   const baseSha = git('rev-parse', 'HEAD');

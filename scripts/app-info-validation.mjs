@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
 import { PNG } from 'pngjs';
-import { normalizeSafetyProfile } from './safety-profile-validation.mjs';
+import { normalizeSafetyProfile } from '@nimiplatform/app-tools/safety-profile';
 
 export const STOREFRONT_LOCALE_PATTERN = /^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$/u;
 export const SUPPORTED_CARRIERS = Object.freeze(['managed-web', 'native', 'web', 'mobile']);

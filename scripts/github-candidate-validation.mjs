@@ -9,7 +9,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { crc32 as nativeCrc32, createInflateRaw, inflateRawSync } from 'node:zlib';
 import { parse as parseYaml, parseDocument as parseYamlDocument, isMap, isScalar } from 'yaml';
 import { RegistryValidationError } from './registry-validation.mjs';
-import { MAX_SYMLINK_TARGET_BYTES, SYMBOLIC_LINK_MODE, validatePayloadLinks } from './payload-links.mjs';
+import { MAX_SYMLINK_TARGET_BYTES, SYMBOLIC_LINK_MODE, validatePayloadLinks } from '@nimiplatform/app-tools/payload-links';
 
 export const NATIVE_MAX_ARCHIVE_BYTES = 2000 * 1024 * 1024;
 export const NATIVE_MAX_ENTRY_BYTES = 2000 * 1024 * 1024;
@@ -1347,6 +1347,14 @@ export async function validatePublishedGitHubCandidate(candidate, options = {}) 
   const aggregateBytes = await downloadExact(candidate.aggregate.asset_url, candidate.aggregate.size, candidate.aggregate.sha256, 'aggregate', AGGREGATE_MAX_BYTES);
   validateAggregate(aggregateBytes, candidate);
 
+  return verifyCandidateTargets(candidate, release, sourceLicenseDigests, token, target =>
+    downloadExact(target.app_info.asset_url, target.app_info.size, target.app_info.sha256, `${target.target_id} App info`, APP_INFO_MAX_BYTES));
+}
+
+// The caller has verified the release and license identities. Each target still
+// needs its archive, embedded information, and build provenance checked together.
+export async function verifyCandidateTargets(candidate, release, sourceLicenseDigests, token, readInfo) {
+  const { owner, repo } = repositoryParts(candidate.source.repository);
   const parsedInfos = [];
   for (const target of candidate.targets) {
     const maxArchiveBytes = target.os === 'any' ? MANAGED_WEB_MAX_ARCHIVE_BYTES : NATIVE_MAX_ARCHIVE_BYTES;
@@ -1354,7 +1362,7 @@ export async function validatePublishedGitHubCandidate(candidate, options = {}) 
     if (target.size > maxArchiveBytes) fail(`${target.target_id} archive exceeds ${maxArchiveBytes} bytes`);
     releaseAsset(release, target.app_info, `${target.target_id} App info`);
     if (target.app_info.size > APP_INFO_MAX_BYTES) fail(`${target.target_id} App info exceeds 1 MiB budget`);
-    const infoBytes = await downloadExact(target.app_info.asset_url, target.app_info.size, target.app_info.sha256, `${target.target_id} App info`, APP_INFO_MAX_BYTES);
+    const infoBytes = await readInfo(target);
 
     const tempDir = await fsp.mkdtemp(path.join(tmpdir(), 'nimi-registry-target-'));
     try {

@@ -12,7 +12,7 @@ import {
   readNimiAppArchive,
   readNimiAppArchiveFromFile,
 } from '../scripts/github-candidate-validation.mjs';
-import { SYMBOLIC_LINK_MODE, validatePayloadLinks } from '../scripts/payload-links.mjs';
+import { SYMBOLIC_LINK_MODE, validatePayloadLinks } from '@nimiplatform/app-tools/payload-links';
 
 function buildRawZip(entries) {
   const locals = [];

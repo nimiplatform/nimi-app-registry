@@ -1,3 +1,4 @@
+import { seedCatalog, refreshCatalog } from './catalog-fixture.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -300,6 +301,7 @@ function writeJson(root, relativePath, value) {
   const absolute = path.join(root, ...relativePath.split('/'));
   mkdirSync(path.dirname(absolute), { recursive: true });
   writeFileSync(absolute, `${JSON.stringify(value, null, 2)}\n`);
+  if (relativePath === 'index.json') refreshCatalog(root);
 }
 
 function git(root, ...args) {
@@ -314,6 +316,7 @@ function commit(root, message) {
 
 function initRegistryRepo(initialCandidate, initialTargetMap) {
   const root = mkdtempSync(path.join(os.tmpdir(), 'nimi-reg-managed-web-'));
+  seedCatalog(root, initialCandidate.publisher.github_namespace);
   cpSync(schemaRoot, path.join(root, 'schema'), { recursive: true });
   git(root, 'init');
   git(root, 'config', 'user.email', 'test@nimi.ai');
@@ -335,7 +338,7 @@ function initRegistryRepo(initialCandidate, initialTargetMap) {
     publisher: initialCandidate.publisher.github_namespace,
     repository_id: 101,
     owner_id: 11,
-    summary: { en: 'Shijing Demo', zh: '时镜演示' },
+    schema_version: 2, publisher_id: initialCandidate.publisher.github_namespace, distribution_modes: ['desktop'],
     visibility: 'public',
     origin: 'nimi-official',
     license: 'MIT',

@@ -4,7 +4,7 @@ import { isDeepStrictEqual } from 'node:util';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { RegistryValidationError, validatePublisherSubmission, validateTaggedReleaseAsset } from './registry-validation.mjs';
-import { downloadExact, requestJson, validateAggregate, validatePublishedGitHubCandidate, verifyTagRules } from './github-candidate-validation.mjs';
+import { downloadExact, requestJson, validateAggregate, verifyCandidateTargets, verifyTagRules } from './github-candidate-validation.mjs';
 import { validatePublishedAppInfo } from './app-info-validation.mjs';
 import { loadAdmissionPolicy, requireSafetyProfileForNewAdmission } from './admission-policy.mjs';
 
@@ -153,7 +153,9 @@ export async function prepareSubmission({ repository, tag, input, token = '', po
   validateAggregate(aggregateBytes, candidate);
   for (const [index, target] of targets.entries()) validatePublishedAppInfo(information[index].bytes, candidate, target);
   // Reuse the owner verifier for exact source licenses, package bytes and provenance.
-  await validatePublishedGitHubCandidate(candidate, { token });
+  const byTarget = new Map(targets.map((target, index) => [target.target_id, information[index].bytes]));
+  await verifyCandidateTargets(candidate, release, new Set(licenses.map(file => file.sha256)), token,
+    target => byTarget.get(target.target_id));
   return submission;
 }
 
