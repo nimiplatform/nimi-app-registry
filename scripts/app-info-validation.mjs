@@ -169,7 +169,7 @@ export function validateV2TunnelRoutePath(routePath, label = 'remote_access rout
     } catch {
       throw new Error(`${label} contains invalid percent-encoding: ${routePath}`);
     }
-    if (!decoded || decoded === '.' || decoded === '..' || /[%*\/\\\s\u0000-\u001f\u007f?#]/u.test(decoded)) {
+    if (!decoded || decoded === '.' || decoded === '..' || /[%*\/\\\u0000-\u001f\u007f?#]/u.test(decoded)) {
       throw new Error(`${label} contains forbidden or empty segment: ${routePath}`);
     }
     if (decoded.startsWith(':') && !TUNNEL_PARAM_SEGMENT_PATTERN.test(decoded)) {

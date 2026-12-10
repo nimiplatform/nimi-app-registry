@@ -676,7 +676,7 @@ test('bundled v2 products project bundled distribution_modes, home filters block
     license: 'MIT',
     visibility: 'public',
     distribution_modes: ['bundled'],
-    bundled_target: { bundled_in: 'nimi-home-desktop', min_host_version: '0.2.5-rc.15' },
+    bundled_target: { bundled_in: 'nimi-home-desktop', min_host_version: '0.2.5-rc.0+build.1' },
     kill_switch: { active: false, revision: 0, reason: null },
     repository_id: 1165639035,
     owner_id: 263632129,
@@ -702,7 +702,7 @@ test('bundled v2 products project bundled distribution_modes, home filters block
   assert.deepEqual(bundledDetail.product.distribution_modes, ['bundled']);
   assert.deepEqual(bundledDetail.product.bundled_target, {
     bundled_in: 'nimi-home-desktop',
-    min_host_version: '0.2.5-rc.15',
+    min_host_version: '0.2.5-rc.0+build.1',
   });
   const bundledCatalog = JSON.parse(
     await readFile(path.join(bundledRoot, 'projections/catalog/v2/catalog.json'), 'utf8'),
@@ -711,7 +711,7 @@ test('bundled v2 products project bundled distribution_modes, home filters block
   assert.deepEqual(bundledCard?.distribution_modes, ['bundled']);
   assert.deepEqual(bundledCard?.bundled_target, {
     bundled_in: 'nimi-home-desktop',
-    min_host_version: '0.2.5-rc.15',
+    min_host_version: '0.2.5-rc.0+build.1',
   });
 
   // 2. Multi-carrier curation + blocked/withdrawn projection filtering.

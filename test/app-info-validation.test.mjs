@@ -244,3 +244,11 @@ test('one release cannot advertise PC work handoff on only one desktop target', 
   delete linux.info.accepts_pc_work_handoff;
   assert.throws(() => validateSharedTargetAppInfo([mac, linux]), /accepts_pc_work_handoff/);
 });
+
+test('tunnel paths admit an encoded space but reject raw whitespace and nested encoding', async () => {
+  const { validateV2TunnelRoutePath } = await import('../scripts/app-info-validation.mjs');
+  assert.doesNotThrow(() => validateV2TunnelRoutePath('/User%20Avatars/:file'));
+  for (const route of ['/User Avatars/:file', '/User%2520Avatars/:file', '/User%0aAvatars/:file']) {
+    assert.throws(() => validateV2TunnelRoutePath(route));
+  }
+});
