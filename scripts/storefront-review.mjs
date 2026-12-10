@@ -95,6 +95,7 @@ export async function verifyStorefrontAssets(product, record, token, { repo, rel
   const { releaseAsset, downloadExact, requestJson, verifyBuildProvenance } = await import('./github-candidate-validation.mjs');
   const { verifyPublicStorefrontArchive } = await import('@nimiplatform/app-tools/storefront/verify');
   const { storefrontSummarySnapshot } = await import('@nimiplatform/app-tools/storefront/manifest');
+  const api = 'https://api.github.com/repos/' + repo;
   const bytes = [];
   for (const [asset, limit] of [
     [record.manifest_asset, 1024 * 1024],

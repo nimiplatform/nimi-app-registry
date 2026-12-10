@@ -26,6 +26,9 @@ test('product and index schemas require origin and enforce origin and upstream p
   };
   assert.equal(validators.product(baseProduct), false);
   assert.equal(validators.product({ ...baseProduct, origin: 'nimi-official' }), true);
+  for (const slug of ['www', 'docs', 'send', 'avatar', 'admin', 'auth', 'login', 'account', 'realm', 'registry', 'status']) {
+    assert.equal(validators.product({ ...baseProduct, slug, origin: 'nimi-official' }), false, slug);
+  }
   assert.equal(validators.product({ ...baseProduct, origin: 'open-source-adapted' }), false);
   assert.equal(
     validators.product({

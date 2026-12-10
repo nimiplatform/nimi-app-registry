@@ -1,11 +1,10 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { isDeepStrictEqual } from 'node:util';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { RegistryValidationError, validatePublisherSubmission, validateTaggedReleaseAsset } from './registry-validation.mjs';
 import { downloadExact, requestJson, validateAggregate, verifyCandidateTargets, verifyTagRules } from './github-candidate-validation.mjs';
-import { validatePublishedAppInfo } from './app-info-validation.mjs';
+import { validateSharedTargetAppInfo, validatePublishedAppInfo } from './app-info-validation.mjs';
 import { loadAdmissionPolicy, requireSafetyProfileForNewAdmission } from './admission-policy.mjs';
 
 const fail = (message) => { throw new RegistryValidationError(message); };
@@ -111,10 +110,10 @@ export async function prepareSubmission({ repository, tag, input, token = '', po
     const appInfo = releaseAsset(release, source.app_info?.asset_name, repository, tag);
     if (appInfo.size > 1048576) fail('App information exceeds its schema size limit');
     const bytes = await downloadExact(appInfo.asset_url, appInfo.size, appInfo.sha256, 'App information');
-    information.push({ bytes, info: JSON.parse(bytes.toString('utf8')) });
+    information.push({ targetId: source.target_id, bytes, info: JSON.parse(bytes.toString('utf8')) });
     targets.push(nativeTarget(source, asset, appInfo, apiRoot));
   }
-  const firstInfo = information[0].info;
+  const firstInfo = validateSharedTargetAppInfo(information);
   if (Object.hasOwn(aggregate, 'storefront_media')) {
     fail('Aggregate storefront_media is retired; publish Storefront v2 independently');
   }
@@ -140,13 +139,6 @@ export async function prepareSubmission({ repository, tag, input, token = '', po
     // caller input cannot supply or override it.
     ...(firstInfo.safety_profile === undefined ? {} : { safety_profile: firstInfo.safety_profile }),
   };
-  for (const [index, entry] of information.entries()) {
-    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'carriers', 'surface_tone', 'access_mode', 'ai_slots', 'remote_access', 'safety_profile', 'localization']) {
-      if (!isDeepStrictEqual(entry.info[sharedField], firstInfo[sharedField])) {
-        fail(`App information ${sharedField} for ${targets[index].target_id} differs from ${targets[0].target_id}; one release carries one presentation`);
-      }
-    }
-  }
   const submission = { schema_version: 1, candidate };
   await validatePublisherSubmission(submission);
   requireSafetyProfileForNewAdmission(candidate, policy, 'publisher candidate');

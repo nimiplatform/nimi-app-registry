@@ -210,6 +210,16 @@ test('v2 app-info enforces ai_slots, remote_access, required release_notes_markd
   }
 });
 
+test('remote route admission checks decoded reserved segments at every position', () => {
+  for (const path of ['/%5f%5fnimi/shell', '/%2ewell-known/openid', '/api/%72untime-access/token', '/api/%2572untime-access/token']) {
+    const { raw, candidate, target } = fixture({
+      declaration: { app_access: ['runtime.consume', 'remote.tunnel'] },
+      info: { remote_access: { mode: 'pc-app-tunnel', routes: [{ path, methods: ['GET'], kind: 'http' }] } },
+    });
+    assert.throws(() => validatePublishedAppInfo(raw, candidate, target), /forbidden/);
+  }
+});
+
 test('PC work handoff is an optional boolean declaration from an installable PC body', () => {
   const check = (declaration, info = {}) => {
     const f = fixture({ declaration, info });

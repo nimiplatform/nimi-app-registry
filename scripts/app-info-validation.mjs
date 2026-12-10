@@ -162,24 +162,21 @@ export function validateV2TunnelRoutePath(routePath, label = 'remote_access rout
   ) {
     throw new Error(`${label} is invalid: ${String(routePath)}`);
   }
-  const segments = routePath.slice(1).split('/');
-  for (const seg of segments) {
-    if (!seg || seg === '.' || seg === '..' || seg.includes('*')) {
-      throw new Error(`${label} contains forbidden or empty segment: ${routePath}`);
-    }
-    if (seg.startsWith(':') && !TUNNEL_PARAM_SEGMENT_PATTERN.test(seg)) {
-      throw new Error(`${label} contains invalid :param segment: ${routePath}`);
-    }
+  const segments = routePath.slice(1).split('/').map((raw) => {
     let decoded;
     try {
-      decoded = decodeURIComponent(seg);
+      decoded = decodeURIComponent(raw);
     } catch {
       throw new Error(`${label} contains invalid percent-encoding: ${routePath}`);
     }
-    if (!decoded || decoded === '.' || decoded === '..' || /[/\\\u0000-\u001f\u007f]/u.test(decoded)) {
-      throw new Error(`${label} contains forbidden encoded segment: ${routePath}`);
+    if (!decoded || decoded === '.' || decoded === '..' || /[%*\/\\\s\u0000-\u001f\u007f?#]/u.test(decoded)) {
+      throw new Error(`${label} contains forbidden or empty segment: ${routePath}`);
     }
-  }
+    if (decoded.startsWith(':') && !TUNNEL_PARAM_SEGMENT_PATTERN.test(decoded)) {
+      throw new Error(`${label} contains invalid :param segment: ${routePath}`);
+    }
+    return decoded;
+  });
   const first = segments[0].toLowerCase();
   const second = segments[1]?.toLowerCase() ?? '';
   if (FORBIDDEN_TUNNEL_FIRST_SEGMENTS.has(first)) {
@@ -202,6 +199,8 @@ export function validateV2TunnelRoutePath(routePath, label = 'remote_access rout
     }
   }
 }
+
+const SHARED_APP_INFO_FIELDS = ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'carriers', 'surface_tone', 'access_mode', 'accepts_pc_work_handoff', 'ai_slots', 'remote_access', 'safety_profile', 'localization'];
 
 export function validateV2RemoteAccess(remoteAccess, appAccess = [], label = 'App info remote_access') {
   if (remoteAccess === undefined) return;
@@ -372,7 +371,7 @@ export function validatePublishedAppInfo(raw, candidate, target) {
 export function validateSharedTargetAppInfo(parsedInfos) {
   const firstInfo = parsedInfos[0].info;
   for (const entry of parsedInfos.slice(1)) {
-    for (const sharedField of ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'carriers', 'surface_tone', 'access_mode', 'accepts_pc_work_handoff', 'ai_slots', 'remote_access', 'safety_profile', 'localization']) {
+    for (const sharedField of SHARED_APP_INFO_FIELDS) {
       if (!isDeepStrictEqual(entry.info[sharedField], firstInfo[sharedField])) {
         throw new Error(`App info ${sharedField} differs between ${parsedInfos[0].targetId} and ${entry.targetId}`);
       }

@@ -39,7 +39,18 @@
           "new",
           "featured",
           "api",
-          "sandbox"
+          "sandbox",
+          "www",
+          "docs",
+          "send",
+          "avatar",
+          "admin",
+          "auth",
+          "login",
+          "account",
+          "realm",
+          "registry",
+          "status"
         ]
       }
     },

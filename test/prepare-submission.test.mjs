@@ -123,6 +123,21 @@ function fixture(t, change = () => {}, options = { safetyProfile: SAFETY_PROFILE
   return { repository, tag, input, release, calls, fetchCalls, apiCommands, commands, verification, responses, assets, api, license };
 }
 
+test('submission preparation rejects a PC handoff mismatch in the immutable target info', async t => {
+  const secondFile = 'second.app-info.json';
+  const f = fixture(t, aggregate => {
+    aggregate.targets.push({ ...aggregate.targets[0], target_id: 'macos-aarch64',
+      app_info: { ...aggregate.targets[0].app_info, asset_name: secondFile } });
+  });
+  const first = f.assets.find(asset => asset.name.endsWith('.app-info.json'));
+  const info = JSON.parse(f.responses.get(first.browser_download_url));
+  const body = Buffer.from(JSON.stringify({ ...info, target_id: 'macos-aarch64', accepts_pc_work_handoff: true }));
+  const url = f.repository + '/releases/download/' + f.tag + '/' + secondFile;
+  f.assets.push({ id: 99, name: secondFile, size: body.length, digest: 'sha256:' + digest(body), browser_download_url: url });
+  f.responses.set(url, body);
+  await assert.rejects(prepareSubmission(f), /App info accepts_pc_work_handoff differs between windows-x86_64 and macos-aarch64/);
+});
+
 test('preparation derives immutable facts and runs the existing complete candidate verifier', async (t) => {
   const f = fixture(t);
   const submission = await prepareSubmission(f);
