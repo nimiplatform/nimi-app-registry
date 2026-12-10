@@ -1,3 +1,4 @@
+import reservedPaths from '@nimiplatform/app-tools/tunnel-reserved-paths' with { type: 'json' };
 import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
 import { PNG } from 'pngjs';
@@ -17,44 +18,6 @@ const CAPABILITY_CONTRACT_PATTERN = /^[a-z][a-z0-9_]*(?:\.[a-z][a-z0-9_]*)+$/u;
 const TUNNEL_PARAM_SEGMENT_PATTERN = /^:[A-Za-z_][A-Za-z0-9_-]*$/u;
 const MAX_AI_SLOTS = 32;
 const MAX_TUNNEL_ROUTES = 128;
-
-const FORBIDDEN_TUNNEL_FIRST_SEGMENTS = new Set([
-  '__nimi',
-  '.well-known',
-  'admin',
-  'system',
-  'mcp',
-  'mcp-servers',
-  'internal',
-  '_internal',
-  'debug',
-  'agent-skills',
-  'community-hub',
-  'experimental',
-]);
-const FORBIDDEN_TUNNEL_API_SECOND_SEGMENTS = new Set([
-  'runtime-access',
-  'admin',
-  'system',
-  'mcp',
-  'mcp-servers',
-  'internal',
-  '_internal',
-  'debug',
-  'v1',
-  'agent-skills',
-  'community-hub',
-  'experimental',
-]);
-const FORBIDDEN_TUNNEL_ANY_SEGMENTS = new Set([
-  'admin',
-  'system',
-  'mcp-servers',
-  'internal',
-  '_internal',
-  'debug',
-  'upload-link',
-]);
 
 function isPlainObject(value) {
   return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
@@ -179,14 +142,14 @@ export function validateV2TunnelRoutePath(routePath, label = 'remote_access rout
   });
   const first = segments[0].toLowerCase();
   const second = segments[1]?.toLowerCase() ?? '';
-  if (FORBIDDEN_TUNNEL_FIRST_SEGMENTS.has(first)) {
+  if (reservedPaths.firstSegments.includes(first)) {
     throw new Error(`${label} targets forbidden prefix: ${routePath}`);
   }
   if (first === 'api') {
     if (segments.length === 1 || second.startsWith(':')) {
       throw new Error(`${label} must not expose blanket /api wildcard: ${routePath}`);
     }
-    if (FORBIDDEN_TUNNEL_API_SECOND_SEGMENTS.has(second)) {
+    if (reservedPaths.apiSecondSegments.includes(second)) {
       throw new Error(`${label} targets forbidden API prefix: ${routePath}`);
     }
   }
@@ -194,7 +157,7 @@ export function validateV2TunnelRoutePath(routePath, label = 'remote_access rout
     throw new Error(`${label} must not expose blanket /v1 wildcard: ${routePath}`);
   }
   for (const seg of segments) {
-    if (FORBIDDEN_TUNNEL_ANY_SEGMENTS.has(seg.toLowerCase())) {
+    if (reservedPaths.anySegments.includes(seg.toLowerCase())) {
       throw new Error(`${label} targets forbidden segment: ${routePath}`);
     }
   }

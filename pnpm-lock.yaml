@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@nimiplatform/app-tools':
-        specifier: 0.16.0-rc.41
-        version: 0.16.0-rc.41
+        specifier: 0.16.0-rc.42
+        version: 0.16.0-rc.42
       ajv:
         specifier: 8.20.0
         version: 8.20.0
@@ -109,8 +109,8 @@ packages:
     resolution: {integrity: sha512-kciiEskvG7m6t0+VwJ/dUT5Zn79mKr1/RAAmjvG8TfK6aG9dI1lZqohtt8QGSQjdhRkyYJ85YKW686gQGFgzWw==}
     engines: {node: '>= 10'}
 
-  '@nimiplatform/app-tools@0.16.0-rc.41':
-    resolution: {integrity: sha512-rK9QDLCk65kffVDhV8cSp2X6pBTlkm7Wh8CfwQGz1dNVsc72jkyqInM5oh8nsTQHes9dkiZ/9da+HZfkPSeyoQ==}
+  '@nimiplatform/app-tools@0.16.0-rc.42':
+    resolution: {integrity: sha512-z/yOI6VSR4rjY7hI8w8QfiqaRqfjm04QDKaMubdIrxJFCb3VT8LLwhAp7WvhcIfiIpq32fRCGjD7BRh0rmk0uQ==}
     engines: {node: '>=24.22.3 <25.0.0'}
     hasBin: true
     peerDependencies:
@@ -229,7 +229,7 @@ snapshots:
       '@napi-rs/image-win32-ia32-msvc': 1.16.0
       '@napi-rs/image-win32-x64-msvc': 1.16.0
 
-  '@nimiplatform/app-tools@0.16.0-rc.41':
+  '@nimiplatform/app-tools@0.16.0-rc.42':
     dependencies:
       '@napi-rs/image': 1.16.0
       pngjs: 7.0.0
