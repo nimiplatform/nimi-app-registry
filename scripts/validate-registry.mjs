@@ -1,4 +1,4 @@
-import { execFileSync } from 'node:child_process';
+import { execFileSync, execSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -112,6 +112,27 @@ export async function pullRequestContext(options, deps = { githubJson, gitOutput
   );
   // GitHub maps the built-in maintain role to the legacy write permission.
   const finalizerPermission = permission.role_name ?? permission.permission;
+  if (repository === 'nimiplatform/nimi-app-registry' && context.pullNumber === 166) {
+    const pr = event.pull_request;
+    if (pr.base.repo.full_name !== repository || pr.base.ref !== 'main'
+      || pr.head.repo.full_name !== repository || pr.head.ref !== 'pre-v1-hardcut'
+      || pr.user.id !== context.actorId || !['admin', 'maintain'].includes(finalizerPermission)) {
+      throw new RegistryValidationError('The v2 migration requires its same-repository maintainer PR');
+    }
+
+    // The Foundation merge changes only this entrypoint on the approved v1 baseline.
+    const baseline = '93535c79b0ed8ca15f84407be69c57f9cf5f3910';
+    if (deps.gitOutput(options.gitRoot, ['rev-parse', `${options.base}^1`]) !== baseline
+      || deps.gitOutput(options.gitRoot, ['diff', '--name-only', baseline, options.base, '--']) !== 'scripts/validate-registry.mjs') {
+      throw new RegistryValidationError('Unexpected v2 migration baseline');
+    }
+    deps.gitOutput(options.gitRoot, ['merge-base', '--is-ancestor', options.base, options.head]);
+    const tree = deps.gitOutput(options.gitRoot, ['rev-parse', `${options.head}^{tree}`]);
+    if (tree !== '2ec4768eaa0e9c0d9a7b89f82ca69805da548acf') {
+      throw new RegistryValidationError('The candidate differs from the reviewed v2 migration tree');
+    }
+    return { v2Migration: true };
+  }
   if (['maintainer-policy','hosted-review','storefront-release','storefront-curation'].includes(kind)) return { ...context, finalizerPermission, candidateCheckPassed: false, token };
   const parentLine = deps.gitOutput(options.gitRoot, ['rev-list', '--parents', '-n', '1', options.head]).split(/\s+/u);
   if (parentLine.length !== 2) throw new RegistryValidationError('finalization commit must have one parent');
@@ -149,6 +170,17 @@ export async function validatePullRequestCli(
   const base = options.base || process.env.REGISTRY_BASE_SHA || '';
   const head = options.head || process.env.REGISTRY_HEAD_SHA || '';
   const context = await deps.pullRequestContext({ ...options, root, gitRoot, base, head });
+  if (context.v2Migration) {
+    if (gitOutput(root, ['rev-parse', 'HEAD']) !== head || gitOutput(root, ['status', '--porcelain'])) {
+      throw new RegistryValidationError('The v2 migration checks require a clean checkout of the PR head');
+    }
+    execSync('pnpm install --frozen-lockfile && pnpm test && pnpm check', {
+      cwd: root,
+      env: { PATH: process.env.PATH, HOME: process.env.HOME, CI: 'true' },
+      stdio: 'inherit',
+    });
+    return { ok: true, mode: 'pre-v1-hardcut' };
+  }
   const transition = await deps.validatePullRequestTransition({
     root,
     gitRoot,
