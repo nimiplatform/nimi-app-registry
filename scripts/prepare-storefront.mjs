@@ -1,10 +1,10 @@
 import path from 'node:path';
-import { readFile, readdir } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { loadValidators } from './registry-validation.mjs';
 import { verifyRepository } from './hosted-release-verification.mjs';
 import { downloadExact, requestJson, verifyTagRules } from './github-candidate-validation.mjs';
-import { verifyStorefrontRelease } from './storefront-review.mjs';
+import { verifyStorefrontAssets } from './storefront-review.mjs';
 import { validateStorefrontTaxonomyRefs, verifyStorefrontAssetNames } from './storefront-catalog.mjs';
 import { readPublicStorefront, storefrontSummarySnapshot } from '@nimiplatform/app-tools/storefront/manifest';
 
@@ -19,15 +19,9 @@ const root = process.cwd(),
   revision = Number(values.rev),
   token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
 const read = async (file) => JSON.parse(await readFile(file, 'utf8'));
-const products = await Promise.all(
-  (await readdir(path.join(root, 'products'))).map((id) =>
-    read(path.join(root, 'products', id, 'product.json')),
-  ),
-);
-const product = products.find((p) => p.app_id === values.product);
+const product = await read(path.join(root, 'products', values.product, 'product.json'));
 if (!product || product.visibility !== 'public') throw new Error('Expected an existing public product');
-const monorepo = products.filter((p) => p.repository_id === product.repository_id).length > 1;
-const tag = 'storefront-' + (monorepo ? product.slug + '-' : '') + 'v' + revision;
+const tag = 'storefront-' + product.slug + '-v' + revision;
 const repo = await verifyRepository(product, token),
   [owner, name] = repo.split('/'),
   api = 'https://api.github.com/repos/' + repo;
@@ -36,7 +30,7 @@ const [commit, gh, protection] = await Promise.all([
   requestJson(api + '/releases/tags/' + tag, token, 'storefront release'),
   verifyTagRules(owner, name, tag, token),
 ]);
-if (gh.draft || gh.prerelease || !gh.immutable)
+if (gh.draft !== false || gh.prerelease !== false || gh.immutable !== true || gh.tag_name !== tag)
   throw Error('Storefront publisher Release must be final and immutable');
 const prefix = product.app_id + '-storefront-' + revision;
 function asset(suffix) {
@@ -91,7 +85,7 @@ const taxonomy = await read(path.join(root, 'storefront/taxonomy.json'));
 if (!validation.storefrontTaxonomy(taxonomy))
   throw Error('Invalid storefront taxonomy: ' + JSON.stringify(validation.storefrontTaxonomy.errors));
 validateStorefrontTaxonomyRefs(taxonomy, manifest, product.app_id);
-verifyStorefrontAssetNames(product, record, monorepo);
-await verifyStorefrontRelease({ product, record }, token);
+verifyStorefrontAssetNames(product, record);
+await verifyStorefrontAssets(product, record, token, { repo, release: gh, tag, tagged: commit, manifestBytes: body });
 // The maintainer adds their own review to the exact revision and its active selection.
 process.stdout.write(JSON.stringify(record, null, 2) + '\n');

@@ -601,7 +601,6 @@
         "package",
         "app_access",
         "capability_contract_refs",
-        "required_standardized_feature_refs",
         "storage_policy",
         "update_channel",
         "rollback_marker",
@@ -621,22 +620,9 @@
             { "type": "object", "properties": { "size": { "type": "integer", "maximum": 1048576 } } }
           ]
         },
-        "storefront_media": {
-          "allOf": [
-            { "$ref": "#/$defs/aggregateAsset" },
-            {
-              "type": "object",
-              "properties": {
-                "size": { "type": "integer", "maximum": 8388608 },
-                "asset_name": { "type": "string", "pattern": "-storefront-media\\.zip$" }
-              }
-            }
-          ]
-        },
         "package": { "$ref": "#/$defs/package" },
         "app_access": { "$ref": "#/$defs/stringList" },
         "capability_contract_refs": { "$ref": "#/$defs/stringList" },
-        "required_standardized_feature_refs": { "$ref": "#/$defs/stringList" },
         "storage_policy": { "$ref": "#/$defs/storagePolicy" },
         "update_channel": { "enum": ["stable", "beta"] },
         "rollback_marker": { "enum": ["none", "previous-admitted-release"] },

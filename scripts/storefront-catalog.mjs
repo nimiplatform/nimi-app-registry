@@ -41,11 +41,11 @@ export function validateStorefrontTaxonomyRefs(taxonomy, snapshot, appId) {
   }
 }
 
-export function verifyStorefrontAssetNames(product, release, monorepo) {
+export function verifyStorefrontAssetNames(product, release) {
   const id = product.app_id,
     rev = release.revision,
     prefix = id + '-storefront-' + rev;
-  const tag = monorepo ? 'storefront-' + product.slug + '-v' + rev : 'storefront-v' + rev;
+  const tag = 'storefront-' + product.slug + '-v' + rev;
   const base = product.repository + '/releases/';
   if (
     release.app_id !== id ||
@@ -69,7 +69,7 @@ export function verifyStorefrontAssetNames(product, release, monorepo) {
   }
 }
 
-async function storefrontHistory(root, product, validators, monorepo, taxonomy) {
+async function storefrontHistory(root, product, validators, taxonomy) {
   const dir = path.join(root, 'products', product.app_id, 'storefront');
   const listing = await children(dir);
   if (!listing.length) return null;
@@ -96,7 +96,7 @@ async function storefrontHistory(root, product, validators, monorepo, taxonomy) 
       f.name,
     );
     if (String(record.revision) !== rev) throw new Error('Wrong storefront revision for ' + f.name);
-    verifyStorefrontAssetNames(product, record, monorepo);
+    verifyStorefrontAssetNames(product, record);
     if (!firstPublishedAt || Date.parse(record.review.decided_at) < Date.parse(firstPublishedAt))
       firstPublishedAt = record.review.decided_at;
     if (record.revision === active.active_revision) selected = record;
@@ -136,18 +136,15 @@ export async function compileCatalog(root, state, index, validators, { validateP
       namespaces.set(ns, record.publisher_id);
     }
   }
-  const repositories = new Map();
-  for (const { product } of state.products.values())
-    repositories.set(product.repository_id, (repositories.get(product.repository_id) ?? 0) + 1);
   const products = [],
     details = new Map(),
     descriptors = new Map();
   for (const [id, item] of [...state.products].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
     const p = item.product,
       row = index.apps[id],
-      publisherId = p.publisher_id ?? namespaces.get(p.publisher) ?? null;
+      publisherId = p.publisher_id;
     const publisher = publishers.get(publisherId);
-    if (p.schema_version === 2 && (!publisher || !publisher.github_namespaces.includes(p.publisher)))
+    if (!publisher || !publisher.github_namespaces.includes(p.publisher))
       throw new Error('Unknown publisher namespace for ' + id);
     const pc = {},
       assets = {},
@@ -177,21 +174,14 @@ export async function compileCatalog(root, state, index, validators, { validateP
       for (const cap of c.capability_contract_refs ?? []) caps.add(cap);
     }
     const pcTargets = Object.keys(pc);
-    const modes = p.distribution_modes ?? [
-      ...(pcTargets.length ? ['desktop'] : []),
-      ...(item.hosted && item.releases.size ? ['hosted-web'] : []),
-    ];
-    if (
-      p.schema_version === 2 &&
-      (modes.includes('desktop') !== Boolean(pcTargets.length) ||
+    const modes = p.distribution_modes;
+    if (modes.includes('desktop') !== Boolean(pcTargets.length) ||
         modes.includes('hosted-web') !== Boolean(item.hosted && item.releases.size))
-    )
       throw new Error('Distribution modes differ from reviewed carriers: ' + id);
     const history = await storefrontHistory(
       root,
       p,
       validators,
-      repositories.get(p.repository_id) > 1,
       taxonomy,
     );
     if (p.visibility !== 'public') continue;
@@ -205,7 +195,7 @@ export async function compileCatalog(root, state, index, validators, { validateP
       display_name: p.display_name,
       names: localized('display_name'),
       taglines: localized('tagline'),
-      summaries: s ? localized('summary') : (p.summary ?? {}),
+      summaries: s ? localized('summary') : {},
       default_locale: s?.default_locale ?? null,
       origin: p.origin,
       upstream: p.upstream ?? null,
@@ -226,6 +216,7 @@ export async function compileCatalog(root, state, index, validators, { validateP
       blocked: p.kill_switch.active,
     };
     products.push(card);
+    const webRelease = item.hosted && item.releases.get(item.hosted.stable_version);
     details.set(p.slug, {
       schema_version: 2,
       product: card,
@@ -233,6 +224,7 @@ export async function compileCatalog(root, state, index, validators, { validateP
       license: p.license,
       repository: p.repository,
       native_info: assets,
+      ...(webRelease ? { web_info: { version: webRelease.version, safety_profile: webRelease.safety_profile ?? null } } : {}),
       storefront_release: history?.selected ?? null,
     });
   }

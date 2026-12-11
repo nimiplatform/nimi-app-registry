@@ -1,3 +1,4 @@
+import { loadAdmissionPolicy, requireSafetyProfileForNewAdmission } from './admission-policy.mjs';
 import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { lstat, readdir, readFile } from 'node:fs/promises';
@@ -7,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import parseSpdxExpression from 'spdx-expression-parse';
-import { diffSafetyProfiles } from './safety-profile-validation.mjs';
+import { diffSafetyProfiles } from '@nimiplatform/app-tools/safety-profile';
 import { validateHostedTransition } from './hosted-review.mjs';
 import { readProducts, projectSources } from './hosted-products.mjs';
 import { compileCatalog, projectCatalog } from './storefront-catalog.mjs';
@@ -107,24 +108,6 @@ export async function loadValidators(schemaRoot = path.join(moduleRoot, 'schema'
 
 function validateWith(validator, value, label) {
   if (!validator(value)) schemaError(label, validator.errors);
-}
-
-async function loadAdmissionPolicyAt(schemaRoot) {
-  const policy = await readJsonFile(path.join(schemaRoot, 'admission-policy.json'), 'admission policy');
-  if (policy?.schema_version !== 1 || typeof policy.safety_profile?.required_for_new_admission !== 'boolean') {
-    fail('admission policy has an unsupported shape');
-  }
-  return Object.freeze({ safetyProfileRequiredForNewAdmission: policy.safety_profile.required_for_new_admission });
-}
-
-// New public admission requires the complete declaration once Platform enables
-// it; the shared schema keeps the field optional so historical records stay
-// valid as undeclared and are never re-evaluated here.
-// @nimi-authority: rule.nimi.platform.app-ecosystem.p-napp-043b
-function requireDeclarationForNewAdmission(candidate, policy, label) {
-  if (policy.safetyProfileRequiredForNewAdmission && candidate.safety_profile === undefined) {
-    fail(`${label} is missing safety_profile: new public admission requires the complete publisher safety declaration`);
-  }
 }
 
 const STRICT_SEMVER_PATTERN = /^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(?:-((?:0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)(?:\.(?:0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*))?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$/u;
@@ -429,16 +412,6 @@ function validateCandidateFacts(candidate, label) {
   const targetIds = new Set();
   const assetIds = new Set([candidate.aggregate.asset_id]);
   const assetNames = new Set([candidate.aggregate.asset_name]);
-  if (candidate.storefront_media !== undefined) {
-    const sm = candidate.storefront_media;
-    const expectedName = `${candidate.app_id}-${candidate.version}-storefront-media.zip`;
-    if (sm.asset_name !== expectedName || sm.size > 8388608 || assetIds.has(sm.asset_id) || assetNames.has(sm.asset_name)) {
-      fail(`${label} has an invalid or colliding storefront_media asset`);
-    }
-    assetIds.add(sm.asset_id);
-    assetNames.add(sm.asset_name);
-    validateTaggedReleaseAsset(candidate, sm, `${label} storefront_media`);
-  }
   for (const target of candidate.targets) {
     if (targetIds.has(target.target_id)) fail(`${label} contains duplicate target_id ${target.target_id}`);
     if (assetIds.has(target.asset_id)) fail(`${label} contains duplicate asset_id ${target.asset_id}`);
@@ -493,11 +466,6 @@ export async function validateRegistryTree(root, options = {}) {
   const index = await readJsonFile(indexPath, 'index.json');
   validateWith(validators.index, index, 'index.json');
   const state = await readProducts(resolvedRoot, validators);
-  if (existsSync(path.join(resolvedRoot, 'storefront/taxonomy.json'))) {
-    await projectCatalog(resolvedRoot, await compileCatalog(resolvedRoot, state, index, validators));
-  } else if ([...state.products.values()].some(({ product }) => product.schema_version === 2)) {
-    fail('Storefront v2 products require a reviewed taxonomy');
-  }
   const frozenFile = path.join(resolvedRoot, 'remote-clients.json');
   if (existsSync(frozenFile)) {
     const frozen = await readJsonFile(frozenFile);
@@ -546,6 +514,12 @@ export async function validateRegistryTree(root, options = {}) {
     if (rowRuntimeKinds.size > 1) {
       fail(`index row ${appId} mixes active target pointers across runtime_kind values: ${[...rowRuntimeKinds].sort().join(', ')}`);
     }
+  }
+
+  if (existsSync(path.join(resolvedRoot, 'storefront/taxonomy.json'))) {
+    await projectCatalog(resolvedRoot, await compileCatalog(resolvedRoot, state, index, validators));
+  } else if (state.products.size) {
+    fail('Storefront v2 products require a reviewed taxonomy');
   }
 
   return Object.freeze({ descriptors: descriptors.size, submissions: submissionPaths.length, apps: Object.keys(index.apps).length });
@@ -605,7 +579,7 @@ export async function validatePullRequestTransition(options) {
   const context = options.context || {};
   const schemaRoot = path.resolve(options.schemaRoot || path.join(moduleRoot, 'schema'));
   const validators = await loadValidators(schemaRoot);
-  const policy = await loadAdmissionPolicyAt(schemaRoot);
+  const policy = loadAdmissionPolicy(schemaRoot);
   const allChanges = gitChanges(gitRoot, baseSha, headSha);
   if (storefrontReviewKind(allChanges.map(c=>c.path))) {
     const state = await readProducts(root, validators);
@@ -645,6 +619,9 @@ export async function validatePullRequestTransition(options) {
     }
     const result = validateHostedTransition(changes, state, context,
       name => readJsonAt(gitRoot, baseSha, name, name), name => readJsonAt(gitRoot, headSha, name, name));
+    for (const { product, release } of result.releases) {
+      if (product.visibility === 'public') requireSafetyProfileForNewAdmission(release, policy, 'Hosted Web release');
+    }
     if (changes.some(c => c.path === 'index.json')) {
       await validateRegistryTree(root, { schemaRoot });
       if (result.mode === 'attribution-projection') {
@@ -692,7 +669,7 @@ export async function validatePullRequestTransition(options) {
     if (headOwner.toLowerCase() !== submission.candidate.publisher.github_namespace.toLowerCase()) {
       fail('publisher submission must originate from a fork owned by publisher.github_namespace');
     }
-    requireDeclarationForNewAdmission(submission.candidate, policy, submissionPath);
+    requireSafetyProfileForNewAdmission(submission.candidate, policy, submissionPath);
     return Object.freeze({ mode: 'publisher-submission', submissionPath, declaration: declarationReview(gitRoot, baseSha, submission.candidate) });
   }
 
@@ -744,7 +721,7 @@ export async function validatePullRequestTransition(options) {
   if (!isDeepStrictEqual(submission.candidate, descriptor.candidate)) {
     fail('approved descriptor candidate must exactly equal the checked publisher submission candidate');
   }
-  requireDeclarationForNewAdmission(descriptor.candidate, policy, descriptorPath);
+  requireSafetyProfileForNewAdmission(descriptor.candidate, policy, descriptorPath);
   const carrierTransition = validateFinalizationIndexScope(
     readJsonAt(gitRoot, baseSha, 'index.json', 'index.json'),
     readJsonAt(gitRoot, headSha, 'index.json', 'index.json'),

@@ -1,3 +1,4 @@
+import { loadAdmissionPolicy, requireSafetyProfileForNewAdmission } from './admission-policy.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { isDeepStrictEqual, parseArgs } from 'node:util';
@@ -70,7 +71,9 @@ const release = {
   sha256: asset.digest.slice(7),
   app_access: source.app_access,
   capability_contract_refs: source.capability_contract_refs,
+  ...(info.safety_profile === undefined ? {} : { safety_profile: info.safety_profile }),
 };
+if (product.visibility === 'public') requireSafetyProfileForNewAdmission(release, loadAdmissionPolicy(), 'Hosted Web candidate');
 const origin = 'https://' + product.slug + '.nimi.xyz';
 verifyHostedBundle(bytes, product, { origin, redirect_uri: origin + '/' }, release);
 if (values['write-draft']) {

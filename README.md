@@ -11,7 +11,7 @@ separate Nimi Runtime and Desktop lifecycle owners.
 
 ## Publish a storefront presentation
 
-An admitted product can update its artwork and bilingual introduction independently of its desktop or hosted Web release. In the publisher repository, run `nimi-app check --storefront` and `nimi-app pack --storefront --rev <revision>`. Publish the approved source commit through the managed storefront release workflow. A single-product repository uses `storefront-v<revision>`. Bundled Zhiyu uses `storefront-zhiyu-v<revision>` in the Nimi monorepo. The tag must be protected against updates and deletion, and the GitHub Release must be immutable.
+An admitted product can update its artwork and bilingual introduction independently of its desktop or hosted Web release. In the publisher repository, run `nimi-app check --storefront` and `nimi-app pack --storefront --rev <revision>`. Publish the approved source commit through the managed storefront release workflow. New releases use `storefront-<slug>-v<revision>`, including single-product repositories. The tag must be protected against updates and deletion, and the GitHub Release must be immutable.
 
 From a trusted Registry checkout run `node scripts/prepare-storefront.mjs --product <app_id> --rev <revision>`. It verifies the publisher identity, tag, release assets, attestations and image bytes, and prints the candidate record. Put it in `products/<app_id>/storefront/releases/<revision>.json` on a review branch. The read-only preview job can render that candidate before a decision. Its GitHub comment and downloadable contact sheet cover default and translated art, layout dimensions, previous images and visual checks.
 
@@ -45,7 +45,6 @@ Product identities and permanent public slugs are reviewed under `products/<app_
 
 An ordinary content update changes the hosted version and its approved artifact, retaining the source revision. A material change in origin, callback, declarations, role or signing identity advances the source revision. A maintainer may pause an individual source, apply product policy with an independent revision, or change only `stable_version` to select a retained approved release compatible with current policy. Never reassign a public slug or client to another product.
 
-For a pre-cutover local development file use `node scripts/migrate-local-sources.mjs <old-file> <empty-local-directory>` once, then point the non-production Realm's `RUNTIME_CLIENT_REGISTRY_PATH` at that directory.
 
 As for native Apps, declarations may retain unknown domain names as raw input.
 Runtime alone activates its supported domains for the exact registered generation;
@@ -107,14 +106,11 @@ new approved source record by themselves.
 `candidate.safety_profile` is the publisher's declaration from `nimi.app.yaml`
 for the exact version (audience, content descriptors, AI interaction and output
 facts with current notice/marking presence, bounded data practices, high-impact
-uses). Preparation reads it only from the immutable `app-info.json` Release
-asset; caller input cannot supply it. It is optional in the shared
-`schema_version: 1` schema so every historical descriptor stays valid as
-undeclared without backfill. `schema/admission-policy.json`
-(`safety_profile.required_for_new_admission`) is base-owned and switched on by
-an explicit maintainer change only after supported consumers that read the
-field are deployed; from then on every new publisher submission and maintainer
-finalization requires the complete declaration and reports the missing field.
+uses). Preparation reads the declaration from the exact immutable native App
+information asset or Hosted Web bundle. New public releases require the full
+declaration. Historical approvals without it remain undeclared. The independent
+Storefront revision does not replace a release's declaration. Deploy the readers
+for native and Web-only versions before activating the new Registry admission policy.
 Transition validation prints the old-to-new declaration diff against the App's
 previously admitted descriptor for review; reviewers focus on changed fields,
 evident contradictions and concrete leads, reuse unchanged material, and treat

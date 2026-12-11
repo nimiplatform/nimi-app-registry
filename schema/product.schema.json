@@ -14,7 +14,10 @@
     "license",
     "visibility",
     "origin",
-    "kill_switch"
+    "kill_switch",
+    "schema_version",
+    "publisher_id",
+    "distribution_modes"
   ],
   "properties": {
     "app_id": {
@@ -35,7 +38,19 @@
           "genres",
           "new",
           "featured",
-          "api"
+          "api",
+          "sandbox",
+          "www",
+          "docs",
+          "send",
+          "avatar",
+          "admin",
+          "auth",
+          "login",
+          "account",
+          "realm",
+          "registry",
+          "status"
         ]
       }
     },
@@ -65,26 +80,6 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 180
-    },
-    "summary": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "en",
-        "zh"
-      ],
-      "properties": {
-        "en": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 500
-        },
-        "zh": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 500
-        }
-      }
     },
     "visibility": {
       "enum": [
@@ -257,77 +252,6 @@
     {
       "if": {
         "required": [
-          "schema_version"
-        ],
-        "type": "object",
-        "properties": {
-          "schema_version": {}
-        }
-      },
-      "then": {
-        "required": [
-          "publisher_id",
-          "distribution_modes"
-        ],
-        "not": {
-          "required": [
-            "summary"
-          ],
-          "type": "object",
-          "properties": {
-            "summary": {}
-          }
-        },
-        "type": "object",
-        "properties": {
-          "publisher_id": {},
-          "distribution_modes": {}
-        }
-      },
-      "else": {
-        "required": [
-          "summary"
-        ],
-        "not": {
-          "anyOf": [
-            {
-              "required": [
-                "publisher_id"
-              ],
-              "type": "object",
-              "properties": {
-                "publisher_id": {}
-              }
-            },
-            {
-              "required": [
-                "distribution_modes"
-              ],
-              "type": "object",
-              "properties": {
-                "distribution_modes": {}
-              }
-            },
-            {
-              "required": [
-                "bundled_target"
-              ],
-              "type": "object",
-              "properties": {
-                "bundled_target": {}
-              }
-            }
-          ]
-        },
-        "type": "object",
-        "properties": {
-          "summary": {}
-        }
-      }
-    },
-    {
-      "if": {
-        "required": [
           "distribution_modes"
         ],
         "properties": {
@@ -363,15 +287,11 @@
       "if": {
         "type": "object",
         "properties": {
-          "schema_version": {
-            "const": 2
-          },
           "visibility": {
             "const": "public"
           }
         },
         "required": [
-          "schema_version",
           "visibility"
         ]
       },

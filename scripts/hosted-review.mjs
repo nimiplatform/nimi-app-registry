@@ -40,9 +40,7 @@ export function validateHostedTransition(changes, state, context, before, after)
         for (const key of ['app_id', 'slug', 'publisher', 'repository', 'repository_id', 'owner_id'])
           if (previous[key] !== entry.product[key])
             throw new Error('Published product ownership and slug cannot be reassigned.');
-        if (entry.product.schema_version !== 2 && baseIndex?.apps?.[appId] && !equal(previous.summary, entry.product.summary)) {
-          throw new Error('Products with admitted native releases cannot edit product.json summary independently; publish a reviewed release.');
-        }
+
         if (!equal(previous.kill_switch, entry.product.kill_switch)) {
           if (
             !equal(omit(previous, ['kill_switch']), omit(entry.product, ['kill_switch'])) ||

@@ -1,3 +1,4 @@
+import { seedCatalog, refreshCatalog } from './catalog-fixture.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
@@ -25,7 +26,7 @@ function setup(t) {
   const root = mkdtempSync(path.join(os.tmpdir(), 'nimi-remote-registry-'));
   t.after(() => rmSync(root, { recursive: true, force: true }));
   const fixtureProduct = { app_id:'publisher.editor', slug:'editor', publisher:'publisher', display_name:'Editor', repository:'https://github.com/publisher/editor',
-    repository_id:101, owner_id:11, summary:{en:'Editor',zh:'编辑器'},license:'MIT',visibility:'public',origin:'community',kill_switch:{active:false,reason:null,revision:0} };
+    repository_id:101, owner_id:11, schema_version:2,publisher_id:'publisher',distribution_modes:[],license:'MIT',visibility:'hidden',origin:'community',kill_switch:{active:false,reason:null,revision:0} };
   const dir = path.join(root, 'products/publisher.editor');
   mkdirSync(path.join(dir,'sources'),{recursive:true});
   writeFileSync(path.join(dir,'product.json'),JSON.stringify(fixtureProduct));
@@ -44,6 +45,8 @@ function setup(t) {
   };
   const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', windowsHide: true }).trim();
   writeFileSync(path.join(root, 'index.json'), JSON.stringify({ schema_version: 1, apps: {} }));
+  seedCatalog(root, 'publisher');
+  refreshCatalog(root);
   git('init', '-q'); git('config', 'user.name', 'Test'); git('config', 'user.email', 'test@example.invalid');
   const commit = () => { git('add', '.'); git('-c', 'core.hooksPath=', 'commit', '-qm', 'test'); return git('rev-parse', 'HEAD'); };
   return { root, write, commit };

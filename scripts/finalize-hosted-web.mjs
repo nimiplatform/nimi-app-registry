@@ -1,3 +1,4 @@
+import { loadAdmissionPolicy, requireSafetyProfileForNewAdmission } from './admission-policy.mjs';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { randomUUID } from 'node:crypto';
 import { isDeepStrictEqual as equal, parseArgs } from 'node:util';
@@ -42,6 +43,8 @@ const sourceFile = directory + '/sources/' + release.client_id + '.json';
 const currentRelease = await optional(target), currentSource = await optional(sourceFile);
 const baseline = (file, current) => values.base ? readOptionalJsonAt(process.cwd(), values.base, file) : current;
 const priorRelease = baseline(target, currentRelease), previous = baseline(sourceFile, currentSource);
+if (!priorRelease && product.visibility === 'public')
+  requireSafetyProfileForNewAdmission(release, loadAdmissionPolicy(), 'Hosted Web release');
 if (priorRelease && !equal(priorRelease, release))
   throw Error('This version already has different content or review.');
 if (previous && previous.source_revision === source.source_revision && previous.status === source.status)

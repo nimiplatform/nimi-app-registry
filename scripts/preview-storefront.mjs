@@ -37,12 +37,8 @@ if (!releasePaths.length) process.exit(0);
 if (releasePaths.length !== 1) throw Error('Preview one storefront release at a time');
 const id = releasePaths[0].split('/')[1];
 const product = at(values.base, 'products/' + id + '/product.json');
-const owners = git('ls-tree', '-d', '--name-only', values.base + ':products')
-  .split('\n')
-  .map((k) => at(values.base, 'products/' + k + '/product.json'));
-const monorepo = owners.filter((p) => p.repository_id === product.repository_id).length > 1;
 const record = at(values.head, releasePaths[0]);
-verifyStorefrontAssetNames(product, record, monorepo);
+verifyStorefrontAssetNames(product, record);
 const { manifest, entries, warnings } = await verifyStorefrontRelease(
   { product, record },
   process.env.GH_TOKEN || process.env.GITHUB_TOKEN,
@@ -73,7 +69,7 @@ const prefix =
   '/' +
   record.release.commit_sha +
   '/' +
-  (monorepo ? (MONOREPO_SUBDIR_BY_APP_ID[id] ?? '') : '');
+  (MONOREPO_SUBDIR_BY_APP_ID[id] ?? '');
 const response = await fetch(prefix + 'nimi.app.yaml', {
   redirect: 'error',
   signal: AbortSignal.timeout(10000),

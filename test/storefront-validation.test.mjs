@@ -1,76 +1,13 @@
+import { seedCatalog, refreshCatalog } from './catalog-fixture.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { createHash } from 'node:crypto';
 import { cp, mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
-import { PNG } from 'pngjs';
-import {
-  inspectStaticStorefrontImage,
-  STOREFRONT_COVER_BOUNDS,
-  validateAppInfoStorefront,
-  validateStorefrontMediaArchiveEntries,
-} from '../scripts/storefront-media-validation.mjs';
 import { validateHostedTransition } from '../scripts/hosted-review.mjs';
 import { loadValidators, validatePullRequestTransition } from '../scripts/registry-validation.mjs';
 import { classifyChangedPaths, validatePullRequestCli } from '../scripts/validate-registry.mjs';
-
-function makePng(width, height) {
-  const png = new PNG({ width, height });
-  for (let i = 0; i < png.data.length; i += 4) {
-    png.data[i] = 20;
-    png.data[i + 1] = 160;
-    png.data[i + 2] = 180;
-    png.data[i + 3] = 255;
-  }
-  return PNG.sync.write(png);
-}
-
-function makeVp8LWebp(width, height) {
-  const payload = Buffer.alloc(6);
-  payload[0] = 0x2f;
-  const bits = ((width - 1) & 0x3fff) | (((height - 1) & 0x3fff) << 14);
-  payload.writeUInt32LE(bits >>> 0, 1);
-  const chunkHeader = Buffer.alloc(8);
-  chunkHeader.write('VP8L', 0, 'ascii');
-  chunkHeader.writeUInt32LE(payload.length, 4);
-  const body = Buffer.concat([Buffer.from('WEBP', 'ascii'), chunkHeader, payload]);
-  const riff = Buffer.alloc(8);
-  riff.write('RIFF', 0, 'ascii');
-  riff.writeUInt32LE(body.length, 4);
-  return Buffer.concat([riff, body]);
-}
-
-test('storefront validation verifies bijection between media manifest and archive entries', () => {
-  const coverBytes = makeVp8LWebp(1280, 720);
-  const shotBytes = makePng(1280, 720);
-  const coverRef = inspectStaticStorefrontImage(coverBytes, STOREFRONT_COVER_BOUNDS, 'cover');
-  const shotRef = inspectStaticStorefrontImage(shotBytes, STOREFRONT_COVER_BOUNDS, 'shot');
-
-  const storefront = {
-    category: 'companions-worlds',
-    default_locale: 'zh',
-    locales: {
-      zh: { tags: ['节律'], highlights: [{ title: '排盘', description: '确定性计算。' }] },
-      en: { display_name: 'ShiJing', summary: 'Personal rhythm.', introduction_markdown: '# ShiJing' },
-    },
-    media: {
-      cover: { default: coverRef },
-      gallery: [{ id: 'day-lens', kind: 'image', default: shotRef, caption: { zh: '日镜', en: 'Day Lens' } }],
-    },
-  };
-  validateAppInfoStorefront(storefront);
-
-  const entries = new Map([
-    [`${coverRef.sha256}.webp`, { bytes: coverBytes, mode: 0o644 }],
-    [`${shotRef.sha256}.png`, { bytes: shotBytes, mode: 0o644 }],
-  ]);
-  assert.equal(validateStorefrontMediaArchiveEntries(entries, storefront.media), 2);
-
-  entries.set(`${createHash('sha256').update('extra').digest('hex')}.png`, { bytes: shotBytes, mode: 0o644 });
-  assert.throws(() => validateStorefrontMediaArchiveEntries(entries, storefront.media), /file count/);
-});
 
 test('product and index schemas require origin and enforce origin and upstream pairing', async () => {
   const validators = await loadValidators();
@@ -83,12 +20,15 @@ test('product and index schemas require origin and enforce origin and upstream p
     owner_id: 1,
     repository_id: 2,
     license: 'MIT',
-    summary: { en: 'Rhythm', zh: '节律' },
+    schema_version: 2, publisher_id: 'nimi-official', distribution_modes: ['desktop'],
     visibility: 'public',
     kill_switch: { active: false, reason: null, revision: 0 },
   };
   assert.equal(validators.product(baseProduct), false);
   assert.equal(validators.product({ ...baseProduct, origin: 'nimi-official' }), true);
+  for (const slug of ['www', 'docs', 'send', 'avatar', 'admin', 'auth', 'login', 'account', 'realm', 'registry', 'status']) {
+    assert.equal(validators.product({ ...baseProduct, slug, origin: 'nimi-official' }), false, slug);
+  }
   assert.equal(validators.product({ ...baseProduct, origin: 'open-source-adapted' }), false);
   assert.equal(
     validators.product({
@@ -108,7 +48,7 @@ test('product and index schemas require origin and enforce origin and upstream p
   );
 });
 
-test('hosted review supports controlled multi-product origin projection and blocks native product summary edits', () => {
+test('hosted review supports controlled multi-product origin projection and blocks native product summary edits', async () => {
   const prodBase = {
     app_id: 'nimi.shijing',
     slug: 'shijing',
@@ -118,7 +58,7 @@ test('hosted review supports controlled multi-product origin projection and bloc
     owner_id: 1,
     repository_id: 2,
     license: 'MIT',
-    summary: { en: 'Rhythm', zh: '节律' },
+    schema_version: 2, publisher_id: 'nimi-official', distribution_modes: ['desktop'],
     visibility: 'public',
     kill_switch: { active: false, reason: null, revision: 0 },
   };
@@ -152,19 +92,9 @@ test('hosted review supports controlled multi-product origin projection and bloc
   assert.equal(result.mode, 'attribution-projection');
   assert.deepEqual(result.attributed, ['nimi.shijing']);
 
-  // Independent summary edit on a product with an admitted native release must fail closed.
-  const summaryEdited = { ...prodBase, summary: { en: 'Tampered', zh: '篡改' } };
-  const badState = { products: new Map([['nimi.shijing', { product: summaryEdited, sources: new Map(), releases: new Map() }]]) };
-  assert.throws(
-    () => validateHostedTransition(
-      [{ status: 'M', path: 'products/nimi.shijing/product.json' }],
-      badState,
-      context,
-      (name) => (name === 'index.json' ? structuredClone(idxBase) : structuredClone(prodBase)),
-      (name) => (name === 'index.json' ? structuredClone(idxBase) : structuredClone(summaryEdited)),
-    ),
-    /cannot edit product\.json summary independently/,
-  );
+  // The product schema alone owns this boundary; presentation copy belongs to the reviewed revision.
+  const validators = await loadValidators();
+  assert.equal(validators.product({ ...prodNext, summary: { en: 'Independent edit' } }), false);
 });
 
 test('validatePullRequestCli dispatches attribution-projection without reading a candidate or hitting GitHub Releases', async (t) => {
@@ -181,6 +111,7 @@ test('validatePullRequestCli dispatches attribution-projection without reading a
   git('init', '-qb', 'main');
   git('config', 'user.name', 'Maintainer');
   git('config', 'user.email', 'maintainer@nimi.ai');
+  seedCatalog(repoDir, 'nimiplatform');
   await cp(schemaSrc, path.join(repoDir, 'schema'), { recursive: true });
 
   const prodBase = {
@@ -192,8 +123,8 @@ test('validatePullRequestCli dispatches attribution-projection without reading a
     owner_id: 1,
     repository_id: 2,
     license: 'MIT',
-    summary: { en: 'Rhythm', zh: '节律' },
-    visibility: 'public',
+    schema_version: 2, publisher_id: 'nimiplatform', distribution_modes: [],
+    visibility: 'hidden',
     origin: 'community',
     kill_switch: { active: false, reason: null, revision: 0 },
   };
@@ -202,6 +133,7 @@ test('validatePullRequestCli dispatches attribution-projection without reading a
     schema_version: 1,
     apps: {},
   });
+  refreshCatalog(repoDir);
   git('add', '.');
   git('commit', '-qm', 'base');
   const baseSha = git('rev-parse', 'HEAD');
@@ -237,37 +169,101 @@ test('validatePullRequestCli dispatches attribution-projection without reading a
   assert.deepEqual(cliResult.transition.attributed, ['nimi.shijing']);
 });
 
-test('storefront validation admits lifestyle category and enforces shared static image vectors', () => {
-  const coverBytes = makeVp8LWebp(1280, 720);
-  const coverRef = inspectStaticStorefrontImage(coverBytes, STOREFRONT_COVER_BOUNDS, 'cover');
-  validateAppInfoStorefront({
-    category: 'lifestyle',
-    default_locale: 'zh',
-    media: { cover: { default: coverRef } },
-  });
-
-  // Animated WebP (VP8X with animation flag 0x02) must be rejected.
-  const vp8xPayload = Buffer.alloc(10);
-  vp8xPayload[0] = 0x02;
-  vp8xPayload[4] = (1280 - 1) & 0xff;
-  vp8xPayload[5] = ((1280 - 1) >> 8) & 0xff;
-  vp8xPayload[7] = (720 - 1) & 0xff;
-  vp8xPayload[8] = ((720 - 1) >> 8) & 0xff;
-  const vp8xHeader = Buffer.alloc(8);
-  vp8xHeader.write('VP8X', 0, 'ascii');
-  vp8xHeader.writeUInt32LE(10, 4);
-  const animBody = Buffer.concat([Buffer.from('WEBP', 'ascii'), vp8xHeader, vp8xPayload]);
-  const animRiff = Buffer.alloc(8);
-  animRiff.write('RIFF', 0, 'ascii');
-  animRiff.writeUInt32LE(animBody.length, 4);
-  assert.throws(
-    () => inspectStaticStorefrontImage(Buffer.concat([animRiff, animBody]), STOREFRONT_COVER_BOUNDS, 'anim-webp'),
-    /animated WebP/i,
-  );
-
-  // Oversized image (> 512 KiB) must be rejected.
-  assert.throws(
-    () => inspectStaticStorefrontImage(Buffer.alloc(512 * 1024 + 1, 0x41), STOREFRONT_COVER_BOUNDS, 'oversized'),
-    /at most 524288 bytes/i,
-  );
+test('submission schema rejects retired v1 storefront_media and required_standardized_feature_refs fields', async () => {
+  const validators = await loadValidators();
+  const baseCandidate = {
+    app_id: 'publisher.example-app',
+    display_name: 'Example App',
+    version: '1.2.3',
+    publisher: {
+      github_namespace: 'publisher',
+      namespace_kind: 'organization',
+      assurance: 'pseudonymous',
+      verified_domain_ref: null,
+      kyc_ref: null,
+    },
+    source: {
+      repository: 'https://github.com/publisher/example-app',
+      license: { spdx_expression: 'MIT', files: [{ path: 'LICENSE', sha256: 'a'.repeat(64) }] },
+    },
+    release: {
+      tag: 'v1.2.3',
+      tag_protection_ref: 'https://api.github.com/repos/publisher/example-app/rulesets/100',
+      commit_sha: 'b'.repeat(40),
+      release_id: 123,
+      release_url: 'https://github.com/publisher/example-app/releases/tag/v1.2.3',
+      release_notes_url: 'https://github.com/publisher/example-app/releases/tag/v1.2.3',
+      immutable: true,
+      prerelease: false,
+    },
+    aggregate: {
+      asset_id: 456,
+      asset_name: 'publisher.example-app-1.2.3.candidate.json',
+      asset_url: 'https://github.com/publisher/example-app/releases/download/v1.2.3/publisher.example-app-1.2.3.candidate.json',
+      size: 1000,
+      sha256: 'c'.repeat(64),
+    },
+    package: {
+      kind: 'nimiapp',
+      runtime_kind: 'native',
+      registration_mode: 'app-managed',
+      sandbox_ref: 'ordinary-user-process-no-sandbox',
+    },
+    app_access: ['runtime.consume'],
+    capability_contract_refs: ['text.generate'],
+    storage_policy: { kind: 'nimi-mediated-default', os_storage_disclosure: null },
+    update_channel: 'stable',
+    rollback_marker: 'previous-admitted-release',
+    support: {
+      diagnostics_bundle_fields: ['app_version'],
+      redaction_rules: ['credentials'],
+      issue_categories: ['startup'],
+      escalation_url: 'https://github.com/publisher/example-app/issues',
+      kill_switch_visibility: 'visible',
+      recovery_instructions: 'Restart the App from Nimi Desktop.',
+    },
+    targets: [{
+      app_info: {
+        asset_id: 790,
+        asset_name: 'publisher.example-app-1.2.3-windows-x86_64.app-info.json',
+        asset_url: 'https://github.com/publisher/example-app/releases/download/v1.2.3/publisher.example-app-1.2.3-windows-x86_64.app-info.json',
+        size: 1024,
+        sha256: 'e'.repeat(64),
+      },
+      target_id: 'windows-x86_64',
+      os: 'windows',
+      arch: 'x86_64',
+      asset_id: 789,
+      asset_name: 'publisher.example-app-1.2.3-windows-x86_64.nimiapp',
+      asset_url: 'https://github.com/publisher/example-app/releases/download/v1.2.3/publisher.example-app-1.2.3-windows-x86_64.nimiapp',
+      size: 2000,
+      sha256: 'd'.repeat(64),
+      runtime_entry: 'payload/example-app.exe',
+      provenance_attestation_refs: [`https://api.github.com/repos/publisher/example-app/attestations/sha256:${'d'.repeat(64)}`],
+      execution_profile_ref: 'windows-user-mode-as-invoker-v1',
+      native_trust: {
+        signing_subject: null,
+        observed_subject: null,
+        entitlements_ref: null,
+        windows_code_signing: 'unsigned',
+        macos_notarization: 'not-applicable',
+        macos_developer_id_subject: null,
+      },
+    }],
+  };
+  assert.equal(validators.submission({ schema_version: 1, candidate: baseCandidate }), true);
+  assert.equal(validators.submission({ schema_version: 1, candidate: { ...baseCandidate, required_standardized_feature_refs: [] } }), false);
+  assert.equal(validators.submission({
+    schema_version: 1,
+    candidate: {
+      ...baseCandidate,
+      storefront_media: {
+        asset_id: 900,
+        asset_name: 'publisher.example-app-1.2.3-storefront-media.zip',
+        asset_url: 'https://github.com/publisher/example-app/releases/download/v1.2.3/publisher.example-app-1.2.3-storefront-media.zip',
+        size: 1024,
+        sha256: 'f'.repeat(64),
+      },
+    },
+  }), false);
 });

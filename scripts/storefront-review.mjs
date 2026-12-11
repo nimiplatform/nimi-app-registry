@@ -67,11 +67,7 @@ export async function validateStorefrontTransition(root, changes, state, index, 
 
 export async function verifyStorefrontRelease({ product, record }, token) {
   const { verifyRepository } = await import('./hosted-release-verification.mjs');
-  const { requestJson, downloadExact, releaseAsset, verifyTagRules, verifyBuildProvenance } = await import(
-    './github-candidate-validation.mjs'
-  );
-  const { verifyPublicStorefrontArchive } = await import('@nimiplatform/app-tools/storefront/verify');
-  const { storefrontSummarySnapshot } = await import('@nimiplatform/app-tools/storefront/manifest');
+  const { requestJson, verifyTagRules } = await import('./github-candidate-validation.mjs');
   const repo = await verifyRepository(product, token),
     tag = record.release.tag;
   const [owner, name] = repo.split('/');
@@ -92,13 +88,22 @@ export async function verifyStorefrontRelease({ product, record }, token) {
     release.prerelease !== false
   )
     throw new Error('Storefront release identity or immutability changed');
+  return verifyStorefrontAssets(product, record, token, { repo, release, tag, tagged });
+}
+
+export async function verifyStorefrontAssets(product, record, token, { repo, release, tag, tagged, manifestBytes }) {
+  const { releaseAsset, downloadExact, requestJson, verifyBuildProvenance } = await import('./github-candidate-validation.mjs');
+  const { verifyPublicStorefrontArchive } = await import('@nimiplatform/app-tools/storefront/verify');
+  const { storefrontSummarySnapshot } = await import('@nimiplatform/app-tools/storefront/manifest');
+  const api = 'https://api.github.com/repos/' + repo;
   const bytes = [];
   for (const [asset, limit] of [
     [record.manifest_asset, 1024 * 1024],
     [record.media_archive, 32 * 1024 * 1024],
   ]) {
     releaseAsset(release, asset, 'storefront asset');
-    const body = await downloadExact(asset.asset_url, asset.size, asset.sha256, 'storefront asset', limit);
+    const body = asset === record.manifest_asset && manifestBytes ? manifestBytes
+      : await downloadExact(asset.asset_url, asset.size, asset.sha256, 'storefront asset', limit);
     const proofs = await requestJson(
       api + '/attestations/sha256:' + asset.sha256,
       token,

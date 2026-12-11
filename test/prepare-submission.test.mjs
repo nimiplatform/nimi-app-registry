@@ -27,20 +27,50 @@ function archive(entries) {
   return Buffer.concat([...locals, ...central, end]);
 }
 
-const SAFETY_PROFILE = {
-  ai: { direct_interaction: true, interaction_notice: 'absent', outputs: [{ export_visible_marking: 'absent', exposure: 'exportable', in_product_notice: 'absent', machine_readable_marking: 'absent', modality: 'text', publication_control: 'not-applicable' }], risk_features: [], subject_notice: 'not-applicable' },
-  content_descriptors: [],
-  data_practices: { commercial_features: [], publisher_direct_external_network: false, sensitive_data_categories: [], telemetry: [], third_party_account: 'none', user_content_sharing: 'none' },
-  high_impact_decision_uses: [],
-  intended_audience: 'general',
-};
+import { SAFETY_PROFILE } from './safety-fixture.mjs';
 
-function fixture(t, change = () => {}, options = {}) {
+
+function fixture(t, change = () => {}, options = { safetyProfile: SAFETY_PROFILE }) {
   const repository = 'https://github.com/publisher/example-app', tag = 'v1.2.3';
   const api = 'https://api.github.com/repos/publisher/example-app';
   const license = 'MIT fixture license';
-  const declaration = { app_id: 'publisher.example-app', display_name: 'Example', version: '1.2.3', app_access: [], capability_contract_refs: [], required_standardized_feature_refs: [], storage_policy: { kind: 'nimi-mediated-default', os_storage_disclosure: null }, ...(options.safetyProfile ? { safety_profile: options.safetyProfile } : {}) };
-  const info = { ...declaration, format: 'nimi.app-info/v1', target_id: 'windows-x86_64', summary: 'A test App.', icon: { media_type: 'image/png', data_base64: PNG.sync.write({ width: 128, height: 128, data: Buffer.alloc(128 * 128 * 4, 255) }).toString('base64') }, readme_markdown: 'Use the App.', release_notes_markdown: 'Initial release.', license: { identifier: 'MIT', text: license } };
+  const declaration = {
+    schema_version: 2,
+    app_id: 'publisher.example-app',
+    version: '1.2.3',
+    carriers: ['native'],
+    locales: {
+      en: { display_name: 'Example', summary: 'A test App.' },
+    },
+    display_name: 'Example',
+    surface_tone: 'dark',
+    access_mode: 'auth-required',
+    app_access: [],
+    ai_slots: [],
+    capability_contract_refs: [],
+    storage_policy: { kind: 'nimi-mediated-default' },
+    ...(options.safetyProfile ? { safety_profile: options.safetyProfile } : {}),
+  };
+  const info = {
+    format: 'nimi.app-info/v1',
+    app_id: declaration.app_id,
+    version: declaration.version,
+    target_id: 'windows-x86_64',
+    display_name: declaration.display_name,
+    summary: 'A test App.',
+    icon: { media_type: 'image/png', data_base64: PNG.sync.write({ width: 128, height: 128, data: Buffer.alloc(128 * 128 * 4, 255) }).toString('base64') },
+    readme_markdown: 'Use the App.',
+    release_notes_markdown: 'Initial release.',
+    license: { identifier: 'MIT', text: license },
+    carriers: declaration.carriers,
+    surface_tone: declaration.surface_tone,
+    access_mode: declaration.access_mode,
+    app_access: declaration.app_access,
+    ai_slots: declaration.ai_slots,
+    capability_contract_refs: declaration.capability_contract_refs,
+    storage_policy: { kind: 'nimi-mediated-default', os_storage_disclosure: null },
+    ...(options.safetyProfile ? { safety_profile: options.safetyProfile } : {}),
+  };
   const nativeTrust = { posture: 'production-unsigned', windows_authenticode: 'unsigned', certificate_subject: null };
   const execution = { requested_execution_level: 'asInvoker', ui_access: false };
   const manifest = { format: 'nimi.app-package/v2', app_id: declaration.app_id, version: declaration.version, target_id: info.target_id, os: 'windows', arch: 'x86_64', runtime_entry: 'payload/example.exe', native_trust: nativeTrust, execution_profile: execution };
@@ -92,6 +122,21 @@ function fixture(t, change = () => {}, options = {}) {
   const input = { publisher: { github_namespace: 'publisher', namespace_kind: 'organization', assurance: 'pseudonymous', verified_domain_ref: null, kyc_ref: null }, license_files: ['LICENSE'], package: { kind: 'nimiapp', runtime_kind: 'native', registration_mode: 'app-managed', sandbox_ref: 'ordinary-user-process-no-sandbox' }, support: { diagnostics_bundle_fields: ['app_version'], redaction_rules: ['credentials'], issue_categories: ['startup'], escalation_url: `${repository}/issues`, kill_switch_visibility: 'visible', recovery_instructions: 'Restart the App from Nimi.' }, update_channel: 'stable', rollback_marker: 'none' };
   return { repository, tag, input, release, calls, fetchCalls, apiCommands, commands, verification, responses, assets, api, license };
 }
+
+test('submission preparation rejects a PC handoff mismatch in the immutable target info', async t => {
+  const secondFile = 'second.app-info.json';
+  const f = fixture(t, aggregate => {
+    aggregate.targets.push({ ...aggregate.targets[0], target_id: 'macos-aarch64',
+      app_info: { ...aggregate.targets[0].app_info, asset_name: secondFile } });
+  });
+  const first = f.assets.find(asset => asset.name.endsWith('.app-info.json'));
+  const info = JSON.parse(f.responses.get(first.browser_download_url));
+  const body = Buffer.from(JSON.stringify({ ...info, target_id: 'macos-aarch64', accepts_pc_work_handoff: true }));
+  const url = f.repository + '/releases/download/' + f.tag + '/' + secondFile;
+  f.assets.push({ id: 99, name: secondFile, size: body.length, digest: 'sha256:' + digest(body), browser_download_url: url });
+  f.responses.set(url, body);
+  await assert.rejects(prepareSubmission(f), /App info accepts_pc_work_handoff differs between windows-x86_64 and macos-aarch64/);
+});
 
 test('preparation derives immutable facts and runs the existing complete candidate verifier', async (t) => {
   const f = fixture(t);
@@ -175,7 +220,7 @@ test('a claimed push predicate cannot substitute for the verified certificate tr
 });
 
 test('the declaration enters the candidate only from the immutable information asset and is required once policy enables it', async (t) => {
-  const undeclared = fixture(t);
+  const undeclared = fixture(t, () => {}, {});
   const optional = { safetyProfileRequiredForNewAdmission: false };
   const required = { safetyProfileRequiredForNewAdmission: true };
   assert.equal('safety_profile' in (await prepareSubmission({ ...undeclared, policy: optional })).candidate, false);
