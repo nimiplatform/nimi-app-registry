@@ -5,10 +5,22 @@
     "slug": "realm-world-studio",
     "publisher_id": "nimi-official",
     "display_name": "Realm World Studio",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Realm World Studio",
+      "zh": "Realm World Studio",
+      "zh-CN": "Realm World Studio"
+    },
+    "taglines": {
+      "en": "Sketch a place, write its rules and meet the people who live there.",
+      "zh": "想象一个地方，写下它的规则，再认识住在那里的人。",
+      "zh-CN": "想象一个地方，写下它的规则，再认识住在那里的人。"
+    },
+    "summaries": {
+      "en": "Co-create world settings and character concepts with AI, review drafts, and create and organize your own Realm worlds.",
+      "zh": "与 AI 共创世界设定与角色构想，审阅草稿，创建并整理自己的 Realm 世界。",
+      "zh-CN": "与 AI 共创世界设定与角色构想，审阅草稿，创建并整理自己的 Realm 世界。"
+    },
+    "default_locale": "en",
     "origin": "nimi-official",
     "upstream": null,
     "distribution_modes": [
@@ -31,15 +43,19 @@
     "capabilities": [
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "creative-studio",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "creativity",
+      "text",
+      "editing"
+    ],
+    "accent_color": "#4258B8",
+    "surface_tone": "light",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T18:31:29.046Z",
+    "published_at": "2026-12-14T18:31:29.046Z",
     "blocked": false
   },
   "publisher": {
@@ -109,5 +125,250 @@
       "intended_audience": "general"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "nimi.realm-world-studio",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-realm-world-studio-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-realm-world-studio/rulesets/29506355",
+      "commit_sha": "ff22e7e6e7158d91e321b3705c983a002c9785eb",
+      "release_id": 482098535,
+      "release_url": "https://github.com/nimiplatform/nimiapp-realm-world-studio/releases/tag/storefront-realm-world-studio-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881081020,
+      "asset_name": "nimi.realm-world-studio-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-realm-world-studio/releases/download/storefront-realm-world-studio-v1/nimi.realm-world-studio-storefront-1.json",
+      "size": 18713,
+      "sha256": "0aa7ef0800c523976ee70d5250e6521ada4afe186af67d5bf29ec3d1917f1655",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/nimiapp-realm-world-studio/attestations/sha256:0aa7ef0800c523976ee70d5250e6521ada4afe186af67d5bf29ec3d1917f1655"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881081183,
+      "asset_name": "nimi.realm-world-studio-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-realm-world-studio/releases/download/storefront-realm-world-studio-v1/nimi.realm-world-studio-storefront-1-media.zip",
+      "size": 1472304,
+      "sha256": "0865f8842cfdc834c5b4bce27a942c768d1eaeffac09e2611934182a4f437fdb",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/nimiapp-realm-world-studio/attestations/sha256:0865f8842cfdc834c5b4bce27a942c768d1eaeffac09e2611934182a4f437fdb"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "creative-studio",
+      "secondary_genres": [],
+      "tag_ids": [
+        "creativity",
+        "text",
+        "editing"
+      ],
+      "brand": {
+        "accent_color": "#4258B8",
+        "surface_tone": "light"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Realm World Studio",
+          "tagline": "Sketch a place, write its rules and meet the people who live there.",
+          "summary": "Co-create world settings and character concepts with AI, review drafts, and create and organize your own Realm worlds.",
+          "highlights_count": 3
+        },
+        "zh": {
+          "display_name": "Realm World Studio",
+          "tagline": "想象一个地方，写下它的规则，再认识住在那里的人。",
+          "summary": "与 AI 共创世界设定与角色构想，审阅草稿，创建并整理自己的 Realm 世界。",
+          "highlights_count": 3
+        },
+        "zh-CN": {
+          "display_name": "Realm World Studio",
+          "tagline": "想象一个地方，写下它的规则，再认识住在那里的人。",
+          "summary": "与 AI 共创世界设定与角色构想，审阅草稿，创建并整理自己的 Realm 世界。",
+          "highlights_count": 3
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 178158,
+            "sha256": "e64aedb23bab3cc3772e43eeb579517c116f4b27c69ff3a430c570c0f64bfab6"
+          },
+          "alt": {
+            "en": "Realm World Studio",
+            "zh": "Realm World Studio",
+            "zh-CN": "Realm World Studio"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 655356,
+            "sha256": "7397163e0e400cc414d72616d89796704f81ab492c6c5a0dec6348e82e2a5be7"
+          },
+          "alt": {
+            "en": "A hand draws a coastline on a map as an island city rises from the paper beside a compass.",
+            "zh": "罗盘旁，一只手在地图上勾勒海岸线，岛城从纸面上拔地而起。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 356938,
+            "sha256": "5137f25be8b54d6cdcf96c22f9c2d9d12b31227a1ebc90595f4df41f13e81d3a"
+          },
+          "focal_point": {
+            "x": 0.72,
+            "y": 0.44
+          },
+          "alt": {
+            "en": "Sailboats pass beneath bridges that join white cliffside towns along a blue coast.",
+            "zh": "拱桥连起悬崖上的白色小镇，帆船在蔚蓝的海湾里穿行。"
+          }
+        },
+        "showcase": [
+          {
+            "id": "inspiration",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": false,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1344,
+              "height": 756,
+              "size": 30826,
+              "sha256": "a46d773b111f10abb78bb1b49017dc55e5b370bbb686623bb3b658d6b8a5293b"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1344,
+                "height": 756,
+                "size": 29076,
+                "sha256": "f4ab6b8434ae83cff9f652ddad8ad8901b184e1bda2cc9ee449229fd41765b5e"
+              },
+              "zh-CN": {
+                "media_type": "image/webp",
+                "width": 1344,
+                "height": 756,
+                "size": 29076,
+                "sha256": "f4ab6b8434ae83cff9f652ddad8ad8901b184e1bda2cc9ee449229fd41765b5e"
+              }
+            },
+            "title": {
+              "en": "A teahouse between two worlds",
+              "zh": "两个世界之间的茶馆"
+            },
+            "caption": {
+              "en": "Choose a starting point to fill in the first line. Change it as much as you like before creating the draft.",
+              "zh": "选中一条灵感，它就会填入输入框。先改成自己的故事，再创建草稿。"
+            },
+            "alt": {
+              "en": "The Create a world page offers three prompts beneath a space for your idea, including a teahouse between two worlds.",
+              "zh": "创建世界页面的灵感输入框下方有三个起点，其中一个是「两个世界之间的茶馆」。"
+            }
+          },
+          {
+            "id": "world-setting",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": false,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1344,
+              "height": 756,
+              "size": 58296,
+              "sha256": "88a0a1ecf1343c1c9ae4ce578a283bd18c94102dd9d9da6b14be1c821be62c20"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1344,
+                "height": 756,
+                "size": 58774,
+                "sha256": "5f32de32a8da9efd3eec2214f5c74f84980d83338d754938dea9e095787d191b"
+              },
+              "zh-CN": {
+                "media_type": "image/webp",
+                "width": 1344,
+                "height": 756,
+                "size": 58774,
+                "sha256": "5f32de32a8da9efd3eec2214f5c74f84980d83338d754938dea9e095787d191b"
+              }
+            },
+            "title": {
+              "en": "The lighthouse and the whalebone post office",
+              "zh": "雾峡灯塔与鲸骨邮局"
+            },
+            "caption": {
+              "en": "A post office in a foggy fjord accepts letters with no deadline. Read the saved setting and start a separate draft when you want to change it.",
+              "zh": "雾峡里有一座专收「无截止日期慢信」的邮局。先读一遍已保存的设定，想改动时再单独起草修订版。"
+            },
+            "alt": {
+              "en": "A public Realm world shows its Chinese synopsis and setting alongside the Draft improvements button.",
+              "zh": "Realm 公开世界「雾峡灯塔与鲸骨邮局」的简介和基础设定，右侧有「起草修订版」按钮。"
+            }
+          },
+          {
+            "id": "characters",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": false,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1344,
+              "height": 756,
+              "size": 53942,
+              "sha256": "4701a5f1f74a739596c3e82cd7806fc1f3bb9163520c21862504282936e78dce"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1344,
+                "height": 756,
+                "size": 48992,
+                "sha256": "82d5aa082e731dc9692eace51dc4cda12da5ab0098829f07e5e3fe7a00e5eb8d"
+              },
+              "zh-CN": {
+                "media_type": "image/webp",
+                "width": 1344,
+                "height": 756,
+                "size": 48992,
+                "sha256": "82d5aa082e731dc9692eace51dc4cda12da5ab0098829f07e5e3fe7a00e5eb8d"
+              }
+            },
+            "title": {
+              "en": "Meet the people of the fjord",
+              "zh": "认识雾峡的居民"
+            },
+            "caption": {
+              "en": "A postman carries handwritten cards across the fjord. A ferryman knows the tides. Open a character to explore their place in the world.",
+              "zh": "有人替鲸骨邮局派送手写明信片，有人开着渡轮往返雾峡两岸。点开角色，查看每个人在这个世界里的设定。"
+            },
+            "alt": {
+              "en": "The World characters list shows four public profiles, including a postman, a ferry captain and a baker.",
+              "zh": "世界角色列表展示柏舟、埃米尔、哈康和莉芙四位公开角色的简介。"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T18:31:29.046Z"
+    }
+  }
 }
