@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.meetily@0.5.0",
+  "publisher_submission": {
+    "pull_number": 182,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.meetily/0.5.0.json",
+    "head_sha": "9ca6fe9ca67ce06d6e946d0641f20d5deef7adfa"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-14T18:01:50.640Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.meetily",
+    "display_name": "Meetily",
+    "version": "0.5.0",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/meetily",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "4a7c284ffd75a00f39e4e0382951bb51b415e9e86a693a8aa5e838042542ba49"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.5.0",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/meetily/rulesets/29453786",
+      "commit_sha": "159a6b22fbd4f80e50c836b2a154f0e651e82dea",
+      "release_id": 481182963,
+      "release_url": "https://github.com/nimiplatform/meetily/releases/tag/v0.5.0",
+      "release_notes_url": "https://github.com/nimiplatform/meetily/releases/tag/v0.5.0",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 878143762,
+      "asset_name": "io.github.nimiplatform.meetily-0.5.0.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.0/io.github.nimiplatform.meetily-0.5.0.candidate.json",
+      "size": 2081,
+      "sha256": "a2d8eea970340df853b6780cb042b0bd1d6cb48a724bc5492341c25d0f90b145"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "audio.transcribe",
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Depends on recording length and meeting count",
+          "path_pattern": "Electron host profile / Meetily",
+          "purpose": "Meeting transcripts, summaries, personal notes and recordings"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 878142650,
+        "asset_name": "io.github.nimiplatform.meetily-0.5.0-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.0/io.github.nimiplatform.meetily-0.5.0-macos-aarch64.nimiapp",
+        "size": 132492894,
+        "sha256": "45a19811b72515f3cda61898febae88f50a748d969cc5caeba0d98a1c2aa090b",
+        "app_info": {
+          "asset_id": 878143646,
+          "asset_name": "io.github.nimiplatform.meetily-0.5.0-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.0/io.github.nimiplatform.meetily-0.5.0-macos-aarch64.app-info.json",
+          "size": 102671,
+          "sha256": "7b72c59282c97a890447a0c4a80cb2055d77e0f5ccdacf329520cddee431b2ed"
+        },
+        "runtime_entry": "payload/meetily-shell.app/Contents/MacOS/meetily-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/meetily/attestations/sha256:45a19811b72515f3cda61898febae88f50a748d969cc5caeba0d98a1c2aa090b"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 878142983,
+        "asset_name": "io.github.nimiplatform.meetily-0.5.0-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.0/io.github.nimiplatform.meetily-0.5.0-windows-x86_64.nimiapp",
+        "size": 170778794,
+        "sha256": "4a08211cdd253371cdda4ac0b177da577d73599e39fdab237d3b199d6f7c5f89",
+        "app_info": {
+          "asset_id": 878143706,
+          "asset_name": "io.github.nimiplatform.meetily-0.5.0-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.0/io.github.nimiplatform.meetily-0.5.0-windows-x86_64.app-info.json",
+          "size": 102672,
+          "sha256": "a371c9b80849159c379921a9585f1198b9599490297ed20cc48d1e814c6cdaf2"
+        },
+        "runtime_entry": "payload/meetily-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/meetily/attestations/sha256:4a08211cdd253371cdda4ac0b177da577d73599e39fdab237d3b199d6f7c5f89"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": false,
+        "sensitive_data_categories": [
+          "health"
+        ],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [
+        "medical-diagnosis-treatment"
+      ],
+      "intended_audience": "general"
+    }
+  }
+}

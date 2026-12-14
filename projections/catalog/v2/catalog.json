@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "cab769888b85ac40b1dee6749a56ea3ff09bbc1f5a4026901f200dc5420a794b",
+  "revision": "444426f9a1512754dd094a43bc17ad5c04e091b777e17ce305195455b3f64964",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -208,6 +208,59 @@
       },
       "capabilities": [
         "text.decide",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.meetily",
+      "slug": "meetily",
+      "publisher_id": "nimi-official",
+      "display_name": "Meetily",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Meetily",
+        "url": "https://github.com/Zackriya-Solutions/meetily"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.5.0",
+          "size": 132492894,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.5.0",
+          "size": 170778794,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.transcribe",
         "text.generate"
       ],
       "primary_genre": null,
