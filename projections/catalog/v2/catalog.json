@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "cecc51a98df7372192d9df13543001813b66d0407af7bb018a38bbd1bc504598",
+  "revision": "2bbb63b1a21802a004009c014752e015a3fd672db0218c3e8b5821a5cd543634",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -121,10 +121,19 @@
       "slug": "chatbox",
       "publisher_id": "nimi-official",
       "display_name": "Chatbox",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Chatbox",
+        "zh": "Chatbox"
+      },
+      "taglines": {
+        "en": "Turn a note into a conversation",
+        "zh": "从一条笔记开始对话"
+      },
+      "summaries": {
+        "en": "Chat about documents and images, revisit a conversation, or create an image from a description.",
+        "zh": "围绕文档和图片提问，回看对话，或根据描述生成图片。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Chatbox",
@@ -150,15 +159,17 @@
         "image.generate",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "companions-chat",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "conversation"
+      ],
+      "accent_color": "#287A73",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 2,
+      "updated_at": "2026-12-14T19:05:06.625Z",
+      "published_at": "2026-12-14T19:05:06.625Z",
       "blocked": false
     },
     {
