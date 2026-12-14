@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "99117be3847cbfa34e28e2132a6b7f9893eda4fa9167471662f780a3c264120b",
+  "revision": "8d60fda353da54331e491da597d17ef4d91aa85796c2f117ed0986be18ba8d09",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -268,10 +268,19 @@
       "slug": "meetily",
       "publisher_id": "nimi-official",
       "display_name": "Meetily",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Meetily",
+        "zh": "Meetily 会议笔记"
+      },
+      "taglines": {
+        "en": "From meeting audio to decisions you can revisit",
+        "zh": "从会议录音找回原话，整理决定与待办"
+      },
+      "summaries": {
+        "en": "Record meetings on your PC, revisit the timestamped transcript, and turn discussions into editable meeting notes.",
+        "zh": "在电脑上录制或导入会议录音，按时间点回听原话，并将讨论整理成可编辑的会议纪要。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Meetily",
@@ -305,15 +314,19 @@
         "audio.transcribe",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "audio-music",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "audio",
+        "notes",
+        "local-first"
+      ],
+      "accent_color": "#225F48",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:36:33.791Z",
+      "published_at": "2026-12-14T18:36:33.791Z",
       "blocked": false
     },
     {

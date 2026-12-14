@@ -1,0 +1,166 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.meetily",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-meetily-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/meetily/rulesets/29453786",
+    "commit_sha": "159a6b22fbd4f80e50c836b2a154f0e651e82dea",
+    "release_id": 482102951,
+    "release_url": "https://github.com/nimiplatform/meetily/releases/tag/storefront-meetily-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881097457,
+    "asset_name": "io.github.nimiplatform.meetily-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/meetily/releases/download/storefront-meetily-v1/io.github.nimiplatform.meetily-storefront-1.json",
+    "size": 8758,
+    "sha256": "096cc3c824c199697cc7acd477a8061b0aa8f6a4e8b84e51f2ceb273fdc6439c",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/meetily/attestations/sha256:096cc3c824c199697cc7acd477a8061b0aa8f6a4e8b84e51f2ceb273fdc6439c"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881097605,
+    "asset_name": "io.github.nimiplatform.meetily-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/meetily/releases/download/storefront-meetily-v1/io.github.nimiplatform.meetily-storefront-1-media.zip",
+    "size": 333781,
+    "sha256": "ded0e76ce1e6781c5297d90d95438361dc51718029ea25898944f1b170da7824",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/meetily/attestations/sha256:ded0e76ce1e6781c5297d90d95438361dc51718029ea25898944f1b170da7824"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "audio-music",
+    "secondary_genres": [],
+    "tag_ids": [
+      "audio",
+      "notes",
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#225F48",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Meetily",
+        "tagline": "From meeting audio to decisions you can revisit",
+        "summary": "Record meetings on your PC, revisit the timestamped transcript, and turn discussions into editable meeting notes.",
+        "highlights_count": 2
+      },
+      "zh": {
+        "display_name": "Meetily 会议笔记",
+        "tagline": "从会议录音找回原话，整理决定与待办",
+        "summary": "在电脑上录制或导入会议录音，按时间点回听原话，并将讨论整理成可编辑的会议纪要。",
+        "highlights_count": 2
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 67647,
+          "sha256": "77e236ae7a4bce96895519bb3a1445615394e8c66fbe051d57824996f68e909b"
+        },
+        "alt": {
+          "en": "Meetily",
+          "zh": "Meetily 会议笔记"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1280,
+          "height": 720,
+          "size": 60242,
+          "sha256": "074f5ad8b1a8d9dc43898d22ccd68b34f7fd07db8ba53b302fc2ec5c811f7863"
+        },
+        "alt": {
+          "en": "A desktop microphone next to a green meeting notebook",
+          "zh": "桌面话筒和绿色会议笔记本"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 59624,
+          "sha256": "bf0ca7d38b51b06d91548150ebdab57a2ecb526496283742b63876036f8b6a5d"
+        },
+        "alt": {
+          "en": "A conference microphone and a notebook on a forest-green desk",
+          "zh": "深绿色桌面上的会议话筒和笔记本"
+        },
+        "focal_point": {
+          "x": 0.76,
+          "y": 0.55
+        }
+      },
+      "showcase": [
+        {
+          "id": "transcript",
+          "kind": "poster",
+          "default": {
+            "media_type": "image/webp",
+            "width": 1408,
+            "height": 792,
+            "size": 42340,
+            "sha256": "71b320050949d43409ae45dfae09f937fd523bbd7e6e9dc675c22df5217182e7"
+          },
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Read the meeting transcript",
+            "zh": "阅读会议逐字稿"
+          },
+          "caption": {
+            "en": "A sample recording transcribed on the PC appears in the meeting library.",
+            "zh": "电脑上转写的示例录音显示在会议资料库中。"
+          },
+          "alt": {
+            "en": "Meetily shows the timestamped discussion about a Friday design review.",
+            "zh": "Meetily 显示有关周五设计评审的带时间点逐字稿。"
+          }
+        },
+        {
+          "id": "actions",
+          "kind": "poster",
+          "default": {
+            "media_type": "image/webp",
+            "width": 1408,
+            "height": 792,
+            "size": 102838,
+            "sha256": "02aa205fe03d449ce8ca47033f7d025bf1fafeb0a12e5ce777706f73db56eefe"
+          },
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Review decisions and action items",
+            "zh": "核对会议决定和行动项"
+          },
+          "caption": {
+            "en": "A standard meeting template organizes the example discussion and identifies who will bring the notebook.",
+            "zh": "标准会议模板将示例讨论整理成纪要，并注明谁负责携带笔记本。"
+          },
+          "alt": {
+            "en": "The generated design review notes list the meeting time and the action assigned to Alice.",
+            "zh": "生成的设计评审纪要列出了会议时间和 Alice 的待办事项。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T18:36:33.791Z"
+  }
+}
