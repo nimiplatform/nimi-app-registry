@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "bc3214a11d49c551abe12671c5fd7cb3aec32a7c776b0f6fbc4f18bfdf195a10",
+  "revision": "f3c97d03608645cac6f2bcbab40997889dfb4829a80c490935296e99800af7af",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -601,10 +601,19 @@
       "slug": "opencut",
       "publisher_id": "nimi-official",
       "display_name": "OpenCut",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "OpenCut",
+        "zh": "OpenCut"
+      },
+      "taglines": {
+        "en": "Cut video, mix audio and caption speech on one timeline.",
+        "zh": "在同一条时间线上剪视频、混音、制作字幕。"
+      },
+      "summaries": {
+        "en": "Edit video and audio on a multitrack timeline and turn speech into editable captions.",
+        "zh": "在同一条时间线上剪辑视频与音频，并将语音转为可编辑字幕。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "OpenCut",
@@ -629,15 +638,22 @@
       "capabilities": [
         "audio.transcribe"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "video-media",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "video",
+        "audio",
+        "editing",
+        "local-first"
+      ],
+      "accent_color": "#6BB9CF",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:40:40.136Z",
+      "published_at": "2026-12-14T18:40:40.136Z",
       "blocked": false
     },
     {
