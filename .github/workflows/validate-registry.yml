@@ -46,7 +46,7 @@ jobs:
           HEAD_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name }}
         run: |
           set -euo pipefail
-          changed=$(git -C candidate diff --name-only "$BASE_SHA..$HEAD_SHA" --)
+          changed=$(git -C candidate diff --name-only --no-renames "$BASE_SHA..$HEAD_SHA" --)
           if ! git -C candidate cat-file -e "$BASE_SHA:index.json" 2>/dev/null; then
             test "$HEAD_REPOSITORY" = "$GITHUB_REPOSITORY"
             if grep -Eq '^(submissions/|descriptors/)' <<<"$changed"; then
@@ -55,11 +55,51 @@ jobs:
             fi
             node --input-type=module -e 'import assert from "node:assert/strict"; import { readFileSync } from "node:fs"; assert.deepEqual(JSON.parse(readFileSync("candidate/index.json", "utf8")), { schema_version: 1, apps: {} });'
             echo 'registry_data=false' >> "$GITHUB_OUTPUT"
+          elif [[ "$HEAD_REPOSITORY" == "$GITHUB_REPOSITORY" ]] &&
+               grep -Fxq 'scripts/hosted-products.mjs' <<<"$changed" &&
+               grep -Fxq 'projections/realm/snapshot.json' <<<"$changed" &&
+               ! grep -Evq '^(scripts/|test/|\.github/workflows/|README\.md$|projections/realm/)' <<<"$changed"; then
+            # Only a same-repository generator change can carry regenerated Realm output.
+            echo 'realm_generator=true' >> "$GITHUB_OUTPUT"
+            echo 'registry_data=false' >> "$GITHUB_OUTPUT"
           elif grep -Eq '^(products/|projections/|storefront/|publishers/|submissions/|descriptors/|index\.json$|remote-clients\.json$)' <<<"$changed"; then
             echo 'registry_data=true' >> "$GITHUB_OUTPUT"
           else
             echo 'registry_data=false' >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Install trusted base validator
+        if: steps.transition.outputs.registry_data == 'true' || steps.transition.outputs.realm_generator == 'true'
+        working-directory: validator
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify regenerated Realm snapshot against trusted base products
+        if: steps.transition.outputs.realm_generator == 'true'
+        working-directory: validator
+        shell: bash
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import { lstat, readdir, readFile } from 'node:fs/promises';
+          import { readProducts } from './scripts/hosted-products.mjs';
+          import { loadValidators } from './scripts/registry-validation.mjs';
+
+          const { clients } = await readProducts(process.cwd(), await loadValidators());
+          const expected = { schema_version: 1, clients: {} };
+          for (const id of [...clients.keys()].sort()) {
+            const { product, source } = clients.get(id);
+            expected.clients[id] = product.kill_switch.active ? { ...source, status: 'paused' } : source;
+          }
+          const directory = '../candidate/projections/realm';
+          assert.ok((await lstat('../candidate/projections')).isDirectory());
+          assert.ok((await lstat(directory)).isDirectory());
+          assert.deepEqual(await readdir(directory), ['snapshot.json']);
+          const file = directory + '/snapshot.json';
+          const stat = await lstat(file);
+          assert.ok(stat.isFile() && stat.size <= 4 * 1024 * 1024, 'Expected a regular Realm snapshot within 4 MiB');
+          const bytes = Buffer.from(JSON.stringify(expected, null, 2) + '\n');
+          assert.ok((await readFile(file)).equals(bytes), 'Realm snapshot differs from the trusted base products');
+          NODE
 
       - name: Validate trusted foundation change
         if: steps.transition.outputs.registry_data == 'false'
@@ -75,11 +115,6 @@ jobs:
           else
             pnpm check
           fi
-
-      - name: Install trusted base validator
-        if: steps.transition.outputs.registry_data == 'true'
-        working-directory: validator
-        run: pnpm install --frozen-lockfile
 
       - name: Validate publisher or maintainer Registry transition
         if: steps.transition.outputs.registry_data == 'true'

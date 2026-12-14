@@ -8,10 +8,10 @@ const args = process.argv.slice(2);
 if (args.some((x) => !['--write', '--local'].includes(x)))
   throw new Error('Use --write to regenerate, --local only for a development checkout.');
 const root = path.resolve(process.cwd());
-const { products, projections } = await readProducts(root, await loadValidators(), {
+const { products, snapshot } = await readProducts(root, await loadValidators(), {
   localDevelopment: args.includes('--local'),
 });
-await projectSources(root, projections, args.includes('--write'));
+await projectSources(root, snapshot, args.includes('--write'));
 const indexPath = path.join(root, 'index.json');
 const index = JSON.parse(await readFile(indexPath, 'utf8'));
 let changed = false;
@@ -33,4 +33,4 @@ for (const [id, row] of Object.entries(index.apps)) {
   }
 }
 if (changed) await writeFile(indexPath, JSON.stringify(index, null, 2) + '\n');
-console.log('Verified ' + projections.size + ' source projections.');
+console.log('Verified Realm snapshot for ' + Object.keys(snapshot.clients).length + ' clients.');

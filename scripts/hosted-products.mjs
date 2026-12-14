@@ -1,5 +1,4 @@
-import { createHash } from 'node:crypto';
-import { lstat, mkdir, readFile, readdir, unlink, writeFile } from 'node:fs/promises';
+import { lstat, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { validateRemoteClientFacts } from './remote-client-validation.mjs';
@@ -22,10 +21,8 @@ const reserved = new Set([
 const productId = /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/u;
 const clientId = /^[a-z][a-z0-9]*(?:[._-][a-z0-9]+)+$/u;
 
-export function projectionPath(kind, key) {
-  const hash = createHash('sha256').update(key).digest('hex');
-  return 'projections/realm/' + kind + '/' + hash.slice(0, 2) + '/' + hash + '.json';
-}
+export const realmSnapshotPath = 'projections/realm/snapshot.json';
+export const maxRealmSnapshotBytes = 4 * 1024 * 1024;
 
 async function children(directory) {
   try {
@@ -89,7 +86,6 @@ export function admittedClient(product, record) {
 export async function readProducts(root, validators, { localDevelopment = false } = {}) {
   const products = new Map(),
     clients = new Map(),
-    projections = new Map(),
     origins = new Map(),
     slugs = new Set();
   for (const entry of await children(path.join(root, 'products'))) {
@@ -148,56 +144,41 @@ export async function readProducts(root, validators, { localDevelopment = false 
         )
           throw new Error('Incompatible approved Web target: ' + id);
       }
-      const effective = { ...source, status: product.kill_switch.active ? 'paused' : source.status };
       clients.set(id, { product, record, source });
-      projections.set(projectionPath('clients', id), { client_id: id, source: effective });
       if (source.kind === 'web') {
         const previous = origins.get(source.origin);
-        if (previous && previous.appId !== product.app_id)
+        if (previous && previous !== product.app_id)
           throw new Error('Web origin assigned to multiple products: ' + source.origin);
-        origins.set(source.origin, {
-          appId: product.app_id,
-          active: effective.status === 'active' || Boolean(previous?.active),
-        });
+        origins.set(source.origin, product.app_id);
       }
     }
     products.set(entry.name, { product, sources, releases, hosted: hosted[0] });
   }
-  for (const [origin, value] of origins)
-    projections.set(projectionPath('origins', origin), { origin, active: value.active });
-  return { products, clients, projections };
-}
-
-async function existingProjectionPaths(root, relative = 'projections/realm') {
-  const result = [];
-  for (const e of await children(path.join(root, relative))) {
-    const next = relative + '/' + e.name;
-    if (e.isDirectory()) result.push(...(await existingProjectionPaths(root, next)));
-    else if (e.isFile()) result.push(next);
-    else throw new Error('Invalid projection entry: ' + next);
+  const snapshot = { schema_version: 1, clients: {} };
+  for (const id of [...clients.keys()].sort()) {
+    const { product, source } = clients.get(id);
+    snapshot.clients[id] = product.kill_switch.active ? { ...source, status: 'paused' } : source;
   }
-  return result;
+  return { products, clients, snapshot };
 }
 
-export async function projectSources(root, expected, write = false) {
+export async function projectSources(root, snapshot, write = false) {
   const top = await lstat(path.join(root, 'projections')).catch((error) => {
     if (error.code === 'ENOENT') return null;
     throw error;
   });
   if (top && !top.isDirectory()) throw new Error('Expected a regular projections directory');
-  const existing = await existingProjectionPaths(root);
-  for (const [name, record] of expected) {
-    const target = path.join(root, name);
-    if (write) {
-      await mkdir(path.dirname(target), { recursive: true });
-      await writeFile(target, JSON.stringify(record, null, 2) + '\n');
-    } else if (!isDeepStrictEqual(await jsonFile(root, name), record))
-      throw new Error('Incorrect source projection: ' + name);
+  const target = path.join(root, realmSnapshotPath);
+  const directory = path.dirname(target);
+  for (const entry of await children(directory)) {
+    if (!entry.isFile() || entry.name !== path.basename(target))
+      throw new Error('Unexpected Realm projection: ' + entry.name);
   }
-  for (const name of existing) {
-    if (expected.has(name)) continue;
-    if (!write || !/^projections\/realm\/(clients|origins)\/[0-9a-f]{2}\/[0-9a-f]{64}\.json$/.test(name))
-      throw new Error('Obsolete or unexpected projection: ' + name);
-    await unlink(path.join(root, name));
-  }
+  const bytes = Buffer.from(JSON.stringify(snapshot, null, 2) + '\n');
+  if (bytes.length > maxRealmSnapshotBytes) throw new Error('Realm snapshot exceeds 4 MiB');
+  if (write) {
+    await mkdir(directory, { recursive: true });
+    await writeFile(target, bytes);
+  } else if ((await lstat(target)).size !== bytes.length || !(await readFile(target)).equals(bytes))
+    throw new Error('Incorrect Realm snapshot. Run pnpm project:sources.');
 }
