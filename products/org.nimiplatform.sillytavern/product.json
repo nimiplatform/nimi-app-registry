@@ -11,7 +11,8 @@
   "license": "AGPL-3.0",
   "visibility": "public",
   "distribution_modes": [
-    "desktop"
+    "desktop",
+    "hosted-web"
   ],
   "origin": "open-source-adapted",
   "upstream": {

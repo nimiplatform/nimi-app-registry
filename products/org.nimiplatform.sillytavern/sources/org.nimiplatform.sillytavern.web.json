@@ -1,0 +1,19 @@
+{
+  "client_id": "org.nimiplatform.sillytavern.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "remote.tunnel"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "text.embed",
+    "image.generate",
+    "audio.synthesize",
+    "audio.transcribe",
+    "text.decide"
+  ],
+  "stable_version": "1.19.9"
+}
