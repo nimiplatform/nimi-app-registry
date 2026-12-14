@@ -1,0 +1,87 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "nimiplatform.voicestudio",
+    "slug": "voicestudio",
+    "publisher_id": "nimi-official",
+    "display_name": "VoiceStudio",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "windows-x86_64": {
+        "version": "0.5.11",
+        "size": 406545189,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.separate",
+      "audio.synthesize",
+      "audio.transcribe",
+      "text.generate",
+      "voice.create"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/nimiplatform/VoiceStudio",
+  "native_info": {
+    "windows-x86_64": {
+      "version": "0.5.11",
+      "app_info": {
+        "asset_id": 878665051,
+        "asset_name": "nimiplatform.voicestudio-0.5.11-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/v0.5.11/nimiplatform.voicestudio-0.5.11-windows-x86_64.app-info.json",
+        "size": 184759,
+        "sha256": "0303ce2bbdadf20316b787d813b96beadf65012b6712e55a0ead0e239ae6b806"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
