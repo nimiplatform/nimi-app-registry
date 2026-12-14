@@ -1,0 +1,101 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "nimi.parentos",
+    "slug": "parentos",
+    "publisher_id": "nimi-official",
+    "display_name": "ParentOS",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "nimi-official",
+    "upstream": null,
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.1.13",
+        "size": 146893642,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.1.13",
+        "size": 185131808,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.transcribe",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/nimiapp-parentos",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.1.13",
+      "app_info": {
+        "asset_id": 876701491,
+        "asset_name": "nimi.parentos-0.1.13-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.13/nimi.parentos-0.1.13-macos-aarch64.app-info.json",
+        "size": 163380,
+        "sha256": "2b5301e27ef69d0183ec7062be27422c80b2e9e771a51cdc158792a8c9efb6ca"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.1.13",
+      "app_info": {
+        "asset_id": 876701560,
+        "asset_name": "nimi.parentos-0.1.13-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.13/nimi.parentos-0.1.13-windows-x86_64.app-info.json",
+        "size": 163381,
+        "sha256": "541c8570ba77673545a7afae940a64e3618776da0030cc64a4a5e1482fe4ef83"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

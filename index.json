@@ -362,6 +362,27 @@
           "path": "descriptors/io.github.nimiplatform.note-gen/0.40.2.json"
         }
       }
+    },
+    "nimi.parentos": {
+      "display_name": "ParentOS",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "nimi-official",
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "nimi.parentos@0.1.13",
+          "path": "descriptors/nimi.parentos/0.1.13.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "nimi.parentos@0.1.13",
+          "path": "descriptors/nimi.parentos/0.1.13.json"
+        }
+      }
     }
   }
 }

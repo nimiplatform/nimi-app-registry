@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "e4f15ae15fc9265b9a34c5b192b0ba6fca1b8d8f281940189912f1808069867c",
+  "revision": "63f4e4749f9ce7bad4a103ad7cef102641bedf04446b089616cea5b092e371d5",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -552,6 +552,56 @@
         "audio.voice.convert",
         "music.generate",
         "music.transcribe",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.parentos",
+      "slug": "parentos",
+      "publisher_id": "nimi-official",
+      "display_name": "ParentOS",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.1.13",
+          "size": 146893642,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.1.13",
+          "size": 185131808,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.transcribe",
         "text.generate"
       ],
       "primary_genre": null,
