@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "0023d22acc30d27ac8ec524827bde196acbf5fc961750a1f5656148899f7c947",
+  "revision": "cd3135f972a92150f3640637c1174ed3b0a50933e4cb0a2629add678e5b4642c",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1720,7 +1720,8 @@
         "url": "https://github.com/SillyTavern/SillyTavern"
       },
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
