@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "fdb6733d800645745927a8c0f689338b9305a2128c74af04b68f01b4552e7e4c",
+  "revision": "56e0d3c0e87773d90df1ef52b856ebf210dd67bdd6af05e081860d3fc4637838",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -377,10 +377,19 @@
       "slug": "io-github-nimiplatform-ai-pose-gallery-zh",
       "publisher_id": "nimi-official",
       "display_name": "Pose & Character Atlas",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Pose & Character Atlas",
+        "zh": "AI 角色参考与合成工作台"
+      },
+      "taglines": {
+        "en": "Build a character from visual references.",
+        "zh": "从一组参考，画出你的角色。"
+      },
+      "summaries": {
+        "en": "Combine poses, outfits and portraits from your PC library, preview the sheet and generate a character. The browser connects to that same workspace.",
+        "zh": "在电脑图库中搭配姿势、服装和人像，查看拼图，再用所选模型生成图像。浏览器可连接同一个工作台。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "ai-pose-gallery-zh",
@@ -406,15 +415,18 @@
       "capabilities": [
         "image.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "image",
+        "editing"
+      ],
+      "accent_color": "#285E52",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:47:40.903Z",
+      "published_at": "2026-12-14T19:47:40.903Z",
       "blocked": false
     },
     {

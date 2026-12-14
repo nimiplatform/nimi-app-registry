@@ -5,10 +5,19 @@
     "slug": "io-github-nimiplatform-ai-pose-gallery-zh",
     "publisher_id": "nimi-official",
     "display_name": "Pose & Character Atlas",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Pose & Character Atlas",
+      "zh": "AI 角色参考与合成工作台"
+    },
+    "taglines": {
+      "en": "Build a character from visual references.",
+      "zh": "从一组参考，画出你的角色。"
+    },
+    "summaries": {
+      "en": "Combine poses, outfits and portraits from your PC library, preview the sheet and generate a character. The browser connects to that same workspace.",
+      "zh": "在电脑图库中搭配姿势、服装和人像，查看拼图，再用所选模型生成图像。浏览器可连接同一个工作台。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "ai-pose-gallery-zh",
@@ -34,15 +43,18 @@
     "capabilities": [
       "image.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "creative-studio",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "image",
+      "editing"
+    ],
+    "accent_color": "#285E52",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T19:47:40.903Z",
+    "published_at": "2026-12-14T19:47:40.903Z",
     "blocked": false
   },
   "publisher": {
@@ -116,5 +128,169 @@
       "intended_audience": "adult"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.ai-pose-gallery-zh",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-io-github-nimiplatform-ai-pose-gallery-zh-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/ai-pose-gallery-zh/rulesets/29487784",
+      "commit_sha": "00962205b62a65700a73742d5b3e26d80e8354cc",
+      "release_id": 482105949,
+      "release_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/tag/storefront-io-github-nimiplatform-ai-pose-gallery-zh-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881108029,
+      "asset_name": "io.github.nimiplatform.ai-pose-gallery-zh-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/download/storefront-io-github-nimiplatform-ai-pose-gallery-zh-v1/io.github.nimiplatform.ai-pose-gallery-zh-storefront-1.json",
+      "size": 7238,
+      "sha256": "827378d9d425c9455c07c099ae894dad5ec55770d5b05917130f52c883c359c6",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/ai-pose-gallery-zh/attestations/sha256:827378d9d425c9455c07c099ae894dad5ec55770d5b05917130f52c883c359c6"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881108196,
+      "asset_name": "io.github.nimiplatform.ai-pose-gallery-zh-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/download/storefront-io-github-nimiplatform-ai-pose-gallery-zh-v1/io.github.nimiplatform.ai-pose-gallery-zh-storefront-1-media.zip",
+      "size": 163873,
+      "sha256": "04d8feb2aa86f6c074559d7a895327c0cbbb34462a3f286a4045e259699520c1",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/ai-pose-gallery-zh/attestations/sha256:04d8feb2aa86f6c074559d7a895327c0cbbb34462a3f286a4045e259699520c1"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "creative-studio",
+      "secondary_genres": [],
+      "tag_ids": [
+        "image",
+        "editing"
+      ],
+      "brand": {
+        "accent_color": "#285E52",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Pose & Character Atlas",
+          "tagline": "Build a character from visual references.",
+          "summary": "Combine poses, outfits and portraits from your PC library, preview the sheet and generate a character. The browser connects to that same workspace.",
+          "highlights_count": 2
+        },
+        "zh": {
+          "display_name": "AI 角色参考与合成工作台",
+          "tagline": "从一组参考，画出你的角色。",
+          "summary": "在电脑图库中搭配姿势、服装和人像，查看拼图，再用所选模型生成图像。浏览器可连接同一个工作台。",
+          "highlights_count": 2
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 2625,
+            "sha256": "a68298794529ea716aa02c6884d62fd85c905490a523d82c6aa11430cae53a93"
+          },
+          "alt": {
+            "en": "Pose & Character Atlas",
+            "zh": "AI 角色参考与合成工作台"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 48172,
+            "sha256": "74bfee567a55f8c042f4956d94abd283f78e72d8aadf51e81301fc331043991b"
+          },
+          "alt": {
+            "zh": "深色背景上的三张彩色角色参考卡",
+            "en": "Three colored character reference cards on a dark background"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 686,
+            "size": 36188,
+            "sha256": "c1547f9c362320dd4f1a2802458b2d676cffbf2c96893e0c3b3b6e17b30f7684"
+          },
+          "focal_point": {
+            "x": 0.76,
+            "y": 0.5
+          },
+          "alt": {
+            "zh": "姿势、服装与人像卡片并排叠放",
+            "en": "Layered pose, outfit and portrait reference cards"
+          }
+        },
+        "showcase": [
+          {
+            "id": "reference-sheet",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 44432,
+              "sha256": "7ed8ac7f18c7996460655e66efaf1251c9ccd8d4542daa2c8a77a31825b5ee87"
+            },
+            "title": {
+              "zh": "预览前检查参考图",
+              "en": "Check the references before previewing"
+            },
+            "caption": {
+              "zh": "在网页合成台核对两张附加参考图和自动生成的提示词，再点「预览拼图」。",
+              "en": "Review the two attached references and the automatic prompt in the browser before previewing the sheet."
+            },
+            "alt": {
+              "zh": "角色合成台列出红圆和蓝三角两张附件，提示词下方有「预览拼图」按钮。",
+              "en": "The browser lists red-circle.png and blue-triangle.png above the prompt and the preview button."
+            }
+          },
+          {
+            "id": "generated-character",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 31366,
+              "sha256": "4ecbb1463fbcb73285a3d5cdf76b1112381ec482b9efe59ac591ee15bfa68529"
+            },
+            "title": {
+              "zh": "从平面圆到立体静物",
+              "en": "From a flat circle to a still life"
+            },
+            "caption": {
+              "zh": "在桌面对比自制平面圆与根据它生成的立体静物。",
+              "en": "The desktop comparison shows an original flat circle and the still life generated from it."
+            },
+            "alt": {
+              "zh": "自制红色平面圆与生成的红球和青色方块并排展示。",
+              "en": "An original red circle alongside the generated sphere and teal cube."
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T19:47:40.903Z"
+    }
+  }
 }
