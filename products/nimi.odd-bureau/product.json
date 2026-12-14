@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.odd-bureau",
+  "slug": "odd-bureau",
+  "display_name": "Odd Bureau",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/nimiapp-odd-bureau",
+  "repository_id": 1366442434,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "nimi-official",
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
