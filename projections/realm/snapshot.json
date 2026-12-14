@@ -185,6 +185,30 @@
       "display_name": "Jev Ultrafast",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.next-ai-draw-io.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-14T19:45:25.058Z"
+      },
+      "role": "app",
+      "origin": "https://next-ai-draw-io.nimi.xyz",
+      "redirect_uri": "https://next-ai-draw-io.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.next-ai-draw-io",
+      "display_name": "Next AI Draw.io",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.note-gen.web": {
       "kind": "web",
       "source_revision": 1,
