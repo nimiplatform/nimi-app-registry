@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "55a92df8787ef18c8af0d47df8e080c803a4694253058f4c868b4894de61aa8f",
+  "revision": "1e8aa7ad9c36bb37543a165258f6d591ad7f80c779e3fafc0312f3c621515818",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -824,7 +824,8 @@
       "origin": "nimi-official",
       "upstream": null,
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
