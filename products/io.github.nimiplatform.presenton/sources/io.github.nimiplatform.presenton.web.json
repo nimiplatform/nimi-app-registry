@@ -12,5 +12,12 @@
     "image.generate",
     "text.embed"
   ],
-  "stable_version": "0.9.12"
+  "stable_version": "0.9.12",
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-hosted-release",
+    "decided_at": "2026-12-14T19:47:03.412Z"
+  }
 }

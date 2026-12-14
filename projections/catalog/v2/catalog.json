@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "0921cb538cca7e4443751b69c6919e1b50caf00ee157025c0160506620ddf1f3",
+  "revision": "fdb6733d800645745927a8c0f689338b9305a2128c74af04b68f01b4552e7e4c",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1372,7 +1372,8 @@
         "url": "https://github.com/presenton/presenton"
       },
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
