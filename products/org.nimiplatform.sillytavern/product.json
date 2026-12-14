@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "org.nimiplatform.sillytavern",
+  "slug": "sillytavern",
+  "display_name": "SillyTavern",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/SillyTavern",
+  "repository_id": 1401428757,
+  "owner_id": 263632129,
+  "license": "AGPL-3.0",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "SillyTavern",
+    "url": "https://github.com/SillyTavern/SillyTavern"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
