@@ -5,10 +5,22 @@
     "slug": "inscape",
     "publisher_id": "nimi-official",
     "display_name": "Inscape",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Inscape",
+      "zh": "心相",
+      "zh-CN": "心相"
+    },
+    "taglines": {
+      "en": "Bring one decision to the table and hear eight ways of looking at it.",
+      "zh": "一件拿不定主意的事，带到内心圆桌，听听八种声音。",
+      "zh-CN": "一件拿不定主意的事，带到内心圆桌，听听八种声音。"
+    },
+    "summaries": {
+      "en": "A local-first personality exploration and daily reflection space for adults (18+), applying Jungian cognitive functions to self-understanding and relationships.",
+      "zh": "面向成年人的本地性格探索与日常反思工具，用认知功能视角理解自己和关系。",
+      "zh-CN": "面向成年人的本地性格探索与日常反思工具，用认知功能视角理解自己和关系。"
+    },
+    "default_locale": "en",
     "origin": "nimi-official",
     "upstream": null,
     "distribution_modes": [
@@ -31,15 +43,17 @@
     "capabilities": [
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "lifestyle",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "self-reflection"
+    ],
+    "accent_color": "#526848",
+    "surface_tone": "light",
+    "has_storefront": true,
+    "active_revision": 2,
+    "updated_at": "2026-12-14T18:27:29.128Z",
+    "published_at": "2026-12-14T18:27:29.128Z",
     "blocked": false
   },
   "publisher": {
@@ -109,5 +123,227 @@
       "intended_audience": "adult"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "nimi.inscape",
+    "revision": 2,
+    "release": {
+      "tag": "storefront-inscape-v2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-inscape/rulesets/29506353",
+      "commit_sha": "c9c151e6616a5e36cf85ac441bb27f8ccb2a1a7c",
+      "release_id": 482102229,
+      "release_url": "https://github.com/nimiplatform/nimiapp-inscape/releases/tag/storefront-inscape-v2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881094411,
+      "asset_name": "nimi.inscape-storefront-2.json",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-inscape/releases/download/storefront-inscape-v2/nimi.inscape-storefront-2.json",
+      "size": 21965,
+      "sha256": "5bb80c58f43e6ce40d4f675698ccd2f3c974bdfa8f840db6c591cff649d1d016",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/nimiapp-inscape/attestations/sha256:5bb80c58f43e6ce40d4f675698ccd2f3c974bdfa8f840db6c591cff649d1d016"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881094551,
+      "asset_name": "nimi.inscape-storefront-2-media.zip",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-inscape/releases/download/storefront-inscape-v2/nimi.inscape-storefront-2-media.zip",
+      "size": 1191231,
+      "sha256": "bb335001d282c42370d3b1f7084e5aad0c1aace4415d5fb5bcbb084f6dd22971",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/nimiapp-inscape/attestations/sha256:bb335001d282c42370d3b1f7084e5aad0c1aace4415d5fb5bcbb084f6dd22971"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "lifestyle",
+      "secondary_genres": [],
+      "tag_ids": [
+        "self-reflection"
+      ],
+      "brand": {
+        "accent_color": "#526848",
+        "surface_tone": "light"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Inscape",
+          "tagline": "Bring one decision to the table and hear eight ways of looking at it.",
+          "summary": "A local-first personality exploration and daily reflection space for adults (18+), applying Jungian cognitive functions to self-understanding and relationships.",
+          "highlights_count": 3
+        },
+        "zh": {
+          "display_name": "心相",
+          "tagline": "一件拿不定主意的事，带到内心圆桌，听听八种声音。",
+          "summary": "面向成年人的本地性格探索与日常反思工具，用认知功能视角理解自己和关系。",
+          "highlights_count": 3
+        },
+        "zh-CN": {
+          "display_name": "心相",
+          "tagline": "一件拿不定主意的事，带到内心圆桌，听听八种声音。",
+          "summary": "面向成年人的本地性格探索与日常反思工具，用认知功能视角理解自己和关系。",
+          "highlights_count": 3
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 388047,
+            "sha256": "305ae5ca71a9f4e08758550a05f0a3590cfc4fb57bfd9b504badc1f224265439"
+          },
+          "alt": {
+            "en": "Inscape",
+            "zh": "心相",
+            "zh-CN": "心相"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 249934,
+            "sha256": "2b1197bb4e3a5078b5698729347a23d1614e8707dd7ec331dea27bb954c6e853"
+          },
+          "alt": {
+            "en": "Two profiles face each other across a blue valley as a winding river catches the sunrise.",
+            "zh": "两张蓝色侧影隔着山谷相望，朝阳照亮蜿蜒的河流。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 156844,
+            "sha256": "9316c0913b0df75bf3474f2fd0b2a2330fa35a98324e86f30319eadec0376999"
+          },
+          "alt": {
+            "en": "A path through wildflowers leads to a sunlit arch beneath a broad tree.",
+            "zh": "一条小径穿过野花草地，通向大树下洒满阳光的拱门。"
+          },
+          "focal_point": {
+            "x": 0.69,
+            "y": 0.52
+          }
+        },
+        "showcase": [
+          {
+            "id": "roundtable",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Room for quiet mornings",
+              "zh": "还能留住安静的早晨吗？"
+            },
+            "caption": {
+              "en": "A new role means more say in a team’s direction and less time to think alone. Hear what each side of that trade-off brings up.",
+              "zh": "接下新职责，能参与团队决策，却可能少了独处的时间。换个视角，看看自己舍不得的到底是什么。"
+            },
+            "alt": {
+              "en": "Eight perspectives appear under a dilemma about leadership and quiet mornings. The Visionary is selected.",
+              "zh": "两难情境下方列出八个视角，当前选中「远见者」，下方展开它的看法与追问。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 77662,
+              "sha256": "da34c979dc37362afb736786af4fdde763556c2c29c8403e286e4fccdaa69b74"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 65666,
+                "sha256": "38bfed012be33e5edf74ed846371181b2ca85e1141dfe0fa084e32092d294c67"
+              }
+            }
+          },
+          {
+            "id": "inner-map",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Your eight lenses",
+              "zh": "八种视角，哪种最熟悉？"
+            },
+            "caption": {
+              "en": "Select a bar to read about a tendency, see how much evidence supports it and try a short exercise.",
+              "zh": "点选一个倾向条，看看它有多少依据，再试试右侧的小练习。"
+            },
+            "alt": {
+              "en": "Eight bars show relative tendencies and confidence, with a practice card for introverted intuition.",
+              "zh": "左侧八条色带列出倾向和依据，右侧展示内倾直觉的说明和练习。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 62380,
+              "sha256": "5a446bdff45eda8c22bd934eca669e7b9e47305dd32f549cd91fe4a873e9bc5f"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 48884,
+                "sha256": "3d458a363392d910e95db8fae1fdc03b345975b29230ad9de0e55ea2d5ad14ae"
+              }
+            }
+          },
+          {
+            "id": "rewrite",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "A quieter Sunday",
+              "zh": "给周日留一点空白"
+            },
+            "caption": {
+              "en": "In this example, a last-minute change of plans leads to a request to keep Sunday mornings free.",
+              "zh": "示例里的两个人常常临时改计划。改写后的草稿把困扰说具体，也提出周日上午留白的请求。"
+            },
+            "alt": {
+              "en": "An interaction journal and a draft about weekend plans sit side by side in Between Us.",
+              "zh": "「关系之间」左侧是共同经历，右侧是沟通草稿和关于周末计划的改写。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 69286,
+              "sha256": "ab1a889b9a2b15960ec99b9b6dae2c846663b35650bb0a9489b766461e81c531"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 70582,
+                "sha256": "aa4b7ac46a8e75c5f7209c78d201911b5ca8ff1c2e4eba0d20d5aa6e8e19d642"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T18:27:29.128Z"
+    }
+  }
 }

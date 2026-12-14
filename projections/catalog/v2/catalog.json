@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "069b2fe051a3e85dd8fbaa79cb15febe482833e1b34335167581c94e6bf06b44",
+  "revision": "9a70545f9a256fa72034d0097ad905bcaf13d0058f2ab493396aa15c731d0810",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -96,10 +96,22 @@
       "slug": "inscape",
       "publisher_id": "nimi-official",
       "display_name": "Inscape",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Inscape",
+        "zh": "心相",
+        "zh-CN": "心相"
+      },
+      "taglines": {
+        "en": "Bring one decision to the table and hear eight ways of looking at it.",
+        "zh": "一件拿不定主意的事，带到内心圆桌，听听八种声音。",
+        "zh-CN": "一件拿不定主意的事，带到内心圆桌，听听八种声音。"
+      },
+      "summaries": {
+        "en": "A local-first personality exploration and daily reflection space for adults (18+), applying Jungian cognitive functions to self-understanding and relationships.",
+        "zh": "面向成年人的本地性格探索与日常反思工具，用认知功能视角理解自己和关系。",
+        "zh-CN": "面向成年人的本地性格探索与日常反思工具，用认知功能视角理解自己和关系。"
+      },
+      "default_locale": "en",
       "origin": "nimi-official",
       "upstream": null,
       "distribution_modes": [
@@ -122,15 +134,17 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "self-reflection"
+      ],
+      "accent_color": "#526848",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 2,
+      "updated_at": "2026-12-14T18:27:29.128Z",
+      "published_at": "2026-12-14T18:27:29.128Z",
       "blocked": false
     },
     {
