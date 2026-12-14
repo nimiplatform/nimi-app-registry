@@ -1,0 +1,108 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.note-gen",
+    "slug": "note-gen",
+    "publisher_id": "nimi-official",
+    "display_name": "NoteGen",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "NoteGen",
+      "url": "https://github.com/codexu/note-gen"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.40.2",
+        "size": 139036314,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.40.2",
+        "size": 177447495,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "audio.transcribe",
+      "document.ocr",
+      "text.embed",
+      "text.generate",
+      "text.rerank"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "GPL-3.0-only",
+  "repository": "https://github.com/nimiplatform/note-gen",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.40.2",
+      "app_info": {
+        "asset_id": 878223213,
+        "asset_name": "io.github.nimiplatform.note-gen-0.40.2-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.2/io.github.nimiplatform.note-gen-0.40.2-macos-aarch64.app-info.json",
+        "size": 69948,
+        "sha256": "00b6495f84db75446aacc74deabfe1d5f7c46136f0ea40694322caabdae3a768"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.40.2",
+      "app_info": {
+        "asset_id": 878223292,
+        "asset_name": "io.github.nimiplatform.note-gen-0.40.2-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.2/io.github.nimiplatform.note-gen-0.40.2-windows-x86_64.app-info.json",
+        "size": 69949,
+        "sha256": "bd5c898274fe1474e509202d3e0abc332befab918b44b2277268aaf01bb8e175"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

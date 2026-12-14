@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.note-gen",
+  "slug": "note-gen",
+  "display_name": "NoteGen",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/note-gen",
+  "repository_id": 1479157537,
+  "owner_id": 263632129,
+  "license": "GPL-3.0-only",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "NoteGen",
+    "url": "https://github.com/codexu/note-gen"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

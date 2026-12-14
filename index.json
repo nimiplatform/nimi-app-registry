@@ -337,6 +337,31 @@
           "path": "descriptors/io.github.nimiplatform.nextchat/2.16.2.json"
         }
       }
+    },
+    "io.github.nimiplatform.note-gen": {
+      "display_name": "NoteGen",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "NoteGen",
+        "url": "https://github.com/codexu/note-gen"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.note-gen@0.40.2",
+          "path": "descriptors/io.github.nimiplatform.note-gen/0.40.2.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.note-gen@0.40.2",
+          "path": "descriptors/io.github.nimiplatform.note-gen/0.40.2.json"
+        }
+      }
     }
   }
 }
