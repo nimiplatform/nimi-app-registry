@@ -1,7 +1,48 @@
 {
   "schema_version": 2,
-  "revision": "d0cac68132b9138854315e3fbdf788ffc72ff7955ddebb0bb5484f1e40330ff1",
+  "revision": "a1a37973f5c152b83db1492a3f9e77c21e6da13bf739906e9091c888fc5ad59e",
   "products": [
+    {
+      "app_id": "nimi.inscape",
+      "slug": "inscape",
+      "publisher_id": "nimi-official",
+      "display_name": "Inscape",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.10",
+          "size": 1238005,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
     {
       "app_id": "nimi.zhiyu",
       "slug": "zhiyu",

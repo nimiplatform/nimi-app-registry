@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.inscape",
+  "slug": "inscape",
+  "display_name": "Inscape",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/nimiapp-inscape",
+  "repository_id": 1250932326,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "nimi-official",
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
