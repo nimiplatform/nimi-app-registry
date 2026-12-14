@@ -1,0 +1,192 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.paperless-ai",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-paperless-ai-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/paperless-ai/rulesets/29455935",
+    "commit_sha": "ca27502bb2dd949207a9359767e5cfa9d4c80624",
+    "release_id": 482100455,
+    "release_url": "https://github.com/nimiplatform/paperless-ai/releases/tag/storefront-paperless-ai-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881087907,
+    "asset_name": "io.github.nimiplatform.paperless-ai-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/paperless-ai/releases/download/storefront-paperless-ai-v1/io.github.nimiplatform.paperless-ai-storefront-1.json",
+    "size": 9105,
+    "sha256": "e445518567f0ba01f5a21b79fa6960635ce062adaba5aa1dbb0a768e0bc33cca",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/paperless-ai/attestations/sha256:e445518567f0ba01f5a21b79fa6960635ce062adaba5aa1dbb0a768e0bc33cca"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881088053,
+    "asset_name": "io.github.nimiplatform.paperless-ai-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/paperless-ai/releases/download/storefront-paperless-ai-v1/io.github.nimiplatform.paperless-ai-storefront-1-media.zip",
+    "size": 277763,
+    "sha256": "dfd54382d0ee37bc64a72fffe71bc5d66eb8c1d8ca22e524fbecc7657de388d2",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/paperless-ai/attestations/sha256:dfd54382d0ee37bc64a72fffe71bc5d66eb8c1d8ca22e524fbecc7657de388d2"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "research-learning",
+    "secondary_genres": [],
+    "tag_ids": [
+      "local-first",
+      "research",
+      "text",
+      "automation"
+    ],
+    "brand": {
+      "accent_color": "#25545C",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Paperless-AI",
+        "tagline": "Find answers in your document archive",
+        "summary": "Organize scanned and digital documents, review suggested metadata and find the source for an answer.",
+        "highlights_count": 2
+      },
+      "zh": {
+        "display_name": "Paperless-AI 文档档案库",
+        "tagline": "从自己的文档中找到有出处的答案",
+        "summary": "整理扫描件和电子文档，审阅分类建议，打开回答所引用的原件。",
+        "highlights_count": 2
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 38883,
+          "sha256": "73a1a5ae0ec2cae90f33b5c953f0888af4c70e2154ef479567e83951a9be6649"
+        },
+        "alt": {
+          "en": "Paperless-AI leaf",
+          "zh": "Paperless-AI 蓝色叶片标志"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1280,
+          "height": 720,
+          "size": 34124,
+          "sha256": "829ed449bef9abf70f992861074cd9cb6cf9d732334dc12ba9cf48a19ff1916a"
+        },
+        "alt": {
+          "en": "Paperless-AI beside a sample invoice",
+          "zh": "Paperless-AI 与一张示例发票"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 24404,
+          "sha256": "7cbb56815c3c192173af0c536416ed656b0f5e998ca9b97d762206a05fa0f611"
+        },
+        "focal_point": {
+          "x": 0.76,
+          "y": 0.53
+        },
+        "alt": {
+          "en": "A sample archive invoice",
+          "zh": "档案库中的示例发票"
+        }
+      },
+      "showcase": [
+        {
+          "id": "document",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 63666,
+            "sha256": "8a6b9b77a48f5730771daa9ea671b2965078b082f2ab29ff931da6c141e1c292"
+          },
+          "title": {
+            "en": "Read the original",
+            "zh": "核对原件"
+          },
+          "caption": {
+            "en": "A document chat reads the amount and due date on a sample invoice.",
+            "zh": "单文档问答读出示例发票的金额和到期日。"
+          },
+          "alt": {
+            "en": "Invoice text beside its chat answer",
+            "zh": "发票原文与问答并排展示"
+          }
+        },
+        {
+          "id": "archive",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 58342,
+            "sha256": "2aa677d91f5bd38bd70ca754f4128b4e719c2fc16b41a25839e0fc08c6a25a54"
+          },
+          "title": {
+            "en": "Follow the citation",
+            "zh": "查看引用来源"
+          },
+          "caption": {
+            "en": "A hybrid archive search returns an answer with its invoice citation.",
+            "zh": "混合检索找出相关发票，回答中附有来源。"
+          },
+          "alt": {
+            "en": "Archive answer with the source invoice card",
+            "zh": "档案问答与引用的发票卡片"
+          }
+        },
+        {
+          "id": "web-archive",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 57040,
+            "sha256": "fb6f10bc68f6797c30c6da1d3610740216e06261000eb1901c88cf756a7099ac"
+          },
+          "title": {
+            "en": "Check an answer in your browser",
+            "zh": "在浏览器核对回答"
+          },
+          "caption": {
+            "en": "Ask about a sample invoice and open the source text beside the answer.",
+            "zh": "向档案询问示例发票，在回答旁打开所引用的文档文字。"
+          },
+          "alt": {
+            "en": "Paperless-AI web archive showing a cited answer and the original sample invoice text",
+            "zh": "Paperless-AI 网页档案并排显示带引用的回答与示例发票原文"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T18:41:36.467Z"
+  }
+}
