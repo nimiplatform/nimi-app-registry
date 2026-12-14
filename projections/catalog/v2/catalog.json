@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "b73d0f7c4b756362caab35a9898333c861b3934177470421a9511e54969d7279",
+  "revision": "bc3214a11d49c551abe12671c5fd7cb3aec32a7c776b0f6fbc4f18bfdf195a10",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -469,10 +469,19 @@
       "slug": "note-gen",
       "publisher_id": "nimi-official",
       "display_name": "NoteGen",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "NoteGen",
+        "zh": "NoteGen"
+      },
+      "taglines": {
+        "en": "Capture first. Organize later.",
+        "zh": "先记录，再整理。"
+      },
+      "summaries": {
+        "en": "Collect ideas in a Markdown workspace and choose models for writing, knowledge search and speech.",
+        "zh": "在 Markdown 工作区收集想法，为写作、知识检索和语音任务选择模型。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "NoteGen",
@@ -510,15 +519,22 @@
         "text.generate",
         "text.rerank"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "research-learning",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "notes",
+        "editing",
+        "local-first",
+        "translation"
+      ],
+      "accent_color": "#566957",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:39:42.758Z",
+      "published_at": "2026-12-14T18:39:42.758Z",
       "blocked": false
     },
     {
