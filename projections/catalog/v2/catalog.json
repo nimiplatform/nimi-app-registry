@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "2bbb63b1a21802a004009c014752e015a3fd672db0218c3e8b5821a5cd543634",
+  "revision": "7e1f8a5bc845da94367637f8f9d658119bf4a63964226c5960fbd3ac1add8c46",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -378,10 +378,19 @@
       "slug": "jev-search",
       "publisher_id": "nimi-official",
       "display_name": "Jev Search",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Jev Search",
+        "zh": "Jev Search"
+      },
+      "taglines": {
+        "en": "Picks where to search. Ranks what comes back.",
+        "zh": "自动挑选信息源，精准排序真实链接。"
+      },
+      "summaries": {
+        "en": "Search the web in plain language. Jev Search picks sources, time ranges and search terms, then ranks the links Search1API returns, with no generated answers. AI judgments use Nimi text.decide as configured in Nimi; web search needs your own Search1API key.",
+        "zh": "用自然语言跨引擎搜索网页。Jev Search 自动挑选信息源、时间范围与各引擎检索词，并对 Search1API 返回的链接按相关性排序，不生成拼接答案。AI 判定通过 Nimi text.decide 执行；网页检索需配置你自己的 Search1API 密钥。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Jev Search",
@@ -407,15 +416,18 @@
       "capabilities": [
         "text.decide"
       ],
-      "primary_genre": null,
+      "primary_genre": "research-learning",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "research",
+        "text"
+      ],
+      "accent_color": "#e551ba",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:06:06.463Z",
+      "published_at": "2026-12-14T19:06:06.463Z",
       "blocked": false
     },
     {

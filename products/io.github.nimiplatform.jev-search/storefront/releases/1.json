@@ -1,0 +1,165 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.jev-search",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-jev-search-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/jev-search/rulesets/29434884",
+    "commit_sha": "7a25e3842949f62c64df95d6719f0692f6b5f614",
+    "release_id": 482108010,
+    "release_url": "https://github.com/nimiplatform/jev-search/releases/tag/storefront-jev-search-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881113672,
+    "asset_name": "io.github.nimiplatform.jev-search-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/jev-search/releases/download/storefront-jev-search-v1/io.github.nimiplatform.jev-search-storefront-1.json",
+    "size": 9200,
+    "sha256": "47f197c1f2e58ad1be2281f43d799cbbbb387a42bd2bf6b097c86b8cc8ec4a59",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/jev-search/attestations/sha256:47f197c1f2e58ad1be2281f43d799cbbbb387a42bd2bf6b097c86b8cc8ec4a59"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881113768,
+    "asset_name": "io.github.nimiplatform.jev-search-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/jev-search/releases/download/storefront-jev-search-v1/io.github.nimiplatform.jev-search-storefront-1-media.zip",
+    "size": 257614,
+    "sha256": "64305e13f4211d0af6b79ec51a2e87443c0cf0381a3d013b4b3736d3ae42503b",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/jev-search/attestations/sha256:64305e13f4211d0af6b79ec51a2e87443c0cf0381a3d013b4b3736d3ae42503b"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "research-learning",
+    "secondary_genres": [],
+    "tag_ids": [
+      "research",
+      "text"
+    ],
+    "brand": {
+      "accent_color": "#e551ba",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Jev Search",
+        "tagline": "Picks where to search. Ranks what comes back.",
+        "summary": "Search the web in plain language. Jev Search picks sources, time ranges and search terms, then ranks the links Search1API returns, with no generated answers. AI judgments use Nimi text.decide as configured in Nimi; web search needs your own Search1API key.",
+        "highlights_count": 4
+      },
+      "zh": {
+        "display_name": "Jev Search",
+        "tagline": "自动挑选信息源，精准排序真实链接。",
+        "summary": "用自然语言跨引擎搜索网页。Jev Search 自动挑选信息源、时间范围与各引擎检索词，并对 Search1API 返回的链接按相关性排序，不生成拼接答案。AI 判定通过 Nimi text.decide 执行；网页检索需配置你自己的 Search1API 密钥。",
+        "highlights_count": 4
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 36688,
+          "sha256": "6f36e66d588b7026acf8c0ee62d3c361691ea508d5c9a8a1c450336dd0397932"
+        },
+        "alt": {
+          "en": "Jev Search",
+          "zh": "Jev Search"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1280,
+          "height": 720,
+          "size": 28290,
+          "sha256": "ae14620d89d497a00bec15ea59cf8db250823b1a6047ca4670388e2b824daad8"
+        },
+        "alt": {
+          "en": "Jev Search plain-language search home across 12 engines with example query previews.",
+          "zh": "Jev Search 自然语言多引擎搜索首页与示例预览。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1600,
+          "height": 900,
+          "size": 38424,
+          "sha256": "80273fafdef1368a8d6970731c289293087fbf03064aafe5558740b5096de64c"
+        },
+        "focal_point": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "alt": {
+          "en": "Jev Search home screen with plain-language search box and 12 supported engine icons.",
+          "zh": "Jev Search 搜索框与 12 个搜索引擎图标。"
+        }
+      },
+      "showcase": [
+        {
+          "id": "ranked-results",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 78724,
+            "sha256": "405489253c0c8510c3b060580650f441a25d681f6bb53f5f474c9add811a51c2"
+          },
+          "title": {
+            "en": "Ranked results with relevance scores",
+            "zh": "按相关性排序的多引擎结果"
+          },
+          "caption": {
+            "en": "An earlier interface uses fictional results to show relevance scores, matches across sources and sorting by Best match or Newest.",
+            "zh": "早期界面使用虚构示例数据，展示相关度、多来源命中标记，以及按最佳匹配或最新发布排序的选项。"
+          },
+          "alt": {
+            "en": "Jev Search ranked results for Rust async runtimes showing source chips and relevance scores.",
+            "zh": "Jev Search 展示 Rust 异步运行时的排序结果、来源筛选胶囊与相关度百分比。"
+          }
+        },
+        {
+          "id": "pipeline-filters",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 74398,
+            "sha256": "e0a947fe9f26dfe9e0be18bbf743289d3ab230a6bacc4a7c49cb41fa1c2648e8"
+          },
+          "title": {
+            "en": "Dark mode filters and pipeline trace",
+            "zh": "深色模式与透明检索轨迹"
+          },
+          "caption": {
+            "en": "An earlier dark interface uses fictional sample data to show search terms for each engine, the source picker and the “let model decide” option.",
+            "zh": "早期深色界面使用虚构示例数据，展示各引擎的检索词、来源筛选器和「让模型决定」选项。"
+          },
+          "alt": {
+            "en": "Dark mode Jev Search showing expanded search pipeline trace and manual 12-source picker.",
+            "zh": "深色模式下的 Jev Search 界面，展开了各引擎检索轨迹和 12 个来源手动选择器。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T19:06:06.463Z"
+  }
+}
