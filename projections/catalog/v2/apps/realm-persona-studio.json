@@ -5,10 +5,22 @@
     "slug": "realm-persona-studio",
     "publisher_id": "nimi-official",
     "display_name": "Realm Persona Studio",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Realm Persona Studio",
+      "zh": "角色工坊",
+      "zh-CN": "角色工坊"
+    },
+    "taglines": {
+      "en": "Give a character a greeting, a voice and a story to tell.",
+      "zh": "从第一句问候到一篇日记，让角色慢慢有自己的口吻。",
+      "zh-CN": "从第一句问候到一篇日记，让角色慢慢有自己的口吻。"
+    },
+    "summaries": {
+      "en": "Create and manage your own Realm Personas—shape character lore, visual candidates, voice auditions, and local drafts before syncing profiles to Realm.",
+      "zh": "创建和管理自己的 Realm Persona，维护角色资料与创作草稿。",
+      "zh-CN": "创建和管理自己的 Realm Persona，维护角色资料与创作草稿。"
+    },
+    "default_locale": "en",
     "origin": "nimi-official",
     "upstream": null,
     "distribution_modes": [
@@ -33,15 +45,17 @@
       "image.generate",
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "creative-studio",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "creativity"
+    ],
+    "accent_color": "#186EB8",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 2,
+    "updated_at": "2026-12-14T18:30:28.615Z",
+    "published_at": "2026-12-14T18:30:28.615Z",
     "blocked": false
   },
   "publisher": {
@@ -127,5 +141,227 @@
       "intended_audience": "general"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "nimi.realm-persona-studio",
+    "revision": 2,
+    "release": {
+      "tag": "storefront-realm-persona-studio-v2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-realm-persona-studio/rulesets/29506354",
+      "commit_sha": "6dd4c5397ca9dcd7e7aaaa173dc16590b4c5917e",
+      "release_id": 482102406,
+      "release_url": "https://github.com/nimiplatform/nimiapp-realm-persona-studio/releases/tag/storefront-realm-persona-studio-v2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881095173,
+      "asset_name": "nimi.realm-persona-studio-storefront-2.json",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-realm-persona-studio/releases/download/storefront-realm-persona-studio-v2/nimi.realm-persona-studio-storefront-2.json",
+      "size": 21030,
+      "sha256": "853b97047d56597c875da2fdfb9e54027d4fc5b989ca44123b591d92ef2abe14",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/nimiapp-realm-persona-studio/attestations/sha256:853b97047d56597c875da2fdfb9e54027d4fc5b989ca44123b591d92ef2abe14"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881095349,
+      "asset_name": "nimi.realm-persona-studio-storefront-2-media.zip",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-realm-persona-studio/releases/download/storefront-realm-persona-studio-v2/nimi.realm-persona-studio-storefront-2-media.zip",
+      "size": 1050241,
+      "sha256": "a910269289ab138eca37871c21361f3b1af5cd1e4d8b885e51103cfa7312d408",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/nimiapp-realm-persona-studio/attestations/sha256:a910269289ab138eca37871c21361f3b1af5cd1e4d8b885e51103cfa7312d408"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "creative-studio",
+      "secondary_genres": [],
+      "tag_ids": [
+        "creativity"
+      ],
+      "brand": {
+        "accent_color": "#186EB8",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Realm Persona Studio",
+          "tagline": "Give a character a greeting, a voice and a story to tell.",
+          "summary": "Create and manage your own Realm Personas—shape character lore, visual candidates, voice auditions, and local drafts before syncing profiles to Realm.",
+          "highlights_count": 3
+        },
+        "zh": {
+          "display_name": "角色工坊",
+          "tagline": "从第一句问候到一篇日记，让角色慢慢有自己的口吻。",
+          "summary": "创建和管理自己的 Realm Persona，维护角色资料与创作草稿。",
+          "highlights_count": 3
+        },
+        "zh-CN": {
+          "display_name": "角色工坊",
+          "tagline": "从第一句问候到一篇日记，让角色慢慢有自己的口吻。",
+          "summary": "创建和管理自己的 Realm Persona，维护角色资料与创作草稿。",
+          "highlights_count": 3
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 245487,
+            "sha256": "ec1de6aef754586f48dd26898ca8082494a0a636fc1d041a3f89ae4cd45ba841"
+          },
+          "alt": {
+            "en": "Realm Persona Studio",
+            "zh": "角色工坊",
+            "zh-CN": "角色工坊"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 398012,
+            "sha256": "9f8a6be8ecefe9baf07e3fb3b2c702435f82eb75da01c3cc7f652a6649a4c0c0"
+          },
+          "alt": {
+            "en": "An amber face looks forward beside a blue profile turned toward the light.",
+            "zh": "琥珀色正面肖像直视前方，身后叠着一张仰望光线的蓝色侧脸。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 25138,
+            "sha256": "9a58de1e34afdcb3264605858445384f4d13b0d3988d9774b10dededc34f94f3"
+          },
+          "alt": {
+            "en": "Small crystals trace a path toward a crescent moon above violet hills.",
+            "zh": "紫色山丘上方，几片水晶在星空中连成一条通向弯月的弧线。"
+          },
+          "focal_point": {
+            "x": 0.76,
+            "y": 0.24
+          }
+        },
+        "showcase": [
+          {
+            "id": "settings",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "A warmer welcome",
+              "zh": "保留幽默，多一点亲切"
+            },
+            "caption": {
+              "en": "Mina’s creator wants a warmer greeting that keeps her dry humor. The draft preview shows how a visitor would meet her.",
+              "zh": "想让小米的问候更亲切，又不失她的幽默感。把想法写给创作搭档，再从右侧预览读读她的自我介绍。"
+            },
+            "alt": {
+              "en": "Mina’s settings show an editing request beside a profile preview with her portrait, bio and opening line.",
+              "zh": "小米的角色设定页左侧是修改要求，右侧名片预览展示头像、简介和开场白。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 63748,
+              "sha256": "cc6a976cce2df615af76d300d52e5fbdf4be83e8e4f23460942e3abd946df4a7"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 58778,
+                "sha256": "13390fdd9025dfd7ccb45407372d20637fa2deac7a24f334db0cc5596dad7fbd"
+              }
+            }
+          },
+          {
+            "id": "identity",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "A voice for Mina",
+              "zh": "为小米挑一种声音"
+            },
+            "caption": {
+              "en": "A line about mist over the lake is ready to audition. Change the voice and try the same words again.",
+              "zh": "一句关于湖上薄雾的问候已写好。换一种音色，用同一句台词再试听一次。"
+            },
+            "alt": {
+              "en": "Mina’s Identity tab shows an avatar, a selected voice and a line of dialogue ready for a voice demo.",
+              "zh": "「形象与声音」中展示小米的头像、已选音色，以及准备生成试听的问候语。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 59044,
+              "sha256": "898402fc6de36fa5257394c6b050814d724f993d3d6abfe41b76a551e2397ce2"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 54566,
+                "sha256": "74c6753f36969bfe32c1c43c8d2b2ace63d3c97e3efa308b9c70ea03344c1afd"
+              }
+            }
+          },
+          {
+            "id": "posts",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "A note from the lake",
+              "zh": "湖边散步的随笔"
+            },
+            "caption": {
+              "en": "Mina’s morning walk becomes a private post draft. Reopen it from the local list and keep writing.",
+              "zh": "把小米晨间散步看到的水鸟写成一篇手记，从本地帖子列表重新打开，就能接着写。"
+            },
+            "alt": {
+              "en": "A post about waterbirds is open in the draft editor above Mina’s list of private local posts.",
+              "zh": "上方编辑器打开一篇写水鸟的手记，下方显示小米的本地私密帖子列表。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 75406,
+              "sha256": "cd070a99793c82adb055f9955ddfb9ca58160ec1d6cbe59d287c73e7ab1d0f52"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 68116,
+                "sha256": "c96d7f9d1ea740b021ac964bf0a147e831a831573dac68c490b73e492e7084b9"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T18:30:28.615Z"
+    }
+  }
 }
