@@ -1,0 +1,270 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.open-notebook",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-open-notebook-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/open-notebook/rulesets/29430373",
+    "commit_sha": "0039750dc0b8d7e9209013e20d2c913b1ae2aa4f",
+    "release_id": 482101024,
+    "release_url": "https://github.com/nimiplatform/open-notebook/releases/tag/storefront-open-notebook-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881090157,
+    "asset_name": "io.github.nimiplatform.open-notebook-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/open-notebook/releases/download/storefront-open-notebook-v1/io.github.nimiplatform.open-notebook-storefront-1.json",
+    "size": 11508,
+    "sha256": "f8bbf38cafa05af8c0ee535ba7cd8c90f22a5a4966704063a51da7decf0a8a38",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/open-notebook/attestations/sha256:f8bbf38cafa05af8c0ee535ba7cd8c90f22a5a4966704063a51da7decf0a8a38"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881090311,
+    "asset_name": "io.github.nimiplatform.open-notebook-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/open-notebook/releases/download/storefront-open-notebook-v1/io.github.nimiplatform.open-notebook-storefront-1-media.zip",
+    "size": 641045,
+    "sha256": "e7d28ec1fc8e505793aa1ae865aec6844915abbd6867623b49a1db1e0622e6c2",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/open-notebook/attestations/sha256:e7d28ec1fc8e505793aa1ae865aec6844915abbd6867623b49a1db1e0622e6c2"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "research-learning",
+    "secondary_genres": [],
+    "tag_ids": [
+      "research",
+      "notes",
+      "audio"
+    ],
+    "brand": {
+      "accent_color": "#28695b",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Open Notebook",
+        "tagline": "Ask questions about the sources you collect.",
+        "summary": "Privacy-first research workspace for organizing documents, web pages, and notes, asking grounded questions with clickable citations, and turning sources into multi-speaker podcasts via Nimi AI.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "Open Notebook",
+        "tagline": "整理研究资料，带着问题查找原文。",
+        "summary": "注重隐私的个人研究工作区：将论文、图表与笔记整理进本地笔记本，通过带引用的问答与跨资料检索核对依据，并将选定资料合成为多发言人播客。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 23225,
+          "sha256": "c501b489d695fb9746a7ac13190353f3bb9ce11bfaddf3ad832f8dbd556f93b3"
+        },
+        "alt": {
+          "en": "Open Notebook",
+          "zh": "Open Notebook"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1600,
+          "height": 900,
+          "size": 51482,
+          "sha256": "ef86a02e0bbe543cd70e8222f6a43fd7f934e5e9de8c4735a024ef18d86f6beb"
+        },
+        "locales": {
+          "zh": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 56316,
+            "sha256": "83e6bcee0ae27cc0ecbd44138a98b443033a3577e518e2c3b6e8891444d6209c"
+          }
+        },
+        "alt": {
+          "en": "Open Notebook beside an illustrated field journal with an egret and a sunrise count.",
+          "zh": "Open Notebook 与记录白鹭和观测计数的田野手册。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 22596,
+          "sha256": "ce308e68458ae720a1c744a7a4abcc930b9510fab57484adbe5cde7c565e825b"
+        },
+        "locales": {
+          "zh": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 24938,
+            "sha256": "1488cdf885fde0fada7cf904f6e7f5ad2fe1c516ffadce73846b0a0189bfeb4f"
+          }
+        },
+        "alt": {
+          "en": "An open field journal displays an egret study and two observation totals.",
+          "zh": "打开的田野手册展示白鹭和两个观测点的计数。"
+        },
+        "focal_point": {
+          "x": 0.56,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "web-field-notes",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Read a field figure",
+            "zh": "解读观测图"
+          },
+          "caption": {
+            "en": "The browser opens the PC notebook’s description of a sunrise census: 18 egrets at the west hide and 11 at the east.",
+            "zh": "在网页端查看电脑工作区生成的观测图描述，西侧记录了 18 只白鹭，东侧 11 只。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 62684,
+            "sha256": "f265a175ac90268c0f69c241173c64f6d0acfc81644a7f7339b988a42afc361f"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 60548,
+              "sha256": "b4ec75312d21eeb30f9f84866fca3bc8326e8998aaf6ad4c5ebd5e4097f0a310"
+            }
+          },
+          "alt": {
+            "en": "Open Notebook in a browser displaying the two counts from the uploaded field figure.",
+            "zh": "网页版来源详情列出上传图表中的两处白鹭计数。"
+          }
+        },
+        {
+          "id": "citation",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Check the original passage",
+            "zh": "核对引用原文"
+          },
+          "caption": {
+            "en": "Follow a citation back to the field record behind an answer.",
+            "zh": "点击回答中的引用，回到对应的资料片段。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 85620,
+            "sha256": "bbac5e56e497760195badc5727b109f28ccb5a442f239805254f4398f4674945"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 68982,
+              "sha256": "b5f589a78eaeb1ec621ec97dd4f56a3059510e0767f327a7c43a54aac8c1deaa"
+            }
+          },
+          "alt": {
+            "en": "A source detail window displaying the original field report.",
+            "zh": "来源详情窗口显示被引用的观测报告。"
+          }
+        },
+        {
+          "id": "search",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Search across notebooks",
+            "zh": "跨笔记本检索"
+          },
+          "caption": {
+            "en": "Locate matching material with keyword or semantic search.",
+            "zh": "用关键词或语义检索找到相关资料。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 54356,
+            "sha256": "808e97131b0b40c9b4a62125acfcde81a8a919a4336e9239e5d28dcb3e6a4746"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 43392,
+              "sha256": "d35f95e3c67df56559860f5fef0300c110cee01d420192aed203a841b461d768"
+            }
+          },
+          "alt": {
+            "en": "Search results grouped by source in the desktop workspace.",
+            "zh": "桌面搜索页面按来源展示命中结果。"
+          }
+        },
+        {
+          "id": "podcasts",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Listen to a research briefing",
+            "zh": "收听研究简报"
+          },
+          "caption": {
+            "en": "Play a multi-speaker briefing generated from selected sources.",
+            "zh": "从选定资料生成多发言人播客，试听研究简报。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 47346,
+            "sha256": "558ead49dd565faacc4650346608ea148e984c08f9259e7ae1f83061bc60db0b"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 36758,
+              "sha256": "c9cb54c654c4cae1e0ca149b49a3133f3aae1093523d9f93f08c43e7d15c783a"
+            }
+          },
+          "alt": {
+            "en": "A generated research episode with an audio player.",
+            "zh": "研究播客列表显示音频播放器与生成的单集。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T19:52:05.919Z"
+  }
+}
