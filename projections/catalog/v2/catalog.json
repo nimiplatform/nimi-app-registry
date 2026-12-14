@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "baad67fbc1a56a9114c8d7c529278f0dfc06a124d900f011288d5f146b29b1ff",
+  "revision": "15cf33b3fbdc7b0d1e1f32333f11a9474430ffa5f98149172f383a6cc5b79ac6",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -915,6 +915,54 @@
       },
       "capabilities": [
         "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimiplatform.voicestudio",
+      "slug": "voicestudio",
+      "publisher_id": "nimi-official",
+      "display_name": "VoiceStudio",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "VoiceStudio",
+        "url": "https://github.com/debpalash/VoiceStudio"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "windows-x86_64": {
+          "version": "0.5.11",
+          "size": 406545189,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.separate",
+        "audio.synthesize",
+        "audio.transcribe",
+        "text.generate",
+        "voice.create"
       ],
       "primary_genre": null,
       "secondary_genres": [],

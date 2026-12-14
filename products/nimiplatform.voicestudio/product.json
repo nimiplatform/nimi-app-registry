@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "nimiplatform.voicestudio",
+  "slug": "voicestudio",
+  "display_name": "VoiceStudio",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/VoiceStudio",
+  "repository_id": 1369922487,
+  "owner_id": 263632129,
+  "license": "AGPL-3.0-only",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "VoiceStudio",
+    "url": "https://github.com/debpalash/VoiceStudio"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
