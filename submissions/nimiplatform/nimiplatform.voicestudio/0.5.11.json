@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "nimiplatform.voicestudio",
+    "display_name": "VoiceStudio",
+    "version": "0.5.11",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/VoiceStudio",
+      "license": {
+        "spdx_expression": "AGPL-3.0-only",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.5.11",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/VoiceStudio/rulesets/25062459",
+      "commit_sha": "04d829c2d88b8d565996e543737ef0d9e67a6ff2",
+      "release_id": 481318465,
+      "release_url": "https://github.com/nimiplatform/VoiceStudio/releases/tag/v0.5.11",
+      "release_notes_url": "https://github.com/nimiplatform/VoiceStudio/releases/tag/v0.5.11",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 878665115,
+      "asset_name": "nimiplatform.voicestudio-0.5.11.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/v0.5.11/nimiplatform.voicestudio-0.5.11.candidate.json",
+      "size": 1082,
+      "sha256": "1d76703c2b2d84ec15bfd2d65761a36dfd92c71cc6128d1a682a2f8860e2fb4a"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel"
+    ],
+    "capability_contract_refs": [
+      "audio.synthesize",
+      "audio.transcribe",
+      "voice.create",
+      "text.generate",
+      "audio.separate"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Varies with imported and generated media",
+          "path_pattern": "%APPDATA%/OmniVoice",
+          "purpose": "VoiceStudio voices, media, projects and business settings"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status"
+      ],
+      "redaction_rules": [
+        "credentials"
+      ],
+      "issue_categories": [
+        "startup",
+        "runtime"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi. If the problem persists, reinstall the current admitted release."
+    },
+    "targets": [
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 878663872,
+        "asset_name": "nimiplatform.voicestudio-0.5.11-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/v0.5.11/nimiplatform.voicestudio-0.5.11-windows-x86_64.nimiapp",
+        "size": 406545189,
+        "sha256": "8f7b881106e985f7f19ddd21c1eb447e04209360f7c78f141bad772e6b111147",
+        "app_info": {
+          "asset_id": 878665051,
+          "asset_name": "nimiplatform.voicestudio-0.5.11-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/v0.5.11/nimiplatform.voicestudio-0.5.11-windows-x86_64.app-info.json",
+          "size": 184759,
+          "sha256": "0303ce2bbdadf20316b787d813b96beadf65012b6712e55a0ead0e239ae6b806"
+        },
+        "runtime_entry": "payload/voicestudio-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/VoiceStudio/attestations/sha256:8f7b881106e985f7f19ddd21c1eb447e04209360f7c78f141bad772e6b111147"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "video",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [
+          "realistic-voice-replication"
+        ],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [
+          "usage-analytics"
+        ],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
