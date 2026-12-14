@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "348f5ff287d02adee63442d902ba5643e7c2313d5b7cded9002dd0c023df5062",
+  "revision": "3773ee26d897027b09d68532505193a52ab718130c57993f74dda3a3ffe00fca",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -898,7 +898,8 @@
         "url": "https://github.com/lfnovo/open-notebook"
       },
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
