@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "nimi.odd-bureau",
+    "slug": "odd-bureau",
+    "publisher_id": "nimi-official",
+    "display_name": "Odd Bureau",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "nimi-official",
+    "upstream": null,
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "0.1.6",
+        "size": 7940685,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "text.generate",
+      "vision.locate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/nimiapp-odd-bureau",
+  "native_info": {
+    "desktop-universal": {
+      "version": "0.1.6",
+      "app_info": {
+        "asset_id": 876719683,
+        "asset_name": "nimi.odd-bureau-0.1.6-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-odd-bureau/releases/download/v0.1.6/nimi.odd-bureau-0.1.6-desktop-universal.app-info.json",
+        "size": 71831,
+        "sha256": "642efe86c547ee4fd2fd7a06487a7d671fc9e680bd4116fad2baf1fcb2631ab6"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "1b35961c8ea27b85a61ab28b058b45eaad5d254d3df37d441c25c029780a4ccd",
+  "revision": "25b18f6feee03f377be50df5a941f5ba6c56e7c9eccfaa3f65d08d697186b71d",
   "products": [
     {
       "app_id": "nimi.inscape",
@@ -31,6 +31,49 @@
       },
       "capabilities": [
         "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.odd-bureau",
+      "slug": "odd-bureau",
+      "publisher_id": "nimi-official",
+      "display_name": "Odd Bureau",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.6",
+          "size": 7940685,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "text.generate",
+        "vision.locate"
       ],
       "primary_genre": null,
       "secondary_genres": [],

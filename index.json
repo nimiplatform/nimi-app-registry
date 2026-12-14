@@ -85,6 +85,23 @@
           "path": "descriptors/nimi.shijing/0.1.13.json"
         }
       }
+    },
+    "nimi.odd-bureau": {
+      "display_name": "Odd Bureau",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "nimi-official",
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "nimi.odd-bureau@0.1.6",
+          "path": "descriptors/nimi.odd-bureau/0.1.6.json"
+        }
+      }
     }
   }
 }
