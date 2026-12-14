@@ -429,6 +429,31 @@
           "path": "descriptors/nimiplatform.voicestudio/0.5.11.json"
         }
       }
+    },
+    "io.github.nimiplatform.next-ai-draw-io": {
+      "display_name": "Next AI Draw.io",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Next AI Draw.io",
+        "url": "https://github.com/DayuanJiang/next-ai-draw-io"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.next-ai-draw-io@0.4.24",
+          "path": "descriptors/io.github.nimiplatform.next-ai-draw-io/0.4.24.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.next-ai-draw-io@0.4.24",
+          "path": "descriptors/io.github.nimiplatform.next-ai-draw-io/0.4.24.json"
+        }
+      }
     }
   }
 }

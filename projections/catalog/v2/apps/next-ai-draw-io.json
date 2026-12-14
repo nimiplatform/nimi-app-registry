@@ -1,0 +1,103 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.next-ai-draw-io",
+    "slug": "next-ai-draw-io",
+    "publisher_id": "nimi-official",
+    "display_name": "Next AI Draw.io",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Next AI Draw.io",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.4.24",
+        "size": 254196336,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.4.24",
+        "size": 291826745,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/nimiplatform/next-ai-draw-io",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.4.24",
+      "app_info": {
+        "asset_id": 876776968,
+        "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.24-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.24/io.github.nimiplatform.next-ai-draw-io-0.4.24-macos-aarch64.app-info.json",
+        "size": 48055,
+        "sha256": "a56e66857f9ee9c29206e8479e00b32fd1deca9c12e0c36079f179511e88d457"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.4.24",
+      "app_info": {
+        "asset_id": 876777046,
+        "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.24-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.24/io.github.nimiplatform.next-ai-draw-io-0.4.24-windows-x86_64.app-info.json",
+        "size": 48056,
+        "sha256": "ffed7926e4c5fd2c328b68b3874ab9db31ab69de2c3536581b8410249f71dbd0"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

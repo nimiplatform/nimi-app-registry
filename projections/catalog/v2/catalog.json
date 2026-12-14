@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "15cf33b3fbdc7b0d1e1f32333f11a9474430ffa5f98149172f383a6cc5b79ac6",
+  "revision": "7adb2bcbc11275b4ecde074e2385e0f4983313aa2e77f88dcbdc8ada39dbfa21",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -261,6 +261,58 @@
       },
       "capabilities": [
         "audio.transcribe",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.next-ai-draw-io",
+      "slug": "next-ai-draw-io",
+      "publisher_id": "nimi-official",
+      "display_name": "Next AI Draw.io",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Next AI Draw.io",
+        "url": "https://github.com/DayuanJiang/next-ai-draw-io"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.4.24",
+          "size": 254196336,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.4.24",
+          "size": 291826745,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
         "text.generate"
       ],
       "primary_genre": null,
