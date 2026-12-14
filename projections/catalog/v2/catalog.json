@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "8e819b05708ecc065245f18faf2942ddb8aecfcf9a4cd139b2b6121f656d024c",
+  "revision": "751d74df374716941346ba565ea362fecb496806cf862ebae8df2241d02a8c7a",
   "products": [
     {
       "app_id": "nimi.inscape",
@@ -119,6 +119,52 @@
         "music.generate",
         "music.transcribe",
         "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.prompt-optimizer",
+      "slug": "prompt-optimizer",
+      "publisher_id": "nimi-official",
+      "display_name": "Prompt Optimizer",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Prompt Optimizer",
+        "url": "https://github.com/linshenkx/prompt-optimizer"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "2.18.2",
+          "size": 2398258,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "image.generate",
+        "text.generate",
+        "video.generate"
       ],
       "primary_genre": null,
       "secondary_genres": [],
