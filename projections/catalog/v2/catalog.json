@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "8efd669ace3323c6bef4ced1bed111b29f98155c5b0ba3e6ac1ea04957a1fca8",
+  "revision": "0ce7ee9af68c6d8a3a3799d67927cb7ca6de042787c55598e414d480db1fd044",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -286,10 +286,19 @@
       "slug": "deer-flow",
       "publisher_id": "nimi-official",
       "display_name": "DeerFlow",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "DeerFlow",
+        "zh": "DeerFlow"
+      },
+      "taglines": {
+        "en": "A research workspace for conversations and files",
+        "zh": "在同一处研究问题、追问和查看文件"
+      },
+      "summaries": {
+        "en": "Ask questions, organize research in projects and open files prepared by your agent on the primary PC.",
+        "zh": "在主 PC 上按项目整理研究资料，通过会话追问，并直接打开智能体生成的文档。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "DeerFlow",
@@ -320,15 +329,22 @@
         "text.generate",
         "video.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "ai-agents",
+      "secondary_genres": [
+        "research-learning"
+      ],
+      "tag_ids": [
+        "research",
+        "conversation",
+        "text",
+        "local-first"
+      ],
+      "accent_color": "#506451",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:49:54.161Z",
+      "published_at": "2026-12-14T19:49:54.161Z",
       "blocked": false
     },
     {

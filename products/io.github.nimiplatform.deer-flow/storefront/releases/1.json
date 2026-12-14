@@ -1,0 +1,194 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.deer-flow",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-deer-flow-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/deer-flow/rulesets/29457830",
+    "commit_sha": "9fdd0d1c04c13c83c1148b34fb7f6e3d091af08b",
+    "release_id": 482103071,
+    "release_url": "https://github.com/nimiplatform/deer-flow/releases/tag/storefront-deer-flow-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881097840,
+    "asset_name": "io.github.nimiplatform.deer-flow-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/deer-flow/releases/download/storefront-deer-flow-v1/io.github.nimiplatform.deer-flow-storefront-1.json",
+    "size": 9488,
+    "sha256": "0387f918aa3adc73127bfc1f4b242db03fd80b431ad3d17748247576c3803df3",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/deer-flow/attestations/sha256:0387f918aa3adc73127bfc1f4b242db03fd80b431ad3d17748247576c3803df3"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881097987,
+    "asset_name": "io.github.nimiplatform.deer-flow-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/deer-flow/releases/download/storefront-deer-flow-v1/io.github.nimiplatform.deer-flow-storefront-1-media.zip",
+    "size": 376731,
+    "sha256": "26cde4b1966b4403a0d30cf58820cccabc663159c41dd97ca74117bb20810a18",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/deer-flow/attestations/sha256:26cde4b1966b4403a0d30cf58820cccabc663159c41dd97ca74117bb20810a18"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "ai-agents",
+    "secondary_genres": [
+      "research-learning"
+    ],
+    "tag_ids": [
+      "research",
+      "conversation",
+      "text",
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#506451",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "DeerFlow",
+        "tagline": "A research workspace for conversations and files",
+        "summary": "Ask questions, organize research in projects and open files prepared by your agent on the primary PC.",
+        "highlights_count": 2
+      },
+      "zh": {
+        "display_name": "DeerFlow",
+        "tagline": "在同一处研究问题、追问和查看文件",
+        "summary": "在主 PC 上按项目整理研究资料，通过会话追问，并直接打开智能体生成的文档。",
+        "highlights_count": 2
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 11399,
+          "sha256": "154ebf2668a435c70e122dac592453ab8871f32a2b2af051a0b0781288a179c5"
+        },
+        "alt": {
+          "en": "DeerFlow",
+          "zh": "DeerFlow"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1280,
+          "height": 720,
+          "size": 116912,
+          "sha256": "22d2d77d637e39a918769d3c7385ccfabd41f246b7b9a8bdf1228452270dca8f"
+        },
+        "alt": {
+          "en": "DeerFlow wordmark and deer silhouette",
+          "zh": "DeerFlow 名称与鹿形标志"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 57906,
+          "sha256": "2893f9b081042758223c8d84812aa801668f74d10582c937f1cf59b76de9a0b3"
+        },
+        "alt": {
+          "en": "Pale deer silhouette on a deep green field",
+          "zh": "深绿色背景右侧的浅色鹿形轮廓"
+        },
+        "focal_point": {
+          "x": 0.78,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "web-report",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 87642,
+            "sha256": "b1f4d328fb41207cd7e4ceaba9391dd41f189cb400018ea87ec353097f8be7b0"
+          },
+          "title": {
+            "en": "Read back a project report",
+            "zh": "读回项目报告"
+          },
+          "caption": {
+            "en": "The browser conversation writes desktop-check.txt on the primary PC and reads back the four recorded test counts.",
+            "zh": "网页对话在主 PC 生成 desktop-check.txt，再从文件读回四项测试统计。"
+          },
+          "alt": {
+            "en": "A DeerFlow project conversation showing 4,079 frontend tests, 297 Python tests, one host test, and a total of 4,377.",
+            "zh": "DeerFlow 项目对话显示前端 4079 项、Python 297 项、宿主 1 项，合计 4377 项。"
+          }
+        },
+        {
+          "id": "conversation",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 54224,
+            "sha256": "a09d14e2c90df0fe7a619f8168ea3a597d8eae754e259517bc73bc1e0b99da08"
+          },
+          "title": {
+            "en": "Create a research note",
+            "zh": "创建研究笔记"
+          },
+          "caption": {
+            "en": "A real DeerFlow run writes a note from a conversation about tree leaves.",
+            "zh": "真实运行的 DeerFlow 根据树叶对话写入观察笔记。"
+          },
+          "alt": {
+            "en": "Chat with a completed file-writing step and downloadable text attachment",
+            "zh": "对话中已执行的写入步骤和可下载的文本附件"
+          }
+        },
+        {
+          "id": "artifact",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 47344,
+            "sha256": "993f4dbd09344efc92a1dd094eecb2598e099e706c38a3e44832a5897cf3e3a3"
+          },
+          "title": {
+            "en": "Read the result",
+            "zh": "查看文件内容"
+          },
+          "caption": {
+            "en": "The workspace previews both lines of the Chinese note beside the conversation.",
+            "zh": "工作区在对话旁预览两行中文观察记录。"
+          },
+          "alt": {
+            "en": "DeerFlow file preview showing pine and birch observations",
+            "zh": "DeerFlow 文件预览中的青松和白桦记录"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T19:49:54.161Z"
+  }
+}
