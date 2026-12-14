@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "app_id": "org.nimiplatform.sillytavern",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-sillytavern-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/SillyTavern/rulesets/29454840",
+    "commit_sha": "669688c6fd7006f7056efdb3d83340264dd7e417",
+    "release_id": 482104515,
+    "release_url": "https://github.com/nimiplatform/SillyTavern/releases/tag/storefront-sillytavern-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881102853,
+    "asset_name": "org.nimiplatform.sillytavern-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/storefront-sillytavern-v1/org.nimiplatform.sillytavern-storefront-1.json",
+    "size": 9742,
+    "sha256": "c2947c39f416609eec5d2578e880c1cbaa0ec0ab02023cc57cbc7dc8a1a20dcf",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/SillyTavern/attestations/sha256:c2947c39f416609eec5d2578e880c1cbaa0ec0ab02023cc57cbc7dc8a1a20dcf"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881102980,
+    "asset_name": "org.nimiplatform.sillytavern-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/storefront-sillytavern-v1/org.nimiplatform.sillytavern-storefront-1-media.zip",
+    "size": 487770,
+    "sha256": "418323c443d838813fa0f9c3352319a294a1d8b3507e0d815089660011bae359",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/SillyTavern/attestations/sha256:418323c443d838813fa0f9c3352319a294a1d8b3507e0d815089660011bae359"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "companions-chat",
+    "secondary_genres": [],
+    "tag_ids": [
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#9C4939",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "SillyTavern",
+        "tagline": "Write a character, then meet them in conversation.",
+        "summary": "Build character cards and give each story a setting. Chat with your Nimi models, shape the next reply, and keep the conversation in your PC library.",
+        "highlights_count": 2
+      },
+      "zh": {
+        "display_name": "SillyTavern",
+        "tagline": "写下一张角色卡，和故事里的人见面。",
+        "summary": "为角色设定来历、语气与开场白，使用 Nimi 模型与他们交谈。你可以修改回复、续写场景，或回到电脑上的角色库接着聊。",
+        "highlights_count": 2
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 47858,
+          "sha256": "d0c1dbe0925f5197e33dc84019ec327fc5af3d4d1fbe9a1f73633993c91c1e45"
+        },
+        "alt": {
+          "en": "SillyTavern",
+          "zh": "SillyTavern"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1280,
+          "height": 720,
+          "size": 105832,
+          "sha256": "d4f64dcf21c9d0f58722287ced6ea3bd6dc0bf495fcd899fd7205e7292d9538c"
+        },
+        "alt": {
+          "en": "SillyTavern wordmark across a sunlit wooden tavern",
+          "zh": "阳光照进木屋酒馆，前方是 SillyTavern 字标"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 74260,
+          "sha256": "b8cc9c8f235afd04f7afc1b682a91df56ee1a70710ce23f54e3275ca094ce1bc"
+        },
+        "focal_point": {
+          "x": 0.72,
+          "y": 0.55
+        },
+        "alt": {
+          "en": "A dusk shoreline with lights along the harbor",
+          "zh": "黄昏下的海岸与远处亮起的港灯"
+        }
+      },
+      "showcase": [
+        {
+          "id": "harbor-letter",
+          "kind": "poster",
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 133602,
+            "sha256": "a6553a0ac87c5dc4d9ecd934a3dff0c4cd9ef5e4273cff0903de23e1e656f170"
+          },
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "A letter for the ferry",
+            "zh": "写给渡船的短笺"
+          },
+          "caption": {
+            "en": "A fictional lighthouse keeper answers in character. The edited letter stays in the PC chat library.",
+            "zh": "虚构的守灯人借一盏琥珀色纸灯给渡船回信。编辑后的文字仍保存在电脑的聊天记录里。"
+          },
+          "alt": {
+            "en": "Character conversation showing the harbor greeting and an edited reply to a ferry crew",
+            "zh": "角色聊天中显示港口的问候与编辑后的守灯人来信"
+          }
+        },
+        {
+          "id": "keeper-card",
+          "kind": "poster",
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 125128,
+            "sha256": "847477a4622b0565e2cf5b043bd102e945182a9f6c1a702e4a2886249e70ffb7"
+          },
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "The keeper behind the letter",
+            "zh": "信背后的角色"
+          },
+          "caption": {
+            "en": "The character card pairs the keeper’s setting and first greeting with the conversation it shaped.",
+            "zh": "在对话旁打开角色卡，查看守灯人的设定和那句开场白。"
+          },
+          "alt": {
+            "en": "The character editor next to the chat with the lighthouse keeper",
+            "zh": "守灯人的角色卡与对话并排展示"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T19:54:57.505Z"
+  }
+}
