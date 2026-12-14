@@ -5,10 +5,19 @@
     "slug": "bolt-diy",
     "publisher_id": "nimi-official",
     "display_name": "bolt.diy",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "bolt.diy",
+      "zh": "bolt.diy"
+    },
+    "taglines": {
+      "en": "A place to discuss code and see your edits run",
+      "zh": "和 AI 讨论代码，在工作台里查看修改效果"
+    },
+    "summaries": {
+      "en": "Discuss code, use Build to edit project files, and preview the result in the workbench.",
+      "zh": "讨论代码，用构建模式修改项目文件，在工作台中预览结果。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "bolt.diy",
@@ -33,15 +42,19 @@
     "capabilities": [
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "creative-studio",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "editing",
+      "conversation",
+      "text"
+    ],
+    "accent_color": "#8050D4",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T18:34:28.773Z",
+    "published_at": "2026-12-14T18:34:28.773Z",
     "blocked": false
   },
   "publisher": {
@@ -79,5 +92,170 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.bolt-diy",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-bolt-diy-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/bolt.diy/rulesets/29435903",
+      "commit_sha": "f7bf7fc339c4fa3ac480fbd5ce3dca03f3cfc8df",
+      "release_id": 482098678,
+      "release_url": "https://github.com/nimiplatform/bolt.diy/releases/tag/storefront-bolt-diy-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881081558,
+      "asset_name": "io.github.nimiplatform.bolt-diy-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/bolt.diy/releases/download/storefront-bolt-diy-v1/io.github.nimiplatform.bolt-diy-storefront-1.json",
+      "size": 7022,
+      "sha256": "367061082b41c2d6ed063e67949120d2571bc2da33a6c073c40f6916e687934e",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/bolt.diy/attestations/sha256:367061082b41c2d6ed063e67949120d2571bc2da33a6c073c40f6916e687934e"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881081697,
+      "asset_name": "io.github.nimiplatform.bolt-diy-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/bolt.diy/releases/download/storefront-bolt-diy-v1/io.github.nimiplatform.bolt-diy-storefront-1-media.zip",
+      "size": 226111,
+      "sha256": "b95628e16f7df9bd77d1c9df594fb5106577974b9ecbf56ec4d961d3bd5fddeb",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/bolt.diy/attestations/sha256:b95628e16f7df9bd77d1c9df594fb5106577974b9ecbf56ec4d961d3bd5fddeb"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "creative-studio",
+      "secondary_genres": [],
+      "tag_ids": [
+        "editing",
+        "conversation",
+        "text"
+      ],
+      "brand": {
+        "accent_color": "#8050D4",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "bolt.diy",
+          "tagline": "A place to discuss code and see your edits run",
+          "summary": "Discuss code, use Build to edit project files, and preview the result in the workbench.",
+          "highlights_count": 2
+        },
+        "zh": {
+          "display_name": "bolt.diy",
+          "tagline": "和 AI 讨论代码，在工作台里查看修改效果",
+          "summary": "讨论代码，用构建模式修改项目文件，在工作台中预览结果。",
+          "highlights_count": 2
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 18915,
+            "sha256": "faab915fc5d7932a1a744eb024f9e3ae162d6eef9dfcc608e43e41e087c8c9b9"
+          },
+          "alt": {
+            "en": "bolt.diy",
+            "zh": "bolt.diy"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 44038,
+            "sha256": "86a762c244ee9f8bdd085ad2366011fa0388457f6710b1cb514b8e80bd59ca17"
+          },
+          "alt": {
+            "en": "A folded silver lightning bolt on a violet field",
+            "zh": "紫罗兰色底纹上的立体银色闪电"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 62748,
+            "sha256": "422cfa92f9ff6ded48dd5d3b07c9db2cee5d76219392ab835c68c7e48d0ac72d"
+          },
+          "focal_point": {
+            "x": 0.67,
+            "y": 0.5
+          },
+          "alt": {
+            "en": "The bolt.diy lightning mark over a curved violet grid",
+            "zh": "紫色曲线与点阵上的 bolt.diy 闪电标志"
+          }
+        },
+        "showcase": [
+          {
+            "id": "discuss",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 43340,
+              "sha256": "8d9271d4d2a13010a80615ef237e407c4d6856975a2e34405d37220c24a670c2"
+            },
+            "title": {
+              "en": "Discuss a reading list",
+              "zh": "讨论阅读清单的排版"
+            },
+            "caption": {
+              "en": "A model suggests a type pairing and spacing rules for a fictional reading list.",
+              "zh": "模型为示例阅读清单推荐字体组合和条目间距。"
+            },
+            "alt": {
+              "en": "A bolt.diy conversation showing Playfair Display and Inter with CSS spacing suggestions",
+              "zh": "bolt.diy 对话中展示 Playfair Display 与 Inter 的字体搭配和 CSS 间距建议"
+            }
+          },
+          {
+            "id": "preview",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 55980,
+              "sha256": "a8cd695b06b223516306c8770efebc05524639e4dd2c9c7561444ccf3cb9c9aa"
+            },
+            "title": {
+              "en": "Open the reading room",
+              "zh": "在预览里打开阅览室"
+            },
+            "caption": {
+              "en": "An imported sample project runs inside the original workbench preview.",
+              "zh": "导入的示例项目在原工作台预览中运行。"
+            },
+            "alt": {
+              "en": "The bolt.diy workbench preview of a fictional book collection",
+              "zh": "bolt.diy 工作台中显示虚构书目页面的运行效果"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T18:34:28.773Z"
+    }
+  }
 }

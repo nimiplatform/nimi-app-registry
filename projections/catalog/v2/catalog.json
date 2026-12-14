@@ -1,16 +1,25 @@
 {
   "schema_version": 2,
-  "revision": "3f9e59094da482c1dba4d5d12d120e36ebc670be3769406567a3926b4849ad05",
+  "revision": "50bbd86f1fd2107e00a8128fad623d12390c8aa8ed8f9ed511e0b558f8584331",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
       "slug": "bolt-diy",
       "publisher_id": "nimi-official",
       "display_name": "bolt.diy",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "bolt.diy",
+        "zh": "bolt.diy"
+      },
+      "taglines": {
+        "en": "A place to discuss code and see your edits run",
+        "zh": "和 AI 讨论代码，在工作台里查看修改效果"
+      },
+      "summaries": {
+        "en": "Discuss code, use Build to edit project files, and preview the result in the workbench.",
+        "zh": "讨论代码，用构建模式修改项目文件，在工作台中预览结果。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "bolt.diy",
@@ -35,15 +44,19 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "editing",
+        "conversation",
+        "text"
+      ],
+      "accent_color": "#8050D4",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:34:28.773Z",
+      "published_at": "2026-12-14T18:34:28.773Z",
       "blocked": false
     },
     {
