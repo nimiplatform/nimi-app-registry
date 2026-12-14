@@ -1,0 +1,106 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.open-notebook",
+    "slug": "open-notebook",
+    "publisher_id": "nimi-official",
+    "display_name": "Open Notebook",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Open Notebook",
+      "url": "https://github.com/lfnovo/open-notebook"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "1.15.3",
+        "size": 298585706,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "1.15.3",
+        "size": 353993800,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "audio.transcribe",
+      "text.embed",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/open-notebook",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "1.15.3",
+      "app_info": {
+        "asset_id": 878013539,
+        "asset_name": "io.github.nimiplatform.open-notebook-1.15.3-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/open-notebook/releases/download/v1.15.3/io.github.nimiplatform.open-notebook-1.15.3-macos-aarch64.app-info.json",
+        "size": 57469,
+        "sha256": "d2971e3aa306b660914cbd68f57bd60bc40bce083400af621ac7efa1363b6924"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "1.15.3",
+      "app_info": {
+        "asset_id": 878013619,
+        "asset_name": "io.github.nimiplatform.open-notebook-1.15.3-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/open-notebook/releases/download/v1.15.3/io.github.nimiplatform.open-notebook-1.15.3-windows-x86_64.app-info.json",
+        "size": 57470,
+        "sha256": "41ac2471f0eb5fabf70140d892a4598ab168eb08ddecb47e44d9f879d7841929"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
