@@ -1,0 +1,218 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.presenton",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-presenton-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/presenton/rulesets/29453076",
+    "commit_sha": "3cabc93d75e4509f131a92271c1de1065c041832",
+    "release_id": 482103210,
+    "release_url": "https://github.com/nimiplatform/presenton/releases/tag/storefront-presenton-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881098403,
+    "asset_name": "io.github.nimiplatform.presenton-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/presenton/releases/download/storefront-presenton-v1/io.github.nimiplatform.presenton-storefront-1.json",
+    "size": 9202,
+    "sha256": "b7040ed2944b110074e452043e3e6dedc5f86cc863da6ccd48f144fb33f78c82",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/presenton/attestations/sha256:b7040ed2944b110074e452043e3e6dedc5f86cc863da6ccd48f144fb33f78c82"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881098527,
+    "asset_name": "io.github.nimiplatform.presenton-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/presenton/releases/download/storefront-presenton-v1/io.github.nimiplatform.presenton-storefront-1-media.zip",
+    "size": 444592,
+    "sha256": "8333e1adb3b5a33d9f595446c288225057ec414edca91b9c03c98e7865a7b1be",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/presenton/attestations/sha256:8333e1adb3b5a33d9f595446c288225057ec414edca91b9c03c98e7865a7b1be"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "creative-studio",
+    "secondary_genres": [],
+    "tag_ids": [
+      "creativity",
+      "editing",
+      "text"
+    ],
+    "brand": {
+      "accent_color": "#754FF5",
+      "surface_tone": "vivid"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Presenton",
+        "tagline": "Shape a brief into an editable slide deck.",
+        "summary": "Create slides from a short brief or a document, refine their text and layouts, and export PowerPoint or PDF from your PC workspace.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "Presenton",
+        "tagline": "从一段想法开始，做出可编辑的演示文稿。",
+        "summary": "输入主题或导入文档，逐页修改文字与版式，从电脑工作区导出 PowerPoint 或 PDF。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 47874,
+          "sha256": "4177e4fdf66f688810a1abb87c2cecbdae604983db0e17507ad78fa83b9b6e9b"
+        },
+        "alt": {
+          "en": "Presenton",
+          "zh": "Presenton"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1280,
+          "height": 720,
+          "size": 52498,
+          "sha256": "691a9b2199b417e269ec7a3e4687e6a256a763c0c43b1258fcd42e100f64772b"
+        },
+        "alt": {
+          "en": "Presenton beside a stack of reef observation slides.",
+          "zh": "Presenton 品牌字样旁叠放着珊瑚礁观测幻灯片。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 53928,
+          "sha256": "8ea18dab4af2e44f9dffaeebd7366b678ab75965de1d5a276093738cdbadd6bf"
+        },
+        "locales": {
+          "zh": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 54892,
+            "sha256": "2667ef2fd1a567fb0bfab5e15f51e484d614af23e8c1ccebd319b287f64ee872"
+          }
+        },
+        "focal_point": {
+          "x": 0.64,
+          "y": 0.5
+        },
+        "alt": {
+          "en": "Turn a brief into slides, beside a sample deck on reef telemetry.",
+          "zh": "把想法做成演示文稿，右侧展示珊瑚礁观测示例。"
+        }
+      },
+      "showcase": [
+        {
+          "id": "smart-editor",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1280,
+            "height": 720,
+            "size": 108978,
+            "sha256": "73d6b51cc4c17fc8bab723da77aa2dd91d84b4693c3a8f1a010ac58f5c8f8d6d"
+          },
+          "title": {
+            "en": "Edit a generated slide",
+            "zh": "编辑生成的幻灯片"
+          },
+          "caption": {
+            "en": "A fictional library seed swap, generated in Smart mode and edited in the connected browser.",
+            "zh": "在浏览器中用 Smart 模式生成虚构的图书馆种子交换活动通知，再修改集合地点。"
+          },
+          "alt": {
+            "en": "Presenton Web editor showing the Saturday Seed Swap slide, its reading-room location and seed-packet list.",
+            "zh": "Presenton 网页编辑器展示周六种子交换活动幻灯片、阅览室地点与需要带的种子。"
+          }
+        },
+        {
+          "id": "outline-review",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 33610,
+            "sha256": "0badbcd70e522ee5a861629b036534e2424fdfa543d5358a9a7b054ca38a9eb5"
+          },
+          "title": {
+            "en": "Review the story slide by slide",
+            "zh": "逐页审阅大纲"
+          },
+          "caption": {
+            "en": "Check the proposed sections before building a template-based deck.",
+            "zh": "先检查每页的大纲，再制作模板演示文稿。"
+          },
+          "alt": {
+            "en": "Outline editor with a sequence of slide summaries and the outline assistant.",
+            "zh": "大纲编辑器按顺序显示每页内容，右侧为大纲助手。"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 41238,
+              "sha256": "cfbebaace90f33d17e94b9c7bd2d940c6601c25bc467e8e07d03a71dcf60d1b2"
+            }
+          }
+        },
+        {
+          "id": "deck-export",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 25560,
+            "sha256": "524358d56190a47f71cddfca1f58016493e4de34cc70a4946f22473e9931d8ce"
+          },
+          "title": {
+            "en": "Export your presentation",
+            "zh": "导出演示文稿"
+          },
+          "caption": {
+            "en": "Save the finished chart deck as a PDF or an editable PowerPoint file.",
+            "zh": "将含图表的成稿保存为 PDF 或可编辑的 PowerPoint 文件。"
+          },
+          "alt": {
+            "en": "Presentation editor with a sample chart and the PDF and PPTX export controls.",
+            "zh": "演示文稿编辑器展示示例图表和 PDF、PPTX 导出选项。"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 24070,
+              "sha256": "85318098f6561de4064f37b1b876dba2bf787895c5d7505429d68545b5b872be"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T19:54:01.877Z"
+  }
+}
