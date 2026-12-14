@@ -1,0 +1,20 @@
+{
+  "client_id": "io.github.nimiplatform.deer-flow.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "image.generate",
+    "video.generate",
+    "music.generate",
+    "audio.synthesize",
+    "audio.transcribe"
+  ],
+  "stable_version": "2.3.0"
+}
