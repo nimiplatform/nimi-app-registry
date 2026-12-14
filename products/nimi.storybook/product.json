@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.storybook",
+  "slug": "storybook",
+  "display_name": "Storybook",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/nimiapp-storybook",
+  "repository_id": 1271381816,
+  "owner_id": 263632129,
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "nimi-official",
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
