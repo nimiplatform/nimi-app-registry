@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "292477b1897f25a332537beeb143d6db86855da33d8b56701fc63f50235c343b",
+  "revision": "ac6405fd5a4eb879a9c64361587b626434da461d89f975305fa0cd932554742b",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -462,6 +462,47 @@
         "desktop-universal": {
           "version": "0.1.13",
           "size": 2343646,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.storybook",
+      "slug": "storybook",
+      "publisher_id": "nimi-official",
+      "display_name": "Storybook",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.13",
+          "size": 2363945,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
