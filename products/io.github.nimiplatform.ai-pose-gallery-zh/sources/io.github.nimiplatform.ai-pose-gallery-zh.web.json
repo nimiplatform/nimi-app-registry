@@ -1,0 +1,15 @@
+{
+  "client_id": "io.github.nimiplatform.ai-pose-gallery-zh.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "image.generate"
+  ],
+  "stable_version": "2.0.2"
+}
