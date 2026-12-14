@@ -1,0 +1,16 @@
+{
+  "client_id": "io.github.nimiplatform.presenton.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "remote.tunnel"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "image.generate",
+    "text.embed"
+  ],
+  "stable_version": "0.9.12"
+}
