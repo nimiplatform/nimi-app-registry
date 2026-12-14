@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "f8e3d5a7684f64b56f9351b5de80424bdf7660b2fa8cd8ea18420ada68e11e62",
+  "revision": "a4110b2792cbe82e1160265bfe6ead3d242619183423a25b7d479194c1cb1737",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -996,10 +996,22 @@
       "slug": "shijing",
       "publisher_id": "nimi-official",
       "display_name": "ShiJing",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "ShiJing",
+        "zh": "时镜",
+        "zh-CN": "时镜"
+      },
+      "taglines": {
+        "en": "Explore your BaZi and Ziwei charts, then bring a question from everyday life.",
+        "zh": "看四柱、读紫微，再带着一个生活里的问题走进问镜。",
+        "zh-CN": "看四柱、读紫微，再带着一个生活里的问题走进问镜。"
+      },
+      "summaries": {
+        "en": "Deterministic Four Pillars, Ziwei, and 24 Solar Terms chart calculations paired with AI-assisted personal rhythm reflection.",
+        "zh": "结合四柱与节气等确定性排盘，提供个人节律观察与解读。",
+        "zh-CN": "结合四柱与节气等确定性排盘，提供个人节律观察与解读。"
+      },
+      "default_locale": "en",
       "origin": "nimi-official",
       "upstream": null,
       "distribution_modes": [
@@ -1021,15 +1033,17 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "self-reflection"
+      ],
+      "accent_color": "#40715D",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 2,
+      "updated_at": "2026-12-14T18:32:33.495Z",
+      "published_at": "2026-12-14T18:32:33.495Z",
       "blocked": false
     },
     {

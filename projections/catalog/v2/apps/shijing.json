@@ -5,10 +5,22 @@
     "slug": "shijing",
     "publisher_id": "nimi-official",
     "display_name": "ShiJing",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "ShiJing",
+      "zh": "时镜",
+      "zh-CN": "时镜"
+    },
+    "taglines": {
+      "en": "Explore your BaZi and Ziwei charts, then bring a question from everyday life.",
+      "zh": "看四柱、读紫微，再带着一个生活里的问题走进问镜。",
+      "zh-CN": "看四柱、读紫微，再带着一个生活里的问题走进问镜。"
+    },
+    "summaries": {
+      "en": "Deterministic Four Pillars, Ziwei, and 24 Solar Terms chart calculations paired with AI-assisted personal rhythm reflection.",
+      "zh": "结合四柱与节气等确定性排盘，提供个人节律观察与解读。",
+      "zh-CN": "结合四柱与节气等确定性排盘，提供个人节律观察与解读。"
+    },
+    "default_locale": "en",
     "origin": "nimi-official",
     "upstream": null,
     "distribution_modes": [
@@ -30,15 +42,17 @@
     "capabilities": [
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "lifestyle",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "self-reflection"
+    ],
+    "accent_color": "#40715D",
+    "surface_tone": "light",
+    "has_storefront": true,
+    "active_revision": 2,
+    "updated_at": "2026-12-14T18:32:33.495Z",
+    "published_at": "2026-12-14T18:32:33.495Z",
     "blocked": false
   },
   "publisher": {
@@ -76,5 +90,227 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "nimi.shijing",
+    "revision": 2,
+    "release": {
+      "tag": "storefront-shijing-v2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-shijing/rulesets/29506357",
+      "commit_sha": "cacf01e68e2aa6f0de52e001c43ac15a95af51a5",
+      "release_id": 482102474,
+      "release_url": "https://github.com/nimiplatform/nimiapp-shijing/releases/tag/storefront-shijing-v2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881095442,
+      "asset_name": "nimi.shijing-storefront-2.json",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-shijing/releases/download/storefront-shijing-v2/nimi.shijing-storefront-2.json",
+      "size": 17356,
+      "sha256": "42955a0ad11764256783b6bef39ca539ee94641e96831469f1b5d5a44efebf90",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/nimiapp-shijing/attestations/sha256:42955a0ad11764256783b6bef39ca539ee94641e96831469f1b5d5a44efebf90"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881095618,
+      "asset_name": "nimi.shijing-storefront-2-media.zip",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-shijing/releases/download/storefront-shijing-v2/nimi.shijing-storefront-2-media.zip",
+      "size": 1275968,
+      "sha256": "07da8208009db02daf44cd70f33c0bcf89be7396c580d363f4f4880f7758476e",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/nimiapp-shijing/attestations/sha256:07da8208009db02daf44cd70f33c0bcf89be7396c580d363f4f4880f7758476e"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "lifestyle",
+      "secondary_genres": [],
+      "tag_ids": [
+        "self-reflection"
+      ],
+      "brand": {
+        "accent_color": "#40715D",
+        "surface_tone": "light"
+      },
+      "locales": {
+        "en": {
+          "display_name": "ShiJing",
+          "tagline": "Explore your BaZi and Ziwei charts, then bring a question from everyday life.",
+          "summary": "Deterministic Four Pillars, Ziwei, and 24 Solar Terms chart calculations paired with AI-assisted personal rhythm reflection.",
+          "highlights_count": 3
+        },
+        "zh": {
+          "display_name": "时镜",
+          "tagline": "看四柱、读紫微，再带着一个生活里的问题走进问镜。",
+          "summary": "结合四柱与节气等确定性排盘，提供个人节律观察与解读。",
+          "highlights_count": 3
+        },
+        "zh-CN": {
+          "display_name": "时镜",
+          "tagline": "看四柱、读紫微，再带着一个生活里的问题走进问镜。",
+          "summary": "结合四柱与节气等确定性排盘，提供个人节律观察与解读。",
+          "highlights_count": 3
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 300986,
+            "sha256": "309eae2011e1b4125a8d02747331a85b07c2267748db1806149c495091122ee7"
+          },
+          "alt": {
+            "en": "ShiJing",
+            "zh": "时镜",
+            "zh-CN": "时镜"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 391422,
+            "sha256": "d7c0dcd6d0842a6d1afa2c36a6d2cbaf4b70a9c9b56ea5921156586b6ee85877"
+          },
+          "alt": {
+            "en": "A reader and a cat watch the sunrise over a mountain valley beneath a ring of moon phases.",
+            "zh": "读者和猫眺望山谷日出，天空中悬着一圈月相。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 346694,
+            "sha256": "3f70b9f2647eca5a216e59cb5ee1482742ebb764540020f359239e29f181d839"
+          },
+          "alt": {
+            "en": "A full moon and rings of stars hang above a reader, a cat and a valley reflected in moonlit water.",
+            "zh": "满月与星图悬在山谷上方，读者与猫并肩望向映着月光的水面。"
+          },
+          "focal_point": {
+            "x": 0.5,
+            "y": 0.35
+          }
+        },
+        "showcase": [
+          {
+            "id": "mingjing-bazi",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "A BaZi reading at a glance",
+              "zh": "一眼看懂本命总览"
+            },
+            "caption": {
+              "en": "This sample chart places the Ding Fire day master, the five elements and the current ten-year cycle side by side.",
+              "zh": "这份示例命盘把丁火日主、五行和当前大运放在同一张卡里。往下可以继续查看各个阶段。"
+            },
+            "alt": {
+              "en": "A green Destiny Mirror card titled Tending the Flame shows element labels and a ten-year cycle for ages 29 to 38.",
+              "zh": "命镜绿色卡片以「守火养光」为题，右侧列出五行和 29 至 38 岁的大运。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 49100,
+              "sha256": "d602ede4426457e26a9fbdb4d62d07b6a5d68ab51e80fa009588b8b1c80b1749"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1280,
+                "height": 720,
+                "size": 39368,
+                "sha256": "c79e2db50b8911e2a13cf2656360afdb1b698d7608c4407ce8951a0124c62981"
+              }
+            }
+          },
+          {
+            "id": "mingjing-ziwei",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Look inside a palace",
+              "zh": "从命宫读起"
+            },
+            "caption": {
+              "en": "The Life Palace is selected here. Choose a different palace to see which stars belong to it.",
+              "zh": "示例中选中了命宫。切换到其他宫位，右侧就会跟着显示对应星曜。"
+            },
+            "alt": {
+              "en": "The Ziwei chart appears on the left with the selected Life Palace and its stars detailed on the right.",
+              "zh": "左侧为紫微十二宫命盘，右侧展开所选命宫的主星和宫位说明。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 42474,
+              "sha256": "e01970050f03b37a12d2bc330f5af519bc8d6a3e3637841935f6f649584cf293"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1280,
+                "height": 720,
+                "size": 39484,
+                "sha256": "beff0269aabad2add3bb464f35cc55ea343605bbf0905697f21d4c343cf3e8da"
+              }
+            }
+          },
+          {
+            "id": "wenjing",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "One question for the next 30 days",
+              "zh": "接下来 30 天，工作和生活怎么安排？"
+            },
+            "caption": {
+              "en": "An example conversation about balancing work and rest offers a starting point for reflecting on the month ahead.",
+              "zh": "这段示例问答从工作和休息的安排聊起。读完后可以对照自己的日程，想想哪些地方需要调整。"
+            },
+            "alt": {
+              "en": "Consultation Mirror shows a question about work and personal rhythm, a reply and a sidebar of earlier questions.",
+              "zh": "问镜左侧是提问记录，右侧显示关于事业与身心节奏的问题和一段回复。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 35530,
+              "sha256": "0521dd1ef827a153e8048d72c0b397d5f902efdccd0684d429d56b21d3f9a786"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1280,
+                "height": 720,
+                "size": 28964,
+                "sha256": "1462254395f25f3533354ecf5b82cae45a4b793db7fd8fa65ebbd688c30dc374"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T18:32:33.495Z"
+    }
+  }
 }
