@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "ddbe679d75d9d2aabd92a43bbb6c8bfa0d01c48b0d3e0a15fc088ee253192547",
+  "revision": "25c11452490b85e5a6aa64103d25fcb93940cdc1d66858bc71895861779f8f89",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1932,6 +1932,63 @@
       "active_revision": 2,
       "updated_at": "2026-12-14T18:33:33.287Z",
       "published_at": "2026-12-14T18:33:33.287Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.toonflow-app",
+      "slug": "toonflow-app",
+      "publisher_id": "nimi-official",
+      "display_name": "Toonflow",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Toonflow",
+        "url": "https://github.com/HBAI-Ltd/Toonflow-app"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "2.0.5",
+          "size": 249004956,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "2.0.5",
+          "size": 301325955,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "image.generate",
+        "image.normal_map",
+        "text.generate",
+        "video.generate",
+        "vision.hand_landmarks"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
