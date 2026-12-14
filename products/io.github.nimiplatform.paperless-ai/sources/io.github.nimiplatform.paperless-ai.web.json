@@ -1,0 +1,17 @@
+{
+  "client_id": "io.github.nimiplatform.paperless-ai.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "text.embed",
+    "document.ocr"
+  ],
+  "stable_version": "4.8.5"
+}
