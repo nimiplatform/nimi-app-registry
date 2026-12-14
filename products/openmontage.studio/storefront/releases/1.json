@@ -1,0 +1,193 @@
+{
+  "schema_version": 2,
+  "app_id": "openmontage.studio",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-openmontage-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/OpenMontage/rulesets/29430348",
+    "commit_sha": "ca6f3284a1afe4f237e325ea9112cb80f588af51",
+    "release_id": 482100276,
+    "release_url": "https://github.com/nimiplatform/OpenMontage/releases/tag/storefront-openmontage-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881087264,
+    "asset_name": "openmontage.studio-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/OpenMontage/releases/download/storefront-openmontage-v1/openmontage.studio-storefront-1.json",
+    "size": 10583,
+    "sha256": "744af03636cebd69ead802d29072bff6d89315779804a41aa624c37e36dd5747",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/OpenMontage/attestations/sha256:744af03636cebd69ead802d29072bff6d89315779804a41aa624c37e36dd5747"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881087421,
+    "asset_name": "openmontage.studio-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/OpenMontage/releases/download/storefront-openmontage-v1/openmontage.studio-storefront-1-media.zip",
+    "size": 669070,
+    "sha256": "87ad3268e5f1e9ce59c4c1f174901159851b8ac36e6111adad2ce28b6afe59d3",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/OpenMontage/attestations/sha256:87ad3268e5f1e9ce59c4c1f174901159851b8ac36e6111adad2ce28b6afe59d3"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "video-media",
+    "secondary_genres": [
+      "creative-studio"
+    ],
+    "tag_ids": [
+      "video",
+      "audio",
+      "editing"
+    ],
+    "brand": {
+      "accent_color": "#EFAE45",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "OpenMontage",
+        "tagline": "Turn a brief into a narrated film, one scene at a time.",
+        "summary": "Produce narrated videos from source footage and generated media, with transcription, subtitles and local rendering powered by Nimi.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "OpenMontage",
+        "tagline": "把一段材料做成有画面、有旁白的短片。",
+        "summary": "先改剧本、审阅每个分镜和配图，试听旁白后再交给主电脑合成 720p 视频。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 229086,
+          "sha256": "2463d7cdf321cef450e8271c2b142ccb6933634bbe28ed4850946817170031db"
+        },
+        "alt": {
+          "en": "OpenMontage",
+          "zh": "OpenMontage"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1280,
+          "height": 720,
+          "size": 126204,
+          "sha256": "7f9400eaf75303a9a57013de9123ee62c7067d2000472669441d57d68ed9d90a"
+        },
+        "alt": {
+          "en": "A metal editing reel on an amber-lit cutting table.",
+          "zh": "暖色剪辑台上的金属胶片卷。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1960,
+          "height": 840,
+          "size": 140534,
+          "sha256": "0a6d70c73e062980baa6d0b6e779b7b8e539a112b7c9f83a533a73e5ac814e2b"
+        },
+        "alt": {
+          "en": "A strip of film curls past a reel on the right of a dark editing table.",
+          "zh": "深色剪辑台右侧，胶片从金属卷盘上舒展开来。"
+        },
+        "focal_point": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "render",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Play the finished film",
+            "zh": "播放完成的短片"
+          },
+          "caption": {
+            "en": "The Web studio receives the rendered paper-plane film from the primary PC.",
+            "zh": "主电脑完成《纸飞机的滑翔》后，可在网页制片台直接播放。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 40020,
+            "sha256": "0b3991df0ec996dd877d9aba578f46ddff02052ed47b90e236daf7735cf6fd63"
+          },
+          "alt": {
+            "en": "Web studio preview of the red paper-plane film.",
+            "zh": "网页制片台中红色纸飞机的成片预览。"
+          }
+        },
+        {
+          "id": "storyboard",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Review a scene",
+            "zh": "审阅单个分镜"
+          },
+          "caption": {
+            "en": "Open a scene to edit its script, inspect the picture, and review the narration.",
+            "zh": "打开分镜，校对剧本、检查配图并试听旁白。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 945,
+            "size": 101832,
+            "sha256": "1d940859c7a93bfa711b663f858430ca36e523e4064532bd6f4afc00e087f419"
+          },
+          "alt": {
+            "en": "Scene inspector with an illustration and its editable narration.",
+            "zh": "场景审阅面板展示配图与可修改的旁白。"
+          }
+        },
+        {
+          "id": "captions",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Edit subtitle cues",
+            "zh": "校准字幕时间"
+          },
+          "caption": {
+            "en": "Match subtitle timings to the recorded narration and choose the on-screen placement.",
+            "zh": "对照旁白修改每条字幕的时间和显示位置。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 30090,
+            "sha256": "425259065fd22b93f9cb9a238df4b69c0046a00112fe6561893d8403669853e7"
+          },
+          "alt": {
+            "en": "Subtitle editor with cue times and placement options.",
+            "zh": "字幕编辑器中的起止时间与位置设置。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T19:53:06.698Z"
+  }
+}
