@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { crc32 } from 'node:zlib';
 import { loadValidators, validatePullRequestTransition } from '../scripts/registry-validation.mjs';
-import { readProducts, projectSources, projectionPath } from '../scripts/hosted-products.mjs';
+import { readProducts, projectSources } from '../scripts/hosted-products.mjs';
 import { verifyHostedBundle } from '../scripts/hosted-release-verification.mjs';
 
 const schemaRoot = fileURLToPath(new URL('../schema/', import.meta.url));
@@ -107,7 +107,7 @@ test('the same PR can admit a typed hosted source and its first version; later r
   };
   const project = async () => {
     const data = await readProducts(root, validators);
-    await projectSources(root, data.projections, true);
+    await projectSources(root, data.snapshot, true);
     return data;
   };
   await write(stem + 'product.json', product);
@@ -150,7 +150,11 @@ test('the same PR can admit a typed hosted source and its first version; later r
   };
   await write(stem + 'product.json', product);
   const data = await project();
-  assert.equal(data.projections.get(projectionPath('clients', id)).source.status, 'paused');
+  assert.equal(data.snapshot.clients[id].status, 'paused');
+  assert.equal(data.clients.get(id).source.status, 'active');
+  assert.deepEqual(await read('projections/realm/snapshot.json'), {
+    schema_version: 1, clients: { [id]: { ...data.clients.get(id).source, status: 'paused' } },
+  });
   const paused = commit();
   assert.equal((await check(rollback, paused)).mode, 'hosted-review');
   await write(stem + 'web/releases/1.0.0.json', { ...release('1.0.0'), size: 6000 });

@@ -1,4 +1,4 @@
-import { seedCatalog, refreshCatalog } from './catalog-fixture.mjs';
+import { seedCatalog, seedRealmSnapshot, refreshCatalog } from './catalog-fixture.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, rmSync, readFileSync, writeFileSync } from 'node:fs';
@@ -247,6 +247,7 @@ test('App-owned storage accepts the published app-tools disclosure contract', as
 test('approved target cannot carry Runtime-owned provenance revision', async (t) => {
   const root = mkdtempSync(path.join(os.tmpdir(), 'nimi-registry-provenance-owner-test-'));
   t.after(() => rmSync(root, { recursive: true, force: true }));
+  seedRealmSnapshot(root);
   const candidateValue = candidate();
   candidateValue.targets[0].provenance_revision = candidateValue.release.commit_sha;
   const descriptorValue = descriptor(candidateValue, 'e'.repeat(40));
@@ -266,6 +267,7 @@ test('Release asset locator cannot escape its exact tag or add path segments', a
   ]) {
     const root = mkdtempSync(path.join(os.tmpdir(), 'nimi-registry-asset-locator-test-'));
     t.after(() => rmSync(root, { recursive: true, force: true }));
+    seedRealmSnapshot(root);
     const candidateValue = candidate();
     candidateValue.targets[0].asset_name = 'evil.nimiapp';
     candidateValue.targets[0].asset_url = `${candidateValue.source.repository}/releases/download/${candidateValue.release.tag}/${relativeAsset}`;

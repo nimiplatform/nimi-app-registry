@@ -19,7 +19,21 @@ A human maintainer reviews the exact source and assets, including the product re
 
 ## Remote application sources
 
-Product identities and permanent public slugs are reviewed under `products/<app_id>/product.json`. Per-source records in `sources/<client_id>.json` produce bounded, commit-pinned Realm projections. Development sources, Android association hosts and official management sources retain their exact qualifications. A hosted Web source derives its origin from the approved slug and uses the root callback.
+Product identities and permanent public slugs are reviewed under `products/<app_id>/product.json`. Per-source records in `sources/<client_id>.json` produce one Realm snapshot. A hosted Web source derives its origin from the approved slug and uses the root callback. Web clients sharing an origin must belong to the same product.
+
+### Update the Realm snapshot
+
+Run `pnpm project:sources` and `pnpm check` after changing a reviewed source or product policy. Include `projections/realm/snapshot.json` in the PR when its generated contents change. It contains `schema_version: 1` and a `clients` object keyed by sorted client ID. Each value retains the reviewed source facts, including Android association data and management roles where applicable. A product's active kill switch makes all its clients appear paused. Realm derives browser origins from the active Web clients.
+
+The check rejects stale output and extra files in `projections/realm/`. Private Android development schemes are limited to `node scripts/project-sources.mjs --write --local` in a development checkout. Public checks and publication reject them. A same-repository PR changing the generator may include its regenerated snapshot alongside tests, workflows and documentation. Keep reviewed inputs and catalog changes in separate PRs.
+
+### Publish to Realm
+
+After a snapshot change reaches `main`, **Publish Realm snapshot** validates that commit and signs a single S3-compatible PUT to the R2 object `realm/snapshot.json`. It adds `repository: "nimiplatform/nimi-app-registry"` and the full commit SHA as `revision` during upload. The snapshot must contain at least one client and fit within 4 MiB. The publisher sets `Cache-Control: no-cache`, then reads the public HTTPS object without credentials and verifies the exact bytes. A redirect, upload failure or stale response fails the job.
+
+Configure the GitHub environment `realm-snapshot-publish` for deployments from `main` only. Set variables `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_REGISTRY_BUCKET` and `CLOUDFLARE_REGISTRY_PUBLIC_URL` (the full URL `https://registry.nimi.ai/realm/snapshot.json`). Store the S3 credentials as environment secrets `CLOUDFLARE_R2_ACCESS_KEY_ID` and `CLOUDFLARE_R2_SECRET_ACCESS_KEY`. Grant [R2 Object Read & Write](https://developers.cloudflare.com/r2/platform/troubleshooting/#object-level-api-tokens-fail-against-the-rest-api) for this bucket only. Keep the public URL available without redirects and respect the object's cache policy.
+
+Pull-request validation and hosted Web notification use no R2 credentials. To republish after fixing delivery or configuration, run **Publish Realm snapshot** manually on `main`. Uploads run one at a time and skip superseded snapshots.
 
 ### Publish a hosted Web version
 
@@ -88,7 +102,7 @@ new approved source record by themselves.
   semantically identical; formatting or key order is not a change.
 - A current maintainer changes a product's `kill_switch` in an independent
   policy pull request and increments its revision by one. Run `pnpm run project:sources`
-  to include the affected Realm projections and any existing native index row in the same commit.
+  to include any resulting changes to the Realm snapshot and the existing native index row in the same commit.
   This also works for a Web-only product. An active switch states a reason
   naming the version, the misstated field and the actual difference, for
   example `v0.1.6 declares content_descriptors as empty; the App provides

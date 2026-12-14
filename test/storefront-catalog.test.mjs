@@ -9,7 +9,7 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { PNG } from 'pngjs';
 import { validatePublishedAppInfo } from '../scripts/app-info-validation.mjs';
-import { readProducts } from '../scripts/hosted-products.mjs';
+import { projectSources, readProducts } from '../scripts/hosted-products.mjs';
 import {
   loadValidators,
   validatePullRequestTransition,
@@ -375,6 +375,7 @@ test('real Git native release finalization PR allows regenerated catalog project
     verification_tier: 'community',
   });
   const baseState = await readProducts(root, validators);
+  await projectSources(root, baseState.snapshot, true);
   const baseIndex = JSON.parse(await readFile(path.join(root, 'index.json'), 'utf8'));
   await projectCatalog(root, await compileCatalog(root, baseState, baseIndex, validators), true);
   const baseSha = commit(root, 'base with storefront taxonomy and catalog projections');
@@ -687,6 +688,7 @@ test('bundled v2 products project bundled distribution_modes, home filters block
   await writeJson(bundledRoot, 'products/nimi.bundled-demo/product.json', bundledFixture);
 
   const bundledState = await readProducts(bundledRoot, validators);
+  await projectSources(bundledRoot, bundledState.snapshot, true);
   const bundledIndex = JSON.parse(await readFile(path.join(bundledRoot, 'index.json'), 'utf8'));
   const bundledOutputs = await compileCatalog(bundledRoot, bundledState, bundledIndex, validators);
   await projectCatalog(bundledRoot, bundledOutputs, true);

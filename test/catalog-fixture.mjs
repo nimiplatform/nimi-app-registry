@@ -5,7 +5,13 @@ import { fileURLToPath } from 'node:url';
 
 const projector = fileURLToPath(new URL('../scripts/project-catalog.mjs', import.meta.url));
 
+export function seedRealmSnapshot(root) {
+  mkdirSync(path.join(root, 'projections/realm'), { recursive: true });
+  writeFileSync(path.join(root, 'projections/realm/snapshot.json'), JSON.stringify({ schema_version: 1, clients: {} }, null, 2) + '\n');
+}
+
 export function seedCatalog(root, namespace) {
+  seedRealmSnapshot(root);
   mkdirSync(path.join(root, 'storefront'), { recursive: true });
   mkdirSync(path.join(root, 'publishers'), { recursive: true });
   copyFileSync(new URL('../storefront/taxonomy.json', import.meta.url), path.join(root, 'storefront/taxonomy.json'));
