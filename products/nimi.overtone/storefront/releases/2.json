@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.overtone",
+  "revision": 2,
+  "release": {
+    "tag": "storefront-overtone-v2",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-overtone/rulesets/29506352",
+    "commit_sha": "05291b7632aefe6a13ed9ad9dce6296640020747",
+    "release_id": 482102322,
+    "release_url": "https://github.com/nimiplatform/nimiapp-overtone/releases/tag/storefront-overtone-v2",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881094795,
+    "asset_name": "nimi.overtone-storefront-2.json",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-overtone/releases/download/storefront-overtone-v2/nimi.overtone-storefront-2.json",
+    "size": 30977,
+    "sha256": "8138dc9ef6cbb495d59ce4a883df1015a5bbe4c812a63f0e4ac8f73f6e370274",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-overtone/attestations/sha256:8138dc9ef6cbb495d59ce4a883df1015a5bbe4c812a63f0e4ac8f73f6e370274"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881094947,
+    "asset_name": "nimi.overtone-storefront-2-media.zip",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-overtone/releases/download/storefront-overtone-v2/nimi.overtone-storefront-2-media.zip",
+    "size": 1097233,
+    "sha256": "0a42d2f1ec997eed37c352853d451b5efb9c5ab5bd324da25216e3b4f0b09895",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-overtone/attestations/sha256:0a42d2f1ec997eed37c352853d451b5efb9c5ab5bd324da25216e3b4f0b09895"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "audio-music",
+    "secondary_genres": [],
+    "tag_ids": [
+      "audio"
+    ],
+    "brand": {
+      "accent_color": "#3346D3",
+      "surface_tone": "vivid"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Nimi Overtone",
+        "tagline": "Explore a sound, shape a chorus and compare two takes at the same beat.",
+        "summary": "AI music studio powered by your personal Runtime—explore musical directions on a 2D sound coordinate pad, arrange full songs and lyrics, A/B audition takes, edit ABC/MIDI scores, and run stem separation, transcription, and voice conversion.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "Nimi Overtone",
+        "tagline": "在声音坐标上找灵感，细调副歌，再切换两版录音听听差别。",
+        "summary": "以个人 Runtime 为核心的 AI 音乐创作工坊：通过声音坐标探索多方向灵感、编排完整曲目与歌词、A/B 对比试听、编辑 ABC/MIDI 乐谱，并支持分轨、转谱与参考录音换声。",
+        "highlights_count": 3
+      },
+      "zh-CN": {
+        "display_name": "Nimi Overtone",
+        "tagline": "在声音坐标上找灵感，细调副歌，再切换两版录音听听差别。",
+        "summary": "以个人 Runtime 为核心的 AI 音乐创作工坊：通过声音坐标探索多方向灵感、编排完整曲目与歌词、A/B 对比试听、编辑 ABC/MIDI 乐谱，并支持分轨、转谱与参考录音换声。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 230981,
+          "sha256": "7542bc699f1a9683089e2b4138423d6aa3f70d6e1650cdb2e11e3da2c5b55078"
+        },
+        "alt": {
+          "en": "Nimi Overtone",
+          "zh": "Nimi Overtone",
+          "zh-CN": "Nimi Overtone"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1600,
+          "height": 900,
+          "size": 189822,
+          "sha256": "5d6c83cc4895d2ae028fedcda5a6fe17f27533170e03c6e45033cfff86660cae"
+        },
+        "alt": {
+          "en": "A glass sphere rests on the crest of a wave of blue, violet and orange light.",
+          "zh": "一颗玻璃球停在波峰上，透明波纹从蓝紫色渐变为橙红色。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 138362,
+          "sha256": "c241333dbb15c3218cfac27342221d3e3ca92b0d3d376f65b4dabd9c2f41b0d9"
+        },
+        "alt": {
+          "en": "Ribbons of orange and blue light flow into a large metal audio dial.",
+          "zh": "蓝色与橙色光带汇聚成一枚金属音量旋钮。"
+        },
+        "focal_point": {
+          "x": 0.81,
+          "y": 0.51
+        }
+      },
+      "showcase": [
+        {
+          "id": "audio-lab",
+          "kind": "poster",
+          "target_carrier": "all",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "A train in the rain",
+            "zh": "雨夜里的列车"
+          },
+          "caption": {
+            "en": "One scene inspires three directions. Move the point on the blue pad to explore how much energy and surprise you want.",
+            "zh": "同一个雨夜场景可以走向三种曲风。在蓝色坐标盘上移动光点，试试不同的能量和意外感。"
+          },
+          "alt": {
+            "en": "A blue sound pad sits beside three direction cards and controls for separating vocals from a recording.",
+            "zh": "蓝色声音坐标盘旁列出三个曲风方向，右侧打开了录音分轨面板。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 109874,
+            "sha256": "b74543884a8ee5b42bd2a81708ff4a41fbfbe2db9e5508efaaba5287af1dee36"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 95740,
+              "sha256": "bc74fd26249f7cdc3cf00f5c32c90d3ac41eba189be55172bbb2f0041b5d2384"
+            }
+          }
+        },
+        {
+          "id": "song-arrangement",
+          "kind": "poster",
+          "target_carrier": "all",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Inside the first chorus",
+            "zh": "打开第一段副歌"
+          },
+          "caption": {
+            "en": "Select a section in the song outline to edit its sound notes and lyrics without losing sight of the surrounding sections.",
+            "zh": "在编排栏点选一段，单独调整配器说明和歌词，同时对照前后的主歌与过渡段。"
+          },
+          "alt": {
+            "en": "The first chorus is highlighted in a seven-section outline above two text fields and a playback waveform.",
+            "zh": "七段式编排中高亮第一段副歌，下方显示声音说明、歌词编辑区和播放波形。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 85006,
+            "sha256": "1a7ed0c03075b0d9abf01adc98537a6a36cf768f10f6685fbc75b62781a94586"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 69934,
+              "sha256": "5747615e604d74d6249f84349b89f78d09f05d1da335d1de8037e22dc5cb318e"
+            }
+          }
+        },
+        {
+          "id": "ab-audition-trim",
+          "kind": "poster",
+          "target_carrier": "all",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Keep the part you like",
+            "zh": "留下喜欢的那一段"
+          },
+          "caption": {
+            "en": "Compare two takes, then listen to the selection from 18 to 62 seconds before exporting a separate clip.",
+            "zh": "对照两版录音，试听第 18 秒到第 62 秒之间的选段，满意后再单独导出。"
+          },
+          "alt": {
+            "en": "A and B are assigned in the recordings panel. The waveform has start and end fields set to 18 and 62 seconds.",
+            "zh": "录音列表上方已选定 A、B 两版，波形下方的裁剪起止时间为 18 秒和 62 秒。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 95504,
+            "sha256": "856faaa25c88b123415252ada999f99f4d78ef7f3c172fa8ee8a501403fbbf05"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 80064,
+              "sha256": "2d2a06c43f507e6022da56a76b3231c8ec7ca2d645766027d228ceb1bd31caa7"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T18:28:25.250Z"
+  }
+}

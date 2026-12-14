@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "9a70545f9a256fa72034d0097ad905bcaf13d0058f2ab493396aa15c731d0810",
+  "revision": "5e0229acaf1a7b7dc52a6c945c3bcd3c54cd41d8453ee52b92f451258ce70d7a",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -610,10 +610,22 @@
       "slug": "overtone",
       "publisher_id": "nimi-official",
       "display_name": "Nimi Overtone",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Nimi Overtone",
+        "zh": "Nimi Overtone",
+        "zh-CN": "Nimi Overtone"
+      },
+      "taglines": {
+        "en": "Explore a sound, shape a chorus and compare two takes at the same beat.",
+        "zh": "在声音坐标上找灵感，细调副歌，再切换两版录音听听差别。",
+        "zh-CN": "在声音坐标上找灵感，细调副歌，再切换两版录音听听差别。"
+      },
+      "summaries": {
+        "en": "AI music studio powered by your personal Runtime—explore musical directions on a 2D sound coordinate pad, arrange full songs and lyrics, A/B audition takes, edit ABC/MIDI scores, and run stem separation, transcription, and voice conversion.",
+        "zh": "以个人 Runtime 为核心的 AI 音乐创作工坊：通过声音坐标探索多方向灵感、编排完整曲目与歌词、A/B 对比试听、编辑 ABC/MIDI 乐谱，并支持分轨、转谱与参考录音换声。",
+        "zh-CN": "以个人 Runtime 为核心的 AI 音乐创作工坊：通过声音坐标探索多方向灵感、编排完整曲目与歌词、A/B 对比试听、编辑 ABC/MIDI 乐谱，并支持分轨、转谱与参考录音换声。"
+      },
+      "default_locale": "en",
       "origin": "nimi-official",
       "upstream": null,
       "distribution_modes": [
@@ -639,15 +651,17 @@
         "music.transcribe",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "audio-music",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "audio"
+      ],
+      "accent_color": "#3346D3",
+      "surface_tone": "vivid",
+      "has_storefront": true,
+      "active_revision": 2,
+      "updated_at": "2026-12-14T18:28:25.250Z",
+      "published_at": "2026-12-14T18:28:25.250Z",
       "blocked": false
     },
     {
