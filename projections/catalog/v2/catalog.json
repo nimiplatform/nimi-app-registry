@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "85aa67a8f92ebf954843e2d5f97cf85fb63ea424028df6d13d164bd9b75d2b8a",
+  "revision": "83abcbd30c2085065f589e4d4de4658e5a22bb5d52dc56ecbd6642d8e9aa180d",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -118,6 +118,50 @@
         "audio.synthesize",
         "text.generate",
         "vision.locate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.opencut",
+      "slug": "opencut",
+      "publisher_id": "nimi-official",
+      "display_name": "OpenCut",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "OpenCut",
+        "url": "https://github.com/OpenCut-app/OpenCut"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.0",
+          "size": 5212115,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "audio.transcribe"
       ],
       "primary_genre": null,
       "secondary_genres": [],
