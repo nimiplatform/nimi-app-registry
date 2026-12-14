@@ -621,6 +621,31 @@
           "path": "descriptors/io.github.nimiplatform.ai-pose-gallery-zh/2.0.2.json"
         }
       }
+    },
+    "io.github.nimiplatform.anything-llm": {
+      "display_name": "AnythingLLM",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "AnythingLLM",
+        "url": "https://github.com/Mintplex-Labs/anything-llm"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.anything-llm@1.20.3",
+          "path": "descriptors/io.github.nimiplatform.anything-llm/1.20.3.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.anything-llm@1.20.3",
+          "path": "descriptors/io.github.nimiplatform.anything-llm/1.20.3.json"
+        }
+      }
     }
   }
 }

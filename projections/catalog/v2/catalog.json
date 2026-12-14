@@ -1,7 +1,64 @@
 {
   "schema_version": 2,
-  "revision": "e52c2e1c6d9a58e5bf4944fa60d8628f50d69ea75925da735e6142775086482b",
+  "revision": "c24b9efe53bccc0aaba8014bf35bb92684f7def67af94b748aad719fc77fb30e",
   "products": [
+    {
+      "app_id": "io.github.nimiplatform.anything-llm",
+      "slug": "anything-llm",
+      "publisher_id": "nimi-official",
+      "display_name": "AnythingLLM",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "AnythingLLM",
+        "url": "https://github.com/Mintplex-Labs/anything-llm"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "1.20.3",
+          "size": 655335584,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "1.20.3",
+          "size": 764641740,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "image.generate",
+        "text.embed",
+        "text.generate",
+        "text.rerank"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
       "slug": "bolt-diy",
