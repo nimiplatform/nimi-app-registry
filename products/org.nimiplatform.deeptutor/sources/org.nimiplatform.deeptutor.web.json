@@ -1,0 +1,19 @@
+{
+  "client_id": "org.nimiplatform.deeptutor.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "remote.tunnel"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "text.embed",
+    "audio.synthesize",
+    "audio.transcribe",
+    "image.generate",
+    "video.generate"
+  ],
+  "stable_version": "1.6.24"
+}
