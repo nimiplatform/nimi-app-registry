@@ -51,6 +51,23 @@
           "path": "descriptors/nimi.realm-world-studio/0.1.9.json"
         }
       }
+    },
+    "nimi.realm-persona-studio": {
+      "display_name": "Realm Persona Studio",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "nimi-official",
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "nimi.realm-persona-studio@0.1.9",
+          "path": "descriptors/nimi.realm-persona-studio/0.1.9.json"
+        }
+      }
     }
   }
 }

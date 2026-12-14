@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.realm-persona-studio",
+  "slug": "realm-persona-studio",
+  "display_name": "Realm Persona Studio",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/nimiapp-realm-persona-studio",
+  "repository_id": 1273007265,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "nimi-official",
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

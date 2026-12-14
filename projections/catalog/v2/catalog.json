@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "f6967934e04737d1fa51ec403c4d76709c401f48dd0ec94802f957b930b77bb9",
+  "revision": "f09937bbcf095a4010d33f977a6c1be34386418a1ffcbaf2a55355b313275242",
   "products": [
     {
       "app_id": "nimi.inscape",
@@ -75,6 +75,49 @@
         "audio.voice.convert",
         "music.generate",
         "music.transcribe",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.realm-persona-studio",
+      "slug": "realm-persona-studio",
+      "publisher_id": "nimi-official",
+      "display_name": "Realm Persona Studio",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.9",
+          "size": 791313,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "image.generate",
         "text.generate"
       ],
       "primary_genre": null,
