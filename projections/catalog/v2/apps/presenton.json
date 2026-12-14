@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.presenton",
+    "slug": "presenton",
+    "publisher_id": "nimi-official",
+    "display_name": "Presenton",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Presenton",
+      "url": "https://github.com/presenton/presenton"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.9.12",
+        "size": 700983930,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.9.12",
+        "size": 782628157,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "image.generate",
+      "text.embed",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/nimiplatform/presenton",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.9.12",
+      "app_info": {
+        "asset_id": 878168079,
+        "asset_name": "io.github.nimiplatform.presenton-0.9.12-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.12/io.github.nimiplatform.presenton-0.9.12-macos-aarch64.app-info.json",
+        "size": 109638,
+        "sha256": "2cc436e0388527cc3472a162d82c0840480d317d3f85514f1403a3a7044bf5f8"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.9.12",
+      "app_info": {
+        "asset_id": 878168138,
+        "asset_name": "io.github.nimiplatform.presenton-0.9.12-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.12/io.github.nimiplatform.presenton-0.9.12-windows-x86_64.app-info.json",
+        "size": 109639,
+        "sha256": "a3d19c546b8407b3c9f2dd9dd8cff246def09e37ee3aa0477797a9ea153ed94c"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

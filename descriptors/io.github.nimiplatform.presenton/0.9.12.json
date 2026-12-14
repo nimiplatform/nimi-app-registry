@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.presenton@0.9.12",
+  "publisher_submission": {
+    "pull_number": 222,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.presenton/0.9.12.json",
+    "head_sha": "ab7aa72f7895c13d1a66105b0a4eb41e02b829fc"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-14T19:04:00.357Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.presenton",
+    "display_name": "Presenton",
+    "version": "0.9.12",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/presenton",
+      "license": {
+        "spdx_expression": "Apache-2.0",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "23d6fd64bfcbd46b331098ed89454717fd1719faccbf632f8234b962aa43ed1a"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.9.12",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/presenton/rulesets/24907490",
+      "commit_sha": "3cabc93d75e4509f131a92271c1de1065c041832",
+      "release_id": 481188582,
+      "release_url": "https://github.com/nimiplatform/presenton/releases/tag/v0.9.12",
+      "release_notes_url": "https://github.com/nimiplatform/presenton/releases/tag/v0.9.12",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 878168185,
+      "asset_name": "io.github.nimiplatform.presenton-0.9.12.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.12/io.github.nimiplatform.presenton-0.9.12.candidate.json",
+      "size": 2108,
+      "sha256": "065dc9e0ca3dbd15ed30cef3cbcc9a720f4edc1df3e43a08fe454b07024473c9"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "image.generate",
+      "text.embed"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "10 MB–10 GB depending on imported media",
+          "path_pattern": "~/Library/Application Support/Presenton Nimi/workspaces/",
+          "purpose": "Presentation databases, templates, uploaded documents, generated images and document retrieval caches, partitioned by the Nimi-managed App workspace identifier"
+        },
+        {
+          "expected_size_band": "10 MB–10 GB depending on imported media",
+          "path_pattern": "%APPDATA%/Presenton Nimi/workspaces/",
+          "purpose": "Windows presentation databases, templates, uploaded documents, generated images and document retrieval caches, partitioned by the Nimi-managed App workspace identifier"
+        },
+        {
+          "expected_size_band": "Up to hundreds of MB per presentation",
+          "path_pattern": "User-selected download destinations",
+          "purpose": "Exported PDF and PPTX presentations"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "presentations",
+        "images",
+        "export",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 878165124,
+        "asset_name": "io.github.nimiplatform.presenton-0.9.12-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.12/io.github.nimiplatform.presenton-0.9.12-macos-aarch64.nimiapp",
+        "size": 700983930,
+        "sha256": "4cd3ca30070480a9b97bf608106356a76f3a12aa6b8b161538c08fbe386461fb",
+        "app_info": {
+          "asset_id": 878168079,
+          "asset_name": "io.github.nimiplatform.presenton-0.9.12-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.12/io.github.nimiplatform.presenton-0.9.12-macos-aarch64.app-info.json",
+          "size": 109638,
+          "sha256": "2cc436e0388527cc3472a162d82c0840480d317d3f85514f1403a3a7044bf5f8"
+        },
+        "runtime_entry": "payload/presenton-shell.app/Contents/MacOS/presenton-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/presenton/attestations/sha256:4cd3ca30070480a9b97bf608106356a76f3a12aa6b8b161538c08fbe386461fb"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 878166833,
+        "asset_name": "io.github.nimiplatform.presenton-0.9.12-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.12/io.github.nimiplatform.presenton-0.9.12-windows-x86_64.nimiapp",
+        "size": 782628157,
+        "sha256": "a4a8499903f04b8701387688c30d09255a41d6d16b69bb4ac526bcfc9509760d",
+        "app_info": {
+          "asset_id": 878168138,
+          "asset_name": "io.github.nimiplatform.presenton-0.9.12-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.12/io.github.nimiplatform.presenton-0.9.12-windows-x86_64.app-info.json",
+          "size": 109639,
+          "sha256": "a3d19c546b8407b3c9f2dd9dd8cff246def09e37ee3aa0477797a9ea153ed94c"
+        },
+        "runtime_entry": "payload/presenton-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/presenton/attestations/sha256:a4a8499903f04b8701387688c30d09255a41d6d16b69bb4ac526bcfc9509760d"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "unmoderated-shared-content"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}

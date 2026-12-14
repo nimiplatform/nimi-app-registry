@@ -646,6 +646,31 @@
           "path": "descriptors/io.github.nimiplatform.anything-llm/1.20.3.json"
         }
       }
+    },
+    "io.github.nimiplatform.presenton": {
+      "display_name": "Presenton",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Presenton",
+        "url": "https://github.com/presenton/presenton"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.presenton@0.9.12",
+          "path": "descriptors/io.github.nimiplatform.presenton/0.9.12.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.presenton@0.9.12",
+          "path": "descriptors/io.github.nimiplatform.presenton/0.9.12.json"
+        }
+      }
     }
   }
 }

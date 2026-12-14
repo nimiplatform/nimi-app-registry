@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "c24b9efe53bccc0aaba8014bf35bb92684f7def67af94b748aad719fc77fb30e",
+  "revision": "cecc51a98df7372192d9df13543001813b66d0407af7bb018a38bbd1bc504598",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1265,6 +1265,60 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:29:25.266Z",
       "published_at": "2026-12-14T18:29:25.266Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.presenton",
+      "slug": "presenton",
+      "publisher_id": "nimi-official",
+      "display_name": "Presenton",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Presenton",
+        "url": "https://github.com/presenton/presenton"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.9.12",
+          "size": 700983930,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.9.12",
+          "size": 782628157,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "image.generate",
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {

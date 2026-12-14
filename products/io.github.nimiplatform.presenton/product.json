@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.presenton",
+  "slug": "presenton",
+  "display_name": "Presenton",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/presenton",
+  "repository_id": 1389453758,
+  "owner_id": 263632129,
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Presenton",
+    "url": "https://github.com/presenton/presenton"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
