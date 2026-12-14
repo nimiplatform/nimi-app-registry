@@ -1,0 +1,106 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.nextchat",
+    "slug": "nextchat",
+    "publisher_id": "nimi-official",
+    "display_name": "NextChat",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "NextChat",
+      "url": "https://github.com/ChatGPTNextWeb/NextChat"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "2.16.2",
+        "size": 134720489,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "2.16.2",
+        "size": 172967132,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "image.generate",
+      "realtime.interact",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/NextChat",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "2.16.2",
+      "app_info": {
+        "asset_id": 879576151,
+        "asset_name": "io.github.nimiplatform.nextchat-2.16.2-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.2/io.github.nimiplatform.nextchat-2.16.2-macos-aarch64.app-info.json",
+        "size": 100441,
+        "sha256": "a24980d14f5617b1ce9e29f7b1bfb87757b629e419b7667fecbecd4922044ac1"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "2.16.2",
+      "app_info": {
+        "asset_id": 879576253,
+        "asset_name": "io.github.nimiplatform.nextchat-2.16.2-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.2/io.github.nimiplatform.nextchat-2.16.2-windows-x86_64.app-info.json",
+        "size": 100442,
+        "sha256": "d568a839a3493ad17b49535ccf1d62ae0626743cc1e1c84e42efbb444e8ba240"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

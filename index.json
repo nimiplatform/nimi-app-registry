@@ -312,6 +312,31 @@
           "path": "descriptors/ai.nimi.openwhispr/1.12.8.json"
         }
       }
+    },
+    "io.github.nimiplatform.nextchat": {
+      "display_name": "NextChat",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "NextChat",
+        "url": "https://github.com/ChatGPTNextWeb/NextChat"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.nextchat@2.16.2",
+          "path": "descriptors/io.github.nimiplatform.nextchat/2.16.2.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.nextchat@2.16.2",
+          "path": "descriptors/io.github.nimiplatform.nextchat/2.16.2.json"
+        }
+      }
     }
   }
 }
