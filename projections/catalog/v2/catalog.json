@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "47ee4e55235c5fd7c36f2c6cd328b794277e5f303a3394849251f24a76298aab",
+  "revision": "2cba374edfb0f67b6fbcef286fecf4ce442ff6d71c8a385f4caee718b376e8af",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1450,10 +1450,19 @@
       "slug": "presenton",
       "publisher_id": "nimi-official",
       "display_name": "Presenton",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Presenton",
+        "zh": "Presenton"
+      },
+      "taglines": {
+        "en": "Shape a brief into an editable slide deck.",
+        "zh": "从一段想法开始，做出可编辑的演示文稿。"
+      },
+      "summaries": {
+        "en": "Create slides from a short brief or a document, refine their text and layouts, and export PowerPoint or PDF from your PC workspace.",
+        "zh": "输入主题或导入文档，逐页修改文字与版式，从电脑工作区导出 PowerPoint 或 PDF。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Presenton",
@@ -1489,15 +1498,19 @@
         "text.embed",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "creativity",
+        "editing",
+        "text"
+      ],
+      "accent_color": "#754FF5",
+      "surface_tone": "vivid",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:54:01.877Z",
+      "published_at": "2026-12-14T19:54:01.877Z",
       "blocked": false
     },
     {
