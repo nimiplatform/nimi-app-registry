@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "1393cc29b687e977b9684ec6d2f5735e683ea1d07230e7613fe20f4f21833084",
+  "revision": "a6876ea348d708ffd360f183dc22fdfc768c7b3c59cdff790797ddb456abac97",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1013,7 +1013,8 @@
         "url": "https://github.com/OpenMontageInc/OpenMontage"
       },
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [

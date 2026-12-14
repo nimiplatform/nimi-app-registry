@@ -1,0 +1,33 @@
+{
+  "client_id": "openmontage.studio.web",
+  "source": {
+    "kind": "web",
+    "source_revision": 1,
+    "status": "active",
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "image.generate",
+      "audio.synthesize",
+      "audio.transcribe",
+      "video.generate",
+      "music.generate"
+    ],
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-hosted-release",
+      "decided_at": "2026-12-14T19:12:44.278Z"
+    },
+    "role": "app",
+    "origin": "https://openmontage.nimi.xyz",
+    "redirect_uri": "https://openmontage.nimi.xyz/",
+    "app_id": "openmontage.studio",
+    "display_name": "OpenMontage",
+    "publisher": "nimiplatform"
+  }
+}
