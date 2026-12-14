@@ -5,10 +5,19 @@
     "slug": "deeptutor",
     "publisher_id": "nimi-official",
     "display_name": "DeepTutor",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "DeepTutor",
+      "zh": "DeepTutor"
+    },
+    "taglines": {
+      "en": "Study a problem from question to explanation",
+      "zh": "从一道题开始，读懂每一步"
+    },
+    "summaries": {
+      "en": "Ask questions, study readings with citations and keep the explanations worth revisiting in your PC learning workspace.",
+      "zh": "围绕问题和材料提问，查看带出处的解释，再把值得复习的答案整理到电脑上的学习笔记中。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "DeepTutor",
@@ -28,15 +37,20 @@
       "text.generate",
       "video.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "research-learning",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "learning",
+      "research",
+      "notes",
+      "text"
+    ],
+    "accent_color": "#367CA2",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T19:58:34.592Z",
+    "published_at": "2026-12-14T19:58:34.592Z",
     "blocked": false
   },
   "publisher": {
@@ -119,5 +133,248 @@
       "intended_audience": "general"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "org.nimiplatform.deeptutor",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-deeptutor-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/DeepTutor/rulesets/29430333",
+      "commit_sha": "cbef7f432edfe7de1e01c0705131f8ab76c1899b",
+      "release_id": 482101154,
+      "release_url": "https://github.com/nimiplatform/DeepTutor/releases/tag/storefront-deeptutor-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881090637,
+      "asset_name": "org.nimiplatform.deeptutor-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/DeepTutor/releases/download/storefront-deeptutor-v1/org.nimiplatform.deeptutor-storefront-1.json",
+      "size": 9716,
+      "sha256": "730f0ce51c946dfd3f08273df5dcde3e7a619c4795a68149dd59dbdc11f957e4",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/DeepTutor/attestations/sha256:730f0ce51c946dfd3f08273df5dcde3e7a619c4795a68149dd59dbdc11f957e4"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881090843,
+      "asset_name": "org.nimiplatform.deeptutor-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/DeepTutor/releases/download/storefront-deeptutor-v1/org.nimiplatform.deeptutor-storefront-1-media.zip",
+      "size": 665368,
+      "sha256": "9fcb56707f05cade91451f5172d02c145664fda6144c580b6e5400bb64c8b88d",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/DeepTutor/attestations/sha256:9fcb56707f05cade91451f5172d02c145664fda6144c580b6e5400bb64c8b88d"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "research-learning",
+      "secondary_genres": [],
+      "tag_ids": [
+        "learning",
+        "research",
+        "notes",
+        "text"
+      ],
+      "brand": {
+        "accent_color": "#367CA2",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "DeepTutor",
+          "tagline": "Study a problem from question to explanation",
+          "summary": "Ask questions, study readings with citations and keep the explanations worth revisiting in your PC learning workspace.",
+          "highlights_count": 3
+        },
+        "zh": {
+          "display_name": "DeepTutor",
+          "tagline": "从一道题开始，读懂每一步",
+          "summary": "围绕问题和材料提问，查看带出处的解释，再把值得复习的答案整理到电脑上的学习笔记中。",
+          "highlights_count": 3
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 164474,
+            "sha256": "0ab64a2d725c9abe0657d5a7f05cf6b3cbf65bb1954ef937d44fa77c6deb214d"
+          },
+          "alt": {
+            "en": "DeepTutor",
+            "zh": "DeepTutor"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 45070,
+            "sha256": "36102a989bab8dafea3aa14b8d066a2e6757ff27e98cc397c490a5c1666ae8e1"
+          },
+          "alt": {
+            "en": "DeepTutor wordmark beside a worksheet with six sample trays.",
+            "zh": "DeepTutor 标志旁展示一张含六个样本托盘的学习单。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 2240,
+            "height": 960,
+            "size": 27408,
+            "sha256": "f780c56f930916fcfd83597d091228d0cc34bc329dad64bf682f6632a377555a"
+          },
+          "focal_point": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "alt": {
+            "en": "A blue study sheet illustrates the grouping of eighteen samples into six trays.",
+            "zh": "深蓝色学习单展示十八个样本分入六个托盘的过程。"
+          }
+        },
+        "showcase": [
+          {
+            "id": "rock-trays",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 56614,
+              "sha256": "a7a8b56f27388b8e9e2022f68e6d62ca896d8ab6eeb3098103a8edbc080aaa2b"
+            },
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Group the rock samples",
+              "zh": "给岩石样本分组"
+            },
+            "caption": {
+              "en": "A browser question reaches the PC learning workspace. The answer adds 12 and 6, then divides the samples among six trays.",
+              "zh": "网页上的问题由电脑学习工作区完成。答案先把 12 和 6 相加，再算出需要六个托盘。"
+            },
+            "alt": {
+              "en": "DeepTutor conversation showing 18 samples divided into groups of three.",
+              "zh": "DeepTutor 对话展示将 18 个样本每三个分为一组的计算过程。"
+            }
+          },
+          {
+            "id": "grounded-qa",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 67726,
+              "sha256": "7068346cb5811bc55ca94be382d0b5abfbef410905c46ab3898ea503e496a92e"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1280,
+                "height": 720,
+                "size": 68364,
+                "sha256": "63230480c71a02adb809807d105ea63b0da665061939a8b72c0ee2a919689b9b"
+              }
+            },
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Read an answer alongside its sources",
+              "zh": "从答案回到文献"
+            },
+            "caption": {
+              "en": "The study assistant uses notes about signal processing to explain time and frequency resolution.",
+              "zh": "学习助手围绕信号处理笔记解释时间与频率分辨率。"
+            },
+            "alt": {
+              "en": "The study assistant uses notes about signal processing to explain time and frequency resolution.",
+              "zh": "学习助手围绕信号处理笔记解释时间与频率分辨率。"
+            }
+          },
+          {
+            "id": "co-writer",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 69088,
+              "sha256": "ed68fc0fd0beefd53a628ef4df7635891a022bb1eb1d79cb615e69f6a4e5fd09"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1280,
+                "height": 720,
+                "size": 64586,
+                "sha256": "a9a5d32fc3654823fb0f13e2c12dd76bace4917410468b37a7fad3c7a4a9b022"
+              }
+            },
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Write up a derivation",
+              "zh": "写下推导过程"
+            },
+            "caption": {
+              "en": "A lab report in Co-Writer combines prose, a display equation and a comparison table.",
+              "zh": "协同写作中的实验报告同时包含文字、公式和对照表。"
+            },
+            "alt": {
+              "en": "A lab report in Co-Writer combines prose, a display equation and a comparison table.",
+              "zh": "协同写作中的实验报告同时包含文字、公式和对照表。"
+            }
+          },
+          {
+            "id": "notebooks",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 54328,
+              "sha256": "806cd4c76dcd459b55db05aa17b8d901558125786147a157754b99f74aeee22c"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1280,
+                "height": 720,
+                "size": 45550,
+                "sha256": "e6c23bbd9ec7220a90ef772e35ab777247ba68fc7d2d64a2dbbd2c6243ff13ad"
+              }
+            },
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Revisit saved explanations",
+              "zh": "重读收藏的解释"
+            },
+            "caption": {
+              "en": "A notebook groups saved work by subject for later review.",
+              "zh": "笔记本按主题整理已保存的学习内容，方便日后复习。"
+            },
+            "alt": {
+              "en": "A notebook groups saved work by subject for later review.",
+              "zh": "笔记本按主题整理已保存的学习内容，方便日后复习。"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T19:58:34.592Z"
+    }
+  }
 }
