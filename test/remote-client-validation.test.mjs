@@ -1,14 +1,14 @@
 import { seedCatalog, refreshCatalog } from './catalog-fixture.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
-import { validatePullRequestTransition, validateRegistryTree } from '../scripts/registry-validation.mjs';
+import { loadValidators, validatePullRequestTransition, validateRegistryTree } from '../scripts/registry-validation.mjs';
 import { validateRemoteClientFacts, validateRemoteClientTransition } from '../scripts/remote-client-validation.mjs';
-import { projectionPath } from '../scripts/hosted-products.mjs';
+import { projectSources, readProducts, realmSnapshotPath } from '../scripts/hosted-products.mjs';
 import { classifyChangedPaths } from '../scripts/validate-registry.mjs';
 
 const schemaRoot = fileURLToPath(new URL('../schema/', import.meta.url));
@@ -31,17 +31,12 @@ function setup(t) {
   mkdirSync(path.join(dir,'sources'),{recursive:true});
   writeFileSync(path.join(dir,'product.json'),JSON.stringify(fixtureProduct));
   const write = value => {
+    const snapshot = empty();
     for (const [id, {app_id, publisher, display_name, ...source}] of Object.entries(value.clients)) {
       writeFileSync(path.join(dir,'sources',id+'.json'),JSON.stringify({ client_id:id,...source }));
-      const clientFile=path.join(root,projectionPath('clients',id));
-      mkdirSync(path.dirname(clientFile),{recursive:true});
-      writeFileSync(clientFile,JSON.stringify({client_id:id,source:{app_id,publisher,display_name,...source}}));
-      if(source.kind === 'web') {
-        const originFile=path.join(root,projectionPath('origins',source.origin));
-        mkdirSync(path.dirname(originFile),{recursive:true});
-        writeFileSync(originFile, JSON.stringify({origin:source.origin,active:source.status==='active'}));
-      }
+      snapshot.clients[id] = { ...source, app_id, display_name, publisher };
     }
+    writeFileSync(path.join(root, realmSnapshotPath), JSON.stringify(snapshot, null, 2) + '\n');
   };
   const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', windowsHide: true }).trim();
   writeFileSync(path.join(root, 'index.json'), JSON.stringify({ schema_version: 1, apps: {} }));
@@ -49,8 +44,49 @@ function setup(t) {
   refreshCatalog(root);
   git('init', '-q'); git('config', 'user.name', 'Test'); git('config', 'user.email', 'test@example.invalid');
   const commit = () => { git('add', '.'); git('-c', 'core.hooksPath=', 'commit', '-qm', 'test'); return git('rev-parse', 'HEAD'); };
-  return { root, write, commit };
+  return { root, write, commit, fixtureProduct };
 }
+
+test('one deterministic Realm snapshot preserves client facts and refuses stale or extra files', async t => {
+  const { root, write } = setup(t);
+  const clients = {
+    'publisher.editor.z': registration(),
+    'publisher.editor.a': { ...registration(), status: 'paused' },
+  };
+  write({ clients });
+  const { snapshot } = await readProducts(root, await loadValidators(schemaRoot));
+  assert.deepEqual(snapshot, { schema_version: 1, clients });
+  assert.deepEqual(Object.keys(snapshot.clients), ['publisher.editor.a', 'publisher.editor.z']);
+  await assert.rejects(projectSources(root, snapshot), /Incorrect Realm snapshot/);
+  await projectSources(root, snapshot, true);
+  await projectSources(root, snapshot);
+  const target = path.join(root, realmSnapshotPath);
+  const original = readFileSync(target);
+  await projectSources(root, snapshot, true);
+  assert.deepEqual(readFileSync(target), original);
+  writeFileSync(target, JSON.stringify({ ...snapshot, revision: 'a'.repeat(40) }, null, 2) + '\n');
+  await assert.rejects(validateRegistryTree(root, { schemaRoot }), /Incorrect Realm snapshot/);
+  const extra = path.join(root, 'projections/realm/extra.json');
+  writeFileSync(extra, 'keep me');
+  for (const regenerate of [false, true])
+    await assert.rejects(projectSources(root, snapshot, regenerate), /Unexpected Realm projection/);
+  assert.equal(readFileSync(extra, 'utf8'), 'keep me');
+});
+
+test('a paused web origin still belongs to one product', async t => {
+  const { root, write, fixtureProduct } = setup(t);
+  write({ clients: { 'publisher.editor.web': { ...registration(), status: 'paused' } } });
+  const other = path.join(root, 'products/publisher.other');
+  mkdirSync(path.join(other, 'sources'), { recursive: true });
+  writeFileSync(path.join(other, 'product.json'), JSON.stringify({
+    ...fixtureProduct, app_id: 'publisher.other', slug: 'other',
+  }));
+  const { app_id, publisher, display_name, ...source } = registration();
+  writeFileSync(path.join(other, 'sources/publisher.other.web.json'), JSON.stringify({
+    client_id: 'publisher.other.web', ...source,
+  }));
+  await assert.rejects(validateRegistryTree(root, { schemaRoot }), /Web origin assigned to multiple products/);
+});
 
 test('remote admission uses the same Registry review actor and cannot be smuggled into another transition', async t => {
   const { root, write, commit } = setup(t);

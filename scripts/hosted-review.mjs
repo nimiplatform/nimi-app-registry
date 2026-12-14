@@ -1,5 +1,5 @@
 import { isDeepStrictEqual as equal } from 'node:util';
-import { admittedClient } from './hosted-products.mjs';
+import { admittedClient, realmSnapshotPath } from './hosted-products.mjs';
 import { validateRemoteClientTransition } from './remote-client-validation.mjs';
 
 const zeroPolicy = { active: false, revision: 0, reason: null };
@@ -25,7 +25,7 @@ export function validateHostedTransition(changes, state, context, before, after)
   let otherChanges = false;
   for (const change of changes) {
     const name = change.path;
-    if (name.startsWith('projections/realm/') || name === 'index.json') continue;
+    if (name === realmSnapshotPath || name === 'index.json') continue;
     const match =
       /^products\/([^/]+)\/(product\.json|sources\/([^/]+)\.json|web\/releases\/([^/]+)\.json)$/.exec(name);
     if (!match || change.status === 'D')

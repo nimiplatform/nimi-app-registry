@@ -1,0 +1,67 @@
+name: Publish Realm snapshot
+
+on:
+  push:
+    branches: [main]
+    paths: ['projections/realm/snapshot.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    if: github.repository == 'nimiplatform/nimi-app-registry' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+
+  publish:
+    needs: validate
+    runs-on: ubuntu-latest
+    environment: realm-snapshot-publish
+    concurrency:
+      group: realm-snapshot-publish
+      queue: max
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Skip superseded snapshots after acquiring the publish slot
+        id: revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+          newer=$(git rev-list --first-parent -1 "$GITHUB_SHA..origin/main" -- projections/realm/snapshot.json)
+          if [[ -n "$newer" ]]; then
+            echo "A newer snapshot is already on main at $newer."
+          elif [[ "$GITHUB_RUN_ATTEMPT" -gt 1 && "$GITHUB_SHA" != "$(git rev-parse origin/main)" ]]; then
+            echo "Use workflow_dispatch on main to republish the current revision."
+          else
+            echo 'current=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Upload and verify the public Realm snapshot
+        if: steps.revision.outputs.current == 'true'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_REGISTRY_BUCKET: ${{ vars.CLOUDFLARE_REGISTRY_BUCKET }}
+          CLOUDFLARE_REGISTRY_PUBLIC_URL: ${{ vars.CLOUDFLARE_REGISTRY_PUBLIC_URL }}
+          CLOUDFLARE_R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
+          CLOUDFLARE_R2_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}
+        run: node scripts/publish-realm-snapshot.mjs

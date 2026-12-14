@@ -10,7 +10,7 @@ import addFormats from 'ajv-formats';
 import parseSpdxExpression from 'spdx-expression-parse';
 import { diffSafetyProfiles } from '@nimiplatform/app-tools/safety-profile';
 import { validateHostedTransition } from './hosted-review.mjs';
-import { readProducts, projectSources } from './hosted-products.mjs';
+import { readProducts, projectSources, realmSnapshotPath } from './hosted-products.mjs';
 import { compileCatalog, projectCatalog } from './storefront-catalog.mjs';
 import { isCatalogProjection, storefrontReviewKind, validateStorefrontTransition } from './storefront-review.mjs';
 
@@ -471,7 +471,7 @@ export async function validateRegistryTree(root, options = {}) {
     const frozen = await readJsonFile(frozenFile);
     if (!state.products.size || !sameSemanticValue(frozen.clients, Object.fromEntries([...state.clients].map(([id,x])=>[id,x.source])))) fail('Legacy source table must be migrated without changing reviewed identities');
   }
-  await projectSources(resolvedRoot, state.projections);
+  await projectSources(resolvedRoot, state.snapshot);
 
   const submissionPaths = await listJsonFiles(resolvedRoot, 'submissions');
   if (!options.allowSubmissions && submissionPaths.length !== 0) fail('Registry main must not retain publisher submission files');
@@ -597,7 +597,7 @@ export async function validatePullRequestTransition(options) {
   const migratedBase = gitOutput(gitRoot, ['ls-tree', '-d', '--name-only', baseSha, '--', 'products']) === 'products';
   if (frozenBase && !migratedBase && changes.some(c=>c.path.startsWith('products/'))) {
     if (!maintainerPermissions.has(context.finalizerPermission) || !changes.every(c=>c.status === 'A' &&
-      (/^products\/[^/]+\/(product\.json|sources\/[^/]+\.json)$/.test(c.path) || c.path.startsWith('projections/realm/')))) fail('A migration can add only existing reviewed facts');
+      (/^products\/[^/]+\/(product\.json|sources\/[^/]+\.json)$/.test(c.path) || c.path === realmSnapshotPath))) fail('A migration can add only existing reviewed facts');
     const state = await readProducts(root, validators);
     await validateRegistryTree(root, { schemaRoot });
     return { mode: 'hosted-review', owners: [...state.products.values()].map(x=>x.product), releases: [] };
@@ -612,7 +612,7 @@ export async function validatePullRequestTransition(options) {
   const nativeData = changes.some(c => c.path.startsWith('descriptors/') || c.path.startsWith('submissions/'));
   if (!nativeData && changes.some(c => c.path.startsWith('products/') || c.path.startsWith('projections/'))) {
     const state = await readProducts(root, validators);
-    await projectSources(root, state.projections);
+    await projectSources(root, state.snapshot);
     if (existsSync(path.join(root, 'storefront/taxonomy.json'))) {
       const index = readJsonAt(gitRoot, headSha, 'index.json', 'index.json');
       await projectCatalog(root, await compileCatalog(root, state, index, validators));
