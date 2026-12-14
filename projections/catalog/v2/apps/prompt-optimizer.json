@@ -5,10 +5,19 @@
     "slug": "prompt-optimizer",
     "publisher_id": "nimi-official",
     "display_name": "Prompt Optimizer",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Prompt Optimizer",
+      "zh": "Prompt Optimizer 提示词优化器"
+    },
+    "taglines": {
+      "en": "Revise a prompt, then test both versions on the same task.",
+      "zh": "改一句提示词，用同一道题检验改写的效果。"
+    },
+    "summaries": {
+      "en": "Draft prompts, compare versions and models, and generate images or video. Keep the prompts worth reusing in Favorites.",
+      "zh": "把想法写成提示词，比较不同版本和模型的回答。在图像和视频工作区生成作品，把值得复用的提示词存入收藏。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "Prompt Optimizer",
@@ -35,15 +44,23 @@
       "text.generate",
       "video.generate"
     ],
-    "primary_genre": null,
-    "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "primary_genre": "creative-studio",
+    "secondary_genres": [
+      "video-media"
+    ],
+    "tag_ids": [
+      "editing",
+      "text",
+      "image",
+      "video",
+      "creativity"
+    ],
+    "accent_color": "#8E46DC",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T18:42:52.843Z",
+    "published_at": "2026-12-14T18:42:52.843Z",
     "blocked": false
   },
   "publisher": {
@@ -81,5 +98,208 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.prompt-optimizer",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-prompt-optimizer-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/prompt-optimizer/rulesets/29455047",
+      "commit_sha": "9d6bc6aed3b09cf16d0cb3fea7307bbeb7627e84",
+      "release_id": 482102689,
+      "release_url": "https://github.com/nimiplatform/prompt-optimizer/releases/tag/storefront-prompt-optimizer-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881096258,
+      "asset_name": "io.github.nimiplatform.prompt-optimizer-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/prompt-optimizer/releases/download/storefront-prompt-optimizer-v1/io.github.nimiplatform.prompt-optimizer-storefront-1.json",
+      "size": 12094,
+      "sha256": "97a74327149bd1e77ac769c64bf172284fdd6c5f5f3aed20f10a33ac5bb5df52",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/prompt-optimizer/attestations/sha256:97a74327149bd1e77ac769c64bf172284fdd6c5f5f3aed20f10a33ac5bb5df52"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881096389,
+      "asset_name": "io.github.nimiplatform.prompt-optimizer-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/prompt-optimizer/releases/download/storefront-prompt-optimizer-v1/io.github.nimiplatform.prompt-optimizer-storefront-1-media.zip",
+      "size": 723811,
+      "sha256": "152ef8ab4af59c01e69b2e4795ce0584fe5d847593a45130675d9d83451de234",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/prompt-optimizer/attestations/sha256:152ef8ab4af59c01e69b2e4795ce0584fe5d847593a45130675d9d83451de234"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "creative-studio",
+      "secondary_genres": [
+        "video-media"
+      ],
+      "tag_ids": [
+        "editing",
+        "text",
+        "image",
+        "video",
+        "creativity"
+      ],
+      "brand": {
+        "accent_color": "#8E46DC",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Prompt Optimizer",
+          "tagline": "Revise a prompt, then test both versions on the same task.",
+          "summary": "Draft prompts, compare versions and models, and generate images or video. Keep the prompts worth reusing in Favorites.",
+          "highlights_count": 3
+        },
+        "zh": {
+          "display_name": "Prompt Optimizer 提示词优化器",
+          "tagline": "改一句提示词，用同一道题检验改写的效果。",
+          "summary": "把想法写成提示词，比较不同版本和模型的回答。在图像和视频工作区生成作品，把值得复用的提示词存入收藏。",
+          "highlights_count": 3
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 178367,
+            "sha256": "032a2459b03d7ca82494b6f6a948447f10af60e9c99efea5d7ec0aa3bbfd2e4d"
+          },
+          "alt": {
+            "en": "Prompt Optimizer",
+            "zh": "Prompt Optimizer 提示词优化器"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 92168,
+            "sha256": "51125e96e558b9f1847430836cdd91e6ebdb8a7c6c9461f8fe79c7917dd59259"
+          },
+          "alt": {
+            "en": "The Prompt Optimizer wordmark and violet emblem on a field of fine curved lines.",
+            "zh": "细密弧线上排列的 Prompt Optimizer 名称与紫色标志。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 87666,
+            "sha256": "89b9df65685c31d1e54014ea076aebcb285f7946065e6e7c7c45ba263c7404b3"
+          },
+          "focal_point": {
+            "x": 0.78,
+            "y": 0.49
+          },
+          "alt": {
+            "en": "Fine lines converge on the glowing Prompt Optimizer emblem on a stack of violet cards.",
+            "zh": "深紫色卡片上，细弧线汇入发光的提示词优化器标志。"
+          }
+        },
+        "showcase": [
+          {
+            "id": "web-comparison",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1360,
+              "height": 765,
+              "size": 69268,
+              "sha256": "df07ca0be37442fab1c22e46af0c176e2a1e8ab56eef4d785587da49991c0d56"
+            },
+            "title": {
+              "en": "Compare two invitations in your browser",
+              "zh": "在网页里对照两份邀请"
+            },
+            "caption": {
+              "en": "A fictional bird walk puts two drafts to the test. Compare what each invitation says about the meeting place, binoculars and rain.",
+              "zh": "用一场虚构的观鸟活动测试原稿和改稿，比较两份邀请如何交代地点、装备和雨天安排。"
+            },
+            "alt": {
+              "en": "The web workspace shows a bird-walk brief and its rewrite beside two generated invitations, each giving a meeting point and a rain plan.",
+              "zh": "网页工作区左侧是观鸟活动的原始提示和改写，右侧并列展示两份含集合地点及雨天安排的邀请。"
+            }
+          },
+          {
+            "id": "workspace",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1920,
+              "height": 1080,
+              "size": 118020,
+              "sha256": "2de3aff1d823162d178038837c8cc80a634d474593902bbbd95e038d8fef9007"
+            },
+            "title": {
+              "en": "Revise a library event prompt",
+              "zh": "为图书馆活动改写提示词"
+            },
+            "caption": {
+              "en": "Desktop capture of a sample spring reading event. A brief invitation request becomes a prompt specifying its audience, tone, and goal.",
+              "zh": "桌面实拍。用社区图书馆春季阅读活动作示例，将一句邀请需求优化为包含读者、语气和目标的提示词。"
+            },
+            "alt": {
+              "en": "The prompt editing workspace in Prompt Optimizer.",
+              "zh": "Prompt Optimizer 中的提示词编辑工作区。"
+            }
+          },
+          {
+            "id": "variable-prompt",
+            "kind": "poster",
+            "target_carrier": "all",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 88272,
+              "sha256": "eb892be2fea16d70241f4645d3c2f5f499896b5184fd270dc2ddee495b0101cd"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 88532,
+                "sha256": "64658ed310791e6f25aff792d0d7e45b3be07acf6561f1034d744b878dee78a5"
+              }
+            },
+            "title": {
+              "en": "One prompt for different readers",
+              "zh": "会随读者改变的提示词"
+            },
+            "caption": {
+              "en": "An example of a variable prompt. Change the reader or topic and use the same prompt to test a new brief.",
+              "zh": "变量模板的写法示例。更改读者或主题，可用同一句提示词测试另一组内容。"
+            },
+            "alt": {
+              "en": "A sample prompt with reader and topic placeholders and two sets of example values.",
+              "zh": "一张印有读者与主题变量的示例提示词，以及两组可替换的取值。"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T18:42:52.843Z"
+    }
+  }
 }
