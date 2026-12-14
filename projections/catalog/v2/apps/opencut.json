@@ -5,10 +5,19 @@
     "slug": "opencut",
     "publisher_id": "nimi-official",
     "display_name": "OpenCut",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "OpenCut",
+      "zh": "OpenCut"
+    },
+    "taglines": {
+      "en": "Cut video, mix audio and caption speech on one timeline.",
+      "zh": "在同一条时间线上剪视频、混音、制作字幕。"
+    },
+    "summaries": {
+      "en": "Edit video and audio on a multitrack timeline and turn speech into editable captions.",
+      "zh": "在同一条时间线上剪辑视频与音频，并将语音转为可编辑字幕。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "OpenCut",
@@ -33,15 +42,22 @@
     "capabilities": [
       "audio.transcribe"
     ],
-    "primary_genre": null,
-    "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "primary_genre": "video-media",
+    "secondary_genres": [
+      "creative-studio"
+    ],
+    "tag_ids": [
+      "video",
+      "audio",
+      "editing",
+      "local-first"
+    ],
+    "accent_color": "#6BB9CF",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T18:40:40.136Z",
+    "published_at": "2026-12-14T18:40:40.136Z",
     "blocked": false
   },
   "publisher": {
@@ -79,5 +95,173 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.opencut",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-opencut-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/OpenCut/rulesets/29462450",
+      "commit_sha": "ca001becf22c186ad0a2175604385fc56914e0ac",
+      "release_id": 482100459,
+      "release_url": "https://github.com/nimiplatform/OpenCut/releases/tag/storefront-opencut-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881087930,
+      "asset_name": "io.github.nimiplatform.opencut-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/OpenCut/releases/download/storefront-opencut-v1/io.github.nimiplatform.opencut-storefront-1.json",
+      "size": 5954,
+      "sha256": "8b6ebd1fdccf5b04bdac4e4fa26e079fb45f8c2f7fafa03ff6d5a03df7e9d599",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/OpenCut/attestations/sha256:8b6ebd1fdccf5b04bdac4e4fa26e079fb45f8c2f7fafa03ff6d5a03df7e9d599"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881088049,
+      "asset_name": "io.github.nimiplatform.opencut-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/OpenCut/releases/download/storefront-opencut-v1/io.github.nimiplatform.opencut-storefront-1-media.zip",
+      "size": 697709,
+      "sha256": "3e17f50d512afb7f39a11f5f6b7a1257b521330cdeff7aca688876beae8f88b8",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/OpenCut/attestations/sha256:3e17f50d512afb7f39a11f5f6b7a1257b521330cdeff7aca688876beae8f88b8"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "video-media",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "video",
+        "audio",
+        "editing",
+        "local-first"
+      ],
+      "brand": {
+        "accent_color": "#6BB9CF",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "OpenCut",
+          "tagline": "Cut video, mix audio and caption speech on one timeline.",
+          "summary": "Edit video and audio on a multitrack timeline and turn speech into editable captions.",
+          "highlights_count": 2
+        },
+        "zh": {
+          "display_name": "OpenCut",
+          "tagline": "在同一条时间线上剪视频、混音、制作字幕。",
+          "summary": "在同一条时间线上剪辑视频与音频，并将语音转为可编辑字幕。",
+          "highlights_count": 2
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 6596,
+            "sha256": "2e03a20d7c53d42ed5ed52caacd116d52e7e8a11a7f883be3da4aa65b305c63f"
+          },
+          "alt": {
+            "en": "OpenCut mark",
+            "zh": "OpenCut 图标"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1280,
+            "height": 720,
+            "size": 121735,
+            "sha256": "2ccbc7a96acd41e53878f62008b87a966c9d8bc336430d6d1340b7ef9fa247d5"
+          },
+          "alt": {
+            "en": "OpenCut above a segmented timeline",
+            "zh": "OpenCut 标志与分段时间线"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1680,
+            "height": 720,
+            "size": 119095,
+            "sha256": "83c49129b798a48234bf0ca83fbc319424c4027f713a262dc3b2fd4feb4e5d10"
+          },
+          "focal_point": {
+            "x": 0.72,
+            "y": 0.5
+          },
+          "alt": {
+            "en": "OpenCut mark above a filmstrip and audio waveform",
+            "zh": "OpenCut 标志下方的影片轨与声音波形"
+          }
+        },
+        "showcase": [
+          {
+            "id": "captions",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1280,
+              "height": 720,
+              "size": 285074,
+              "sha256": "5430900ec28dc6153bea1157ce20337d0d99a889fed0a7e03c349bac6538512e"
+            },
+            "title": {
+              "en": "Edit captions against the picture",
+              "zh": "对照画面校对字幕"
+            },
+            "caption": {
+              "en": "Four timed captions generated from the sample clip's spoken audio in OpenCut.",
+              "zh": "这段示例旁白实际生成了四段定时字幕，可在时间线上逐段编辑。"
+            },
+            "alt": {
+              "en": "The browser editor shows a video preview and four generated captions on the text track.",
+              "zh": "浏览器编辑器显示视频预览和文字轨上的四段生成字幕。"
+            }
+          },
+          {
+            "id": "timeline",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1600,
+              "height": 900,
+              "size": 164127,
+              "sha256": "b4e61abea6f16329e87b3435e850c479f974750f31280f4e58d2cb3945a02a91"
+            },
+            "title": {
+              "en": "Your cut on the timeline",
+              "zh": "时间线上的剪辑"
+            },
+            "caption": {
+              "en": "A sample project in the OpenCut desktop editor.",
+              "zh": "OpenCut 桌面编辑器中的示例项目。"
+            },
+            "alt": {
+              "en": "OpenCut timeline and preview in a sample project",
+              "zh": "示例工程的时间线与预览区"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T18:40:40.136Z"
+    }
+  }
 }
