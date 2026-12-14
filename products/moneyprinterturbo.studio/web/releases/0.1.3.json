@@ -1,0 +1,81 @@
+{
+  "app_id": "moneyprinterturbo.studio",
+  "client_id": "moneyprinterturbo.studio.web",
+  "version": "0.1.3",
+  "source_revision": 1,
+  "commit_sha": "34ced00e1c364f57a349f46989c06130482c60db",
+  "release_id": 481246235,
+  "asset_id": 878398484,
+  "size": 123019,
+  "sha256": "099178fb6d1c5db781c0e4076bcb994ed36ff8570b46d0dbd4d026d071e2026b",
+  "app_access": [
+    "runtime.consume",
+    "remote.tunnel",
+    "integration.provide"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "text.embed",
+    "audio.synthesize",
+    "audio.transcribe",
+    "voice.create",
+    "image.generate",
+    "video.generate",
+    "music.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "video",
+          "publication_control": "user-confirmed"
+        }
+      ],
+      "risk_features": [
+        "realistic-voice-replication"
+      ],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
