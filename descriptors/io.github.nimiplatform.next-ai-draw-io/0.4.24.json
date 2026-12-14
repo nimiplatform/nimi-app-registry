@@ -1,5 +1,27 @@
 {
   "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.next-ai-draw-io@0.4.24",
+  "publisher_submission": {
+    "pull_number": 189,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.next-ai-draw-io/0.4.24.json",
+    "head_sha": "6b568fc2922f5dd493e6f0af6e59fbed13e0cc4a"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-14T18:15:13.948Z"
+    }
+  },
   "candidate": {
     "app_id": "io.github.nimiplatform.next-ai-draw-io",
     "display_name": "Next AI Draw.io",

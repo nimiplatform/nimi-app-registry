@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.next-ai-draw-io",
+  "slug": "next-ai-draw-io",
+  "display_name": "Next AI Draw.io",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/next-ai-draw-io",
+  "repository_id": 1369370542,
+  "owner_id": 263632129,
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Next AI Draw.io",
+    "url": "https://github.com/DayuanJiang/next-ai-draw-io"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
