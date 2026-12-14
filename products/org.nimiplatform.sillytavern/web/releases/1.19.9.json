@@ -1,0 +1,80 @@
+{
+  "app_id": "org.nimiplatform.sillytavern",
+  "client_id": "org.nimiplatform.sillytavern.web",
+  "version": "1.19.9",
+  "source_revision": 1,
+  "commit_sha": "669688c6fd7006f7056efdb3d83340264dd7e417",
+  "release_id": 481215703,
+  "asset_id": 878270824,
+  "size": 15169054,
+  "sha256": "b35da30c58aaefa27ce9e11fe21df5d7bf3f55675bf326ab87f1de14a61f585c",
+  "app_access": [
+    "runtime.consume",
+    "remote.tunnel"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "text.embed",
+    "image.generate",
+    "audio.synthesize",
+    "audio.transcribe",
+    "text.decide"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "automatic"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [
+      "sexual-content",
+      "violence",
+      "strong-language",
+      "unmoderated-shared-content"
+    ],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "adult"
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-hosted-release",
+    "decided_at": "2026-12-14T19:42:49.538Z"
+  }
+}

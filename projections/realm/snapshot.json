@@ -641,6 +641,36 @@
       "app_id": "org.nimiplatform.deeptutor",
       "display_name": "DeepTutor",
       "publisher": "nimiplatform"
+    },
+    "org.nimiplatform.sillytavern.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume",
+        "remote.tunnel"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "text.embed",
+        "image.generate",
+        "audio.synthesize",
+        "audio.transcribe",
+        "text.decide"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-14T19:42:49.538Z"
+      },
+      "role": "app",
+      "origin": "https://sillytavern.nimi.xyz",
+      "redirect_uri": "https://sillytavern.nimi.xyz/",
+      "app_id": "org.nimiplatform.sillytavern",
+      "display_name": "SillyTavern",
+      "publisher": "nimiplatform"
     }
   }
 }
