@@ -11,7 +11,8 @@
   "license": "Apache-2.0",
   "visibility": "public",
   "distribution_modes": [
-    "desktop"
+    "desktop",
+    "hosted-web"
   ],
   "origin": "nimi-official",
   "kill_switch": {

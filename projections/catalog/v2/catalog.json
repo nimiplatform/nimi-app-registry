@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "b78e3faef950663cffcd69a0346271b8e7c6848b51811bf1fe6552fcc4b1cc84",
+  "revision": "72e958958601c7f8aee17e9f8e3295308c7aa777cd20e998a26ef1f069f52339",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1739,7 +1739,8 @@
       "origin": "nimi-official",
       "upstream": null,
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
