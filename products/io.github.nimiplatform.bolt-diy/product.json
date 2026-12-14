@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.bolt-diy",
+  "slug": "bolt-diy",
+  "display_name": "bolt.diy",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/bolt.diy",
+  "repository_id": 1479665983,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "bolt.diy",
+    "url": "https://github.com/stackblitz-labs/bolt.diy"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

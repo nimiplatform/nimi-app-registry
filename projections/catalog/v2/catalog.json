@@ -1,7 +1,51 @@
 {
   "schema_version": 2,
-  "revision": "751d74df374716941346ba565ea362fecb496806cf862ebae8df2241d02a8c7a",
+  "revision": "85aa67a8f92ebf954843e2d5f97cf85fb63ea424028df6d13d164bd9b75d2b8a",
   "products": [
+    {
+      "app_id": "io.github.nimiplatform.bolt-diy",
+      "slug": "bolt-diy",
+      "publisher_id": "nimi-official",
+      "display_name": "bolt.diy",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "bolt.diy",
+        "url": "https://github.com/stackblitz-labs/bolt.diy"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "1.0.4",
+          "size": 7391345,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
     {
       "app_id": "nimi.inscape",
       "slug": "inscape",
