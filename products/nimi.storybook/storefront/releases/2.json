@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.storybook",
+  "revision": 2,
+  "release": {
+    "tag": "storefront-storybook-v2",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-storybook/rulesets/29506356",
+    "commit_sha": "c9e534f07b2d4028a734d28e32873b5f8ab1ea1b",
+    "release_id": 482102432,
+    "release_url": "https://github.com/nimiplatform/nimiapp-storybook/releases/tag/storefront-storybook-v2",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881095293,
+    "asset_name": "nimi.storybook-storefront-2.json",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-storybook/releases/download/storefront-storybook-v2/nimi.storybook-storefront-2.json",
+    "size": 22264,
+    "sha256": "74fd3dc2152a241952d5815cbcd9417d0eaf1a6c914ef883b41351deb3f07cf6",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-storybook/attestations/sha256:74fd3dc2152a241952d5815cbcd9417d0eaf1a6c914ef883b41351deb3f07cf6"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881095440,
+    "asset_name": "nimi.storybook-storefront-2-media.zip",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-storybook/releases/download/storefront-storybook-v2/nimi.storybook-storefront-2-media.zip",
+    "size": 845703,
+    "sha256": "4e51935fc4bd962f408d66dab3ffb6cfac0e168b95df6f179a34cfabaa5560b8",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-storybook/attestations/sha256:4e51935fc4bd962f408d66dab3ffb6cfac0e168b95df6f179a34cfabaa5560b8"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "ai-games",
+    "secondary_genres": [],
+    "tag_ids": [
+      "interactive-fiction"
+    ],
+    "brand": {
+      "accent_color": "#365B45",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Storybook",
+        "tagline": "Follow a light through the fog, choose a path or write a branch of your own.",
+        "summary": "Read and create interactive stories where characters, choices, and narrative move together.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "Storybook",
+        "tagline": "循着雾里的灯光走下去，选一条路，或亲手写出下一条分支。",
+        "summary": "阅读和创作互动故事，让角色、选择与叙事共同推进故事体验。",
+        "highlights_count": 3
+      },
+      "zh-CN": {
+        "display_name": "Storybook",
+        "tagline": "循着雾里的灯光走下去，选一条路，或亲手写出下一条分支。",
+        "summary": "阅读和创作互动故事，让角色、选择与叙事共同推进故事体验。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 206371,
+          "sha256": "cc73e1042572301f572b7d3ef634bf202a837d2f2414c738924afadd2a5c67e4"
+        },
+        "alt": {
+          "en": "Storybook",
+          "zh": "Storybook",
+          "zh-CN": "Storybook"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1600,
+          "height": 900,
+          "size": 249104,
+          "sha256": "21d8108b8e15b5352dc51ef6609c39f6ac8843bbdbaeb597c4d7b9246af50db7"
+        },
+        "alt": {
+          "en": "A train with glowing windows waits at a lakeside station as the sun sets behind the mountains.",
+          "zh": "暮色中的湖畔车站，亮着暖灯的列车停在群山脚下。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 140034,
+          "sha256": "ef98daed8a803706d963952cadba030ca1d5ad4caf04ff77a818facd4bb18594"
+        },
+        "alt": {
+          "en": "A lone figure follows a wet stone pier toward a lighthouse and a village in the fog.",
+          "zh": "孤独的身影沿着湿漉漉的石码头走向雾中的灯塔和村庄。"
+        },
+        "focal_point": {
+          "x": 0.66,
+          "y": 0.56
+        }
+      },
+      "showcase": [
+        {
+          "id": "play-shelf",
+          "kind": "poster",
+          "target_carrier": "all",
+          "is_fictional_sample": false,
+          "title": {
+            "en": "Three doors into a story",
+            "zh": "从三本书里挑一本"
+          },
+          "caption": {
+            "en": "A letter shop in the rain, the last train or a fogbound harbor? Start a new story or return to your place on the shelf.",
+            "zh": "是雨夜里的信件店、没有终点的末班车，还是藏着来信的雾港？从书架打开一本，也可以继续上次的旅程。"
+          },
+          "alt": {
+            "en": "The Chinese bookshelf shows three illustrated covers and a shortcut to resume the harbor story.",
+            "zh": "中文书架上方是《雾港来信》的续读入口，下方并排放着信件店、列车和雾港三张封面。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 89030,
+            "sha256": "86de4721d8992831a021112b8073a7a6861485f9e597d38b3de1a4a492ca6125"
+          }
+        },
+        {
+          "id": "play-reading",
+          "kind": "poster",
+          "target_carrier": "all",
+          "is_fictional_sample": false,
+          "title": {
+            "en": "Seven seconds of darkness",
+            "zh": "第七秒的黑暗"
+          },
+          "caption": {
+            "en": "Footsteps sound below the lighthouse. In this scene from the built-in harbor story, choose what to do with the photograph.",
+            "zh": "灯塔楼下传来脚步声。在《雾港来信》这一幕里，你要怎么处理刚发现的照片？"
+          },
+          "alt": {
+            "en": "A lighthouse illustration accompanies the Chinese scene text, with two choices below the last paragraph.",
+            "zh": "左侧是《雾港来信》的灯塔插画，右侧「第七秒的黑暗」正文下方展开两个选项。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 51586,
+            "sha256": "9a0014facd83b4b8abdb940ebf87c7cf4e1f2631b784c1e9e0a0274aeaecf0ab"
+          }
+        },
+        {
+          "id": "studio-home",
+          "kind": "poster",
+          "target_carrier": "all",
+          "is_fictional_sample": false,
+          "title": {
+            "en": "Start a story of your own",
+            "zh": "把一段文字变成能玩的故事"
+          },
+          "caption": {
+            "en": "Open Studio to begin a new work or adapt prose into a branching story. This app’s interface is in Simplified Chinese.",
+            "zh": "进入创作间，新建一部作品，或者从已有的叙事文本开始改编。"
+          },
+          "alt": {
+            "en": "The Chinese Studio screen pairs two creation options with an illustration of a warmly lit shop in a rainy garden.",
+            "zh": "创作间左侧提供新建作品和改编文本两个入口，右侧是雨夜花园中亮着灯的小店。"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 108274,
+            "sha256": "29a2f800849739293f71da2f526ca5fe58cd95eabc4e1e3c901fb13fa8b247f8"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T18:33:33.287Z"
+  }
+}
