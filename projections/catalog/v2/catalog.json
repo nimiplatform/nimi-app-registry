@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "cef6a0c78cd3a3bc89408d7ad94286112450711f619db0be4993ec7832a0daba",
+  "revision": "b73d0f7c4b756362caab35a9898333c861b3934177470421a9511e54969d7279",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -399,10 +399,19 @@
       "slug": "nextchat",
       "publisher_id": "nimi-official",
       "display_name": "NextChat",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "NextChat",
+        "zh": "NextChat"
+      },
+      "taglines": {
+        "en": "Chat with a picture, sketch an idea or think aloud.",
+        "zh": "带图提问，用文字绘图，也可以开口交流。"
+      },
+      "summaries": {
+        "en": "Chat with AI, reuse prompt masks, generate images and revisit conversations.",
+        "zh": "在同一处保存对话、角色面具和绘画记录。让助手朗读回答，进行实时语音对话，或导出聊天记录，稍后继续。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "NextChat",
@@ -438,15 +447,21 @@
         "realtime.interact",
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "companions-chat",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "conversation",
+        "creativity",
+        "voice"
+      ],
+      "accent_color": "#2195A8",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:38:48.218Z",
+      "published_at": "2026-12-14T18:38:48.218Z",
       "blocked": false
     },
     {

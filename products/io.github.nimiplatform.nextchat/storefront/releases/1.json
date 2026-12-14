@@ -1,0 +1,193 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.nextchat",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-nextchat-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/NextChat/rulesets/29460431",
+    "commit_sha": "357467a04dc30defe2cd342d6d9179e8dc74431c",
+    "release_id": 482099067,
+    "release_url": "https://github.com/nimiplatform/NextChat/releases/tag/storefront-nextchat-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881082977,
+    "asset_name": "io.github.nimiplatform.nextchat-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/storefront-nextchat-v1/io.github.nimiplatform.nextchat-storefront-1.json",
+    "size": 8260,
+    "sha256": "ad70c73aa5b09fb446216e5fc7c095cce04c96883bf51efa999cf674e61fc19c",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/NextChat/attestations/sha256:ad70c73aa5b09fb446216e5fc7c095cce04c96883bf51efa999cf674e61fc19c"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881083103,
+    "asset_name": "io.github.nimiplatform.nextchat-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/storefront-nextchat-v1/io.github.nimiplatform.nextchat-storefront-1-media.zip",
+    "size": 674885,
+    "sha256": "e16a3c4380b787d9b4c530dc3ae398bbd7b1a16e5dff5a761da2dbeead8695cc",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/NextChat/attestations/sha256:e16a3c4380b787d9b4c530dc3ae398bbd7b1a16e5dff5a761da2dbeead8695cc"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "companions-chat",
+    "secondary_genres": [
+      "creative-studio"
+    ],
+    "tag_ids": [
+      "conversation",
+      "creativity",
+      "voice"
+    ],
+    "brand": {
+      "accent_color": "#2195A8",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "NextChat",
+        "tagline": "Chat with a picture, sketch an idea or think aloud.",
+        "summary": "Chat with AI, reuse prompt masks, generate images and revisit conversations.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "NextChat",
+        "tagline": "带图提问，用文字绘图，也可以开口交流。",
+        "summary": "在同一处保存对话、角色面具和绘画记录。让助手朗读回答，进行实时语音对话，或导出聊天记录，稍后继续。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 66831,
+          "sha256": "82a1d6f22aa31d5f42977d7bd8b7f1aa5743c7888379dda143cd5e0c96d9d20e"
+        },
+        "alt": {
+          "en": "NextChat",
+          "zh": "NextChat"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1600,
+          "height": 900,
+          "size": 104216,
+          "sha256": "141f27603858d0941d4daca1b30aa829957bcb6525d2e641187770de9076785a"
+        },
+        "alt": {
+          "en": "NextChat beside a watercolor of a celadon teacup",
+          "zh": "NextChat 图标与水彩青瓷茶杯"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 196090,
+          "sha256": "7ac331f710f38ba95067d795916bd76841461ddfd8ae3a3d7cc403038af1d360"
+        },
+        "focal_point": {
+          "x": 0.7,
+          "y": 0.51
+        },
+        "alt": {
+          "en": "Sunlight falling across a teacup drawn in NextChat",
+          "zh": "NextChat 生成的茶杯画面，阳光落在杯沿"
+        }
+      },
+      "showcase": [
+        {
+          "id": "caption-chat",
+          "kind": "poster",
+          "default": {
+            "media_type": "image/png",
+            "width": 1344,
+            "height": 756,
+            "size": 192872,
+            "sha256": "08cfec334a62e35e5ca654a7aa801cafa2bb18c2b3c7a137dc6b6aef53c59ba6"
+          },
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Write a photo caption",
+            "zh": "为照片写配文"
+          },
+          "caption": {
+            "en": "Ask for a garden caption and read the reply alongside your prompt.",
+            "zh": "描述雨后的庭院，让助手围绕石阶和落叶写一段配文。"
+          },
+          "alt": {
+            "en": "NextChat showing a Chinese writing prompt and the response about rain-washed steps and fallen leaves",
+            "zh": "NextChat 对话显示庭院配文请求和描写青石阶、落叶的回答"
+          }
+        },
+        {
+          "id": "visual-chat",
+          "kind": "poster",
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 67718,
+            "sha256": "e323febbca8c118ebe467d939ec051a3c7fa5097b3e8ac8837a743e9aafbc784"
+          },
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Picture conversation",
+            "zh": "看图对话"
+          },
+          "caption": {
+            "en": "The desktop chat describes the teacup from a generated watercolor.",
+            "zh": "在桌面对话中附上生成的水彩画，让助手描述杯子和光线。"
+          },
+          "alt": {
+            "en": "NextChat desktop showing the attached teacup and its Chinese description",
+            "zh": "桌面聊天界面中显示茶杯图片和中文描述"
+          }
+        },
+        {
+          "id": "prompt-masks",
+          "kind": "poster",
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 45856,
+            "sha256": "95a559aa6675016769a676fc8c3ae0a142fd7370ab7633dfe9fc3c4bd319c955"
+          },
+          "target_carrier": "desktop",
+          "is_fictional_sample": false,
+          "title": {
+            "en": "Prompt masks",
+            "zh": "角色面具"
+          },
+          "caption": {
+            "en": "Choose a saved role before starting a conversation.",
+            "zh": "从角色面具开始一段新的对话。"
+          },
+          "alt": {
+            "en": "Desktop role picker with writing and learning masks",
+            "zh": "桌面端角色选择页中的写作与学习面具"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T18:38:48.218Z"
+  }
+}
