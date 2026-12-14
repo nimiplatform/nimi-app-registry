@@ -5,10 +5,19 @@
     "slug": "voicestudio",
     "publisher_id": "nimi-official",
     "display_name": "VoiceStudio",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "VoiceStudio",
+      "zh": "VoiceStudio"
+    },
+    "taglines": {
+      "en": "Turn recordings into transcripts and scripts into speech.",
+      "zh": "把录音转成文字，让脚本成为可以试听的旁白。"
+    },
+    "summaries": {
+      "en": "Work with voices, transcribe recordings, narrate chapters and dub video in a PC audio workspace. A connected browser can work with that same PC.",
+      "zh": "在电脑上创建声线、转写录音、编排有声书或为视频配音。浏览器连接这台电脑后，也能使用同一个声音工作区。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "VoiceStudio",
@@ -37,15 +46,21 @@
       "text.generate",
       "voice.create"
     ],
-    "primary_genre": null,
-    "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "primary_genre": "audio-music",
+    "secondary_genres": [
+      "video-media"
+    ],
+    "tag_ids": [
+      "voice",
+      "audio",
+      "text"
+    ],
+    "accent_color": "#FA92B5",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T19:08:57.740Z",
+    "published_at": "2026-12-14T19:08:57.740Z",
     "blocked": false
   },
   "publisher": {
@@ -83,5 +98,215 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "nimiplatform.voicestudio",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-voicestudio-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/VoiceStudio/rulesets/29459083",
+      "commit_sha": "04d829c2d88b8d565996e543737ef0d9e67a6ff2",
+      "release_id": 482105265,
+      "release_url": "https://github.com/nimiplatform/VoiceStudio/releases/tag/storefront-voicestudio-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881105258,
+      "asset_name": "nimiplatform.voicestudio-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/storefront-voicestudio-v1/nimiplatform.voicestudio-storefront-1.json",
+      "size": 10829,
+      "sha256": "d98ca7a23be4fe445351c4d18ed068e3f702ba41583f76d735645e4d3701ff57",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/VoiceStudio/attestations/sha256:d98ca7a23be4fe445351c4d18ed068e3f702ba41583f76d735645e4d3701ff57"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881105385,
+      "asset_name": "nimiplatform.voicestudio-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/storefront-voicestudio-v1/nimiplatform.voicestudio-storefront-1-media.zip",
+      "size": 1093946,
+      "sha256": "529ef6fa9671990a2e6a8a2b6f791d4acf58e922500b683c6ef582aadf021cbf",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/VoiceStudio/attestations/sha256:529ef6fa9671990a2e6a8a2b6f791d4acf58e922500b683c6ef582aadf021cbf"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "audio-music",
+      "secondary_genres": [
+        "video-media"
+      ],
+      "tag_ids": [
+        "voice",
+        "audio",
+        "text"
+      ],
+      "brand": {
+        "accent_color": "#FA92B5",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "VoiceStudio",
+          "tagline": "Turn recordings into transcripts and scripts into speech.",
+          "summary": "Work with voices, transcribe recordings, narrate chapters and dub video in a PC audio workspace. A connected browser can work with that same PC.",
+          "highlights_count": 3
+        },
+        "zh": {
+          "display_name": "VoiceStudio",
+          "tagline": "把录音转成文字，让脚本成为可以试听的旁白。",
+          "summary": "在电脑上创建声线、转写录音、编排有声书或为视频配音。浏览器连接这台电脑后，也能使用同一个声音工作区。",
+          "highlights_count": 3
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 89957,
+            "sha256": "410e52c6181af589fc702e6e091cb4ddaba1866ba667b82e2241e9e95b05ed1d"
+          },
+          "alt": {
+            "en": "VoiceStudio",
+            "zh": "VoiceStudio"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1280,
+            "height": 720,
+            "size": 448853,
+            "sha256": "c16c706353084e82225a95236383dcbbea886a09653262ac494f07886290e0f0"
+          },
+          "alt": {
+            "en": "VoiceStudio waveform icon beside a pink audio signal.",
+            "zh": "VoiceStudio 声波图标与粉色音频波形。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 59832,
+            "sha256": "e4d5dbed4f5e1bb88bcbff356328323de793c9bd98504b87faa695cc9c510388"
+          },
+          "focal_point": {
+            "x": 0.78,
+            "y": 0.49
+          },
+          "alt": {
+            "en": "A pink sound wave and its reflection on a dark background.",
+            "zh": "深色背景右侧的粉色声波及其倒影。"
+          }
+        },
+        "showcase": [
+          {
+            "id": "web-transcript",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1280,
+              "height": 720,
+              "size": 264594,
+              "sha256": "3c317ab4ea240c70db327a4c56485b4889e5660fa02816113df4690a68d913b4"
+            },
+            "title": {
+              "en": "From recording to transcript",
+              "zh": "从录音到文字"
+            },
+            "caption": {
+              "en": "A five-second sample recording becomes an editable meeting reminder in the connected browser workspace.",
+              "zh": "在已连接电脑的浏览器中，一段五秒录音被转写为可校对的会议提醒。"
+            },
+            "alt": {
+              "en": "Web transcription workspace displaying the Tuesday meeting reminder and its audio duration.",
+              "zh": "网页转写工作区展示周二的会议提醒和录音时长。"
+            }
+          },
+          {
+            "id": "speech-studio",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 53374,
+              "sha256": "e16f525eafb633b0380cde8feaad36c852a730b637142b5a7d16d9d45459ab0f"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 50586,
+                "sha256": "4f49de7065209084a4caeeb99b4c2ffb15d7cea626c4f2a4153b06b619a0954e"
+              }
+            },
+            "title": {
+              "en": "A voice for your script",
+              "zh": "为脚本选一个声音"
+            },
+            "caption": {
+              "en": "Edit the narration and audition a take with the selected voice.",
+              "zh": "编辑旁白脚本，用选定的声线试听生成的片段。"
+            },
+            "alt": {
+              "en": "A narration script with a saved voice and a playback waveform.",
+              "zh": "旁白脚本、已保存的声线与播放波形。"
+            }
+          },
+          {
+            "id": "audiobook",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 65962,
+              "sha256": "0165d4d2e65857e70435b61510998f8c66e1dcfb26d28c5f3d04a08daab840cd"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 59060,
+                "sha256": "5fa088e3da24eb6e0f6b735c8330ddc93d80d97260a7dea660e8f0bce26c3876"
+              }
+            },
+            "title": {
+              "en": "Build a book chapter by chapter",
+              "zh": "按章节制作有声书"
+            },
+            "caption": {
+              "en": "Organize manuscript sections and prepare each chapter for narration.",
+              "zh": "整理书稿段落，逐章准备朗读内容。"
+            },
+            "alt": {
+              "en": "Audiobook workspace with a chapter list and the selected chapter's text.",
+              "zh": "有声书工作区中的章节列表和当前章节正文。"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T19:08:57.740Z"
+    }
+  }
 }

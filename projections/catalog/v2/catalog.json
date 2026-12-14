@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "3e014cd37ed0125a36f1cdf661d1d0a82968af817d75b0fb744c96348ebe126d",
+  "revision": "172cb261b80529901e53d0c20754a953756402ae5ee6c776dce7dad69a8e99bf",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1769,10 +1769,19 @@
       "slug": "voicestudio",
       "publisher_id": "nimi-official",
       "display_name": "VoiceStudio",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "VoiceStudio",
+        "zh": "VoiceStudio"
+      },
+      "taglines": {
+        "en": "Turn recordings into transcripts and scripts into speech.",
+        "zh": "把录音转成文字，让脚本成为可以试听的旁白。"
+      },
+      "summaries": {
+        "en": "Work with voices, transcribe recordings, narrate chapters and dub video in a PC audio workspace. A connected browser can work with that same PC.",
+        "zh": "在电脑上创建声线、转写录音、编排有声书或为视频配音。浏览器连接这台电脑后，也能使用同一个声音工作区。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "VoiceStudio",
@@ -1801,15 +1810,21 @@
         "text.generate",
         "voice.create"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "audio-music",
+      "secondary_genres": [
+        "video-media"
+      ],
+      "tag_ids": [
+        "voice",
+        "audio",
+        "text"
+      ],
+      "accent_color": "#FA92B5",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:08:57.740Z",
+      "published_at": "2026-12-14T19:08:57.740Z",
       "blocked": false
     },
     {
