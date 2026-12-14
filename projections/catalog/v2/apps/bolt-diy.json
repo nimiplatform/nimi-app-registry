@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.bolt-diy",
+    "slug": "bolt-diy",
+    "publisher_id": "nimi-official",
+    "display_name": "bolt.diy",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "bolt.diy",
+      "url": "https://github.com/stackblitz-labs/bolt.diy"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "1.0.4",
+        "size": 7391345,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
+    "capabilities": [
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/bolt.diy",
+  "native_info": {
+    "desktop-universal": {
+      "version": "1.0.4",
+      "app_info": {
+        "asset_id": 877909152,
+        "asset_name": "io.github.nimiplatform.bolt-diy-1.0.4-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/bolt.diy/releases/download/v1.0.4/io.github.nimiplatform.bolt-diy-1.0.4-desktop-universal.app-info.json",
+        "size": 34415,
+        "sha256": "74f968dbbd363781b886cea380ea7beb34d0201e60d291f57348bdcfe58e8f6b"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
