@@ -324,6 +324,32 @@
       "display_name": "Inscape",
       "publisher": "nimiplatform"
     },
+    "nimi.odd-bureau.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "vision.locate",
+        "text.generate",
+        "audio.synthesize"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-14T19:22:09.055Z"
+      },
+      "role": "app",
+      "origin": "https://odd-bureau.nimi.xyz",
+      "redirect_uri": "https://odd-bureau.nimi.xyz/",
+      "app_id": "nimi.odd-bureau",
+      "display_name": "Odd Bureau",
+      "publisher": "nimiplatform"
+    },
     "nimi.overtone.web": {
       "kind": "web",
       "source_revision": 1,
