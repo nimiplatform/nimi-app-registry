@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "38043ec5f503c0975e7b8282024f0eb7b132d40a01ee8046b61bd1491b4b673b",
+  "revision": "6a8e496c76a8bf0554b3c8d877e01356adc7b8243f32614a446ea6a78cebce9d",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -899,10 +899,19 @@
       "slug": "prompt-optimizer",
       "publisher_id": "nimi-official",
       "display_name": "Prompt Optimizer",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Prompt Optimizer",
+        "zh": "Prompt Optimizer 提示词优化器"
+      },
+      "taglines": {
+        "en": "Revise a prompt, then test both versions on the same task.",
+        "zh": "改一句提示词，用同一道题检验改写的效果。"
+      },
+      "summaries": {
+        "en": "Draft prompts, compare versions and models, and generate images or video. Keep the prompts worth reusing in Favorites.",
+        "zh": "把想法写成提示词，比较不同版本和模型的回答。在图像和视频工作区生成作品，把值得复用的提示词存入收藏。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Prompt Optimizer",
@@ -929,15 +938,23 @@
         "text.generate",
         "video.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "creative-studio",
+      "secondary_genres": [
+        "video-media"
+      ],
+      "tag_ids": [
+        "editing",
+        "text",
+        "image",
+        "video",
+        "creativity"
+      ],
+      "accent_color": "#8E46DC",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:42:52.843Z",
+      "published_at": "2026-12-14T18:42:52.843Z",
       "blocked": false
     },
     {
