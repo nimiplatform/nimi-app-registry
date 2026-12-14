@@ -5,10 +5,19 @@
     "slug": "toonflow-app",
     "publisher_id": "nimi-official",
     "display_name": "Toonflow",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Toonflow",
+      "zh": "Toonflow"
+    },
+    "taglines": {
+      "en": "Storyboard a short film on one canvas.",
+      "zh": "在一张画布上写剧本、排分镜。"
+    },
+    "summaries": {
+      "en": "Write shots, extract hand pose references and turn textures into normal maps on a single storyboard canvas.",
+      "zh": "在分镜画布上写镜头、提取手势参考，把材质纹理制成法线图。画布与素材保存在项目文件夹里。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "Toonflow",
@@ -46,15 +55,22 @@
       "video.generate",
       "vision.hand_landmarks"
     ],
-    "primary_genre": null,
-    "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "primary_genre": "video-media",
+    "secondary_genres": [
+      "creative-studio"
+    ],
+    "tag_ids": [
+      "video",
+      "image",
+      "text",
+      "editing"
+    ],
+    "accent_color": "#418AF7",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T19:59:32.949Z",
+    "published_at": "2026-12-14T19:59:32.949Z",
     "blocked": false
   },
   "publisher": {
@@ -104,5 +120,223 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.toonflow-app",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-toonflow-app-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/Toonflow-app/rulesets/29467603",
+      "commit_sha": "5d64c826c3b296724c575b7a4983eb2ca5cfc039",
+      "release_id": 482198772,
+      "release_url": "https://github.com/nimiplatform/Toonflow-app/releases/tag/storefront-toonflow-app-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881415701,
+      "asset_name": "io.github.nimiplatform.toonflow-app-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/storefront-toonflow-app-v1/io.github.nimiplatform.toonflow-app-storefront-1.json",
+      "size": 9753,
+      "sha256": "ead17b587133d6bd28156099b477f6f767804984ed8cc2fa51f7e8da6610706d",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/Toonflow-app/attestations/sha256:ead17b587133d6bd28156099b477f6f767804984ed8cc2fa51f7e8da6610706d"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881415879,
+      "asset_name": "io.github.nimiplatform.toonflow-app-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/storefront-toonflow-app-v1/io.github.nimiplatform.toonflow-app-storefront-1-media.zip",
+      "size": 326181,
+      "sha256": "33a79ed9a69ff8d03fea08e5e3670a6b26d1a17de03c028ff229091604c387cf",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/Toonflow-app/attestations/sha256:33a79ed9a69ff8d03fea08e5e3670a6b26d1a17de03c028ff229091604c387cf"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "video-media",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "video",
+        "image",
+        "text",
+        "editing"
+      ],
+      "brand": {
+        "accent_color": "#418AF7",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Toonflow",
+          "tagline": "Storyboard a short film on one canvas.",
+          "summary": "Write shots, extract hand pose references and turn textures into normal maps on a single storyboard canvas.",
+          "highlights_count": 3
+        },
+        "zh": {
+          "display_name": "Toonflow",
+          "tagline": "在一张画布上写剧本、排分镜。",
+          "summary": "在分镜画布上写镜头、提取手势参考，把材质纹理制成法线图。画布与素材保存在项目文件夹里。",
+          "highlights_count": 3
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 29567,
+            "sha256": "780e5ba8cac05c6d429f65225854fb72dcdb469159c51806f1a267b457a3eef0"
+          },
+          "alt": {
+            "en": "Toonflow",
+            "zh": "Toonflow"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 38704,
+            "sha256": "8c29453431f1b321e9246fd2eeefc8fdfbed4fb0f37e26fc35c3fc1a273499e0"
+          },
+          "alt": {
+            "en": "Toonflow logo beside a colored hand pose guide",
+            "zh": "Toonflow 标志和由彩色关节线构成的手势参考图"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 37746,
+            "sha256": "6b7ad64392c8422b812357ac36e7c48a138240042bff71b6f58ea412a4201c6f"
+          },
+          "focal_point": {
+            "x": 0.57,
+            "y": 0.48
+          },
+          "alt": {
+            "en": "Toonflow storyboard canvas with a joint diagram and a violet surface texture",
+            "zh": "Toonflow 分镜工作室的手部关节图与紫色材质纹理"
+          }
+        },
+        "showcase": [
+          {
+            "id": "hand-reference",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 48174,
+              "sha256": "d2a63a6127aa027920b3b908a20193af82542c7bebb7ee644fab6349a2487611"
+            },
+            "target_carrier": "desktop",
+            "is_fictional_sample": false,
+            "title": {
+              "en": "Compare the hand pose",
+              "zh": "对照手势与骨架"
+            },
+            "caption": {
+              "en": "The desktop comparison view shows a MediaPipe sample photo alongside the generated transparent skeleton.",
+              "zh": "在桌面对比视图中查看 MediaPipe 示例手部照片与生成的透明骨架。"
+            },
+            "alt": {
+              "en": "Toonflow compares a hand photograph with colored segments and white joint markers.",
+              "zh": "Toonflow 桌面窗口左侧显示手部照片，右侧显示彩色连线和白色关节点。"
+            }
+          },
+          {
+            "id": "normal-preview",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 40212,
+              "sha256": "4c0b694c8b112b78cbb24a8394e8a67dc5e33f2ee9c8e56f49d4264abd206faa"
+            },
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Preview a material",
+              "zh": "预览材质凹凸"
+            },
+            "caption": {
+              "en": "A procedural texture and its normal map appear side by side in the web workspace with relief strength selected.",
+              "zh": "在网页工作区并排查看合成纹理和法线预览，按需要调整凹凸强度。"
+            },
+            "alt": {
+              "en": "A gray ridged texture and its blue-violet normal map in Toonflow’s material preview.",
+              "zh": "Toonflow 材质预览中，灰色纹理与蓝紫色法线图并排显示。"
+            }
+          },
+          {
+            "id": "working-canvas",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 83748,
+              "sha256": "43302692ea3e141792c2ac37011739bb5fa40a771ee2b7f4fb66333b3adc4d86"
+            },
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "The working canvas",
+              "zh": "创作中的画布"
+            },
+            "caption": {
+              "en": "A real desktop text node shows the generated station shot.",
+              "zh": "实际桌面画布中的文本节点显示了生成的月台分镜。"
+            },
+            "alt": {
+              "en": "Toonflow canvas with a Chinese shot description",
+              "zh": "Toonflow 画布与中文镜头描述"
+            }
+          },
+          {
+            "id": "station-study",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 46512,
+              "sha256": "fc8f1c9d085a4ba33156fcd4c0acec7b119922ce8022fe50c3dea81d420a8fa5"
+            },
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Rain at the platform",
+              "zh": "雨夜月台"
+            },
+            "caption": {
+              "en": "The desktop image node generated this fictional station using the selected local model.",
+              "zh": "桌面图像节点使用所选本机模型生成的虚构月台场景。"
+            },
+            "alt": {
+              "en": "A generated night platform with reflected lights and shot notes",
+              "zh": "生成的雨夜月台图像搭配分镜和音效提示"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T19:59:32.949Z"
+    }
+  }
 }
