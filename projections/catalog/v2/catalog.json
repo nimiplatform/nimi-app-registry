@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "3bea9fc8b810f26feadecfc2025dcedffb534e8451da56ff2945059b92566326",
+  "revision": "b78e3faef950663cffcd69a0346271b8e7c6848b51811bf1fe6552fcc4b1cc84",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1387,7 +1387,8 @@
         "url": "https://github.com/linshenkx/prompt-optimizer"
       },
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
