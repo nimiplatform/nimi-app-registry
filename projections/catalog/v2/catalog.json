@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "f3c97d03608645cac6f2bcbab40997889dfb4829a80c490935296e99800af7af",
+  "revision": "38043ec5f503c0975e7b8282024f0eb7b132d40a01ee8046b61bd1491b4b673b",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -767,10 +767,19 @@
       "slug": "paperless-ai",
       "publisher_id": "nimi-official",
       "display_name": "Paperless-AI",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Paperless-AI",
+        "zh": "Paperless-AI 文档档案库"
+      },
+      "taglines": {
+        "en": "Find answers in your document archive",
+        "zh": "从自己的文档中找到有出处的答案"
+      },
+      "summaries": {
+        "en": "Organize scanned and digital documents, review suggested metadata and find the source for an answer.",
+        "zh": "整理扫描件和电子文档，审阅分类建议，打开回答所引用的原件。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Paperless-AI",
@@ -806,15 +815,20 @@
         "text.embed",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "research-learning",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "local-first",
+        "research",
+        "text",
+        "automation"
+      ],
+      "accent_color": "#25545C",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:41:36.467Z",
+      "published_at": "2026-12-14T18:41:36.467Z",
       "blocked": false
     },
     {
