@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.deer-flow",
+  "slug": "deer-flow",
+  "display_name": "DeerFlow",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/deer-flow",
+  "repository_id": 1479652096,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "DeerFlow",
+    "url": "https://github.com/bytedance/deer-flow"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

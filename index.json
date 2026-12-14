@@ -454,6 +454,27 @@
           "path": "descriptors/io.github.nimiplatform.next-ai-draw-io/0.4.24.json"
         }
       }
+    },
+    "io.github.nimiplatform.deer-flow": {
+      "display_name": "DeerFlow",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "DeerFlow",
+        "url": "https://github.com/bytedance/deer-flow"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.deer-flow@2.3.0",
+          "path": "descriptors/io.github.nimiplatform.deer-flow/2.3.0.json"
+        }
+      }
     }
   }
 }
