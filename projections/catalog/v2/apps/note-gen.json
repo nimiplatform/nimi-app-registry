@@ -5,10 +5,19 @@
     "slug": "note-gen",
     "publisher_id": "nimi-official",
     "display_name": "NoteGen",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "NoteGen",
+      "zh": "NoteGen"
+    },
+    "taglines": {
+      "en": "Capture first. Organize later.",
+      "zh": "先记录，再整理。"
+    },
+    "summaries": {
+      "en": "Collect ideas in a Markdown workspace and choose models for writing, knowledge search and speech.",
+      "zh": "在 Markdown 工作区收集想法，为写作、知识检索和语音任务选择模型。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "NoteGen",
@@ -46,15 +55,22 @@
       "text.generate",
       "text.rerank"
     ],
-    "primary_genre": null,
-    "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "primary_genre": "research-learning",
+    "secondary_genres": [
+      "creative-studio"
+    ],
+    "tag_ids": [
+      "notes",
+      "editing",
+      "local-first",
+      "translation"
+    ],
+    "accent_color": "#566957",
+    "surface_tone": "light",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T18:39:42.758Z",
+    "published_at": "2026-12-14T18:39:42.758Z",
     "blocked": false
   },
   "publisher": {
@@ -104,5 +120,209 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.note-gen",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-note-gen-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/note-gen/rulesets/29454013",
+      "commit_sha": "7d17dca64e70201b3f31f8ac473a6b21cc1b8c44",
+      "release_id": 482098934,
+      "release_url": "https://github.com/nimiplatform/note-gen/releases/tag/storefront-note-gen-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881082429,
+      "asset_name": "io.github.nimiplatform.note-gen-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/storefront-note-gen-v1/io.github.nimiplatform.note-gen-storefront-1.json",
+      "size": 9272,
+      "sha256": "a8f34cacf020cfe6f3ce2c92cd0b32a9bbe6694cc9787025174d7ee022173ffd",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/note-gen/attestations/sha256:a8f34cacf020cfe6f3ce2c92cd0b32a9bbe6694cc9787025174d7ee022173ffd"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881082545,
+      "asset_name": "io.github.nimiplatform.note-gen-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/storefront-note-gen-v1/io.github.nimiplatform.note-gen-storefront-1-media.zip",
+      "size": 344785,
+      "sha256": "8acb236cd71f8f37160a58a78e4afccb387ed4ca1f3ce4e3cc5cf8e0aa5a280b",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/note-gen/attestations/sha256:8acb236cd71f8f37160a58a78e4afccb387ed4ca1f3ce4e3cc5cf8e0aa5a280b"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "research-learning",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "notes",
+        "editing",
+        "local-first",
+        "translation"
+      ],
+      "brand": {
+        "accent_color": "#566957",
+        "surface_tone": "light"
+      },
+      "locales": {
+        "en": {
+          "display_name": "NoteGen",
+          "tagline": "Capture first. Organize later.",
+          "summary": "Collect ideas in a Markdown workspace and choose models for writing, knowledge search and speech.",
+          "highlights_count": 2
+        },
+        "zh": {
+          "display_name": "NoteGen",
+          "tagline": "先记录，再整理。",
+          "summary": "在 Markdown 工作区收集想法，为写作、知识检索和语音任务选择模型。",
+          "highlights_count": 2
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 15857,
+            "sha256": "ae5af448dd53dbbedae90b7bb180caf1ab9e4c5b351c341df07666a6805cde6a"
+          },
+          "alt": {
+            "en": "NoteGen logo",
+            "zh": "NoteGen 标志"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 29364,
+            "sha256": "cdd1e1ee3872ab192f0b3bb0de3ce85542ee2b925bead3fef213e1c9eac52f6c"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 24000,
+              "sha256": "d52b2f55e6a16257fc11ae2902725cfeb0d65b826cb12a05bfa95302531d968f"
+            }
+          },
+          "alt": {
+            "en": "NoteGen mark on a notebook cover",
+            "zh": "笔记本封面上的 NoteGen 标志"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 7962,
+            "sha256": "32728c594e30519e17a208472f133c6af84a722acb103cc7d2990afe22bb8f9d"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1680,
+              "height": 720,
+              "size": 7962,
+              "sha256": "32728c594e30519e17a208472f133c6af84a722acb103cc7d2990afe22bb8f9d"
+            }
+          },
+          "focal_point": {
+            "x": 0.67,
+            "y": 0.5
+          },
+          "alt": {
+            "en": "A lined sheet and a notebook with the NoteGen mark",
+            "zh": "横线纸与印有 NoteGen 标志的笔记本"
+          }
+        },
+        "showcase": [
+          {
+            "id": "workspace",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 87416,
+              "sha256": "98b833605b4a0b6f9bb4cd1592e9a2368f4129c05826b57ed51fc64488a20b5f"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 88508,
+                "sha256": "d0d1902ca4aa0f420df3d0354a81fb9f6a25bba2e63f9a8da6bb892387184dc7"
+              }
+            },
+            "title": {
+              "en": "Field notes and their summary",
+              "zh": "田野笔记与摘要"
+            },
+            "caption": {
+              "en": "A sample river survey opened from the PC shows its saved writing-assistant summary.",
+              "zh": "从主电脑打开一篇虚构的河岸巡查笔记，查看已保存的写作助手摘要。"
+            },
+            "alt": {
+              "en": "Web editor with sample field notes and a four-point summary",
+              "zh": "网页编辑器中的示例巡查笔记与四项摘要"
+            }
+          },
+          {
+            "id": "models",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": false,
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 44324,
+              "sha256": "7f2b94c7bf08f8e652ce54bb26eb7f682b3e9d9a0a707ef0faad9562a736b55d"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 45622,
+                "sha256": "cf78d6737ecf3d327f6af6be8de00fa7c34217d25c5930063ace8a4d492e1ce2"
+              }
+            },
+            "title": {
+              "en": "Model settings",
+              "zh": "模型设置"
+            },
+            "caption": {
+              "en": "A text model is selected. Retrieval and speech can be configured separately.",
+              "zh": "文本生成已配置，检索和语音任务可以分别选择模型。"
+            },
+            "alt": {
+              "en": "NoteGen model settings with one configured capability",
+              "zh": "NoteGen 模型设置中已配置一个文本生成模型"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T18:39:42.758Z"
+    }
+  }
 }
