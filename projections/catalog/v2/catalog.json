@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "63f4e4749f9ce7bad4a103ad7cef102641bedf04446b089616cea5b092e371d5",
+  "revision": "baad67fbc1a56a9114c8d7c529278f0dfc06a124d900f011288d5f146b29b1ff",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -552,6 +552,60 @@
         "audio.voice.convert",
         "music.generate",
         "music.transcribe",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.paperless-ai",
+      "slug": "paperless-ai",
+      "publisher_id": "nimi-official",
+      "display_name": "Paperless-AI",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Paperless-AI",
+        "url": "https://github.com/clusterzx/paperless-ai"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "4.8.5",
+          "size": 180090387,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "4.8.5",
+          "size": 217389084,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "document.ocr",
+        "text.embed",
         "text.generate"
       ],
       "primary_genre": null,
