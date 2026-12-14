@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "moneyprinterturbo.studio",
+  "slug": "moneyprinterturbo",
+  "display_name": "MoneyPrinterTurbo",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/MoneyPrinterTurbo",
+  "repository_id": 1401420236,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "MoneyPrinterTurbo",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "moneyprinterturbo.studio",
+    "slug": "moneyprinterturbo",
+    "publisher_id": "nimi-official",
+    "display_name": "MoneyPrinterTurbo",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.1.4",
+        "size": 269580527,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.1.4",
+        "size": 338159220,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "audio.transcribe",
+      "image.generate",
+      "music.generate",
+      "text.embed",
+      "text.generate",
+      "video.generate",
+      "voice.create"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/MoneyPrinterTurbo",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.1.4",
+      "app_info": {
+        "asset_id": 878521247,
+        "asset_name": "moneyprinterturbo.studio-0.1.4-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.4/moneyprinterturbo.studio-0.1.4-macos-aarch64.app-info.json",
+        "size": 44551,
+        "sha256": "ba6ebffcfdffb94f2f07057d9de13e335d882d0824edcc3d8fe1067455c4f201"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.1.4",
+      "app_info": {
+        "asset_id": 878521372,
+        "asset_name": "moneyprinterturbo.studio-0.1.4-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.4/moneyprinterturbo.studio-0.1.4-windows-x86_64.app-info.json",
+        "size": 44552,
+        "sha256": "6361d41325ec4f1075cf11c88bb9a652c448e5c9b8d733cf18023904a77e16c5"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

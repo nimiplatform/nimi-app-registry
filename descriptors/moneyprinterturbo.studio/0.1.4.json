@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "moneyprinterturbo.studio@0.1.4",
+  "publisher_submission": {
+    "pull_number": 215,
+    "path": "submissions/nimiplatform/moneyprinterturbo.studio/0.1.4.json",
+    "head_sha": "00116b35117035e4bedf4a7f0b6931dab45c8ad4"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-14T18:47:21.001Z"
+    }
+  },
+  "candidate": {
+    "app_id": "moneyprinterturbo.studio",
+    "display_name": "MoneyPrinterTurbo",
+    "version": "0.1.4",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/MoneyPrinterTurbo",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "87dd19b6a0779e14a91c1b06423ef251df37e89666160c031130a26bae68c229"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.4",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/MoneyPrinterTurbo/rulesets/25061804",
+      "commit_sha": "c9156b0d5b3e0be5995b1adcdbf5ea9713d3cb91",
+      "release_id": 481277496,
+      "release_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/tag/v0.1.4",
+      "release_notes_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/tag/v0.1.4",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 878521478,
+      "asset_name": "moneyprinterturbo.studio-0.1.4.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.4/moneyprinterturbo.studio-0.1.4.candidate.json",
+      "size": 2094,
+      "sha256": "8fd249b4b302aacf18556ab477b8a917b1232f2f8ad9b36a5272fc04018885a8"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel",
+      "integration.provide"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "text.embed",
+      "audio.synthesize",
+      "audio.transcribe",
+      "voice.create",
+      "image.generate",
+      "video.generate",
+      "music.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "task_id",
+        "stage",
+        "job_id",
+        "media_tools"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "business_account_keys",
+        "user_media"
+      ],
+      "issue_categories": [
+        "startup",
+        "runtime",
+        "media",
+        "stock-services",
+        "publication"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Stop the task in the App. Restart it through Nimi. Inspect known Jobs and saved stage results, then explicitly continue; an uncertain submission without a Job ID must be checked before a new charged request."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 878519719,
+        "asset_name": "moneyprinterturbo.studio-0.1.4-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.4/moneyprinterturbo.studio-0.1.4-macos-aarch64.nimiapp",
+        "size": 269580527,
+        "sha256": "08a4b61477ef5a7104ca5eaea78c268341b50b0bfca8a338d41c4f94099c8ecd",
+        "app_info": {
+          "asset_id": 878521247,
+          "asset_name": "moneyprinterturbo.studio-0.1.4-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.4/moneyprinterturbo.studio-0.1.4-macos-aarch64.app-info.json",
+          "size": 44551,
+          "sha256": "ba6ebffcfdffb94f2f07057d9de13e335d882d0824edcc3d8fe1067455c4f201"
+        },
+        "runtime_entry": "payload/moneyprinterturbo-nimi-app-shell.app/Contents/MacOS/moneyprinterturbo-nimi-app-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/MoneyPrinterTurbo/attestations/sha256:08a4b61477ef5a7104ca5eaea78c268341b50b0bfca8a338d41c4f94099c8ecd"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 878520527,
+        "asset_name": "moneyprinterturbo.studio-0.1.4-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.4/moneyprinterturbo.studio-0.1.4-windows-x86_64.nimiapp",
+        "size": 338159220,
+        "sha256": "ac86f3df266933398905e864db6d918eb74a5995cc0f9496e37ced597ba3d0cf",
+        "app_info": {
+          "asset_id": 878521372,
+          "asset_name": "moneyprinterturbo.studio-0.1.4-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.4/moneyprinterturbo.studio-0.1.4-windows-x86_64.app-info.json",
+          "size": 44552,
+          "sha256": "6361d41325ec4f1075cf11c88bb9a652c448e5c9b8d733cf18023904a77e16c5"
+        },
+        "runtime_entry": "payload/moneyprinterturbo-nimi-app-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/MoneyPrinterTurbo/attestations/sha256:ac86f3df266933398905e864db6d918eb74a5995cc0f9496e37ced597ba3d0cf"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "video",
+            "publication_control": "user-confirmed"
+          }
+        ],
+        "risk_features": [
+          "realistic-voice-replication"
+        ],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}

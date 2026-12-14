@@ -475,6 +475,31 @@
           "path": "descriptors/io.github.nimiplatform.deer-flow/2.3.0.json"
         }
       }
+    },
+    "moneyprinterturbo.studio": {
+      "display_name": "MoneyPrinterTurbo",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "MoneyPrinterTurbo",
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "moneyprinterturbo.studio@0.1.4",
+          "path": "descriptors/moneyprinterturbo.studio/0.1.4.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "moneyprinterturbo.studio@0.1.4",
+          "path": "descriptors/moneyprinterturbo.studio/0.1.4.json"
+        }
+      }
     }
   }
 }
