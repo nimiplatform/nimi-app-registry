@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "2c4a339b8c79f1fa7fd328c9420626da87ef506cc2456357f66c2f3ff59d689d",
+  "revision": "3e014cd37ed0125a36f1cdf661d1d0a82968af817d75b0fb744c96348ebe126d",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1542,10 +1542,19 @@
       "slug": "screenshot-to-code",
       "publisher_id": "nimi-official",
       "display_name": "Screenshot to Code",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Screenshot to Code",
+        "zh": "Screenshot to Code 截图转代码"
+      },
+      "taglines": {
+        "en": "Give a screenshot a working interface.",
+        "zh": "把一张截图变成能操作的页面。"
+      },
+      "summaries": {
+        "en": "Start with a visual reference. Compare the generated page against it, point to a detail you want changed and inspect the HTML.",
+        "zh": "从参考图生成页面，查看 HTML 源码，再点选预览里的具体元素，告诉模型你想改哪里。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Screenshot to Code",
@@ -1573,15 +1582,19 @@
         "text.generate",
         "vision.locate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "creativity",
+        "image",
+        "text"
+      ],
+      "accent_color": "#4438AC",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:08:01.474Z",
+      "published_at": "2026-12-14T19:08:01.474Z",
       "blocked": false
     },
     {
