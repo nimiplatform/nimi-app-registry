@@ -1,0 +1,247 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.odd-bureau",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-odd-bureau-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-odd-bureau/rulesets/29430274",
+    "commit_sha": "fdd767ecc1f3847c4b05eb42be7e711a0303b88e",
+    "release_id": 482096836,
+    "release_url": "https://github.com/nimiplatform/nimiapp-odd-bureau/releases/tag/storefront-odd-bureau-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881074981,
+    "asset_name": "nimi.odd-bureau-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-odd-bureau/releases/download/storefront-odd-bureau-v1/nimi.odd-bureau-storefront-1.json",
+    "size": 16960,
+    "sha256": "33ecad4eded2dfd998334f9d6e4a612f1107816ffada65974927ac60a1cd2446",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-odd-bureau/attestations/sha256:33ecad4eded2dfd998334f9d6e4a612f1107816ffada65974927ac60a1cd2446"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881075139,
+    "asset_name": "nimi.odd-bureau-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-odd-bureau/releases/download/storefront-odd-bureau-v1/nimi.odd-bureau-storefront-1-media.zip",
+    "size": 1209125,
+    "sha256": "021a931de05573c94862357f5e70aab970ae305e107253b5d0d4c1587d57459f",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-odd-bureau/attestations/sha256:021a931de05573c94862357f5e70aab970ae305e107253b5d0d4c1587d57459f"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "ai-games",
+    "secondary_genres": [
+      "audio-music"
+    ],
+    "tag_ids": [
+      "interactive-fiction",
+      "creativity",
+      "image",
+      "audio"
+    ],
+    "brand": {
+      "accent_color": "#573B80",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Odd Bureau",
+        "tagline": "What is the breakfast table plotting today?",
+        "summary": "Play with the included breakfast scene or a photo of your own. Everyday objects become witnesses, musical contraptions and actors with demands.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "奇物局",
+        "tagline": "你的早餐桌，今天上演哪出戏？",
+        "summary": "用自带的「早餐之后」或拍一张自己的照片，把桌上的物件变成证人、会发声的器件和有条件要谈的演员。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 36871,
+          "sha256": "47cff636a1625ccaa55d97c21e94530ee539b343428437ec2e8168cc7e56614c"
+        },
+        "alt": {
+          "en": "Odd Bureau",
+          "zh": "奇物局"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1600,
+          "height": 900,
+          "size": 226948,
+          "sha256": "dcd5d545ee45bdb745da03b12132308eff14e7b0d05f9beb73d8ecb05021ef29"
+        },
+        "alt": {
+          "zh": "台灯照着斜靠的蓝杯和压在红书下的铜钥匙",
+          "en": "A lamp shines on a tilted blue mug and a brass key caught under a red book"
+        }
+      },
+      "capsule_portrait": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 960,
+          "height": 1280,
+          "size": 241598,
+          "sha256": "5416353af1edad81e81c844d8ec0c62746f836a0b6a430eebf1d68fe7f4719a2"
+        },
+        "alt": {
+          "zh": "黄色闹钟斜立在蓝色咖啡杯上",
+          "en": "A yellow alarm clock balances on a blue coffee mug"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1792,
+          "height": 768,
+          "size": 174482,
+          "sha256": "82c92f2c4254de83f7f0652da76dc3468ceee20261a7e335d488040c5e7efaeb"
+        },
+        "focal_point": {
+          "x": 0.68,
+          "y": 0.52
+        },
+        "alt": {
+          "zh": "暮色里的一桌奇物围住灯下的线索",
+          "en": "The breakfast cast gathers around a clue under the desk lamp"
+        }
+      },
+      "logo_mark": {
+        "default": {
+          "media_type": "image/png",
+          "width": 866,
+          "height": 182,
+          "size": 27777,
+          "sha256": "ffb5830662b5ba741b135a8d28a679b2c7ee43e491f7e5345a6c479a10b35e56"
+        },
+        "locales": {
+          "zh": {
+            "media_type": "image/png",
+            "width": 584,
+            "height": 212,
+            "size": 23795,
+            "sha256": "f92911715b227704f502e29d7786e5b570a0f20fcd20b2ab91a1c4fe68357527"
+          }
+        },
+        "alt": {
+          "zh": "奇物局中文字标",
+          "en": "Odd Bureau wordmark"
+        }
+      },
+      "showcase": [
+        {
+          "id": "breakfast",
+          "kind": "poster",
+          "target_carrier": "all",
+          "is_fictional_sample": true,
+          "title": {
+            "zh": "早餐之后",
+            "en": "After breakfast"
+          },
+          "caption": {
+            "zh": "这是游戏自带的试玩照片。杯子、时钟和书可以成为不同玩法里的登场角色。",
+            "en": "This is the sample photo included in the game. Its mug, clock and book can take different roles in each activity."
+          },
+          "alt": {
+            "zh": "「早餐之后」试玩桌面上的蓝杯、书、时钟和橘子",
+            "en": "The game’s breakfast photo with a blue mug, a book, a clock and an orange"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 95874,
+            "sha256": "7964f3fe777b1d8aafbacab23fb4ff07078698538a1eef07c41f23525cda44e3"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 93088,
+              "sha256": "df2bb26880b704b28ec9ccba8e7ad07edbca98649e648849b6a413b231275c83"
+            }
+          }
+        },
+        {
+          "id": "web-case",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "title": {
+            "zh": "杯子是目击者",
+            "en": "The mug is a witness"
+          },
+          "caption": {
+            "zh": "这局「消失的水果甜点案」来自游戏自带的早餐照片。在网页版盘问蓝杯，它说自己没碰水果，连水面都没泛起涟漪。",
+            "en": "In this browser case, someone stole the fruit from the breakfast table. The blue mug insists it stayed still enough to leave the water undisturbed."
+          },
+          "alt": {
+            "zh": "网页版探案界面，照片中的蓝色杯子被圈出，右侧显示它对水果失踪案的回答。",
+            "en": "The browser game highlights a blue mug on the table. Beside it, a Chinese conversation records its answer about the missing fruit."
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 137266,
+            "sha256": "810c063e4a148e98a3f5c6cb7c5999b172306f9a06d26b67511de1a33cd9fcd3"
+          }
+        },
+        {
+          "id": "sound-chain",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "zh": "把声音传下去",
+            "en": "Pass the sound along"
+          },
+          "caption": {
+            "zh": "在桌面版这局「怪机器」里，把时钟、书本、盆栽和杯子依次连起来。线长刚好九格，六个音都装进了杯子。",
+            "en": "In this desktop round, the clock, book, plant and mug finish a nine-unit circuit. All six notes land in the mug."
+          },
+          "alt": {
+            "zh": "游戏桌上的物件用声音连线按先后顺序连接",
+            "en": "Objects on the game table linked in sequence as a playable sound machine"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 75862,
+            "sha256": "330d70b983b904a1a267e068d05e657f501f5f3f0c1bf646c77ec2d7207ca6ff"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 73194,
+              "sha256": "0683e05e0e01ec692669875b7694347422114f452b1a54b182456fec807f1603"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T18:24:10.390Z"
+  }
+}

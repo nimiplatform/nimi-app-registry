@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "8e13e8f339eb8ae6f035a25903eb8faf0b32e7654366efe8a0629f45ec327f1d",
+  "revision": "069b2fe051a3e85dd8fbaa79cb15febe482833e1b34335167581c94e6bf06b44",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -446,10 +446,19 @@
       "slug": "odd-bureau",
       "publisher_id": "nimi-official",
       "display_name": "Odd Bureau",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Odd Bureau",
+        "zh": "奇物局"
+      },
+      "taglines": {
+        "en": "What is the breakfast table plotting today?",
+        "zh": "你的早餐桌，今天上演哪出戏？"
+      },
+      "summaries": {
+        "en": "Play with the included breakfast scene or a photo of your own. Everyday objects become witnesses, musical contraptions and actors with demands.",
+        "zh": "用自带的「早餐之后」或拍一张自己的照片，把桌上的物件变成证人、会发声的器件和有条件要谈的演员。"
+      },
+      "default_locale": "en",
       "origin": "nimi-official",
       "upstream": null,
       "distribution_modes": [
@@ -473,15 +482,22 @@
         "text.generate",
         "vision.locate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "ai-games",
+      "secondary_genres": [
+        "audio-music"
+      ],
+      "tag_ids": [
+        "interactive-fiction",
+        "creativity",
+        "image",
+        "audio"
+      ],
+      "accent_color": "#573B80",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:24:10.390Z",
+      "published_at": "2026-12-14T18:24:10.390Z",
       "blocked": false
     },
     {
