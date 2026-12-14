@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "56e0d3c0e87773d90df1ef52b856ebf210dd67bdd6af05e081860d3fc4637838",
+  "revision": "8efd669ace3323c6bef4ced1bed111b29f98155c5b0ba3e6ac1ea04957a1fca8",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -179,10 +179,19 @@
       "slug": "data-formulator",
       "publisher_id": "nimi-official",
       "display_name": "Data Formulator",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Data Formulator",
+        "zh": "Data Formulator"
+      },
+      "taglines": {
+        "en": "Ask questions of a table and compare the answers visually.",
+        "zh": "从一张表开始提问，用图表比较答案。"
+      },
+      "summaries": {
+        "en": "Import data, explore it with an AI analyst, and follow the charts and calculations in a branching Data Thread.",
+        "zh": "导入数据，与 AI 分析助手共同探索。在分析线程中回看图表、核对计算，并从已有结果继续追问。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Data Formulator",
@@ -216,15 +225,21 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "research-learning",
+      "secondary_genres": [
+        "ai-agents"
+      ],
+      "tag_ids": [
+        "research",
+        "diagrams",
+        "local-first"
+      ],
+      "accent_color": "#206884",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:48:42.972Z",
+      "published_at": "2026-12-14T19:48:42.972Z",
       "blocked": false
     },
     {

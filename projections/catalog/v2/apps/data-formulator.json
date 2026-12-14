@@ -5,10 +5,19 @@
     "slug": "data-formulator",
     "publisher_id": "nimi-official",
     "display_name": "Data Formulator",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Data Formulator",
+      "zh": "Data Formulator"
+    },
+    "taglines": {
+      "en": "Ask questions of a table and compare the answers visually.",
+      "zh": "从一张表开始提问，用图表比较答案。"
+    },
+    "summaries": {
+      "en": "Import data, explore it with an AI analyst, and follow the charts and calculations in a branching Data Thread.",
+      "zh": "导入数据，与 AI 分析助手共同探索。在分析线程中回看图表、核对计算，并从已有结果继续追问。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "Data Formulator",
@@ -42,15 +51,21 @@
     "capabilities": [
       "text.generate"
     ],
-    "primary_genre": null,
-    "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "primary_genre": "research-learning",
+    "secondary_genres": [
+      "ai-agents"
+    ],
+    "tag_ids": [
+      "research",
+      "diagrams",
+      "local-first"
+    ],
+    "accent_color": "#206884",
+    "surface_tone": "light",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T19:48:42.972Z",
+    "published_at": "2026-12-14T19:48:42.972Z",
     "blocked": false
   },
   "publisher": {
@@ -132,5 +147,197 @@
       "intended_audience": "general"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.data-formulator",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-data-formulator-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/data-formulator/rulesets/29451680",
+      "commit_sha": "db72d61c4c62437d17b6a0c1d3c1cf3f06998840",
+      "release_id": 482100534,
+      "release_url": "https://github.com/nimiplatform/data-formulator/releases/tag/storefront-data-formulator-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881088231,
+      "asset_name": "io.github.nimiplatform.data-formulator-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/data-formulator/releases/download/storefront-data-formulator-v1/io.github.nimiplatform.data-formulator-storefront-1.json",
+      "size": 7970,
+      "sha256": "2d57e53fcf57543bbbcc7b56f414c4911dc6c48320fc2f8e75b33fa2dc6a188a",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/data-formulator/attestations/sha256:2d57e53fcf57543bbbcc7b56f414c4911dc6c48320fc2f8e75b33fa2dc6a188a"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881088409,
+      "asset_name": "io.github.nimiplatform.data-formulator-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/data-formulator/releases/download/storefront-data-formulator-v1/io.github.nimiplatform.data-formulator-storefront-1-media.zip",
+      "size": 2903425,
+      "sha256": "0035d1761b7bfbda9596b1a6364a6f81c2751cdc17643af137bc82d78ea50061",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/data-formulator/attestations/sha256:0035d1761b7bfbda9596b1a6364a6f81c2751cdc17643af137bc82d78ea50061"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "research-learning",
+      "secondary_genres": [
+        "ai-agents"
+      ],
+      "tag_ids": [
+        "research",
+        "diagrams",
+        "local-first"
+      ],
+      "brand": {
+        "accent_color": "#206884",
+        "surface_tone": "light"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Data Formulator",
+          "tagline": "Ask questions of a table and compare the answers visually.",
+          "summary": "Import data, explore it with an AI analyst, and follow the charts and calculations in a branching Data Thread.",
+          "highlights_count": 2
+        },
+        "zh": {
+          "display_name": "Data Formulator",
+          "tagline": "从一张表开始提问，用图表比较答案。",
+          "summary": "导入数据，与 AI 分析助手共同探索。在分析线程中回看图表、核对计算，并从已有结果继续追问。",
+          "highlights_count": 2
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 177440,
+            "sha256": "8736fed26b427f7992e29b08a5f17848083c3ed8477290cb208242be2ca3f833"
+          },
+          "alt": {
+            "en": "Data Formulator",
+            "zh": "Data Formulator"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1280,
+            "height": 720,
+            "size": 224492,
+            "sha256": "0d3b778f19f11ac623ede31147d2066e14c4676d2b777dbbb113498662ff043d"
+          },
+          "alt": {
+            "en": "Data Formulator with a movie genre analysis",
+            "zh": "Data Formulator 电影类型分析界面"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1680,
+            "height": 720,
+            "size": 1753612,
+            "sha256": "df1c581eec2981311e2e6fd20a64d74c950b8f42287d7d8fbef2f94265afc976"
+          },
+          "focal_point": {
+            "x": 0.76,
+            "y": 0.52
+          },
+          "alt": {
+            "en": "Teal glass columns and copper threads beside an amber flame",
+            "zh": "深色背景上的青绿色柱列、铜色连线与琥珀色火焰"
+          }
+        },
+        "showcase": [
+          {
+            "id": "ratings",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": false,
+            "title": {
+              "en": "Compare movie ratings",
+              "zh": "比较电影分级"
+            },
+            "caption": {
+              "en": "A browser analysis of the Movies sample shows the rating counts in a chart and a table.",
+              "zh": "在浏览器分析电影示例，查看各分级的影片数量，并用结果表核对柱状图。"
+            },
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 309988,
+              "sha256": "87e1862b586962a77b2f29aa2840e5d95b3ff621586855e1574f6722b3656b31"
+            },
+            "alt": {
+              "en": "The Movies analysis thread beside a chart and a seven-row rating table.",
+              "zh": "电影分析线程右侧显示分级统计柱状图及七行结果表。"
+            }
+          },
+          {
+            "id": "analysis",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": false,
+            "title": {
+              "en": "Movie counts by genre",
+              "zh": "按类型统计电影数量"
+            },
+            "caption": {
+              "en": "A question in Chinese produced a bar chart and a count table for the built-in movies dataset.",
+              "zh": "对内置电影数据提出中文问题后生成的柱状图和计数表。"
+            },
+            "default": {
+              "media_type": "image/png",
+              "width": 1600,
+              "height": 900,
+              "size": 184738,
+              "sha256": "b8b2be50c2612a27d3b02781388823dc75652d65d9597aed5013a8db9800a4f7"
+            },
+            "alt": {
+              "en": "Genre counts and the analyst's answer beside the Data Thread",
+              "zh": "数据线程旁显示各电影类型数量和分析回答"
+            }
+          },
+          {
+            "id": "threads",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": false,
+            "title": {
+              "en": "Reopen an analysis",
+              "zh": "回看已有分析"
+            },
+            "caption": {
+              "en": "The built-in Movies workspace opens with saved charts and an editable report.",
+              "zh": "打开内置电影工作区可查看已保存的图表和可编辑报告。"
+            },
+            "default": {
+              "media_type": "image/png",
+              "width": 1600,
+              "height": 900,
+              "size": 251861,
+              "sha256": "ea4a520e494e2c19e0fec8fab9df885b093351b5305f122ef4e89a5b866e7c78"
+            },
+            "alt": {
+              "en": "Movie analysis threads with an open report",
+              "zh": "电影分析线程和已打开的报告"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T19:48:42.972Z"
+    }
+  }
 }
