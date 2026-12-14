@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.opencut",
+    "slug": "opencut",
+    "publisher_id": "nimi-official",
+    "display_name": "OpenCut",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "OpenCut",
+      "url": "https://github.com/OpenCut-app/OpenCut"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "0.1.0",
+        "size": 5212115,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
+    "capabilities": [
+      "audio.transcribe"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/OpenCut",
+  "native_info": {
+    "desktop-universal": {
+      "version": "0.1.0",
+      "app_info": {
+        "asset_id": 878837804,
+        "asset_name": "io.github.nimiplatform.opencut-0.1.0-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/OpenCut/releases/download/v0.1.0/io.github.nimiplatform.opencut-0.1.0-desktop-universal.app-info.json",
+        "size": 16398,
+        "sha256": "e89bf891763ff2541971197de08885d02ecd10b4d7d1ce62b341849794201840"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
