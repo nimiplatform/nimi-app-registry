@@ -1,0 +1,190 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.jev-ultrafast",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-jev-ultrafast-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/jev-ultrafast/rulesets/29435431",
+    "commit_sha": "a8f57dabcd121e866b0e01ed2751ce487774e93f",
+    "release_id": 482102881,
+    "release_url": "https://github.com/nimiplatform/jev-ultrafast/releases/tag/storefront-jev-ultrafast-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881097032,
+    "asset_name": "io.github.nimiplatform.jev-ultrafast-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/jev-ultrafast/releases/download/storefront-jev-ultrafast-v1/io.github.nimiplatform.jev-ultrafast-storefront-1.json",
+    "size": 10004,
+    "sha256": "d5fb9fcd97a16c65ced3cdf39e9b982e5ec325d5f9d5eeee5e5d3c8afa3ef03f",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/jev-ultrafast/attestations/sha256:d5fb9fcd97a16c65ced3cdf39e9b982e5ec325d5f9d5eeee5e5d3c8afa3ef03f"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881097179,
+    "asset_name": "io.github.nimiplatform.jev-ultrafast-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/jev-ultrafast/releases/download/storefront-jev-ultrafast-v1/io.github.nimiplatform.jev-ultrafast-storefront-1-media.zip",
+    "size": 289252,
+    "sha256": "60df54e60199f727d4b6486c532d03ed7864f9f033b6c238b369b01c719f7d5b",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/jev-ultrafast/attestations/sha256:60df54e60199f727d4b6486c532d03ed7864f9f033b6c238b369b01c719f7d5b"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "ai-agents",
+    "secondary_genres": [],
+    "tag_ids": [
+      "automation",
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#225e42",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Jev Ultrafast",
+        "tagline": "Review the next move in your dedicated browser.",
+        "summary": "Give your PC browser a goal, inspect the model’s choice and see how each action changes the page. Review the same task from a permitted Web client.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "Jev Ultrafast",
+        "tagline": "在独立浏览器中，先审阅下一步，再看操作结果。",
+        "summary": "给电脑浏览器一个目标，检查模型选中的控件以及每次操作后的页面变化。取得权限后，也可以在网页端接着查看同一任务。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 28362,
+          "sha256": "c3c133c476ced5d48c3b68c02d25502e82a0a06e513c133007ad7375533c2351"
+        },
+        "alt": {
+          "en": "Jev Ultrafast",
+          "zh": "Jev Ultrafast"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1600,
+          "height": 900,
+          "size": 38932,
+          "sha256": "66132058d69b57a778e6cf010212cc4e2248c4eb8134db338b06274567c3d1c2"
+        },
+        "alt": {
+          "en": "Jev Ultrafast wordmark and its indexed browser window on a green background",
+          "zh": "深绿背景上的 Jev Ultrafast 字标和带编号控件的浏览器图标"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 25138,
+          "sha256": "cae29cbafb9fe4648c4a58b688bc07f6ce612f0fa78fe8d8c1791a820d1f71d4"
+        },
+        "focal_point": {
+          "x": 0.5,
+          "y": 0.48
+        },
+        "alt": {
+          "en": "A green field beside the travel page opened by a reviewed browser action",
+          "zh": "深绿背景右侧展示审阅操作后打开的旅行页面"
+        }
+      },
+      "showcase": [
+        {
+          "id": "ranked-actions",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Inspect the available actions",
+            "zh": "查看可选操作"
+          },
+          "caption": {
+            "en": "A local travel demo presents numbered controls beside the model’s ranked choices.",
+            "zh": "本地旅行演示在页面旁列出编号控件和模型对候选项的排序。"
+          },
+          "alt": {
+            "en": "Desktop workspace with a travel page and an action probability list",
+            "zh": "桌面工作区并排显示旅行示例页和动作概率列表"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 82122,
+            "sha256": "2670cf57b5bb409ba68154815549d275963dd1d68c6b56fa09d3128e75be0e5a"
+          }
+        },
+        {
+          "id": "web-reviewed-action",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "title": {
+            "en": "Open the travel page from the reading room",
+            "zh": "从阅读室打开旅行页"
+          },
+          "caption": {
+            "en": "The Web client executed the reviewed Find a stay link. The resulting travel page appears in the desktop browser observation.",
+            "zh": "网页端执行已审阅的 Find a stay 链接。桌面浏览器随后返回旅行页面。"
+          },
+          "alt": {
+            "en": "Jev Web showing the offline travel page reached from the reading room and its numbered controls",
+            "zh": "Jev 网页端显示由阅读室跳转而来的离线旅行页及其编号控件"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 62486,
+            "sha256": "9aaf082e87cf3606e6235e9d0d6a965dd06dc653cbcb8e33cd3b657211483296"
+          }
+        },
+        {
+          "id": "decision-trail",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": false,
+          "title": {
+            "en": "Read the evidence for a step",
+            "zh": "查看每一步的依据"
+          },
+          "caption": {
+            "en": "The decision trail records the chosen link alongside timing and the model’s view of the task.",
+            "zh": "决策轨迹记录所选链接、耗时和模型看到的任务状态。"
+          },
+          "alt": {
+            "en": "Browser step history and the structured state used for the last decision",
+            "zh": "浏览器操作历史和上一次决策所用的页面状态"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 50908,
+            "sha256": "6ec4a73ba36f66daee3d92f334e2991b07a6691d76a791ead84c93edf770c61d"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T18:35:36.511Z"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "50bbd86f1fd2107e00a8128fad623d12390c8aa8ed8f9ed511e0b558f8584331",
+  "revision": "99117be3847cbfa34e28e2132a6b7f9893eda4fa9167471662f780a3c264120b",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -210,10 +210,19 @@
       "slug": "jev-ultrafast",
       "publisher_id": "nimi-official",
       "display_name": "Jev Ultrafast",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Jev Ultrafast",
+        "zh": "Jev Ultrafast"
+      },
+      "taglines": {
+        "en": "Review the next move in your dedicated browser.",
+        "zh": "在独立浏览器中，先审阅下一步，再看操作结果。"
+      },
+      "summaries": {
+        "en": "Give your PC browser a goal, inspect the model’s choice and see how each action changes the page. Review the same task from a permitted Web client.",
+        "zh": "给电脑浏览器一个目标，检查模型选中的控件以及每次操作后的页面变化。取得权限后，也可以在网页端接着查看同一任务。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Jev Ultrafast",
@@ -240,15 +249,18 @@
         "text.decide",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "ai-agents",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "automation",
+        "local-first"
+      ],
+      "accent_color": "#225e42",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:35:36.511Z",
+      "published_at": "2026-12-14T18:35:36.511Z",
       "blocked": false
     },
     {
