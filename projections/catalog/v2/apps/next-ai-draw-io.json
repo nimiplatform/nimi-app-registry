@@ -5,10 +5,19 @@
     "slug": "next-ai-draw-io",
     "publisher_id": "nimi-official",
     "display_name": "Next AI Draw.io",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Next AI Draw.io",
+      "zh": "Next AI Draw.io"
+    },
+    "taglines": {
+      "en": "Draw a workflow from a description",
+      "zh": "把一段描述画成流程图"
+    },
+    "summaries": {
+      "en": "Turn a workflow or document into an editable flowchart. Rework individual shapes, compare versions and export the result.",
+      "zh": "把流程描述或文档变成可编辑的流程图，调整单个图形、比较版本并导出。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "Next AI Draw.io",
@@ -41,15 +50,19 @@
     "capabilities": [
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "creative-studio",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "diagrams",
+      "editing",
+      "creativity"
+    ],
+    "accent_color": "#19706B",
+    "surface_tone": "light",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T18:37:38.699Z",
+    "published_at": "2026-12-14T18:37:38.699Z",
     "blocked": false
   },
   "publisher": {
@@ -99,5 +112,240 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.next-ai-draw-io",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-next-ai-draw-io-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/next-ai-draw-io/rulesets/29430310",
+      "commit_sha": "b0d02aefdfc5e41ea20d00308745f044bb7fef35",
+      "release_id": 482098834,
+      "release_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/tag/storefront-next-ai-draw-io-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881082070,
+      "asset_name": "io.github.nimiplatform.next-ai-draw-io-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/storefront-next-ai-draw-io-v1/io.github.nimiplatform.next-ai-draw-io-storefront-1.json",
+      "size": 8760,
+      "sha256": "2666221b18369c768be55322065ff85c32258839f4035032bbd57026c8400009",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/next-ai-draw-io/attestations/sha256:2666221b18369c768be55322065ff85c32258839f4035032bbd57026c8400009"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881082229,
+      "asset_name": "io.github.nimiplatform.next-ai-draw-io-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/storefront-next-ai-draw-io-v1/io.github.nimiplatform.next-ai-draw-io-storefront-1-media.zip",
+      "size": 477500,
+      "sha256": "7c45bf2d53c4e7b1756d52c8d0161f0abf976c3296098191b8f501a4f088ffc1",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/next-ai-draw-io/attestations/sha256:7c45bf2d53c4e7b1756d52c8d0161f0abf976c3296098191b8f501a4f088ffc1"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "creative-studio",
+      "secondary_genres": [],
+      "tag_ids": [
+        "diagrams",
+        "editing",
+        "creativity"
+      ],
+      "brand": {
+        "accent_color": "#19706B",
+        "surface_tone": "light"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Next AI Draw.io",
+          "tagline": "Draw a workflow from a description",
+          "summary": "Turn a workflow or document into an editable flowchart. Rework individual shapes, compare versions and export the result.",
+          "highlights_count": 4
+        },
+        "zh": {
+          "display_name": "Next AI Draw.io",
+          "tagline": "把一段描述画成流程图",
+          "summary": "把流程描述或文档变成可编辑的流程图，调整单个图形、比较版本并导出。",
+          "highlights_count": 4
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 18438,
+            "sha256": "6d6ecf9d92a99d06ddcf15a466b9711f63f80e417f39e9f4613e17ea00030c7b"
+          },
+          "alt": {
+            "en": "Next AI Draw.io",
+            "zh": "Next AI Draw.io"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1440,
+            "height": 810,
+            "size": 55146,
+            "sha256": "091c84831378f3fadfb3a90317cebc0149d1fc8ea052287a379f56fd1d403f2b"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 55268,
+              "sha256": "da2bd50f290c379c4586dda9412973b5532e0d9a8d8d83ec91fa5fb204a77e81"
+            }
+          },
+          "alt": {
+            "en": "Next AI Draw.io drawing workspace",
+            "zh": "Next AI Draw.io 绘图工作区"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1920,
+            "height": 1080,
+            "size": 71598,
+            "sha256": "3590785d1d33277bdfe82c82c20bd777ba7d1794d5a53038ebe56205d9e1da5e"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1920,
+              "height": 1080,
+              "size": 71428,
+              "sha256": "b930b153b88ee390bb84c36df7cfd667e45de180421497f5ed244da2ed96a418"
+            }
+          },
+          "alt": {
+            "en": "Next AI Draw.io with a generated diagram",
+            "zh": "Next AI Draw.io 与生成的流程图"
+          },
+          "focal_point": {
+            "x": 0.5,
+            "y": 0.52
+          }
+        },
+        "showcase": [
+          {
+            "id": "coffee-workflow",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "From prompt to flowchart",
+              "zh": "从提示词到流程图"
+            },
+            "caption": {
+              "en": "A fictional coffee roastery’s two steps, ready to move, rename or connect.",
+              "zh": "虚构咖啡烘焙工作室的两步流程。每个节点都能移动、改名或重新连线。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 33864,
+              "sha256": "a304bbd13f0439d2a80b754972af295994be9111a04cec413f4cca03aa6b445d"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1440,
+                "height": 810,
+                "size": 31522,
+                "sha256": "c9378e3c19287189373d04bbc0a2577ed9b9094dd82d8fbacd60782e24ffc398"
+              }
+            },
+            "alt": {
+              "en": "An editable coffee process with an arrow joining the two steps",
+              "zh": "箭头连接两步咖啡工序的可编辑流程图"
+            }
+          },
+          {
+            "id": "compare-versions",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Compare drawing versions",
+              "zh": "比较图纸版本"
+            },
+            "caption": {
+              "en": "Review what changed on the canvas before restoring an earlier version.",
+              "zh": "恢复历史版本前，先在画布上查看改动。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 45452,
+              "sha256": "88890eab73b6513e73bd34032090bf089c836b031aa7c7f3bc6324c38b0603d4"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1440,
+                "height": 810,
+                "size": 45038,
+                "sha256": "beb0994022b53d9006b6f681816152a7b1d09ea71cd2fd1149d8dcb5b71b9056"
+              }
+            },
+            "alt": {
+              "en": "Diagram editor with earlier versions available for comparison",
+              "zh": "绘图界面及可对比的历史版本"
+            }
+          },
+          {
+            "id": "export",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "Export the drawing",
+              "zh": "导出图纸"
+            },
+            "caption": {
+              "en": "Save an editable drawing or an image to share.",
+              "zh": "保存可继续编辑的图纸，或导出图片用于分享。"
+            },
+            "default": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 24534,
+              "sha256": "a22b3b9f8fdc3e1e3d620f044634acd5d9b6a1c3181c73b1e9c40b1ca6df0266"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1440,
+                "height": 810,
+                "size": 22838,
+                "sha256": "88988975ad3e1b6c5328c607c0f66923723796e958ba3de84b1d076c2cc81580"
+              }
+            },
+            "alt": {
+              "en": "Export options in the drawing editor",
+              "zh": "绘图编辑器中的导出格式选项"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T18:37:38.699Z"
+    }
+  }
 }

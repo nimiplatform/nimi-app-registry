@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "8d60fda353da54331e491da597d17ef4d91aa85796c2f117ed0986be18ba8d09",
+  "revision": "cef6a0c78cd3a3bc89408d7ad94286112450711f619db0be4993ec7832a0daba",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -334,10 +334,19 @@
       "slug": "next-ai-draw-io",
       "publisher_id": "nimi-official",
       "display_name": "Next AI Draw.io",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Next AI Draw.io",
+        "zh": "Next AI Draw.io"
+      },
+      "taglines": {
+        "en": "Draw a workflow from a description",
+        "zh": "把一段描述画成流程图"
+      },
+      "summaries": {
+        "en": "Turn a workflow or document into an editable flowchart. Rework individual shapes, compare versions and export the result.",
+        "zh": "把流程描述或文档变成可编辑的流程图，调整单个图形、比较版本并导出。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Next AI Draw.io",
@@ -370,15 +379,19 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "diagrams",
+        "editing",
+        "creativity"
+      ],
+      "accent_color": "#19706B",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:37:38.699Z",
+      "published_at": "2026-12-14T18:37:38.699Z",
       "blocked": false
     },
     {
