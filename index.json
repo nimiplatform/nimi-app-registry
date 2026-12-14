@@ -671,6 +671,31 @@
           "path": "descriptors/io.github.nimiplatform.presenton/0.9.12.json"
         }
       }
+    },
+    "io.github.nimiplatform.toonflow-app": {
+      "display_name": "Toonflow",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Toonflow",
+        "url": "https://github.com/HBAI-Ltd/Toonflow-app"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.5",
+          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.5.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.5",
+          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.5.json"
+        }
+      }
     }
   }
 }
