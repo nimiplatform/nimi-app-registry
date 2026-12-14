@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "f3e774f8c1ef22ad580a384fe88e87614456c6648c5f67cd72318a60faac2107",
+  "revision": "1e3c449f7396aef0478deae498104fca9fbcc7468070f5bf9eeca32f8629d724",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -869,6 +869,63 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:40:40.136Z",
       "published_at": "2026-12-14T18:40:40.136Z",
+      "blocked": false
+    },
+    {
+      "app_id": "openmontage.studio",
+      "slug": "openmontage",
+      "publisher_id": "nimi-official",
+      "display_name": "OpenMontage",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "OpenMontage",
+        "url": "https://github.com/OpenMontageInc/OpenMontage"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.1.5",
+          "size": 452332391,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.1.5",
+          "size": 520404692,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "image.generate",
+        "music.generate",
+        "text.generate",
+        "video.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
