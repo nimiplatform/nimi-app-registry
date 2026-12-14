@@ -1,4 +1,22 @@
 {
   "schema_version": 1,
-  "apps": {}
+  "apps": {
+    "nimi.inscape": {
+      "display_name": "Inscape",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "nimi-official",
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "nimi.inscape@0.1.10",
+          "path": "descriptors/nimi.inscape/0.1.10.json"
+        }
+      }
+    }
+  }
 }
