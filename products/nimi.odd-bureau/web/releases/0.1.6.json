@@ -1,0 +1,56 @@
+{
+  "app_id": "nimi.odd-bureau",
+  "client_id": "nimi.odd-bureau.web",
+  "version": "0.1.6",
+  "source_revision": 1,
+  "commit_sha": "fdd767ecc1f3847c4b05eb42be7e711a0303b88e",
+  "release_id": 480876331,
+  "asset_id": 876724647,
+  "size": 7905027,
+  "sha256": "39840e8bb2dfb1202298bfccdb9d2d0f6848bcd84df16a9581770bcc1c153cb7",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "vision.locate",
+    "text.generate",
+    "audio.synthesize"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "not-applicable",
+          "exposure": "in-app-only",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "not-applicable",
+          "exposure": "in-app-only",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": false,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}

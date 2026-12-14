@@ -1,0 +1,15 @@
+{
+  "client_id": "nimi.odd-bureau.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "vision.locate",
+    "text.generate",
+    "audio.synthesize"
+  ],
+  "stable_version": "0.1.6"
+}
