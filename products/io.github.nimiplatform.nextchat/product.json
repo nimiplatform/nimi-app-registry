@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.nextchat",
+  "slug": "nextchat",
+  "display_name": "NextChat",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/NextChat",
+  "repository_id": 1479651317,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "NextChat",
+    "url": "https://github.com/ChatGPTNextWeb/NextChat"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
