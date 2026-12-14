@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "ec8b67ec14fd97efe79cc9256d2a9218b65b17aa8269367c606db77e93e153e0",
+  "revision": "1b7368c371b93cafdbeffc65675c898660fae1e9953e31f4dd108b2dd72114c3",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -702,6 +702,61 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:24:10.390Z",
       "published_at": "2026-12-14T18:24:10.390Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.open-notebook",
+      "slug": "open-notebook",
+      "publisher_id": "nimi-official",
+      "display_name": "Open Notebook",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Open Notebook",
+        "url": "https://github.com/lfnovo/open-notebook"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "1.15.3",
+          "size": 298585706,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "1.15.3",
+          "size": 353993800,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
