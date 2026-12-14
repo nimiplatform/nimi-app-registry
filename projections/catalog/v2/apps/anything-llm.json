@@ -1,0 +1,108 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.anything-llm",
+    "slug": "anything-llm",
+    "publisher_id": "nimi-official",
+    "display_name": "AnythingLLM",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "AnythingLLM",
+      "url": "https://github.com/Mintplex-Labs/anything-llm"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "1.20.3",
+        "size": 655335584,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "1.20.3",
+        "size": 764641740,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.synthesize",
+      "audio.transcribe",
+      "image.generate",
+      "text.embed",
+      "text.generate",
+      "text.rerank"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/anything-llm",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "1.20.3",
+      "app_info": {
+        "asset_id": 879025773,
+        "asset_name": "io.github.nimiplatform.anything-llm-1.20.3-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.3/io.github.nimiplatform.anything-llm-1.20.3-macos-aarch64.app-info.json",
+        "size": 64570,
+        "sha256": "aa84fd528b17699560e6ec53cdea4169d2be594fb9cfbb99963e3e195fce82ea"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "1.20.3",
+      "app_info": {
+        "asset_id": 879025881,
+        "asset_name": "io.github.nimiplatform.anything-llm-1.20.3-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.3/io.github.nimiplatform.anything-llm-1.20.3-windows-x86_64.app-info.json",
+        "size": 64571,
+        "sha256": "6ab520ffdbb35ca1398239e7f32859d32efe3b696c1e0ff53ab413bc36cfa1a7"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
