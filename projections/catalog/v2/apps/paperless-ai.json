@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.paperless-ai",
+    "slug": "paperless-ai",
+    "publisher_id": "nimi-official",
+    "display_name": "Paperless-AI",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Paperless-AI",
+      "url": "https://github.com/clusterzx/paperless-ai"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "4.8.5",
+        "size": 180090387,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "4.8.5",
+        "size": 217389084,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "document.ocr",
+      "text.embed",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/paperless-ai",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "4.8.5",
+      "app_info": {
+        "asset_id": 878468941,
+        "asset_name": "io.github.nimiplatform.paperless-ai-4.8.5-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/paperless-ai/releases/download/v4.8.5/io.github.nimiplatform.paperless-ai-4.8.5-macos-aarch64.app-info.json",
+        "size": 65124,
+        "sha256": "59bcaaa930b4029223ef32d1a63edb153ea8ca99897ac3be8591b6b0ee680baa"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "4.8.5",
+      "app_info": {
+        "asset_id": 878469037,
+        "asset_name": "io.github.nimiplatform.paperless-ai-4.8.5-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/paperless-ai/releases/download/v4.8.5/io.github.nimiplatform.paperless-ai-4.8.5-windows-x86_64.app-info.json",
+        "size": 65125,
+        "sha256": "39be44dbf9bb84dd1f33163b50d3280cab468a979e43b87bb1a2ad51892110b2"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
