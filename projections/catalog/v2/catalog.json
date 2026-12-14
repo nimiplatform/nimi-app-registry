@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "bef3092b8b852fd2191c0182640f0dc818f9003fc4654a3cf5e8c86841b4c0d6",
+  "revision": "f3e774f8c1ef22ad580a384fe88e87614456c6648c5f67cd72318a60faac2107",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -91,6 +91,58 @@
       },
       "capabilities": [
         "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.data-formulator",
+      "slug": "data-formulator",
+      "publisher_id": "nimi-official",
+      "display_name": "Data Formulator",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Data Formulator",
+        "url": "https://github.com/microsoft/data-formulator"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.1.2",
+          "size": 339327398,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.1.2",
+          "size": 390801634,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
         "text.generate"
       ],
       "primary_genre": null,

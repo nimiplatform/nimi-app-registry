@@ -550,6 +550,31 @@
           "path": "descriptors/org.nimiplatform.sillytavern/1.19.9.json"
         }
       }
+    },
+    "io.github.nimiplatform.data-formulator": {
+      "display_name": "Data Formulator",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Data Formulator",
+        "url": "https://github.com/microsoft/data-formulator"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.data-formulator@0.1.2",
+          "path": "descriptors/io.github.nimiplatform.data-formulator/0.1.2.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.data-formulator@0.1.2",
+          "path": "descriptors/io.github.nimiplatform.data-formulator/0.1.2.json"
+        }
+      }
     }
   }
 }
