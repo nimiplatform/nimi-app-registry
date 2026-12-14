@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "7aa621391ce9a2969b0d118d81e3e75f9f6272734f06c14d5901a32908aee476",
+  "revision": "b5fdda7ba06317c7d2163b9b5abea54f52d8da721b036783b8aafc840e3be60b",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -213,6 +213,45 @@
       },
       "capabilities": [
         "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "org.nimiplatform.deeptutor",
+      "slug": "deeptutor",
+      "publisher_id": "nimi-official",
+      "display_name": "DeepTutor",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "DeepTutor",
+        "url": "https://github.com/HKUDS/DeepTutor"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "image.generate",
+        "text.embed",
+        "text.generate",
+        "video.generate"
       ],
       "primary_genre": null,
       "secondary_genres": [],
