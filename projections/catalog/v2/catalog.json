@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "25b18f6feee03f377be50df5a941f5ba6c56e7c9eccfaa3f65d08d697186b71d",
+  "revision": "8e819b05708ecc065245f18faf2942ddb8aecfcf9a4cd139b2b6121f656d024c",
   "products": [
     {
       "app_id": "nimi.inscape",
@@ -203,6 +203,52 @@
       },
       "capabilities": [
         "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.screenshot-to-code",
+      "slug": "screenshot-to-code",
+      "publisher_id": "nimi-official",
+      "display_name": "Screenshot to Code",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Screenshot to Code",
+        "url": "https://github.com/abi/screenshot-to-code"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.1",
+          "size": 1194305,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "image.generate",
+        "text.generate",
+        "vision.locate"
       ],
       "primary_genre": null,
       "secondary_genres": [],
