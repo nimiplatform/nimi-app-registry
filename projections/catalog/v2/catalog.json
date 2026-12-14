@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "0ce7ee9af68c6d8a3a3799d67927cb7ca6de042787c55598e414d480db1fd044",
+  "revision": "67f1ce4fa5c21a47ecf1850edbac0ce45a379b089414fab12404ef5ea27a92df",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -646,10 +646,19 @@
       "slug": "moneyprinterturbo",
       "publisher_id": "nimi-official",
       "display_name": "MoneyPrinterTurbo",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "MoneyPrinterTurbo",
+        "zh": "MoneyPrinterTurbo"
+      },
+      "taglines": {
+        "en": "Turn scripts and footage into short films",
+        "zh": "把脚本和素材剪成一条短片"
+      },
+      "summaries": {
+        "en": "Write in the browser or on your PC, then combine pictures, clips, narration, and timed captions. Your primary PC renders the 1080p video and keeps the MP4 and intermediate files ready to preview or save.",
+        "zh": "在电脑或浏览器中编写脚本，搭配图片、视频、配音和定时字幕。让主电脑完成 1080p 渲染，随后预览或保存 MP4 和阶段素材。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "MoneyPrinterTurbo",
@@ -690,15 +699,23 @@
         "video.generate",
         "voice.create"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "video-media",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "video",
+        "text",
+        "voice",
+        "audio",
+        "image"
+      ],
+      "accent_color": "#103D37",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:51:04.558Z",
+      "published_at": "2026-12-14T19:51:04.558Z",
       "blocked": false
     },
     {

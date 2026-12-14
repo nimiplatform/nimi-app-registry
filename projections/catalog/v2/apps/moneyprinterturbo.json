@@ -5,10 +5,19 @@
     "slug": "moneyprinterturbo",
     "publisher_id": "nimi-official",
     "display_name": "MoneyPrinterTurbo",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "MoneyPrinterTurbo",
+      "zh": "MoneyPrinterTurbo"
+    },
+    "taglines": {
+      "en": "Turn scripts and footage into short films",
+      "zh": "把脚本和素材剪成一条短片"
+    },
+    "summaries": {
+      "en": "Write in the browser or on your PC, then combine pictures, clips, narration, and timed captions. Your primary PC renders the 1080p video and keeps the MP4 and intermediate files ready to preview or save.",
+      "zh": "在电脑或浏览器中编写脚本，搭配图片、视频、配音和定时字幕。让主电脑完成 1080p 渲染，随后预览或保存 MP4 和阶段素材。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "MoneyPrinterTurbo",
@@ -49,15 +58,23 @@
       "video.generate",
       "voice.create"
     ],
-    "primary_genre": null,
-    "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "primary_genre": "video-media",
+    "secondary_genres": [
+      "creative-studio"
+    ],
+    "tag_ids": [
+      "video",
+      "text",
+      "voice",
+      "audio",
+      "image"
+    ],
+    "accent_color": "#103D37",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T19:51:04.558Z",
+    "published_at": "2026-12-14T19:51:04.558Z",
     "blocked": false
   },
   "publisher": {
@@ -165,5 +182,174 @@
       "intended_audience": "general"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "moneyprinterturbo.studio",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-moneyprinterturbo-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/MoneyPrinterTurbo/rulesets/29430683",
+      "commit_sha": "c9156b0d5b3e0be5995b1adcdbf5ea9713d3cb91",
+      "release_id": 482105408,
+      "release_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/tag/storefront-moneyprinterturbo-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881105850,
+      "asset_name": "moneyprinterturbo.studio-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/storefront-moneyprinterturbo-v1/moneyprinterturbo.studio-storefront-1.json",
+      "size": 10718,
+      "sha256": "b7e9ee4b259e3fbd42bc002f6b3962c09dc7b0b2e7d78f4fe4c591bb3b7dcb6e",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/MoneyPrinterTurbo/attestations/sha256:b7e9ee4b259e3fbd42bc002f6b3962c09dc7b0b2e7d78f4fe4c591bb3b7dcb6e"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881106059,
+      "asset_name": "moneyprinterturbo.studio-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/storefront-moneyprinterturbo-v1/moneyprinterturbo.studio-storefront-1-media.zip",
+      "size": 412240,
+      "sha256": "27ef0d4c619724450fb5d235375f25aee31fe3cefb7e43b227da43f1a50fa681",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/MoneyPrinterTurbo/attestations/sha256:27ef0d4c619724450fb5d235375f25aee31fe3cefb7e43b227da43f1a50fa681"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "video-media",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "video",
+        "text",
+        "voice",
+        "audio",
+        "image"
+      ],
+      "brand": {
+        "accent_color": "#103D37",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "MoneyPrinterTurbo",
+          "tagline": "Turn scripts and footage into short films",
+          "summary": "Write in the browser or on your PC, then combine pictures, clips, narration, and timed captions. Your primary PC renders the 1080p video and keeps the MP4 and intermediate files ready to preview or save.",
+          "highlights_count": 2
+        },
+        "zh": {
+          "display_name": "MoneyPrinterTurbo",
+          "tagline": "把脚本和素材剪成一条短片",
+          "summary": "在电脑或浏览器中编写脚本，搭配图片、视频、配音和定时字幕。让主电脑完成 1080p 渲染，随后预览或保存 MP4 和阶段素材。",
+          "highlights_count": 2
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 17118,
+            "sha256": "8b9d359ca9e136104d4092e0b50634a6d5a17e5d8f9bfd8960b6f379fd9d6cfa"
+          },
+          "alt": {
+            "en": "MoneyPrinterTurbo",
+            "zh": "MoneyPrinterTurbo"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 88718,
+            "sha256": "fe92a47f79062780640d103e071fade584568e1072065a246100a81bac961246"
+          },
+          "alt": {
+            "zh": "MoneyPrinterTurbo 的深绿色胶片标志和花朵底片",
+            "en": "The MoneyPrinterTurbo film mark beside a strip of poppy frames"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 155980,
+            "sha256": "4a2ce979bb875197f32cd9de5e2caa3d1988dc51dbbee0ba5f07d11f7ae679fd"
+          },
+          "focal_point": {
+            "x": 0.73,
+            "y": 0.48
+          },
+          "alt": {
+            "zh": "深绿工作台上，橙红虞美人映在卷曲的胶片上",
+            "en": "An orange poppy on a curling strip of film on a dark green workbench"
+          }
+        },
+        "showcase": [
+          {
+            "id": "result",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 93236,
+              "sha256": "fb7fc35c641531610c2e331e2436eb97c42e28fd5d03a3da4fbd43d3e17bc4b7"
+            },
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "title": {
+              "zh": "在制作记录中播放成片",
+              "en": "Play your finished film"
+            },
+            "caption": {
+              "zh": "打开刚完成的六秒横屏短片，在网页中播放或保存电脑渲染的成片。",
+              "en": "A six-second landscape film rendered on the PC plays from its saved record in the browser."
+            },
+            "alt": {
+              "zh": "工作区列出已完成的胶片花卉短片，右侧播放器显示橙红花朵和胶卷。",
+              "en": "The browser shows a completed project and a video player with the red poppy film."
+            }
+          },
+          {
+            "id": "creation",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1440,
+              "height": 810,
+              "size": 56098,
+              "sha256": "b20b792b67e2e5570ff4222c75bb93a85552e7d37dd679770d1c412259a1408a"
+            },
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "title": {
+              "zh": "编辑脚本并导入素材",
+              "en": "Prepare your script and footage"
+            },
+            "caption": {
+              "zh": "用网页模型改写脚本，选择横屏画幅，再把合成图片交给电脑工作区制作。",
+              "en": "Rewrite the narration in the browser and send the landscape project with its synthetic image to the PC."
+            },
+            "alt": {
+              "zh": "创作页展示短片参数、导入的胶片图片和制作入口。",
+              "en": "Production settings show the imported poppy image and controls for creating a video."
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T19:51:04.558Z"
+    }
+  }
 }
