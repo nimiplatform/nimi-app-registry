@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "0918f49c49895c958d595380efaefe8dd0de3dc2515f423899b82d46a3a8b892",
+  "revision": "f6967934e04737d1fa51ec403c4d76709c401f48dd0ec94802f957b930b77bb9",
   "products": [
     {
       "app_id": "nimi.inscape",
@@ -75,6 +75,47 @@
         "audio.voice.convert",
         "music.generate",
         "music.transcribe",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.realm-world-studio",
+      "slug": "realm-world-studio",
+      "publisher_id": "nimi-official",
+      "display_name": "Realm World Studio",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.9",
+          "size": 469434,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
         "text.generate"
       ],
       "primary_genre": null,
