@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "a4110b2792cbe82e1160265bfe6ead3d242619183423a25b7d479194c1cb1737",
+  "revision": "3f9e59094da482c1dba4d5d12d120e36ebc670be3769406567a3926b4849ad05",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -1051,10 +1051,22 @@
       "slug": "storybook",
       "publisher_id": "nimi-official",
       "display_name": "Storybook",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Storybook",
+        "zh": "Storybook",
+        "zh-CN": "Storybook"
+      },
+      "taglines": {
+        "en": "Follow a light through the fog, choose a path or write a branch of your own.",
+        "zh": "循着雾里的灯光走下去，选一条路，或亲手写出下一条分支。",
+        "zh-CN": "循着雾里的灯光走下去，选一条路，或亲手写出下一条分支。"
+      },
+      "summaries": {
+        "en": "Read and create interactive stories where characters, choices, and narrative move together.",
+        "zh": "阅读和创作互动故事，让角色、选择与叙事共同推进故事体验。",
+        "zh-CN": "阅读和创作互动故事，让角色、选择与叙事共同推进故事体验。"
+      },
+      "default_locale": "en",
       "origin": "nimi-official",
       "upstream": null,
       "distribution_modes": [
@@ -1076,15 +1088,17 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "ai-games",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "interactive-fiction"
+      ],
+      "accent_color": "#365B45",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 2,
+      "updated_at": "2026-12-14T18:33:33.287Z",
+      "published_at": "2026-12-14T18:33:33.287Z",
       "blocked": false
     },
     {
