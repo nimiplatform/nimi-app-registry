@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.meetily",
+    "slug": "meetily",
+    "publisher_id": "nimi-official",
+    "display_name": "Meetily",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Meetily",
+      "url": "https://github.com/Zackriya-Solutions/meetily"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.5.0",
+        "size": 132492894,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.5.0",
+        "size": 170778794,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "audio.transcribe",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/meetily",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.5.0",
+      "app_info": {
+        "asset_id": 878143646,
+        "asset_name": "io.github.nimiplatform.meetily-0.5.0-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.0/io.github.nimiplatform.meetily-0.5.0-macos-aarch64.app-info.json",
+        "size": 102671,
+        "sha256": "7b72c59282c97a890447a0c4a80cb2055d77e0f5ccdacf329520cddee431b2ed"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.5.0",
+      "app_info": {
+        "asset_id": 878143706,
+        "asset_name": "io.github.nimiplatform.meetily-0.5.0-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.0/io.github.nimiplatform.meetily-0.5.0-windows-x86_64.app-info.json",
+        "size": 102672,
+        "sha256": "a371c9b80849159c379921a9585f1198b9599490297ed20cc48d1e814c6cdaf2"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

@@ -266,6 +266,31 @@
           "path": "descriptors/io.github.nimiplatform.jev-ultrafast/0.1.4.json"
         }
       }
+    },
+    "io.github.nimiplatform.meetily": {
+      "display_name": "Meetily",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Meetily",
+        "url": "https://github.com/Zackriya-Solutions/meetily"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.meetily@0.5.0",
+          "path": "descriptors/io.github.nimiplatform.meetily/0.5.0.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.meetily@0.5.0",
+          "path": "descriptors/io.github.nimiplatform.meetily/0.5.0.json"
+        }
+      }
     }
   }
 }
