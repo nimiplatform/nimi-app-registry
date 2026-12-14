@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "83abcbd30c2085065f589e4d4de4658e5a22bb5d52dc56ecbd6642d8e9aa180d",
+  "revision": "292477b1897f25a332537beeb143d6db86855da33d8b56701fc63f50235c343b",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -33,6 +33,51 @@
         }
       },
       "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.chatbox",
+      "slug": "chatbox",
+      "publisher_id": "nimi-official",
+      "display_name": "Chatbox",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Chatbox",
+        "url": "https://github.com/chatboxai/chatbox"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.0.1",
+          "size": 12617121,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
+      "capabilities": [
+        "image.generate",
         "text.generate"
       ],
       "primary_genre": null,

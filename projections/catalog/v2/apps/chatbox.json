@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.chatbox",
+    "slug": "chatbox",
+    "publisher_id": "nimi-official",
+    "display_name": "Chatbox",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Chatbox",
+      "url": "https://github.com/chatboxai/chatbox"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "0.0.1",
+        "size": 12617121,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
+    "capabilities": [
+      "image.generate",
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "GPL-3.0-only",
+  "repository": "https://github.com/nimiplatform/chatbox",
+  "native_info": {
+    "desktop-universal": {
+      "version": "0.0.1",
+      "app_info": {
+        "asset_id": 876752681,
+        "asset_name": "io.github.nimiplatform.chatbox-0.0.1-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/chatbox/releases/download/v0.0.1/io.github.nimiplatform.chatbox-0.0.1-desktop-universal.app-info.json",
+        "size": 309325,
+        "sha256": "98e15c89c1ce4e13039c59fdff6404320d220aa775fc7cb58ab9b6790d632782"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
