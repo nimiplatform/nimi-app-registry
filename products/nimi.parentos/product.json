@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.parentos",
+  "slug": "parentos",
+  "display_name": "ParentOS",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/nimiapp-parentos",
+  "repository_id": 1248291852,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "nimi-official",
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
