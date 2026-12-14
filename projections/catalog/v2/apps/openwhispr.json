@@ -5,10 +5,19 @@
     "slug": "openwhispr",
     "publisher_id": "nimi-official",
     "display_name": "OpenWhispr",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "OpenWhispr",
+      "zh": "OpenWhispr"
+    },
+    "taglines": {
+      "en": "Turn recordings into notes",
+      "zh": "把录音变成笔记"
+    },
+    "summaries": {
+      "en": "Desktop voice dictation, multi-speaker meeting notes, audio transcription, and note-grounded AI chat powered by Nimi AI.",
+      "zh": "由 Nimi AI 驱动的桌面语音听写、多说话人会议笔记、音频转写与基于笔记的 AI 对话应用。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "OpenWhispr",
@@ -36,15 +45,20 @@
       "text.embed",
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "audio-music",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "voice",
+      "audio",
+      "notes",
+      "text"
+    ],
+    "accent_color": "#4577E9",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-14T19:07:00.314Z",
+    "published_at": "2026-12-14T19:07:00.314Z",
     "blocked": false
   },
   "publisher": {
@@ -82,5 +96,189 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "ai.nimi.openwhispr",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-openwhispr-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/openwhispr/rulesets/29435654",
+      "commit_sha": "f086098423d1ec3a1340b7757e341d8abbb3f8f2",
+      "release_id": 482106217,
+      "release_url": "https://github.com/nimiplatform/openwhispr/releases/tag/storefront-openwhispr-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 881108915,
+      "asset_name": "ai.nimi.openwhispr-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/openwhispr/releases/download/storefront-openwhispr-v1/ai.nimi.openwhispr-storefront-1.json",
+      "size": 6943,
+      "sha256": "d808be3a8b6983a8deba0abf907de0ee29e65be792a1e3f4afd08a3a50eb93fc",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/openwhispr/attestations/sha256:d808be3a8b6983a8deba0abf907de0ee29e65be792a1e3f4afd08a3a50eb93fc"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 881109064,
+      "asset_name": "ai.nimi.openwhispr-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/openwhispr/releases/download/storefront-openwhispr-v1/ai.nimi.openwhispr-storefront-1-media.zip",
+      "size": 288336,
+      "sha256": "7ad68a5bdf165c954972df3779f4f2b83dc0f38dab4b3a1970b4ed7d859052b6",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/openwhispr/attestations/sha256:7ad68a5bdf165c954972df3779f4f2b83dc0f38dab4b3a1970b4ed7d859052b6"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "audio-music",
+      "secondary_genres": [],
+      "tag_ids": [
+        "voice",
+        "audio",
+        "notes",
+        "text"
+      ],
+      "brand": {
+        "accent_color": "#4577E9",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "OpenWhispr",
+          "tagline": "Turn recordings into notes",
+          "summary": "Desktop voice dictation, multi-speaker meeting notes, audio transcription, and note-grounded AI chat powered by Nimi AI.",
+          "highlights_count": 2
+        },
+        "zh": {
+          "display_name": "OpenWhispr",
+          "tagline": "把录音变成笔记",
+          "summary": "由 Nimi AI 驱动的桌面语音听写、多说话人会议笔记、音频转写与基于笔记的 AI 对话应用。",
+          "highlights_count": 2
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 13616,
+            "sha256": "f39932b242c4e06870ea7366386bd1100d48a4cd3109fedc258c35c40f5a112c"
+          },
+          "alt": {
+            "en": "OpenWhispr",
+            "zh": "OpenWhispr"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 52628,
+            "sha256": "d941c038a09de3274a5e7d424357211ad06dae52e4034e32ea78297db8d1622e"
+          },
+          "alt": {
+            "en": "OpenWhispr waveform on an indigo background",
+            "zh": "靛蓝色声波与 OpenWhispr 标志"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/webp",
+            "width": 1680,
+            "height": 720,
+            "size": 63856,
+            "sha256": "e9a1c8a52ae156adec38b99c21b5c83a5a8300402ab9eb72a44eb96584ac670f"
+          },
+          "alt": {
+            "en": "A blue OpenWhispr icon beside a ribbon of sound",
+            "zh": "蓝色 OpenWhispr 图标与声波线条"
+          },
+          "focal_point": {
+            "x": 0.75,
+            "y": 0.52
+          }
+        },
+        "showcase": [
+          {
+            "id": "captured-note",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 51104,
+              "sha256": "e7f475a23bc1e447b3e17a0871065f9ffc424b4003782d7028ecdc9e0cb1a294"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 47450,
+                "sha256": "46bce8233f6cb94771355b8490c09437921c914f3fb179cc8642ac5e9637d35c"
+              }
+            },
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "title": {
+              "en": "From a recording to a note",
+              "zh": "从录音到笔记"
+            },
+            "caption": {
+              "en": "A synthetic studio announcement transcribed through Nimi Runtime and saved as a note.",
+              "zh": "合成的工作室通知经 Nimi Runtime 转写并保存为笔记。"
+            },
+            "alt": {
+              "en": "OpenWhispr displaying a saved transcript about a Saturday studio session",
+              "zh": "OpenWhispr 笔记中显示周六工作室活动的转录文字"
+            }
+          },
+          {
+            "id": "audio-upload",
+            "kind": "poster",
+            "default": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 31362,
+              "sha256": "2b17cb1e65f469f7d886b2a74bf4b262f8fa9366fe98be671d63023c9e3db147"
+            },
+            "locales": {
+              "zh": {
+                "media_type": "image/webp",
+                "width": 1600,
+                "height": 900,
+                "size": 26802,
+                "sha256": "80df91426bd129dc1cd65e6c59ffe30196e70d25535616633385acd1d981e04f"
+              }
+            },
+            "target_carrier": "desktop",
+            "is_fictional_sample": false,
+            "title": {
+              "en": "Import a recording",
+              "zh": "导入录音"
+            },
+            "caption": {
+              "en": "Drop an audio or video file here and choose whether to identify different speakers.",
+              "zh": "拖入音频或视频文件，选择是否区分不同说话人。"
+            },
+            "alt": {
+              "en": "The Upload page shows a file drop area and the Speaker detection switch turned off.",
+              "zh": "上传页显示文件拖放区和处于关闭状态的说话人检测开关。"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-14T19:07:00.314Z"
+    }
+  }
 }

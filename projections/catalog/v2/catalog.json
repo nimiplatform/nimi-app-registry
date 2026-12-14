@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "7e1f8a5bc845da94367637f8f9d658119bf4a63964226c5960fbd3ac1add8c46",
+  "revision": "2c4a339b8c79f1fa7fd328c9420626da87ef506cc2456357f66c2f3ff59d689d",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1057,10 +1057,19 @@
       "slug": "openwhispr",
       "publisher_id": "nimi-official",
       "display_name": "OpenWhispr",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "OpenWhispr",
+        "zh": "OpenWhispr"
+      },
+      "taglines": {
+        "en": "Turn recordings into notes",
+        "zh": "把录音变成笔记"
+      },
+      "summaries": {
+        "en": "Desktop voice dictation, multi-speaker meeting notes, audio transcription, and note-grounded AI chat powered by Nimi AI.",
+        "zh": "由 Nimi AI 驱动的桌面语音听写、多说话人会议笔记、音频转写与基于笔记的 AI 对话应用。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "OpenWhispr",
@@ -1088,15 +1097,20 @@
         "text.embed",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "audio-music",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "voice",
+        "audio",
+        "notes",
+        "text"
+      ],
+      "accent_color": "#4577E9",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:07:00.314Z",
+      "published_at": "2026-12-14T19:07:00.314Z",
       "blocked": false
     },
     {
