@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "51f6b27bd7b1336b24d47bc057ac27d5fd96016185e5928c86c342ceb8ffb4d5",
+  "revision": "2e070102d08e9c2ba517c8ab9287130e48fd1defb6d3d9bf45f3aec355f2a694",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1953,10 +1953,19 @@
       "slug": "toonflow-app",
       "publisher_id": "nimi-official",
       "display_name": "Toonflow",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Toonflow",
+        "zh": "Toonflow"
+      },
+      "taglines": {
+        "en": "Storyboard a short film on one canvas.",
+        "zh": "在一张画布上写剧本、排分镜。"
+      },
+      "summaries": {
+        "en": "Write shots, extract hand pose references and turn textures into normal maps on a single storyboard canvas.",
+        "zh": "在分镜画布上写镜头、提取手势参考，把材质纹理制成法线图。画布与素材保存在项目文件夹里。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Toonflow",
@@ -1994,15 +2003,22 @@
         "video.generate",
         "vision.hand_landmarks"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "video-media",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "video",
+        "image",
+        "text",
+        "editing"
+      ],
+      "accent_color": "#418AF7",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:59:32.949Z",
+      "published_at": "2026-12-14T19:59:32.949Z",
       "blocked": false
     },
     {
