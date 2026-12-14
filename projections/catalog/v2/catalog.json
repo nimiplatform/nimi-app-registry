@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "5e0229acaf1a7b7dc52a6c945c3bcd3c54cd41d8453ee52b92f451258ce70d7a",
+  "revision": "a1cc3c7811b4d5c2146fb2c78285c248d3c7e26802f72b8fca5cb70ee9fb7232",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -724,10 +724,19 @@
       "slug": "parentos",
       "publisher_id": "nimi-official",
       "display_name": "ParentOS",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "ParentOS",
+        "zh": "ParentOS 成长底稿"
+      },
+      "taglines": {
+        "en": "Keep the little things that show how a child grows.",
+        "zh": "记下今天的小事，回看孩子怎样长大。"
+      },
+      "summaries": {
+        "en": "Bring everyday observations, stage reminders and measurements into each child’s own record. Desktop stores its records locally. The web edition connects to your online primary PC.",
+        "zh": "把日常观察、阶段提醒和一次次测量整理到孩子自己的档案里。桌面端保存在本机；网页端需要连接在线的主电脑。"
+      },
+      "default_locale": "en",
       "origin": "nimi-official",
       "upstream": null,
       "distribution_modes": [
@@ -758,15 +767,19 @@
         "audio.transcribe",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "family",
+        "notes",
+        "local-first"
+      ],
+      "accent_color": "#466884",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T18:29:25.266Z",
+      "published_at": "2026-12-14T18:29:25.266Z",
       "blocked": false
     },
     {
