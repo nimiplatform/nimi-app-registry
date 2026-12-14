@@ -1,0 +1,65 @@
+{
+  "app_id": "io.github.nimiplatform.open-notebook",
+  "client_id": "io.github.nimiplatform.open-notebook.web",
+  "version": "1.15.3",
+  "source_revision": 1,
+  "commit_sha": "0039750dc0b8d7e9209013e20d2c913b1ae2aa4f",
+  "release_id": 481155505,
+  "asset_id": 878021162,
+  "size": 1952094,
+  "sha256": "d9b3d7c9a45b132f45de8ec7a4c9f55a6665689d00ab5cef72f4045fa939f7c1",
+  "app_access": [
+    "runtime.consume",
+    "remote.tunnel"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "text.embed",
+    "audio.transcribe",
+    "audio.synthesize"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-hosted-release",
+    "decided_at": "2026-12-14T19:17:17.309Z"
+  }
+}
