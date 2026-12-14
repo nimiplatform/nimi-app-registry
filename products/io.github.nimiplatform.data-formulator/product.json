@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.data-formulator",
+  "slug": "data-formulator",
+  "display_name": "Data Formulator",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/data-formulator",
+  "repository_id": 1479649574,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Data Formulator",
+    "url": "https://github.com/microsoft/data-formulator"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
