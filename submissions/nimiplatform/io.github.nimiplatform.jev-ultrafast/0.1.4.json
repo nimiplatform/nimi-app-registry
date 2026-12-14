@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.jev-ultrafast",
+    "display_name": "Jev Ultrafast",
+    "version": "0.1.4",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/jev-ultrafast",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "5afa3d97bf1e6f998d587fa101e3fe0d0c416840b7fe77bcd6ae97690a334631"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.4",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/jev-ultrafast/rulesets/25123413",
+      "commit_sha": "a8f57dabcd121e866b0e01ed2751ce487774e93f",
+      "release_id": 480877716,
+      "release_url": "https://github.com/nimiplatform/jev-ultrafast/releases/tag/v0.1.4",
+      "release_notes_url": "https://github.com/nimiplatform/jev-ultrafast/releases/tag/v0.1.4",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 876732502,
+      "asset_name": "io.github.nimiplatform.jev-ultrafast-0.1.4.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/jev-ultrafast/releases/download/v0.1.4/io.github.nimiplatform.jev-ultrafast-0.1.4.candidate.json",
+      "size": 1127,
+      "sha256": "d42e633c229fc4f7a303d428b226dd399690aa471ad58aa440a986a6379f8478"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.provide",
+      "integration.consume"
+    ],
+    "capability_contract_refs": [
+      "text.decide",
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/jev-ultrafast/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 876731934,
+        "asset_name": "io.github.nimiplatform.jev-ultrafast-0.1.4-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/jev-ultrafast/releases/download/v0.1.4/io.github.nimiplatform.jev-ultrafast-0.1.4-windows-x86_64.nimiapp",
+        "size": 230068616,
+        "sha256": "ad4a98efe5c75662291d9d4856bce8f861ab08a33d5bcbec2736e4bb3d8da666",
+        "app_info": {
+          "asset_id": 876732371,
+          "asset_name": "io.github.nimiplatform.jev-ultrafast-0.1.4-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/jev-ultrafast/releases/download/v0.1.4/io.github.nimiplatform.jev-ultrafast-0.1.4-windows-x86_64.app-info.json",
+          "size": 53684,
+          "sha256": "a95788e93afd97b8b919be4e1af1a33d39cfba019d7ad15c343538208410ebb4"
+        },
+        "runtime_entry": "payload/jev-ultrafast-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/jev-ultrafast/attestations/sha256:ad4a98efe5c75662291d9d4856bce8f861ab08a33d5bcbec2736e4bb3d8da666"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "automatic"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "unmoderated-shared-content"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
