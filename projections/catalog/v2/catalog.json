@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "705710fd6151bccfe527a6c6f917ea3f92814518b35a18fe6b4cfe9506b507c0",
+  "revision": "e4f15ae15fc9265b9a34c5b192b0ba6fca1b8d8f281940189912f1808069867c",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -317,6 +317,63 @@
         "image.generate",
         "realtime.interact",
         "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.note-gen",
+      "slug": "note-gen",
+      "publisher_id": "nimi-official",
+      "display_name": "NoteGen",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "NoteGen",
+        "url": "https://github.com/codexu/note-gen"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.40.2",
+          "size": 139036314,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.40.2",
+          "size": 177447495,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "audio.synthesize",
+        "audio.transcribe",
+        "document.ocr",
+        "text.embed",
+        "text.generate",
+        "text.rerank"
       ],
       "primary_genre": null,
       "secondary_genres": [],
