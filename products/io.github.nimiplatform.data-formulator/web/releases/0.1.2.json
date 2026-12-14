@@ -1,0 +1,54 @@
+{
+  "app_id": "io.github.nimiplatform.data-formulator",
+  "client_id": "io.github.nimiplatform.data-formulator.web",
+  "version": "0.1.2",
+  "source_revision": 1,
+  "commit_sha": "db72d61c4c62437d17b6a0c1d3c1cf3f06998840",
+  "release_id": 481177256,
+  "asset_id": 878118643,
+  "size": 16227745,
+  "sha256": "8c3aeffba2eae29fc6ca58a9cd17b4360891f22136589393d4bdc34f28c68454",
+  "app_access": [
+    "runtime.consume",
+    "remote.tunnel"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-hosted-release",
+    "decided_at": "2026-12-14T19:44:01.902Z"
+  }
+}
