@@ -1,0 +1,191 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.screenshot-to-code",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-screenshot-to-code-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/screenshot-to-code/rulesets/29434865",
+    "commit_sha": "84d246801325b1dd7fbd7711ef0331bd02a6f774",
+    "release_id": 482104300,
+    "release_url": "https://github.com/nimiplatform/screenshot-to-code/releases/tag/storefront-screenshot-to-code-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881102127,
+    "asset_name": "io.github.nimiplatform.screenshot-to-code-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/screenshot-to-code/releases/download/storefront-screenshot-to-code-v1/io.github.nimiplatform.screenshot-to-code-storefront-1.json",
+    "size": 11964,
+    "sha256": "3a78fa3473a2cc03b34fab4364543e09c5f30b160f816c3b0a3ea545a1cd2288",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/screenshot-to-code/attestations/sha256:3a78fa3473a2cc03b34fab4364543e09c5f30b160f816c3b0a3ea545a1cd2288"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881102304,
+    "asset_name": "io.github.nimiplatform.screenshot-to-code-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/screenshot-to-code/releases/download/storefront-screenshot-to-code-v1/io.github.nimiplatform.screenshot-to-code-storefront-1-media.zip",
+    "size": 466411,
+    "sha256": "99ce1983b45d4c0ed80168ec7180f99ceb25262869ab427fd7bb2a7d8adb6905",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/screenshot-to-code/attestations/sha256:99ce1983b45d4c0ed80168ec7180f99ceb25262869ab427fd7bb2a7d8adb6905"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "creative-studio",
+    "secondary_genres": [],
+    "tag_ids": [
+      "creativity",
+      "image",
+      "text"
+    ],
+    "brand": {
+      "accent_color": "#4438AC",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Screenshot to Code",
+        "tagline": "Give a screenshot a working interface.",
+        "summary": "Start with a visual reference. Compare the generated page against it, point to a detail you want changed and inspect the HTML.",
+        "highlights_count": 2
+      },
+      "zh": {
+        "display_name": "Screenshot to Code 截图转代码",
+        "tagline": "把一张截图变成能操作的页面。",
+        "summary": "从参考图生成页面，查看 HTML 源码，再点选预览里的具体元素，告诉模型你想改哪里。",
+        "highlights_count": 2
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 16324,
+          "sha256": "3d0e38026f8e0a55acfa2e5c380827d01c858ef358ac4d69ec633fb65cc5742c"
+        },
+        "alt": {
+          "en": "Screenshot to Code",
+          "zh": "Screenshot to Code 截图转代码"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1280,
+          "height": 720,
+          "size": 63415,
+          "sha256": "aba4049a3667c8498014c17f619892bf43d4ecd64f920dbcca7fbe772e786eb3"
+        },
+        "alt": {
+          "en": "A sketch library card beside the Screenshot to Code wordmark",
+          "zh": "截图转代码的应用名称旁是一张草图库卡片"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1680,
+          "height": 720,
+          "size": 75741,
+          "sha256": "6c66fde03d5a0cf7c237db2c50c67c96d749e414059070c5dec7055b66af04ca"
+        },
+        "focal_point": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "alt": {
+          "en": "The Sketch library reference with its blue Open sketches button",
+          "zh": "草图库参考图及蓝色的打开按钮"
+        }
+      },
+      "showcase": [
+        {
+          "id": "generate",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 129176,
+            "sha256": "bf50ab239fae851e3277da837f1371d7960505a42408b9a1bfbe07d40f36ea2e"
+          },
+          "title": {
+            "en": "First preview",
+            "zh": "第一次生成"
+          },
+          "caption": {
+            "en": "The reference and its generated page in the desktop editor.",
+            "zh": "桌面编辑器中的参考图与实际生成的页面。"
+          },
+          "alt": {
+            "en": "The editor shows the uploaded card beside a working Sketch library preview.",
+            "zh": "编辑器左侧是上传的卡片，右侧是生成的草图库预览。"
+          }
+        },
+        {
+          "id": "edit",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 101286,
+            "sha256": "b99e8db3a01f63b7c26aaaff2056961da2bdebd45df5b4996a67528e0f6fb564"
+          },
+          "title": {
+            "en": "A targeted revision",
+            "zh": "点选后的第二版"
+          },
+          "caption": {
+            "en": "Selecting the button and asking for a label change produces version two.",
+            "zh": "点选按钮并要求修改文字后生成了第二版。"
+          },
+          "alt": {
+            "en": "The selection and instruction are visible next to the new Browse studies button.",
+            "zh": "左侧保留选中按钮的指令，右侧按钮文字已变为 Browse studies。"
+          }
+        },
+        {
+          "id": "web-workshop",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 79175,
+            "sha256": "35a3a554fa72b116b2f6dff40d5d9ca93ec2bfdbede1f6819510d00dcab514a1"
+          },
+          "title": {
+            "en": "A workshop booking card",
+            "zh": "工作坊预约卡片"
+          },
+          "caption": {
+            "en": "The Web editor applies a design system from the desktop library to a screenshot of a fictional ceramics workshop.",
+            "zh": "网页编辑器使用桌面设计库中的配色与排版要求，将虚构陶艺工作坊的截图生成为预约页面。"
+          },
+          "alt": {
+            "en": "A screenshot and the model response sit beside a Ceramic workshop preview with a green Reserve a seat button.",
+            "zh": "左侧是参考图和模型回复，右侧是陶艺工作坊预览，包含活动时间和绿色预约按钮。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T19:08:01.474Z"
+  }
+}
