@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.data-formulator",
+    "display_name": "Data Formulator",
+    "version": "0.1.2",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/data-formulator",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/data-formulator/rulesets/29451680",
+      "commit_sha": "db72d61c4c62437d17b6a0c1d3c1cf3f06998840",
+      "release_id": 481169034,
+      "release_url": "https://github.com/nimiplatform/data-formulator/releases/tag/v0.1.2",
+      "release_notes_url": "https://github.com/nimiplatform/data-formulator/releases/tag/v0.1.2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 878084625,
+      "asset_name": "io.github.nimiplatform.data-formulator-0.1.2.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/data-formulator/releases/download/v0.1.2/io.github.nimiplatform.data-formulator-0.1.2.candidate.json",
+      "size": 2161,
+      "sha256": "18918abebbe7afc36156c2e5687b4a84e7badb7a18ce0bfb535529f1d06affd9"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Varies with imported datasets",
+          "path_pattern": "~/Library/Application Support/Data Formulator/workspaces/",
+          "purpose": "Local datasets, workspaces, sessions and reports on macOS"
+        },
+        {
+          "expected_size_band": "Varies with imported datasets",
+          "path_pattern": "%APPDATA%/Data Formulator/workspaces/",
+          "purpose": "Local datasets, workspaces, sessions and reports on Windows"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 878083063,
+        "asset_name": "io.github.nimiplatform.data-formulator-0.1.2-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/data-formulator/releases/download/v0.1.2/io.github.nimiplatform.data-formulator-0.1.2-macos-aarch64.nimiapp",
+        "size": 339327398,
+        "sha256": "762617429c7b155bac9a19f09e02daccb99e072b3fa5e151bc35780cb33d00e2",
+        "app_info": {
+          "asset_id": 878084454,
+          "asset_name": "io.github.nimiplatform.data-formulator-0.1.2-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/data-formulator/releases/download/v0.1.2/io.github.nimiplatform.data-formulator-0.1.2-macos-aarch64.app-info.json",
+          "size": 255614,
+          "sha256": "e82beee34816ba8a44ed0769148418564a9d35cae3e3a87d7abd613a0f7fb5fb"
+        },
+        "runtime_entry": "payload/data-formulator-shell.app/Contents/MacOS/data-formulator-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/data-formulator/attestations/sha256:762617429c7b155bac9a19f09e02daccb99e072b3fa5e151bc35780cb33d00e2"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 878083774,
+        "asset_name": "io.github.nimiplatform.data-formulator-0.1.2-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/data-formulator/releases/download/v0.1.2/io.github.nimiplatform.data-formulator-0.1.2-windows-x86_64.nimiapp",
+        "size": 390801634,
+        "sha256": "cfb36703e4d559145612f0a2a18c23610de4a07dea7091f193350d0dd75bc70d",
+        "app_info": {
+          "asset_id": 878084517,
+          "asset_name": "io.github.nimiplatform.data-formulator-0.1.2-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/data-formulator/releases/download/v0.1.2/io.github.nimiplatform.data-formulator-0.1.2-windows-x86_64.app-info.json",
+          "size": 255615,
+          "sha256": "a949c14cfd2c2b14e645179d371b125ead1031aff8ff472feadf9d0cff9808cf"
+        },
+        "runtime_entry": "payload/data-formulator-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/data-formulator/attestations/sha256:cfb36703e4d559145612f0a2a18c23610de4a07dea7091f193350d0dd75bc70d"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
