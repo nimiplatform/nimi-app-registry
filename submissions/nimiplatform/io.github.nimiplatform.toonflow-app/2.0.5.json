@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.toonflow-app",
+    "display_name": "Toonflow",
+    "version": "2.0.5",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/Toonflow-app",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "e301150b3205cbb097e30c30e488f5a9ac9a70cbcfe819b8d486367812a53ef7"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v2.0.5",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/Toonflow-app/rulesets/29467603",
+      "commit_sha": "5d64c826c3b296724c575b7a4983eb2ca5cfc039",
+      "release_id": 482146595,
+      "release_url": "https://github.com/nimiplatform/Toonflow-app/releases/tag/v2.0.5",
+      "release_notes_url": "https://github.com/nimiplatform/Toonflow-app/releases/tag/v2.0.5",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 881243075,
+      "asset_name": "io.github.nimiplatform.toonflow-app-2.0.5.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/v2.0.5/io.github.nimiplatform.toonflow-app-2.0.5.candidate.json",
+      "size": 2117,
+      "sha256": "18811d035bb501a39492dfff582275bb6296163d673f0511b8ef849fa8a51f04"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "image.generate",
+      "video.generate",
+      "audio.synthesize",
+      "vision.hand_landmarks",
+      "image.normal_map"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Kilobytes for text, up to gigabytes for video projects",
+          "path_pattern": "Toonflow workspaces within the account-specific Electron profile",
+          "purpose": "Project settings, scripts, editable canvases, reference media and exported shots"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 881240955,
+        "asset_name": "io.github.nimiplatform.toonflow-app-2.0.5-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/v2.0.5/io.github.nimiplatform.toonflow-app-2.0.5-macos-aarch64.nimiapp",
+        "size": 249004956,
+        "sha256": "ee1083f7b0c932dbbac80f1a8bf428617170647ea2afd941896ca7b25f450811",
+        "app_info": {
+          "asset_id": 881242812,
+          "asset_name": "io.github.nimiplatform.toonflow-app-2.0.5-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/v2.0.5/io.github.nimiplatform.toonflow-app-2.0.5-macos-aarch64.app-info.json",
+          "size": 53817,
+          "sha256": "9b0ec4f074efbabcf52a306002db6dace8a7baf2260f3f86ef3e8fa5b749b5cb"
+        },
+        "runtime_entry": "payload/toonflow-shell.app/Contents/MacOS/toonflow-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/Toonflow-app/attestations/sha256:ee1083f7b0c932dbbac80f1a8bf428617170647ea2afd941896ca7b25f450811"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 881241886,
+        "asset_name": "io.github.nimiplatform.toonflow-app-2.0.5-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/v2.0.5/io.github.nimiplatform.toonflow-app-2.0.5-windows-x86_64.nimiapp",
+        "size": 301325955,
+        "sha256": "5da7d98c1220eed2d8a682ea6abbfd3ea3bca411d91c81dfa5419ec6dd4225de",
+        "app_info": {
+          "asset_id": 881242975,
+          "asset_name": "io.github.nimiplatform.toonflow-app-2.0.5-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/v2.0.5/io.github.nimiplatform.toonflow-app-2.0.5-windows-x86_64.app-info.json",
+          "size": 53818,
+          "sha256": "e08afecd98f226077a989074d75a0c9e0e48229cb260ee9420f397b3aa763c1f"
+        },
+        "runtime_entry": "payload/toonflow-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/Toonflow-app/attestations/sha256:5da7d98c1220eed2d8a682ea6abbfd3ea3bca411d91c81dfa5419ec6dd4225de"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "video",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [
+          "purchase",
+          "advertising"
+        ],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [
+          "usage-analytics"
+        ],
+        "third_party_account": "optional",
+        "user_content_sharing": "private"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
