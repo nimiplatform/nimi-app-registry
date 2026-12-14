@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "ai.nimi.openwhispr",
+  "slug": "openwhispr",
+  "display_name": "OpenWhispr",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/openwhispr",
+  "repository_id": 1409328000,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "OpenWhispr",
+    "url": "https://github.com/OpenWhispr/openwhispr"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
