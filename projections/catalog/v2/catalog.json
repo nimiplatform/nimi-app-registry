@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "25c11452490b85e5a6aa64103d25fcb93940cdc1d66858bc71895861779f8f89",
+  "revision": "51f6b27bd7b1336b24d47bc057ac27d5fd96016185e5928c86c342ceb8ffb4d5",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -247,10 +247,19 @@
       "slug": "deeptutor",
       "publisher_id": "nimi-official",
       "display_name": "DeepTutor",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "DeepTutor",
+        "zh": "DeepTutor"
+      },
+      "taglines": {
+        "en": "Study a problem from question to explanation",
+        "zh": "从一道题开始，读懂每一步"
+      },
+      "summaries": {
+        "en": "Ask questions, study readings with citations and keep the explanations worth revisiting in your PC learning workspace.",
+        "zh": "围绕问题和材料提问，查看带出处的解释，再把值得复习的答案整理到电脑上的学习笔记中。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "DeepTutor",
@@ -270,15 +279,20 @@
         "text.generate",
         "video.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "research-learning",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "learning",
+        "research",
+        "notes",
+        "text"
+      ],
+      "accent_color": "#367CA2",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-14T19:58:34.592Z",
+      "published_at": "2026-12-14T19:58:34.592Z",
       "blocked": false
     },
     {
