@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "202550c3c909a46ce652a80242d00af6928c3c5094e25a94533223bc42b8779f",
+  "revision": "cab769888b85ac40b1dee6749a56ea3ff09bbc1f5a4026901f200dc5420a794b",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -164,6 +164,51 @@
       },
       "capabilities": [
         "text.decide"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.jev-ultrafast",
+      "slug": "jev-ultrafast",
+      "publisher_id": "nimi-official",
+      "display_name": "Jev Ultrafast",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Jev Ultrafast",
+        "url": "https://github.com/browser-use/jev-ultrafast"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "windows-x86_64": {
+          "version": "0.1.4",
+          "size": 230068616,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.decide",
+        "text.generate"
       ],
       "primary_genre": null,
       "secondary_genres": [],
