@@ -600,6 +600,27 @@
           "path": "descriptors/openmontage.studio/0.1.5.json"
         }
       }
+    },
+    "io.github.nimiplatform.ai-pose-gallery-zh": {
+      "display_name": "Pose & Character Atlas",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "ai-pose-gallery-zh",
+        "url": "https://github.com/anhao/ai-pose-gallery-zh"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.ai-pose-gallery-zh@2.0.2",
+          "path": "descriptors/io.github.nimiplatform.ai-pose-gallery-zh/2.0.2.json"
+        }
+      }
     }
   }
 }

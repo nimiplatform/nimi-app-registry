@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.ai-pose-gallery-zh",
+  "slug": "io-github-nimiplatform-ai-pose-gallery-zh",
+  "display_name": "Pose & Character Atlas",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/ai-pose-gallery-zh",
+  "repository_id": 1480929628,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "ai-pose-gallery-zh",
+    "url": "https://github.com/anhao/ai-pose-gallery-zh"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
