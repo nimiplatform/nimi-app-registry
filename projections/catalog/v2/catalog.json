@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "ac6405fd5a4eb879a9c64361587b626434da461d89f975305fa0cd932554742b",
+  "revision": "202550c3c909a46ce652a80242d00af6928c3c5094e25a94533223bc42b8779f",
   "products": [
     {
       "app_id": "io.github.nimiplatform.bolt-diy",
@@ -120,6 +120,50 @@
       },
       "capabilities": [
         "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.jev-search",
+      "slug": "jev-search",
+      "publisher_id": "nimi-official",
+      "display_name": "Jev Search",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Jev Search",
+        "url": "https://github.com/superagents-lab/jev-search"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "windows-x86_64": {
+          "version": "0.1.3",
+          "size": 222570451,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.decide"
       ],
       "primary_genre": null,
       "secondary_genres": [],

@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.jev-search",
+    "slug": "jev-search",
+    "publisher_id": "nimi-official",
+    "display_name": "Jev Search",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Jev Search",
+      "url": "https://github.com/superagents-lab/jev-search"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "windows-x86_64": {
+        "version": "0.1.3",
+        "size": 222570451,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "text.decide"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/jev-search",
+  "native_info": {
+    "windows-x86_64": {
+      "version": "0.1.3",
+      "app_info": {
+        "asset_id": 876703035,
+        "asset_name": "io.github.nimiplatform.jev-search-0.1.3-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/jev-search/releases/download/v0.1.3/io.github.nimiplatform.jev-search-0.1.3-windows-x86_64.app-info.json",
+        "size": 60529,
+        "sha256": "9eb49369274bcc09efaa350de1ba38039cf7fa6bfa2409b4b42078f76ecfa477"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}
