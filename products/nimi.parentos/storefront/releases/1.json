@@ -1,0 +1,231 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.parentos",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-parentos-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-parentos/rulesets/29430260",
+    "commit_sha": "3453af760922952b0b582c270cc01cd94e3011a8",
+    "release_id": 482098687,
+    "release_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/tag/storefront-parentos-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 881081560,
+    "asset_name": "nimi.parentos-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/storefront-parentos-v1/nimi.parentos-storefront-1.json",
+    "size": 18816,
+    "sha256": "69127db5747cd313742815c6be9f7bdb663b68b78952c21f380785c614f55da9",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-parentos/attestations/sha256:69127db5747cd313742815c6be9f7bdb663b68b78952c21f380785c614f55da9"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 881081704,
+    "asset_name": "nimi.parentos-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/storefront-parentos-v1/nimi.parentos-storefront-1-media.zip",
+    "size": 1462087,
+    "sha256": "d7a46adfa64b580c057d7a55928aa46d5b995a5269af3363ef18427742b2d736",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-parentos/attestations/sha256:d7a46adfa64b580c057d7a55928aa46d5b995a5269af3363ef18427742b2d736"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "lifestyle",
+    "secondary_genres": [],
+    "tag_ids": [
+      "family",
+      "notes",
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#466884",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "ParentOS",
+        "tagline": "Keep the little things that show how a child grows.",
+        "summary": "Bring everyday observations, stage reminders and measurements into each child’s own record. Desktop stores its records locally. The web edition connects to your online primary PC.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "ParentOS 成长底稿",
+        "tagline": "记下今天的小事，回看孩子怎样长大。",
+        "summary": "把日常观察、阶段提醒和一次次测量整理到孩子自己的档案里。桌面端保存在本机；网页端需要连接在线的主电脑。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 102769,
+          "sha256": "0b285d40efa31166b37fd84b7254828e520976a585e678d7981a58f110c59af2"
+        },
+        "alt": {
+          "en": "ParentOS",
+          "zh": "ParentOS 成长底稿"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1600,
+          "height": 900,
+          "size": 255898,
+          "sha256": "5d1272be2da33743568897655e8ae3e25ee43191e30ad2f719c793d385a38ad5"
+        },
+        "alt": {
+          "zh": "大手和小手把蓝纸船放进成长手账",
+          "en": "Two hands place a small blue paper boat in an open family journal"
+        }
+      },
+      "capsule_portrait": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 960,
+          "height": 1280,
+          "size": 342400,
+          "sha256": "39f27b102323f14ce4f6e17e4af2f8a5de1ec7aa63e48c2e6954608aafe28463"
+        },
+        "alt": {
+          "zh": "亚麻封面手账上金色银杏叶托着一只蓝纸船",
+          "en": "A gold ginkgo leaf holds a blue paper boat on a linen journal"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1792,
+          "height": 768,
+          "size": 172014,
+          "sha256": "677e6ba1cd637222ee05948142a5df26b718f64e470a2e9105d5c2309452f8d2"
+        },
+        "focal_point": {
+          "x": 0.8,
+          "y": 0.57
+        },
+        "alt": {
+          "zh": "午后光线落在亲子手账、压花和纸船上",
+          "en": "Afternoon light falls across pressed flowers and a folded boat in a family album"
+        }
+      },
+      "showcase": [
+        {
+          "id": "paper-boat",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "zh": "第一只蓝纸船",
+            "en": "The first paper boat"
+          },
+          "caption": {
+            "zh": "在虚构孩子档案中，把小舟折船时换了个角度的小动作写成随记，用「第一只蓝纸船」为题加入珍藏。画面摘录的是实际保存的文字。",
+            "en": "In a fictional profile, a parent records how the child turned the paper and tried again. The saved entry, shown here, became a keepsake called “The first paper boat.”"
+          },
+          "alt": {
+            "zh": "蓝纸船和从桌面版成长随记截取的虚构示例文字",
+            "en": "A blue paper boat beside a fictional observation saved in the desktop journal"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 152590,
+            "sha256": "5ccb0936a991b18b65103bf2eb56faee82b934da132ea5f0b812c11988f72ce6"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 150516,
+              "sha256": "bd21099a4d9fb3c5cac422b9b9b893974fb80410ce3830417d139d00922dede1"
+            }
+          }
+        },
+        {
+          "id": "two-marks",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "title": {
+            "zh": "两道铅笔印",
+            "en": "Two pencil marks"
+          },
+          "caption": {
+            "zh": "在同一虚构档案中，分别记下 9 月的 105 cm 和 11 月的 106.1 cm。图中是这两次示例测量在桌面版生成的曲线。",
+            "en": "Two fictional measurements, 105 cm in September and 106.1 cm in November, appear together in the chart from the desktop app."
+          },
+          "alt": {
+            "zh": "门框上的两道铅笔印与实际生成的虚构身高记录曲线",
+            "en": "Two pencil marks on a doorframe accompany the height chart from the fictional profile"
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1600,
+            "height": 900,
+            "size": 97990,
+            "sha256": "517055a757a56b2b34be6a76bbd54011d8194813903e7abd4371cf186bf9cd0e"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1600,
+              "height": 900,
+              "size": 98254,
+              "sha256": "ad40ab324f4e711eef52336222f4cb40d69ac66251b578fdf1378c35df960113"
+            }
+          }
+        },
+        {
+          "id": "paper-bridge",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "title": {
+            "zh": "纸桥成功的那一刻",
+            "en": "When the paper bridge held"
+          },
+          "caption": {
+            "zh": "在虚构家庭的网页随记里，记下小舟把蓝纸条对折、让小木车过桥的过程。家长确认的 AI 关键词随原文一同保存。",
+            "en": "A fictional family records how folding a paper bridge helped a wooden car cross. The web journal keeps the original observation and the AI keywords the parent confirmed."
+          },
+          "alt": {
+            "zh": "网页版成长随记显示蓝色纸桥观察和已确认的「反复实验」「拆解研究」关键词。",
+            "en": "The web journal shows a saved observation about two paper cups and a bridge, with the confirmed fine-motor and hand-eye coordination tags."
+          },
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 48220,
+            "sha256": "bd79303cb6826a4db7fa8fc162c2568dfbaf717d7e74d827a946a337073a9505"
+          },
+          "locales": {
+            "zh": {
+              "media_type": "image/webp",
+              "width": 1280,
+              "height": 720,
+              "size": 39276,
+              "sha256": "9b59b973f860799363a8b2f6695b2a0165223a318e15326f5a83153e8aae19ad"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-14T18:29:25.266Z"
+  }
+}
