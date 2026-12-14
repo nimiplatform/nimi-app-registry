@@ -76,6 +76,31 @@
       "display_name": "Chatbox",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.data-formulator.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume",
+        "remote.tunnel"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-14T19:44:01.902Z"
+      },
+      "role": "app",
+      "origin": "https://data-formulator.nimi.xyz",
+      "redirect_uri": "https://data-formulator.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.data-formulator",
+      "display_name": "Data Formulator",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.deer-flow.web": {
       "kind": "web",
       "source_revision": 1,
