@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "55bb47a04592ab5ad36bd6520c79da8dda686efae1ff07debf3e63d1bf91a7ae",
+  "revision": "1393cc29b687e977b9684ec6d2f5735e683ea1d07230e7613fe20f4f21833084",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -345,7 +345,8 @@
         "url": "https://github.com/anhao/ai-pose-gallery-zh"
       },
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
