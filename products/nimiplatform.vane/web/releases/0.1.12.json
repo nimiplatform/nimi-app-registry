@@ -1,0 +1,61 @@
+{
+  "app_id": "nimiplatform.vane",
+  "client_id": "nimiplatform.vane.web",
+  "version": "0.1.12",
+  "source_revision": 1,
+  "commit_sha": "12bb5fd79cf57f8a3865c155c0e29612492693f0",
+  "release_id": 493175814,
+  "asset_id": 922693054,
+  "size": 2026344,
+  "sha256": "a7a5c212c72644da6666f05406d2a3a2a6b911bc56e328bcd2ca04304789471a",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "text.embed"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "not-applicable",
+          "exposure": "in-app-only",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [
+      "unmoderated-shared-content"
+    ],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [
+        "precise-location"
+      ],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
