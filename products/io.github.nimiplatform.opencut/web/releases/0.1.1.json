@@ -1,0 +1,46 @@
+{
+  "app_id": "io.github.nimiplatform.opencut",
+  "client_id": "io.github.nimiplatform.opencut.web",
+  "version": "0.1.1",
+  "source_revision": 1,
+  "commit_sha": "f570fc443f1ae4a4204f4e9924ff5c645525fff0",
+  "release_id": 493140294,
+  "asset_id": 922574831,
+  "size": 5210563,
+  "sha256": "11e85c63b5b1ec587e9a505e13c20d2904b0eddf0277a62b1777daa0be5e5dac",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "audio.transcribe"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
