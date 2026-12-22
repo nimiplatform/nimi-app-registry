@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "nimiplatform.vane",
+  "slug": "vane",
+  "display_name": "Vane",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/Vane",
+  "repository_id": 1366303360,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Vane",
+    "url": "https://github.com/ItzCrazyKns/Vane"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
