@@ -1,0 +1,50 @@
+{
+  "app_id": "io.github.nimiplatform.jev-search",
+  "client_id": "io.github.nimiplatform.jev-search.web",
+  "version": "0.1.4",
+  "source_revision": 1,
+  "commit_sha": "8f2860bce3655dc4037ebdbc6e2d1de42724edd2",
+  "release_id": 493097377,
+  "asset_id": 922439467,
+  "size": 321409,
+  "sha256": "94fd030f1a0e4a2ad5c8ad5c30e185268c45ce9f45f679440038bd4d99f9fa77",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.decide"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "not-applicable",
+          "exposure": "in-app-only",
+          "in_product_notice": "present",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [
+      "unmoderated-shared-content"
+    ],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "required",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
