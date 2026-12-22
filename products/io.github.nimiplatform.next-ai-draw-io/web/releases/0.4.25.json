@@ -1,0 +1,54 @@
+{
+  "app_id": "io.github.nimiplatform.next-ai-draw-io",
+  "client_id": "io.github.nimiplatform.next-ai-draw-io.web",
+  "version": "0.4.25",
+  "source_revision": 1,
+  "commit_sha": "c6224aa88db940e7944f0d1a0bd49a51c157cbc2",
+  "release_id": 493076355,
+  "asset_id": 922378001,
+  "size": 55939638,
+  "sha256": "29e6f6bcca87b4bc17553e36535d0e521f98a0f6939ee03605997a3c52741bd7",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
