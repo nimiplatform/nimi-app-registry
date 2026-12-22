@@ -1,0 +1,55 @@
+{
+  "app_id": "io.github.nimiplatform.chatbox",
+  "client_id": "io.github.nimiplatform.chatbox.web",
+  "version": "0.0.2",
+  "source_revision": 1,
+  "commit_sha": "a5dd889801da1e6f916312f195372b6a62ad95f6",
+  "release_id": 493142151,
+  "asset_id": 922580632,
+  "size": 12601063,
+  "sha256": "ac7110dffee1d507dac3bfbda76e68c4b8081332b00c813406571fdb096f694f",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "image.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
