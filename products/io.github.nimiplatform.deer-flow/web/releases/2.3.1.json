@@ -1,0 +1,79 @@
+{
+  "app_id": "io.github.nimiplatform.deer-flow",
+  "client_id": "io.github.nimiplatform.deer-flow.web",
+  "version": "2.3.1",
+  "source_revision": 1,
+  "commit_sha": "b8101e79a384f6df25a5d8482ad57ddb961051c8",
+  "release_id": 493074722,
+  "asset_id": 922373696,
+  "size": 134730,
+  "sha256": "917502e19a515bb086a4e523481c32f20ddb0ac6c1d1db557a8c7db2e440e85c",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "image.generate",
+    "video.generate",
+    "music.generate",
+    "audio.synthesize",
+    "audio.transcribe"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "automatic"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "automatic"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "automatic"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "video",
+          "publication_control": "automatic"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [
+      "unmoderated-shared-content"
+    ],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
