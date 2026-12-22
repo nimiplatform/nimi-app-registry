@@ -1,0 +1,67 @@
+{
+  "app_id": "io.github.nimiplatform.nextchat",
+  "client_id": "io.github.nimiplatform.nextchat.web",
+  "version": "2.16.3",
+  "source_revision": 1,
+  "commit_sha": "51740113660fa10fc061a6f51358ee8a6d3208dd",
+  "release_id": 493181175,
+  "asset_id": 922711104,
+  "size": 3332228,
+  "sha256": "b4f754eadcefddfabf07badce2f2fe641198d8f8ec6c7835640c4e0538017a9b",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "image.generate",
+    "audio.synthesize",
+    "realtime.interact"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "user-confirmed"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "user-confirmed"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
