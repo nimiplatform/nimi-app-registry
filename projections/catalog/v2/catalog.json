@@ -1,16 +1,25 @@
 {
   "schema_version": 2,
-  "revision": "81af13f7debeacf63e0f417f2d568154c03c5fe48b182b8206a9cec4087c1520",
+  "revision": "aacb14ab16974f24b6cc763e32557225f540f1dcd14159956437a505acdd40b6",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
       "slug": "actual",
       "publisher_id": "nimi-official",
       "display_name": "Actual Budget",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Actual Budget",
+        "zh": "Actual 预算记账"
+      },
+      "taglines": {
+        "en": "Plan the month, then follow the money",
+        "zh": "从月度预算查到每一笔支出"
+      },
+      "summaries": {
+        "en": "Give each spending category a budget and check what remains. Try a sample ledger in your browser before starting your own.",
+        "zh": "按类别分配每月预算，查看各项支出和余额。先在浏览器里试用示例账本，再创建自己的账本。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Actual Budget",
@@ -26,15 +35,17 @@
         "document.ocr",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "local-first"
+      ],
+      "accent_color": "#6844C9",
+      "surface_tone": "vivid",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
@@ -226,10 +237,19 @@
       "slug": "cboard",
       "publisher_id": "nimi-official",
       "display_name": "Cboard AAC",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Cboard AAC",
+        "zh": "Cboard 沟通板"
+      },
+      "taglines": {
+        "en": "Choose pictures to say what you need",
+        "zh": "用图卡说出自己的需要"
+      },
+      "summaries": {
+        "en": "Build a message with picture tiles on a communication board. Answer a question, open a topic and change the last symbol before sharing your message.",
+        "zh": "点选沟通板上的图卡来回答问题、表达需要。可进入主题图板，随时撤回最后一个符号。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Cboard AAC",
@@ -246,15 +266,21 @@
         "image.generate",
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "lifestyle",
+      "secondary_genres": [
+        "research-learning"
+      ],
+      "tag_ids": [
+        "text",
+        "image",
+        "local-first"
+      ],
+      "accent_color": "#5C38C5",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
@@ -575,10 +601,19 @@
       "slug": "gdevelop",
       "publisher_id": "nimi-official",
       "display_name": "GDevelop",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "GDevelop",
+        "zh": "GDevelop 游戏引擎"
+      },
+      "taglines": {
+        "en": "Build a 2D scene and decide how it behaves",
+        "zh": "搭建二维场景，设定游戏里的动作"
+      },
+      "summaries": {
+        "en": "Start a 2D game in the browser. Choose scene objects, set up actions in a visual event sheet and preview your project in a separate window.",
+        "zh": "在浏览器中制作二维游戏。选择场景对象，用可视化事件表设置动作，再打开独立窗口预览项目。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "GDevelop",
@@ -595,15 +630,21 @@
         "image.generate",
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "creative-studio",
+      "secondary_genres": [
+        "ai-games"
+      ],
+      "tag_ids": [
+        "creativity",
+        "editing",
+        "learning"
+      ],
+      "accent_color": "#623DE1",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 2,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
