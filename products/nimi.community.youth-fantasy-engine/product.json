@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.community.youth-fantasy-engine",
+  "slug": "youth-fantasy-engine",
+  "display_name": "Youth Fantasy Engine",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/youth-fantasy-engine",
+  "repository_id": 1501085932,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Youth Fantasy Engine",
+    "url": "https://github.com/tgxy2026/youth-fantasy-engine"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
