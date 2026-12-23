@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.trek",
+    "display_name": "TREK",
+    "version": "5.3.1",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/TREK",
+      "license": {
+        "spdx_expression": "AGPL-3.0-only",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v5.3.1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/TREK/rulesets/30291494",
+      "commit_sha": "5ff0fa0d7c22b029ba9d071e991c1a058f8cc6a9",
+      "release_id": 494453539,
+      "release_url": "https://github.com/nimiplatform/TREK/releases/tag/v5.3.1",
+      "release_notes_url": "https://github.com/nimiplatform/TREK/releases/tag/v5.3.1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927546039,
+      "asset_name": "io.github.nimiplatform.trek-5.3.1.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/TREK/releases/download/v5.3.1/io.github.nimiplatform.trek-5.3.1.candidate.json",
+      "size": 1004,
+      "sha256": "85df33aa490e04cc7d0624f186adca76fc68e5d9c2bbee2ed29b106729ea844f"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/TREK/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927545559,
+        "asset_name": "io.github.nimiplatform.trek-5.3.1-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/TREK/releases/download/v5.3.1/io.github.nimiplatform.trek-5.3.1-desktop-universal.nimiapp",
+        "size": 37652430,
+        "sha256": "ea5ab6d917a7e9c191cc37b9f68164d0a273c4026ab6be6f57298e8c3b8bdc23",
+        "app_info": {
+          "asset_id": 927545909,
+          "asset_name": "io.github.nimiplatform.trek-5.3.1-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/TREK/releases/download/v5.3.1/io.github.nimiplatform.trek-5.3.1-desktop-universal.app-info.json",
+          "size": 61739,
+          "sha256": "e55ba65813492a0c78e7123621dc0c515636155da1e2d22b8683bd64d65f1971"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/TREK/attestations/sha256:ea5ab6d917a7e9c191cc37b9f68164d0a273c4026ab6be6f57298e8c3b8bdc23"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [
+          "precise-location",
+          "financial"
+        ],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
