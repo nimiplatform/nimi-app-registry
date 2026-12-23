@@ -11,6 +11,7 @@
   "license": "MIT",
   "visibility": "public",
   "distribution_modes": [
+    "desktop",
     "hosted-web"
   ],
   "origin": "nimi-official",
