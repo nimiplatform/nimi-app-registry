@@ -14,12 +14,5 @@
     "audio.synthesize",
     "realtime.interact"
   ],
-  "stable_version": "2.16.4",
-  "review": {
-    "decision": "approved",
-    "adjudicator_login": "snowzane",
-    "adjudicator_actor_id": 1681360,
-    "reason_code": "maintainer-authorized-hosted-release",
-    "decided_at": "2026-12-23T03:30:02.595Z"
-  }
+  "stable_version": "2.16.5"
 }
