@@ -986,6 +986,27 @@
           "path": "descriptors/storyforge.novel/4.0.13.json"
         }
       }
+    },
+    "io.github.nimiplatform.parchment": {
+      "display_name": "Parchment",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Parchment",
+        "url": "https://github.com/curiousdannii/parchment"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.parchment@2026.8.23",
+          "path": "descriptors/io.github.nimiplatform.parchment/2026.8.23.json"
+        }
+      }
     }
   }
 }
