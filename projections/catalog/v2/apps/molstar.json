@@ -70,7 +70,7 @@
   "repository": "https://github.com/nimiplatform/molstar",
   "native_info": {},
   "web_info": {
-    "version": "6.0.0",
+    "version": "6.0.2",
     "safety_profile": {
       "ai": {
         "direct_interaction": true,
