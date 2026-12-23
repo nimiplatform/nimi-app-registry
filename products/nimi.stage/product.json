@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.stage",
+  "slug": "stage",
+  "display_name": "Stage",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/nimiapp-stage",
+  "repository_id": 1491342838,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "nimi-official",
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

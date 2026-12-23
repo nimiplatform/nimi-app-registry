@@ -1,0 +1,29 @@
+{
+  "client_id": "nimi.stage.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "agent.local"
+  ],
+  "capability_contract_refs": [
+    "video.portrait.animate",
+    "realtime.interact",
+    "video.transform",
+    "video.upscale",
+    "image.generate",
+    "video.generate",
+    "audio.synthesize",
+    "voice.create",
+    "audio.sound_effect.generate"
+  ],
+  "stable_version": "0.1.7",
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-hosted-release",
+    "decided_at": "2026-12-23T08:24:41.223Z"
+  }
+}

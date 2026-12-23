@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "4754c0a361c7af23dc01f4e7a3d1e503efaad4a8474233ac2a5e087859c8b793",
+  "revision": "7c28c2031765ba3468e491834c742d65a9a87e216b756f582b42fadbe98d1db1",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2610,6 +2610,45 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:54:57.505Z",
       "published_at": "2026-12-14T19:54:57.505Z",
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.stage",
+      "slug": "stage",
+      "publisher_id": "nimi-official",
+      "display_name": "Stage",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "nimi-official",
+      "upstream": null,
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.sound_effect.generate",
+        "audio.synthesize",
+        "image.generate",
+        "realtime.interact",
+        "video.generate",
+        "video.portrait.animate",
+        "video.transform",
+        "video.upscale",
+        "voice.create"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
