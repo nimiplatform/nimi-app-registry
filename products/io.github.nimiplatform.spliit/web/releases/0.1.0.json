@@ -1,0 +1,50 @@
+{
+  "app_id": "io.github.nimiplatform.spliit",
+  "client_id": "io.github.nimiplatform.spliit.web",
+  "version": "0.1.0",
+  "source_revision": 1,
+  "commit_sha": "756e2a60514d4eb5a5087e1f522119566efca982",
+  "release_id": 494245202,
+  "asset_id": 926761140,
+  "size": 497007,
+  "sha256": "bbf85551c9ff1669dab6892a9f9e5e8df479f616abe79b3066078fd8e50b520b",
+  "app_access": [
+    "runtime.consume",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "document.ocr"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "present",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": false,
+      "sensitive_data_categories": [
+        "financial"
+      ],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "private"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
