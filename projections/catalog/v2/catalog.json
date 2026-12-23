@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "7c28c2031765ba3468e491834c742d65a9a87e216b756f582b42fadbe98d1db1",
+  "revision": "1039f9a94abab4bb78b871f5cc466e11cc0eb3880d8eabe6a336740d57953c3c",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2617,10 +2617,19 @@
       "slug": "stage",
       "publisher_id": "nimi-official",
       "display_name": "Stage",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Stage",
+        "zh": "Stage"
+      },
+      "taglines": {
+        "en": "Give a portrait a speaking role.",
+        "zh": "选一张肖像，让画中人开口。"
+      },
+      "summaries": {
+        "en": "Create a character portrait, talk to a partner on stage, and produce video and audio.",
+        "zh": "为角色设计肖像，和舞台上的伙伴对话，制作视频、配音和音效。"
+      },
+      "default_locale": "en",
       "origin": "nimi-official",
       "upstream": null,
       "distribution_modes": [
@@ -2640,15 +2649,25 @@
         "video.upscale",
         "voice.create"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "video-media",
+      "secondary_genres": [
+        "companions-chat",
+        "audio-music"
+      ],
+      "tag_ids": [
+        "video",
+        "voice",
+        "conversation",
+        "audio",
+        "image",
+        "editing"
+      ],
+      "accent_color": "#A63C29",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T08:24:41.223Z",
+      "published_at": "2026-12-23T08:24:41.223Z",
       "blocked": false
     },
     {
