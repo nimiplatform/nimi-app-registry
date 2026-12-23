@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.hydra",
+    "display_name": "Hydra Video Synth",
+    "version": "1.5.4",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/hydra",
+      "license": {
+        "spdx_expression": "AGPL-3.0-or-later",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "7f8f48e4266aa8fd3033dfaa4bb7f6e83a60c6e099f82d4959b81de90e67cd8f"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v1.5.4",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/hydra/rulesets/30291318",
+      "commit_sha": "a2328f1a56a9999b83f3e4fe6f107c378b1948ee",
+      "release_id": 495327525,
+      "release_url": "https://github.com/nimiplatform/hydra/releases/tag/v1.5.4",
+      "release_notes_url": "https://github.com/nimiplatform/hydra/releases/tag/v1.5.4",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 930871882,
+      "asset_name": "io.github.nimiplatform.hydra-1.5.4.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/hydra/releases/download/v1.5.4/io.github.nimiplatform.hydra-1.5.4.candidate.json",
+      "size": 1008,
+      "sha256": "d8302aebe315376c9eb2518c522b4e4ea78a593f5533d4f3d01a99d7195b7395"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/hydra/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 930871624,
+        "asset_name": "io.github.nimiplatform.hydra-1.5.4-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/hydra/releases/download/v1.5.4/io.github.nimiplatform.hydra-1.5.4-desktop-universal.nimiapp",
+        "size": 3558283,
+        "sha256": "e3a3e2b8b9b7feca72fe42b98b811ec2ba1db24956600491ba58eb442c2c8d2c",
+        "app_info": {
+          "asset_id": 930871747,
+          "asset_name": "io.github.nimiplatform.hydra-1.5.4-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/hydra/releases/download/v1.5.4/io.github.nimiplatform.hydra-1.5.4-desktop-universal.app-info.json",
+          "size": 514167,
+          "sha256": "7d55fdea59fa73ee61db7a9c7bf81b63c03c9c31ca6f26d944f2af6079e21579"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/hydra/attestations/sha256:e3a3e2b8b9b7feca72fe42b98b811ec2ba1db24956600491ba58eb442c2c8d2c"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
