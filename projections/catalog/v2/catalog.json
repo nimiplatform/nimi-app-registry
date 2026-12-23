@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "af09530336e5cbbdfc54e35ac2f995ed14bf8f1a2b9d230810e16ec74258c30d",
+  "revision": "da8fd0ddfc5261c602e20005f3e95deee3b8163ae7eb333f4dae4a3bd7ac269b",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -822,7 +822,8 @@
         "url": "https://github.com/ChatGPTNextWeb/NextChat"
       },
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
@@ -1069,6 +1070,53 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:52:05.919Z",
       "published_at": "2026-12-14T19:52:05.919Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.open-pencil",
+      "slug": "open-pencil",
+      "publisher_id": "nimi-official",
+      "display_name": "OpenPencil",
+      "names": {
+        "en": "OpenPencil",
+        "zh": "OpenPencil"
+      },
+      "taglines": {
+        "en": "Edit interface designs in your browser",
+        "zh": "在浏览器中编辑界面设计"
+      },
+      "summaries": {
+        "en": "Open a design file, adjust components and typography, then export selected layers as artwork or code.",
+        "zh": "打开设计文件，调整组件与文字排版，再将选中的图层导出为图片或代码。"
+      },
+      "default_locale": "en",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "OpenPencil",
+        "url": "https://github.com/open-pencil/open-pencil"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": "creative-studio",
+      "secondary_genres": [],
+      "tag_ids": [
+        "editing",
+        "image",
+        "local-first"
+      ],
+      "accent_color": "#167C76",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T05:54:56.368Z",
+      "published_at": "2026-12-23T05:54:56.368Z",
       "blocked": false
     },
     {
