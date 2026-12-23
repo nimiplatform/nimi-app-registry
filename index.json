@@ -948,6 +948,23 @@
           "path": "descriptors/io.github.nimiplatform.gdevelop/5.6.291.json"
         }
       }
+    },
+    "nimi.stage": {
+      "display_name": "Stage",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "nimi-official",
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "nimi.stage@0.1.7",
+          "path": "descriptors/nimi.stage/0.1.7.json"
+        }
+      }
     }
   }
 }
