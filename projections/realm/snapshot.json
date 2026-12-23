@@ -625,6 +625,30 @@
       "display_name": "Parchment",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.peri.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://peri.nimi.xyz",
+      "redirect_uri": "https://peri.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.peri",
+      "display_name": "Peri",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.presenton.web": {
       "kind": "web",
       "source_revision": 1,
