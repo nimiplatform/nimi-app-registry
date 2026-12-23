@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "ai.nimi.openwhispr",
+    "display_name": "OpenWhispr",
+    "version": "1.12.10",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/openwhispr",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "ecf1a12d3dc51085d2f3a720dc177c7da3cd075ea3fadcc6a1b719fb44ed30e0"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v1.12.10",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/openwhispr/rulesets/25058144",
+      "commit_sha": "b1e7934a3b2da83e97dca4f9765c17301edeb81b",
+      "release_id": 494831767,
+      "release_url": "https://github.com/nimiplatform/openwhispr/releases/tag/v1.12.10",
+      "release_notes_url": "https://github.com/nimiplatform/openwhispr/releases/tag/v1.12.10",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 928914346,
+      "asset_name": "ai.nimi.openwhispr-1.12.10.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/openwhispr/releases/download/v1.12.10/ai.nimi.openwhispr-1.12.10.candidate.json",
+      "size": 1054,
+      "sha256": "dad1491ce773e7dc88ce78a8a3ff12eda1ae7ca0bf14336ac53906bc83c8161d"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "audio.transcribe",
+      "text.generate",
+      "text.embed",
+      "audio.speaker.embed"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Megabytes for notes/settings; gigabytes depending on retained audio",
+          "path_pattern": "%USERPROFILE%/.openwhispr-nimi/**",
+          "purpose": "OpenWhispr notes, recordings, history, settings and optional business service credentials"
+        },
+        {
+          "expected_size_band": "Megabytes for notes/settings; gigabytes depending on retained audio",
+          "path_pattern": "~/Library/Application Support/OpenWhispr-Nimi/**",
+          "purpose": "macOS App-owned notes, recordings, history and settings"
+        },
+        {
+          "expected_size_band": "Megabytes for notes/settings; gigabytes depending on retained audio",
+          "path_pattern": "~/.config/OpenWhispr-Nimi/**",
+          "purpose": "Linux App-owned notes, recordings, history and settings"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status"
+      ],
+      "redaction_rules": [
+        "credentials"
+      ],
+      "issue_categories": [
+        "startup",
+        "runtime"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi. If the problem persists, reinstall the current admitted release."
+    },
+    "targets": [
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 928913224,
+        "asset_name": "ai.nimi.openwhispr-1.12.10-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/openwhispr/releases/download/v1.12.10/ai.nimi.openwhispr-1.12.10-windows-x86_64.nimiapp",
+        "size": 310760902,
+        "sha256": "1b72a6b1a8debf014fa1f1b84538957b7046d1ffa1551fff22f421670642f0bf",
+        "app_info": {
+          "asset_id": 928914224,
+          "asset_name": "ai.nimi.openwhispr-1.12.10-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/openwhispr/releases/download/v1.12.10/ai.nimi.openwhispr-1.12.10-windows-x86_64.app-info.json",
+          "size": 31146,
+          "sha256": "df00699285e5805d5677c6d85576e4776631882f0c7606ef14be89f63a77c776"
+        },
+        "runtime_entry": "payload/OpenWhispr.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/openwhispr/attestations/sha256:1b72a6b1a8debf014fa1f1b84538957b7046d1ffa1551fff22f421670642f0bf"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "user-confirmed"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "unmoderated-shared-content"
+      ],
+      "data_practices": {
+        "commercial_features": [
+          "subscription"
+        ],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [
+          "contacts",
+          "biometric"
+        ],
+        "telemetry": [
+          "usage-analytics"
+        ],
+        "third_party_account": "optional",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [
+        "biometric-identification"
+      ],
+      "intended_audience": "general"
+    }
+  }
+}
