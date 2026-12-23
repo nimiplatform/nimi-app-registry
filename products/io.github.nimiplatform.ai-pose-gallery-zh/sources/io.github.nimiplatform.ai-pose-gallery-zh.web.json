@@ -11,7 +11,7 @@
   "capability_contract_refs": [
     "image.generate"
   ],
-  "stable_version": "2.0.2",
+  "stable_version": "2.0.3",
   "review": {
     "decision": "approved",
     "adjudicator_login": "snowzane",

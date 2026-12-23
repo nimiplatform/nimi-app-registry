@@ -9,7 +9,7 @@
   "capability_contract_refs": [
     "text.generate"
   ],
-  "stable_version": "1.0.4",
+  "stable_version": "1.0.5",
   "review": {
     "decision": "approved",
     "adjudicator_login": "snowzane",
