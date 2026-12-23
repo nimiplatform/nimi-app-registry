@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.open-pencil",
+  "slug": "open-pencil",
+  "display_name": "OpenPencil",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/open-pencil",
+  "repository_id": 1479142725,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "OpenPencil",
+    "url": "https://github.com/open-pencil/open-pencil"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
