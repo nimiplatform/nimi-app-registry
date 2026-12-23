@@ -1,0 +1,158 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.calino",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-calino-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/calino/rulesets/30294373",
+    "commit_sha": "ceef41d1bd6788e4dc38cf29c436e107ab39a538",
+    "release_id": 494099926,
+    "release_url": "https://github.com/nimiplatform/calino/releases/tag/storefront-calino-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926167829,
+    "asset_name": "io.github.nimiplatform.calino-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/calino/releases/download/storefront-calino-v1/io.github.nimiplatform.calino-storefront-1.json",
+    "size": 5629,
+    "sha256": "83f24ef90ae482cc96a0dc394b4dfb3a9182f0db23d2d1b35b8a388223952afa",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/calino/attestations/sha256:83f24ef90ae482cc96a0dc394b4dfb3a9182f0db23d2d1b35b8a388223952afa"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926167967,
+    "asset_name": "io.github.nimiplatform.calino-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/calino/releases/download/storefront-calino-v1/io.github.nimiplatform.calino-storefront-1-media.zip",
+    "size": 639347,
+    "sha256": "523bc6828b4a23bfaad842f93ec11d99d9d4dc2e4d6838ca0f292a7364cabb65",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/calino/attestations/sha256:523bc6828b4a23bfaad842f93ec11d99d9d4dc2e4d6838ca0f292a7364cabb65"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "lifestyle",
+    "secondary_genres": [],
+    "tag_ids": [
+      "local-first",
+      "notes"
+    ],
+    "brand": {
+      "accent_color": "#99522F",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Calino",
+        "tagline": "Give a plan a time and a place",
+        "summary": "Schedule events on a local calendar and move between a month grid and an agenda. Try planning a week in your browser without an account.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "Calino 日历",
+        "tagline": "从一个约定排到整月日程",
+        "summary": "在本地日历记录活动，切换月历或议程查看安排。无需账号，就能在浏览器里规划一周。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 354756,
+          "sha256": "0e467c01d7e52141f9f62c11143e2a56d18e5e44e0273ebfc5272a5155250168"
+        },
+        "alt": {
+          "en": "Calino",
+          "zh": "Calino 日历"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 119542,
+          "sha256": "03a4ad0d3b946d054fb5553a7cc842a6f93a16f06219c89168d8445510aae0d8"
+        },
+        "alt": {
+          "en": "Calino and a cream calendar page with a date circled in terracotta",
+          "zh": "Calino 标志与一页米色日历，选中日期用陶土色标记"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 119542,
+          "sha256": "03a4ad0d3b946d054fb5553a7cc842a6f93a16f06219c89168d8445510aae0d8"
+        },
+        "alt": {
+          "en": "Calino and a cream calendar page with a date circled in terracotta",
+          "zh": "Calino 标志与一页米色日历，选中日期用陶土色标记"
+        },
+        "focal_point": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "event",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 100709,
+            "sha256": "bf9d8e2994382f74e5fc7d992999e34ab9a66112a79404f7f3b3cb84919b3b1c"
+          },
+          "title": {
+            "en": "Set the details",
+            "zh": "填好活动信息"
+          },
+          "caption": {
+            "en": "Give an event a title, start and end times, and a location. Choose a local calendar before saving.",
+            "zh": "填写活动标题、开始和结束时间以及地点，再选择保存到哪个日历。"
+          },
+          "alt": {
+            "en": "Sample winter market event at Riverside Hall in the offline calendar editor",
+            "zh": "离线日历中正在编辑的示例活动，冬日市集的地点设为 Riverside Hall"
+          }
+        },
+        {
+          "id": "month",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 63470,
+            "sha256": "643d2e160ad59fa2131f24fa539127c5e2c068464f26c0760e96172b68baa7ab"
+          },
+          "title": {
+            "en": "See the week in context",
+            "zh": "对照整月安排"
+          },
+          "caption": {
+            "en": "Use the month grid to check what comes before and after the event. Switch to Agenda to read the schedule as a list.",
+            "zh": "在月历上查看活动前后的准备和收尾安排，切换到议程就能按时间浏览列表。"
+          },
+          "alt": {
+            "en": "December calendar with sample vendor meetings, deliveries and market events",
+            "zh": "十二月月历中的示例日程，包括摊主会面、送货和市集活动"
+          }
+        }
+      ]
+    }
+  }
+}
