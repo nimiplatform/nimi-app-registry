@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "94806e0b73f96fa910fae20079875198ee8f4addb1261b1ee9d86d01173255b2",
+  "revision": "59d6b286d8cb1cee9dcc6c7154d0c223d37d7128c45285952939727b6be98d4e",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -392,11 +392,22 @@
         "url": "https://github.com/pfalstad/circuitjs1"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "5.0.7",
+          "size": 1128387,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "text.generate"
       ],
