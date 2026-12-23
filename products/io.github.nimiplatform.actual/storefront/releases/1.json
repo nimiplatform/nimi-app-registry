@@ -1,0 +1,157 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.actual",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-actual-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/actual/rulesets/30294344",
+    "commit_sha": "62814abf6118d59dfcf8589b0369baa630de53de",
+    "release_id": 494099993,
+    "release_url": "https://github.com/nimiplatform/actual/releases/tag/storefront-actual-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926168152,
+    "asset_name": "io.github.nimiplatform.actual-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/actual/releases/download/storefront-actual-v1/io.github.nimiplatform.actual-storefront-1.json",
+    "size": 5792,
+    "sha256": "5757072ab76ee55a875d6d87f6be8f4dda5292dd31e0a84cce6d30842b889870",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/actual/attestations/sha256:5757072ab76ee55a875d6d87f6be8f4dda5292dd31e0a84cce6d30842b889870"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926168338,
+    "asset_name": "io.github.nimiplatform.actual-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/actual/releases/download/storefront-actual-v1/io.github.nimiplatform.actual-storefront-1-media.zip",
+    "size": 490362,
+    "sha256": "108dfeadc259254f65ab7644ad101f472419f15556c533c0f354c7bf8b6c0102",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/actual/attestations/sha256:108dfeadc259254f65ab7644ad101f472419f15556c533c0f354c7bf8b6c0102"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "lifestyle",
+    "secondary_genres": [],
+    "tag_ids": [
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#6844C9",
+      "surface_tone": "vivid"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Actual Budget",
+        "tagline": "Plan the month, then follow the money",
+        "summary": "Give each spending category a budget and check what remains. Try a sample ledger in your browser before starting your own.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "Actual 预算记账",
+        "tagline": "从月度预算查到每一笔支出",
+        "summary": "按类别分配每月预算，查看各项支出和余额。先在浏览器里试用示例账本，再创建自己的账本。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 20037,
+          "sha256": "f2fc4a38be8df318b4b7631b8754ffd1d919631bbd2ab4e7b30de085d64b06bc"
+        },
+        "alt": {
+          "en": "Actual Budget",
+          "zh": "Actual 预算记账"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 152258,
+          "sha256": "1d649239063b6e753c87a15cde930ca0b1993bd726d379c3ebaeb2d69d7354d9"
+        },
+        "alt": {
+          "en": "Actual Budget beside a chart and a gold coin on a purple background",
+          "zh": "紫色背景上的 Actual Budget 标志、柱状图和金币"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 152258,
+          "sha256": "1d649239063b6e753c87a15cde930ca0b1993bd726d379c3ebaeb2d69d7354d9"
+        },
+        "alt": {
+          "en": "Actual Budget beside a chart and a gold coin on a purple background",
+          "zh": "紫色背景上的 Actual Budget 标志、柱状图和金币"
+        },
+        "focal_point": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "budget",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 126179,
+            "sha256": "cd3c530b693c676c9b450626b97a36183c9899fc7adc31a5783f7e775c903d1e"
+          },
+          "title": {
+            "en": "Review the month",
+            "zh": "查看月度预算"
+          },
+          "caption": {
+            "en": "Compare the amount set aside for each category with what you spent. Negative balances show where spending went over budget.",
+            "zh": "对照各类别的预算和实际支出，余额为负时就能看出哪一项超支了。"
+          },
+          "alt": {
+            "en": "The sample Bluebird Fund budget lists food, clothing and other expenses alongside their remaining balances.",
+            "zh": "示例账本 Bluebird Fund 列出食品、衣物等项目的预算和余额。"
+          }
+        },
+        {
+          "id": "ledger",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 191018,
+            "sha256": "ab1a6c118b97d2f93e43d027d27ce2f517efecc8fe71f5683130500797c2b7f4"
+          },
+          "title": {
+            "en": "Check individual payments",
+            "zh": "核对账户流水"
+          },
+          "caption": {
+            "en": "Open a checking account to see dates, payees and notes. Use a category or tag to find related entries.",
+            "zh": "打开支票账户，查看日期、收款方和备注。按类别或标签查找相关记录。"
+          },
+          "alt": {
+            "en": "Sample checking account with dated transactions, color-coded tags, categories and amounts",
+            "zh": "示例支票账户中的交易日期、彩色标签、分类和金额"
+          }
+        }
+      ]
+    }
+  }
+}
