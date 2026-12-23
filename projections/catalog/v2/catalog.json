@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "c9db62b356b176657acf88e31c0d1baea4c81dc9db08c33a2fabfec6c2ebace9",
+  "revision": "838fda870d0998a53248458376002f6bea06fbb9a9777a8b540a64914841a2c0",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -129,11 +129,22 @@
         "url": "https://github.com/asbplayer/asbplayer"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "1.25.1",
+          "size": 3652846,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "audio.transcribe",
         "text.generate"
@@ -2553,8 +2564,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.13",
-          "size": 2343646,
+          "version": "0.1.14",
+          "size": 2344227,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
