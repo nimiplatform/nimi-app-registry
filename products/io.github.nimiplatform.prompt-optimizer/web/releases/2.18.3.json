@@ -1,0 +1,73 @@
+{
+  "app_id": "io.github.nimiplatform.prompt-optimizer",
+  "client_id": "io.github.nimiplatform.prompt-optimizer.web",
+  "version": "2.18.3",
+  "source_revision": 1,
+  "commit_sha": "e5386a30fd1954735bf8bc2ade4ed3ab4d5b35b4",
+  "release_id": 493124047,
+  "asset_id": 922521273,
+  "size": 2372285,
+  "sha256": "6f70c5ccf0d13c5e7612e01eded9424940479310bb513f14685354705bcf9bd9",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "image.generate",
+    "video.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "video",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [
+        "realistic-face-manipulation"
+      ],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "private"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-hosted-release",
+    "decided_at": "2026-12-23T03:30:02.595Z"
+  }
+}
