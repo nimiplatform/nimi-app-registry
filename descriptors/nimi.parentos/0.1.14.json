@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "nimi.parentos@0.1.14",
+  "publisher_submission": {
+    "pull_number": 387,
+    "path": "submissions/nimiplatform/nimi.parentos/0.1.14.json",
+    "head_sha": "3b48abd4f9bee1f9537b1ada0f84937db9a68fcd"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-23T13:15:06.461Z"
+    }
+  },
+  "candidate": {
+    "app_id": "nimi.parentos",
+    "display_name": "ParentOS",
+    "version": "0.1.14",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/nimiapp-parentos",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "b5023f8aa1b0ac908b2a8d50fc7f98cc60a999679f4fb18b53758ee9a35605fc"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.14",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-parentos/rulesets/22613690",
+      "commit_sha": "1e2a935416f00512300a91bbd5219fdd782c3c73",
+      "release_id": 494544114,
+      "release_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/tag/v0.1.14",
+      "release_notes_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/tag/v0.1.14",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927891762,
+      "asset_name": "nimi.parentos-0.1.14.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.14/nimi.parentos-0.1.14.candidate.json",
+      "size": 1996,
+      "sha256": "8eab5f5547116693137a3baeb9cd61c3849e667730082fa5c4d9a3180c52f992"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "app.activity"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "audio.transcribe"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Durable media writes enforce a 2 GiB partition limit; images up to 25 MiB and journal audio up to 64 MiB per object.",
+          "path_pattern": "<Electron appData>/Nimi/ParentOS/{data,cache,tmp}/**",
+          "purpose": "Device-local family SQLite data, media and temporary files under %APPDATA% on Windows or ~/Library/Application Support on macOS. Retained after Nimi uninstall; managed by ParentOS."
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/nimiapp-parentos/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 927889760,
+        "asset_name": "nimi.parentos-0.1.14-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.14/nimi.parentos-0.1.14-macos-aarch64.nimiapp",
+        "size": 147096789,
+        "sha256": "000a39bc171c8cabd66aa43991c436b6a9591257f74485a543ba3bd8570d9f95",
+        "app_info": {
+          "asset_id": 927891572,
+          "asset_name": "nimi.parentos-0.1.14-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.14/nimi.parentos-0.1.14-macos-aarch64.app-info.json",
+          "size": 163640,
+          "sha256": "b76f4cb280dd69e06dd9b07b7a8e57f5cb6344e0fe2313cc68f2f94667ad7ab0"
+        },
+        "runtime_entry": "payload/nimiapp-parentos-shell.app/Contents/MacOS/nimiapp-parentos-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/nimiapp-parentos/attestations/sha256:000a39bc171c8cabd66aa43991c436b6a9591257f74485a543ba3bd8570d9f95"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 927891196,
+        "asset_name": "nimi.parentos-0.1.14-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.14/nimi.parentos-0.1.14-windows-x86_64.nimiapp",
+        "size": 185365226,
+        "sha256": "4b762ad1d104b416f1bdee01fff8f2e6eb2515460d3c4287d9a8f937d7a707c8",
+        "app_info": {
+          "asset_id": 927891658,
+          "asset_name": "nimi.parentos-0.1.14-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.14/nimi.parentos-0.1.14-windows-x86_64.app-info.json",
+          "size": 163641,
+          "sha256": "bd409c40eb36ea74d7ed2e8416f35505404ce06218afe6760adf26d500496870"
+        },
+        "runtime_entry": "payload/nimiapp-parentos-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/nimiapp-parentos/attestations/sha256:4b762ad1d104b416f1bdee01fff8f2e6eb2515460d3c4287d9a8f937d7a707c8"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": false,
+        "sensitive_data_categories": [
+          "health"
+        ],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "adult"
+    }
+  }
+}

@@ -31,15 +31,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "0.1.13",
-        "size": 146893642,
+        "version": "0.1.14",
+        "size": 147096789,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "0.1.13",
-        "size": 185131808,
+        "version": "0.1.14",
+        "size": 185365226,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -87,25 +87,25 @@
   "repository": "https://github.com/nimiplatform/nimiapp-parentos",
   "native_info": {
     "macos-aarch64": {
-      "version": "0.1.13",
+      "version": "0.1.14",
       "app_info": {
-        "asset_id": 876701491,
-        "asset_name": "nimi.parentos-0.1.13-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.13/nimi.parentos-0.1.13-macos-aarch64.app-info.json",
-        "size": 163380,
-        "sha256": "2b5301e27ef69d0183ec7062be27422c80b2e9e771a51cdc158792a8c9efb6ca"
+        "asset_id": 927891572,
+        "asset_name": "nimi.parentos-0.1.14-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.14/nimi.parentos-0.1.14-macos-aarch64.app-info.json",
+        "size": 163640,
+        "sha256": "b76f4cb280dd69e06dd9b07b7a8e57f5cb6344e0fe2313cc68f2f94667ad7ab0"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "0.1.13",
+      "version": "0.1.14",
       "app_info": {
-        "asset_id": 876701560,
-        "asset_name": "nimi.parentos-0.1.13-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.13/nimi.parentos-0.1.13-windows-x86_64.app-info.json",
-        "size": 163381,
-        "sha256": "541c8570ba77673545a7afae940a64e3618776da0030cc64a4a5e1482fe4ef83"
+        "asset_id": 927891658,
+        "asset_name": "nimi.parentos-0.1.14-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-parentos/releases/download/v0.1.14/nimi.parentos-0.1.14-windows-x86_64.app-info.json",
+        "size": 163641,
+        "sha256": "bd409c40eb36ea74d7ed2e8416f35505404ce06218afe6760adf26d500496870"
       },
       "trust_tier": "first-party",
       "safety_declared": true
