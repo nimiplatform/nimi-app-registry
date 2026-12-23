@@ -308,8 +308,8 @@
       },
       "latest_admitted_release_by_target": {
         "windows-x86_64": {
-          "descriptor_id": "ai.nimi.openwhispr@1.12.8",
-          "path": "descriptors/ai.nimi.openwhispr/1.12.8.json"
+          "descriptor_id": "ai.nimi.openwhispr@1.12.9",
+          "path": "descriptors/ai.nimi.openwhispr/1.12.9.json"
         }
       }
     },
