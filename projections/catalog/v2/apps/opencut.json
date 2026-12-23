@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "0.1.0",
-        "size": 5212115,
+        "version": "0.1.1",
+        "size": 5220637,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -84,13 +84,13 @@
   "repository": "https://github.com/nimiplatform/OpenCut",
   "native_info": {
     "desktop-universal": {
-      "version": "0.1.0",
+      "version": "0.1.1",
       "app_info": {
-        "asset_id": 878837804,
-        "asset_name": "io.github.nimiplatform.opencut-0.1.0-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/OpenCut/releases/download/v0.1.0/io.github.nimiplatform.opencut-0.1.0-desktop-universal.app-info.json",
-        "size": 16398,
-        "sha256": "e89bf891763ff2541971197de08885d02ecd10b4d7d1ce62b341849794201840"
+        "asset_id": 927491628,
+        "asset_name": "io.github.nimiplatform.opencut-0.1.1-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/OpenCut/releases/download/v0.1.1/io.github.nimiplatform.opencut-0.1.1-desktop-universal.app-info.json",
+        "size": 17127,
+        "sha256": "ca85ec52f9c6a3c429a3179818b2ae87d4bcf89543a55e0700bd13cee0069ced"
       },
       "trust_tier": "first-party",
       "safety_declared": true
