@@ -9,6 +9,7 @@ import {
   validateV2AccessMode,
   validateV2AiSlots,
   validateV2Carriers,
+  validateV2CrossOriginIsolation,
   validateV2RemoteAccess,
   validateV2SurfaceTone,
 } from './app-info-validation.mjs';
@@ -35,6 +36,7 @@ const ALLOWED_WEB_BUNDLE_KEYS = new Set([
   'realm_environment_id',
   'entry',
   'routing_mode',
+  'cross_origin_isolation',
   'carriers',
   'surface_tone',
   'access_mode',
@@ -155,6 +157,7 @@ export function verifyHostedBundle(bytes, product, source, release) {
   if (!info.carriers.includes('web')) {
     throw new Error('Hosted Web bundle carriers must include web');
   }
+  validateV2CrossOriginIsolation(info.cross_origin_isolation, info.carriers, 'Hosted Web bundle');
   validateV2SurfaceTone(info.surface_tone, 'Hosted Web bundle surface_tone');
   validateV2AccessMode(info.access_mode, 'Hosted Web bundle access_mode');
   validateV2AiSlots(info.ai_slots, 'Hosted Web bundle ai_slots');
