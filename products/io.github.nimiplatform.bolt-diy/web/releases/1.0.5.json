@@ -1,0 +1,46 @@
+{
+  "app_id": "io.github.nimiplatform.bolt-diy",
+  "client_id": "io.github.nimiplatform.bolt-diy.web",
+  "version": "1.0.5",
+  "source_revision": 1,
+  "commit_sha": "0e28f67b8647669173e1228f0add8b1e870ed285",
+  "release_id": 493164156,
+  "asset_id": 922653874,
+  "size": 7397106,
+  "sha256": "0debc1f319d9fc32d4b950de4bb29bf48b2af253df7c056008f41b40d4aa1df4",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
