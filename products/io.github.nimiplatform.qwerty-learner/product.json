@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.qwerty-learner",
+  "slug": "qwerty-learner",
+  "display_name": "Qwerty Learner",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/qwerty-learner",
+  "repository_id": 1501543407,
+  "owner_id": 263632129,
+  "license": "GPL-3.0",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Qwerty Learner",
+    "url": "https://github.com/RealKai42/qwerty-learner"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
