@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.calino",
+    "display_name": "Calino",
+    "version": "0.44.1",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/calino",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "859074fa3f3252e9c68a0fe2dbdf7a20a062bb0adcca03eeaaaa38a355ebbd9f"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.44.1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/calino/rulesets/30291202",
+      "commit_sha": "0cda94a7364720d419df9fe4bc6666c070366126",
+      "release_id": 494464187,
+      "release_url": "https://github.com/nimiplatform/calino/releases/tag/v0.44.1",
+      "release_notes_url": "https://github.com/nimiplatform/calino/releases/tag/v0.44.1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927584965,
+      "asset_name": "io.github.nimiplatform.calino-0.44.1.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/calino/releases/download/v0.44.1/io.github.nimiplatform.calino-0.44.1.candidate.json",
+      "size": 1016,
+      "sha256": "1a2fcde2b7657c48689c0370835f230906cdce7adbf973cfe6979522f7fb598d"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/calino/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927584731,
+        "asset_name": "io.github.nimiplatform.calino-0.44.1-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/calino/releases/download/v0.44.1/io.github.nimiplatform.calino-0.44.1-desktop-universal.nimiapp",
+        "size": 3002207,
+        "sha256": "b3ceaa40710ade62ab05573aba2aa655fcc461b05c4ae24dcc93a05bfc199f14",
+        "app_info": {
+          "asset_id": 927584837,
+          "asset_name": "io.github.nimiplatform.calino-0.44.1-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/calino/releases/download/v0.44.1/io.github.nimiplatform.calino-0.44.1-desktop-universal.app-info.json",
+          "size": 480352,
+          "sha256": "eb124c352326f380843708658a22b9f2f44fa44a7777af5b944d2abbef7012cd"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/calino/attestations/sha256:b3ceaa40710ade62ab05573aba2aa655fcc461b05c4ae24dcc93a05bfc199f14"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [
+          "precise-location",
+          "contacts"
+        ],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "private"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
