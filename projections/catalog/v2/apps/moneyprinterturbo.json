@@ -34,15 +34,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "0.1.4",
-        "size": 269580527,
+        "version": "0.1.5",
+        "size": 269743305,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "0.1.4",
-        "size": 338159220,
+        "version": "0.1.5",
+        "size": 338348684,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -100,25 +100,25 @@
   "repository": "https://github.com/nimiplatform/MoneyPrinterTurbo",
   "native_info": {
     "macos-aarch64": {
-      "version": "0.1.4",
+      "version": "0.1.5",
       "app_info": {
-        "asset_id": 878521247,
-        "asset_name": "moneyprinterturbo.studio-0.1.4-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.4/moneyprinterturbo.studio-0.1.4-macos-aarch64.app-info.json",
-        "size": 44551,
-        "sha256": "ba6ebffcfdffb94f2f07057d9de13e335d882d0824edcc3d8fe1067455c4f201"
+        "asset_id": 928897660,
+        "asset_name": "moneyprinterturbo.studio-0.1.5-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.5/moneyprinterturbo.studio-0.1.5-macos-aarch64.app-info.json",
+        "size": 44938,
+        "sha256": "c2ffd6564674dba4c9cfd0ce3faf14bede73e97134c8fdf638390f7415325f7f"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "0.1.4",
+      "version": "0.1.5",
       "app_info": {
-        "asset_id": 878521372,
-        "asset_name": "moneyprinterturbo.studio-0.1.4-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.4/moneyprinterturbo.studio-0.1.4-windows-x86_64.app-info.json",
-        "size": 44552,
-        "sha256": "6361d41325ec4f1075cf11c88bb9a652c448e5c9b8d733cf18023904a77e16c5"
+        "asset_id": 928897797,
+        "asset_name": "moneyprinterturbo.studio-0.1.5-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/MoneyPrinterTurbo/releases/download/v0.1.5/moneyprinterturbo.studio-0.1.5-windows-x86_64.app-info.json",
+        "size": 44939,
+        "sha256": "cb56c031ba3e9fcee6a4ef960f242b14f997d9212fa15ec9f4be4d856497e75c"
       },
       "trust_tier": "first-party",
       "safety_declared": true
