@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "d515c88b6b9c2d4642892419ca658d7e89189c14f6bc7a19d81a480caf76eb8c",
+  "revision": "0a56eaeef00c540d14bc40a488584c58000641c8206e2a0f5f643241ecbeca44",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -578,10 +578,19 @@
       "slug": "drawnix",
       "publisher_id": "nimi-official",
       "display_name": "Drawnix",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Drawnix",
+        "zh": "Drawnix 白板"
+      },
+      "taglines": {
+        "en": "Turn an outline into a map you can rearrange",
+        "zh": "把提纲变成能随手调整的思维导图"
+      },
+      "summaries": {
+        "en": "Sketch a flowchart or paste Markdown notes into a whiteboard. Preview the branches of a mind map, place them on the canvas and keep editing.",
+        "zh": "在白板上画流程图，也可以粘贴 Markdown 提纲。先预览思维导图的分支，再放到画布上继续编辑。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Drawnix",
@@ -597,15 +606,20 @@
         "image.generate",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "diagrams",
+        "notes",
+        "editing",
+        "local-first"
+      ],
+      "accent_color": "#7352E8",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
