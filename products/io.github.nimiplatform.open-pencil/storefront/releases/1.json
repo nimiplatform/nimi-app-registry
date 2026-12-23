@@ -1,0 +1,166 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.open-pencil",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-open-pencil-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/open-pencil/rulesets/29467367",
+    "commit_sha": "36f4bf5071988a73a2b45a26b2c6f0dd5069bbc9",
+    "release_id": 494071929,
+    "release_url": "https://github.com/nimiplatform/open-pencil/releases/tag/storefront-open-pencil-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926042555,
+    "asset_name": "io.github.nimiplatform.open-pencil-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/open-pencil/releases/download/storefront-open-pencil-v1/io.github.nimiplatform.open-pencil-storefront-1.json",
+    "size": 7588,
+    "sha256": "497d9540d7eb2f0008952dce97e1de6347cb36db2c0e0a1704ec438aaf1cd7e4",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/open-pencil/attestations/sha256:497d9540d7eb2f0008952dce97e1de6347cb36db2c0e0a1704ec438aaf1cd7e4"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926042695,
+    "asset_name": "io.github.nimiplatform.open-pencil-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/open-pencil/releases/download/storefront-open-pencil-v1/io.github.nimiplatform.open-pencil-storefront-1-media.zip",
+    "size": 660783,
+    "sha256": "10eacbd1df19454b467ea9f7ab13b93568a6519feab2639e67dbec9d71486170",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/open-pencil/attestations/sha256:10eacbd1df19454b467ea9f7ab13b93568a6519feab2639e67dbec9d71486170"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "creative-studio",
+    "secondary_genres": [],
+    "tag_ids": [
+      "editing",
+      "image",
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#167C76",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "OpenPencil",
+        "tagline": "Edit interface designs in your browser",
+        "summary": "Open a design file, adjust components and typography, then export selected layers as artwork or code.",
+        "highlights_count": 2
+      },
+      "zh": {
+        "display_name": "OpenPencil",
+        "tagline": "在浏览器中编辑界面设计",
+        "summary": "打开设计文件，调整组件与文字排版，再将选中的图层导出为图片或代码。",
+        "highlights_count": 2
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 21132,
+          "sha256": "d0311b0dcdc2b9b417c7c75f0e59cc387938152dec54c911318499db324570c0"
+        },
+        "alt": {
+          "en": "OpenPencil",
+          "zh": "OpenPencil"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1280,
+          "height": 720,
+          "size": 50764,
+          "sha256": "b88829ffec37488a57f5a01f875fdd22a6f9c7b972e5e88c09c4536bfd6b3379"
+        },
+        "alt": {
+          "en": "OpenPencil logo beside three music app screen designs",
+          "zh": "OpenPencil 标志和三张音乐应用界面设计稿"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 2100,
+          "height": 900,
+          "size": 418512,
+          "sha256": "4153dbb8d4e9cfd19b5fc1bb3542992da9123c820c5d29376ba122b1f088b90e"
+        },
+        "alt": {
+          "en": "A cursor points to a Bézier handle on the teal OpenPencil logo amid flowing blue and green ribbons.",
+          "zh": "蓝绿飘带环绕着青色的 OpenPencil 标志，光标指向曲线上的贝塞尔控制点。"
+        },
+        "focal_point": {
+          "x": 0.69,
+          "y": 0.48
+        }
+      },
+      "showcase": [
+        {
+          "id": "components",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1280,
+            "height": 720,
+            "size": 141143,
+            "sha256": "36c72faeee8fcf6f1652104b947fe984f8b3fb08b61ef884153c04b419d166d0"
+          },
+          "title": {
+            "en": "Design a set of components",
+            "zh": "设计一组界面组件"
+          },
+          "caption": {
+            "en": "Arrange buttons and an input field on one canvas to compare their colors and shapes.",
+            "zh": "把按钮和输入框放在同一张画布上，对比配色和形状。"
+          },
+          "alt": {
+            "en": "An OpenPencil demo showing buttons and a search box above a row of seven color swatches.",
+            "zh": "OpenPencil 示例画布中，按钮和搜索框下方排列着七个圆形色样。"
+          }
+        },
+        {
+          "id": "spacing",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/webp",
+            "width": 1280,
+            "height": 720,
+            "size": 28144,
+            "sha256": "8a90c4f41db21a99eecf07c82dbde472110f73a1ee3d74712f9a6ae0f88ce86f"
+          },
+          "title": {
+            "en": "Check the gap between rows",
+            "zh": "查看列表行间距"
+          },
+          "caption": {
+            "en": "The selected song sits 16 pixels below the row above it.",
+            "zh": "选中的歌曲与上一行相隔 16 像素。"
+          },
+          "alt": {
+            "en": "A red 16 px label marks the gap between Paper Lanterns and Low Tide in a playlist.",
+            "zh": "播放列表中，红色的 16 像素标注位于 Paper Lanterns 与 Low Tide 两行之间。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-23T05:54:56.368Z"
+  }
+}

@@ -1,6 +1,31 @@
 {
   "schema_version": 1,
   "clients": {
+    "io.github.nimiplatform.actual.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "document.ocr"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://actual.nimi.xyz",
+      "redirect_uri": "https://actual.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.actual",
+      "display_name": "Actual Budget",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.ai-pose-gallery-zh.web": {
       "kind": "web",
       "source_revision": 1,
@@ -27,6 +52,31 @@
       "display_name": "Pose & Character Atlas",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.asbplayer.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "audio.transcribe"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://asbplayer.nimi.xyz",
+      "redirect_uri": "https://asbplayer.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.asbplayer",
+      "display_name": "asbplayer",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.bolt-diy.web": {
       "kind": "web",
       "source_revision": 1,
@@ -49,6 +99,30 @@
       "redirect_uri": "https://bolt-diy.nimi.xyz/",
       "app_id": "io.github.nimiplatform.bolt-diy",
       "display_name": "bolt.diy",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.calino.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://calino.nimi.xyz",
+      "redirect_uri": "https://calino.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.calino",
+      "display_name": "Calino",
       "publisher": "nimiplatform"
     },
     "io.github.nimiplatform.chatbox.web": {
@@ -132,6 +206,81 @@
       "display_name": "DeerFlow",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.drawnix.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "image.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://drawnix.nimi.xyz",
+      "redirect_uri": "https://drawnix.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.drawnix",
+      "display_name": "Drawnix",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.gdevelop.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "image.generate",
+        "audio.sound_effect.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://gdevelop.nimi.xyz",
+      "redirect_uri": "https://gdevelop.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.gdevelop",
+      "display_name": "GDevelop",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.hydra.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://hydra.nimi.xyz",
+      "redirect_uri": "https://hydra.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.hydra",
+      "display_name": "Hydra Video Synth",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.jev-search.web": {
       "kind": "web",
       "source_revision": 1,
@@ -209,6 +358,35 @@
       "display_name": "Next AI Draw.io",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.nextchat.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume",
+        "integration.provide",
+        "integration.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "image.generate",
+        "audio.synthesize",
+        "realtime.interact"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T03:30:02.595Z"
+      },
+      "role": "app",
+      "origin": "https://nextchat.nimi.xyz",
+      "redirect_uri": "https://nextchat.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.nextchat",
+      "display_name": "NextChat",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.note-gen.web": {
       "kind": "web",
       "source_revision": 1,
@@ -266,6 +444,32 @@
       "redirect_uri": "https://open-notebook.nimi.xyz/",
       "app_id": "io.github.nimiplatform.open-notebook",
       "display_name": "Open Notebook",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.open-pencil.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume",
+        "integration.provide",
+        "integration.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T03:30:02.595Z"
+      },
+      "role": "app",
+      "origin": "https://open-pencil.nimi.xyz",
+      "redirect_uri": "https://open-pencil.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.open-pencil",
+      "display_name": "OpenPencil",
       "publisher": "nimiplatform"
     },
     "io.github.nimiplatform.opencut.web": {
