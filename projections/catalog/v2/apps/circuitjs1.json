@@ -24,11 +24,22 @@
       "url": "https://github.com/pfalstad/circuitjs1"
     },
     "distribution_modes": [
+      "desktop",
       "hosted-web"
     ],
     "bundled_target": null,
-    "pc_targets": [],
-    "pc_target_releases": {},
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "5.0.7",
+        "size": 1128387,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
     "capabilities": [
       "text.generate"
     ],
@@ -67,7 +78,20 @@
   },
   "license": "GPL-2.0-or-later",
   "repository": "https://github.com/nimiplatform/circuitjs1",
-  "native_info": {},
+  "native_info": {
+    "desktop-universal": {
+      "version": "5.0.7",
+      "app_info": {
+        "asset_id": 927528135,
+        "asset_name": "io.github.nimiplatform.circuitjs1-5.0.7-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/circuitjs1/releases/download/v5.0.7/io.github.nimiplatform.circuitjs1-5.0.7-desktop-universal.app-info.json",
+        "size": 91922,
+        "sha256": "b07dadbf12bd8797e19afc0cd261e7a458afd542fc69ecf36fe0f0c80cb582c5"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
   "web_info": {
     "version": "5.0.7",
     "safety_profile": {
