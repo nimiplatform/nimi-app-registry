@@ -1,0 +1,55 @@
+{
+  "app_id": "io.github.nimiplatform.molstar",
+  "client_id": "io.github.nimiplatform.molstar.web",
+  "version": "6.0.0",
+  "source_revision": 1,
+  "commit_sha": "6a2e9b1ef233b01cb02cf415f1ed75783f55feb7",
+  "release_id": 494035827,
+  "asset_id": 925873836,
+  "size": 2754396,
+  "sha256": "d2ea8fcbb3511428271695bcb258b60b5db69531624620354118cc007276af7b",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [
+      "unmoderated-shared-content"
+    ],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-hosted-release",
+    "decided_at": "2026-12-23T05:54:56.368Z"
+  }
+}
