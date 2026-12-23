@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.cboard",
+  "slug": "cboard",
+  "display_name": "Cboard AAC",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/cboard",
+  "repository_id": 1501694978,
+  "owner_id": 263632129,
+  "license": "GPL-3.0-only",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Cboard AAC",
+    "url": "https://github.com/cboard-org/cboard"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

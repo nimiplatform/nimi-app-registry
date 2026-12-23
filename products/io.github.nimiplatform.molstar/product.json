@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.molstar",
+  "slug": "molstar",
+  "display_name": "Mol* 3D Molecular Workbench",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/molstar",
+  "repository_id": 1501583754,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Mol* 3D Molecular Workbench",
+    "url": "https://github.com/molstar/molstar"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
