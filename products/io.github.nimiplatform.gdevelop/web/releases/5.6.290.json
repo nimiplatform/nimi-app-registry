@@ -1,0 +1,71 @@
+{
+  "app_id": "io.github.nimiplatform.gdevelop",
+  "client_id": "io.github.nimiplatform.gdevelop.web",
+  "version": "5.6.290",
+  "source_revision": 1,
+  "commit_sha": "c218930d6a6e01cc55b3687851958d6ee6b0d59e",
+  "release_id": 494037061,
+  "asset_id": 925880205,
+  "size": 19926080,
+  "sha256": "a52b3339a98977709a8246e2df66f23d8b5614115883b016a08ea4f9da3149f5",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "image.generate",
+    "audio.sound_effect.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "user-confirmed"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [
+      "violence"
+    ],
+    "data_practices": {
+      "commercial_features": [
+        "purchase",
+        "subscription"
+      ],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [
+        "crash-diagnostics"
+      ],
+      "third_party_account": "optional",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
