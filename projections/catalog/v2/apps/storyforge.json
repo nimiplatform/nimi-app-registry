@@ -5,10 +5,19 @@
     "slug": "storyforge",
     "publisher_id": "nimi-official",
     "display_name": "StoryForge Novel",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "StoryForge Novel",
+      "zh": "StoryForge 故事熔炉（小说工作台）"
+    },
+    "taglines": {
+      "en": "Keep the cast connected to the manuscript.",
+      "zh": "让正文里的名字连回角色档案。"
+    },
+    "summaries": {
+      "en": "Write a novel chapter by chapter. Create character profiles, link them to names in the manuscript and export a project backup that keeps those references intact.",
+      "zh": "按章节写小说，给角色建档，在正文里插入关联姓名。导出项目备份再重新导入后，仍可沿用人物引用。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "StoryForge Novel",
@@ -24,15 +33,20 @@
       "text.embed",
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "creative-studio",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "creativity",
+      "text",
+      "editing",
+      "local-first"
+    ],
+    "accent_color": "#D77C54",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-23T07:18:12.682Z",
+    "published_at": "2026-12-23T07:18:12.682Z",
     "blocked": false
   },
   "publisher": {
@@ -89,5 +103,167 @@
       "intended_audience": "general"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "storyforge.novel",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-storyforge-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/storyforge/rulesets/30294641",
+      "commit_sha": "1ce8385d5a457e60f84c6a9247ed0c8bfb8d0a8f",
+      "release_id": 494108501,
+      "release_url": "https://github.com/nimiplatform/storyforge/releases/tag/storefront-storyforge-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 926189488,
+      "asset_name": "storyforge.novel-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/storyforge/releases/download/storefront-storyforge-v1/storyforge.novel-storefront-1.json",
+      "size": 6290,
+      "sha256": "5f90da76d3df57de8fb5867b73d088270e8c1922241aa904bbbcf18c6fd04649",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/storyforge/attestations/sha256:5f90da76d3df57de8fb5867b73d088270e8c1922241aa904bbbcf18c6fd04649"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 926189639,
+      "asset_name": "storyforge.novel-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/storyforge/releases/download/storefront-storyforge-v1/storyforge.novel-storefront-1-media.zip",
+      "size": 1602258,
+      "sha256": "bf9a71cf749d616f2cf71996e9ec375d6d0e62af4ac27e3c005b2cddc105e8ed",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/storyforge/attestations/sha256:bf9a71cf749d616f2cf71996e9ec375d6d0e62af4ac27e3c005b2cddc105e8ed"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "creative-studio",
+      "secondary_genres": [],
+      "tag_ids": [
+        "creativity",
+        "text",
+        "editing",
+        "local-first"
+      ],
+      "brand": {
+        "accent_color": "#D77C54",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "StoryForge Novel",
+          "tagline": "Keep the cast connected to the manuscript.",
+          "summary": "Write a novel chapter by chapter. Create character profiles, link them to names in the manuscript and export a project backup that keeps those references intact.",
+          "highlights_count": 1
+        },
+        "zh": {
+          "display_name": "StoryForge 故事熔炉（小说工作台）",
+          "tagline": "让正文里的名字连回角色档案。",
+          "summary": "按章节写小说，给角色建档，在正文里插入关联姓名。导出项目备份再重新导入后，仍可沿用人物引用。",
+          "highlights_count": 1
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 40821,
+            "sha256": "13127ecc9472e3c40c08895f84f72558c5736e9a206422569a418fabf1538812"
+          },
+          "alt": {
+            "en": "StoryForge Novel",
+            "zh": "StoryForge 故事熔炉（小说工作台）"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 675779,
+            "sha256": "50822d1728b96e83119138c6a8e454e0178142cadc8d5b3e864d4b638abe1637"
+          },
+          "alt": {
+            "en": "StoryForge Novel lettering beside a copper pen nib above an open book.",
+            "zh": "StoryForge Novel 字标旁，铜色钢笔尖悬在翻开的书上方。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 675779,
+            "sha256": "50822d1728b96e83119138c6a8e454e0178142cadc8d5b3e864d4b638abe1637"
+          },
+          "alt": {
+            "en": "StoryForge Novel lettering beside a copper pen nib above an open book.",
+            "zh": "StoryForge Novel 字标旁，铜色钢笔尖悬在翻开的书上方。"
+          }
+        },
+        "showcase": [
+          {
+            "id": "character",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 436633,
+              "sha256": "a920beb2c5207f8c1fbfa4e3bf73a3739ac040486bb7524c08241864ca3bd79a"
+            },
+            "title": {
+              "en": "Introduce a character",
+              "zh": "创建角色档案"
+            },
+            "caption": {
+              "en": "In a copy of the sample novel, Bluebell joins the main cast with a role and alignment.",
+              "zh": "在示例小说副本中，新角色 Bluebell 被设为主要角色，并选定了阵营。"
+            },
+            "alt": {
+              "en": "The character editor shows Bluebell with Main and Neutral good selected.",
+              "zh": "角色编辑页显示 Bluebell 的主要角色身份和中立善良阵营。"
+            }
+          },
+          {
+            "id": "prose",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 448155,
+              "sha256": "15a5dd80ee7f5eb7d7f2558f2ddc8de6c2fc99e10d47f84c4d0f9fb516e59466"
+            },
+            "title": {
+              "en": "Link a name in the chapter",
+              "zh": "在正文中引用角色"
+            },
+            "caption": {
+              "en": "Select Bluebell from the suggestions, then finish the sentence about finding a brass key.",
+              "zh": "从候选项中选择 Bluebell，接着写下在潮池里找到黄铜钥匙的情节。"
+            },
+            "alt": {
+              "en": "Prose editor with a linked Bluebell mention in the last line of the sample chapter.",
+              "zh": "示例章节编辑器末行出现已关联的角色名 Bluebell。"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-23T07:18:12.682Z"
+    }
+  }
 }
