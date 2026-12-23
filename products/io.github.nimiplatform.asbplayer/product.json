@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.asbplayer",
+  "slug": "asbplayer",
+  "display_name": "asbplayer",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/asbplayer",
+  "repository_id": 1501694950,
+  "owner_id": 263632129,
+  "license": "AGPL-3.0-or-later",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "asbplayer",
+    "url": "https://github.com/asbplayer/asbplayer"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
