@@ -11,5 +11,12 @@
     "music.generate",
     "audio.separate"
   ],
-  "stable_version": "0.5.2"
+  "stable_version": "0.5.2",
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-hosted-release",
+    "decided_at": "2026-12-23T05:54:56.368Z"
+  }
 }
