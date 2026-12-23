@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.ai-pose-gallery-zh",
+    "display_name": "Pose & Character Atlas",
+    "version": "2.0.3",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/ai-pose-gallery-zh",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "7f8b59e5d91bc2c4957618b45fc063d739a26e0a30ef13b8260f115b7dec7b71"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v2.0.3",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/ai-pose-gallery-zh/rulesets/29487784",
+      "commit_sha": "315a2396258159bea4d94c5020a7052ebb52d5b2",
+      "release_id": 494450393,
+      "release_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/tag/v2.0.3",
+      "release_notes_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/tag/v2.0.3",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927536960,
+      "asset_name": "io.github.nimiplatform.ai-pose-gallery-zh-2.0.3.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/download/v2.0.3/io.github.nimiplatform.ai-pose-gallery-zh-2.0.3.candidate.json",
+      "size": 1139,
+      "sha256": "8d26e4e0e5dcc2f625dcee62244c7a00ad631d59ce832d8eb5d00c1d6594ffdb"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.provide",
+      "integration.consume"
+    ],
+    "capability_contract_refs": [
+      "image.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 927532484,
+        "asset_name": "io.github.nimiplatform.ai-pose-gallery-zh-2.0.3-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/download/v2.0.3/io.github.nimiplatform.ai-pose-gallery-zh-2.0.3-windows-x86_64.nimiapp",
+        "size": 1350436781,
+        "sha256": "0a3e7e30a8d36288f9e3c1772b57751bcb5642703d364fe2c2435931dfd7bca2",
+        "app_info": {
+          "asset_id": 927536840,
+          "asset_name": "io.github.nimiplatform.ai-pose-gallery-zh-2.0.3-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/download/v2.0.3/io.github.nimiplatform.ai-pose-gallery-zh-2.0.3-windows-x86_64.app-info.json",
+          "size": 13732,
+          "sha256": "f866da147db25dc6bd0fcd3430ff6fa5c55ee8a6fd61bb96bd47db84fa559e98"
+        },
+        "runtime_entry": "payload/pose-atlas.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/ai-pose-gallery-zh/attestations/sha256:0a3e7e30a8d36288f9e3c1772b57751bcb5642703d364fe2c2435931dfd7bca2"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [
+          "realistic-face-manipulation"
+        ],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "sexual-content"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "adult"
+    }
+  }
+}
