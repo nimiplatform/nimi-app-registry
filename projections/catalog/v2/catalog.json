@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "38432c809a16536011cd53c67e19d88ea2dacf6a00d3e82fa7aee455d33a30e9",
+  "revision": "33f63331f8419f5a03fd23e75002594693dcbade3295cfc00c9374fbf525858b",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2376,11 +2376,22 @@
         "url": "https://github.com/RealKai42/qwerty-learner"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.0",
+          "size": 21740211,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "audio.synthesize",
         "text.generate"

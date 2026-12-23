@@ -24,11 +24,22 @@
       "url": "https://github.com/RealKai42/qwerty-learner"
     },
     "distribution_modes": [
+      "desktop",
       "hosted-web"
     ],
     "bundled_target": null,
-    "pc_targets": [],
-    "pc_target_releases": {},
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "0.1.0",
+        "size": 21740211,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
     "capabilities": [
       "audio.synthesize",
       "text.generate"
@@ -68,7 +79,20 @@
   },
   "license": "GPL-3.0",
   "repository": "https://github.com/nimiplatform/qwerty-learner",
-  "native_info": {},
+  "native_info": {
+    "desktop-universal": {
+      "version": "0.1.0",
+      "app_info": {
+        "asset_id": 927535669,
+        "asset_name": "io.github.nimiplatform.qwerty-learner-0.1.0-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/qwerty-learner/releases/download/v0.1.0/io.github.nimiplatform.qwerty-learner-0.1.0-desktop-universal.app-info.json",
+        "size": 138935,
+        "sha256": "8b43120b9597cfcea99b275d27b3a5ffe24d02e50675832d50201ee10da9c61f"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
   "web_info": {
     "version": "0.1.0",
     "safety_profile": {

@@ -864,6 +864,27 @@
           "path": "descriptors/io.github.nimiplatform.peri/2.6.8.json"
         }
       }
+    },
+    "io.github.nimiplatform.qwerty-learner": {
+      "display_name": "Qwerty Learner",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Qwerty Learner",
+        "url": "https://github.com/RealKai42/qwerty-learner"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.qwerty-learner@0.1.0",
+          "path": "descriptors/io.github.nimiplatform.qwerty-learner/0.1.0.json"
+        }
+      }
     }
   }
 }
