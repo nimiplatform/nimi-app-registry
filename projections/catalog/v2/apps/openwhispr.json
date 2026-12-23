@@ -32,8 +32,8 @@
     ],
     "pc_target_releases": {
       "windows-x86_64": {
-        "version": "1.12.9",
-        "size": 310759411,
+        "version": "1.12.10",
+        "size": 310760902,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -84,13 +84,13 @@
   "repository": "https://github.com/nimiplatform/openwhispr",
   "native_info": {
     "windows-x86_64": {
-      "version": "1.12.9",
+      "version": "1.12.10",
       "app_info": {
-        "asset_id": 927967135,
-        "asset_name": "ai.nimi.openwhispr-1.12.9-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/openwhispr/releases/download/v1.12.9/ai.nimi.openwhispr-1.12.9-windows-x86_64.app-info.json",
-        "size": 28877,
-        "sha256": "a316037a090ce0220c3887134aba6beb29c89175f2a87589ea90e19e5fed2328"
+        "asset_id": 928914224,
+        "asset_name": "ai.nimi.openwhispr-1.12.10-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/openwhispr/releases/download/v1.12.10/ai.nimi.openwhispr-1.12.10-windows-x86_64.app-info.json",
+        "size": 31146,
+        "sha256": "df00699285e5805d5677c6d85576e4776631882f0c7606ef14be89f63a77c776"
       },
       "trust_tier": "first-party",
       "safety_declared": true
