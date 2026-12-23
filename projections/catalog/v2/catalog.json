@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "46166a1b347b7e3268bbb0a923edd7d740d8ac0f6d48742f531420a31984a876",
+  "revision": "d6411e872c96f1ccacbbfe2e9e33c39e98fbec91e363d7c3207a018c388c02f8",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2877,10 +2877,19 @@
       "slug": "youth-fantasy-engine",
       "publisher_id": "nimi-official",
       "display_name": "Youth Fantasy Engine",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Youth Fantasy Engine",
+        "zh": "青春幻想引擎"
+      },
+      "taglines": {
+        "en": "Look up a character without leaving the chapter.",
+        "zh": "写到谁，就在正文旁翻看谁的角色卡。"
+      },
+      "summaries": {
+        "en": "Keep character cards and chapter drafts side by side. Check a first appearance while writing, save a scene and export the chapter as text.",
+        "zh": "一边写长篇，一边查看角色卡和人物初次登场的章节。改完一段正文后，可以单独导出这一章的文本。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Youth Fantasy Engine",
@@ -2896,15 +2905,20 @@
         "text.embed",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "creativity",
+        "text",
+        "editing",
+        "notes"
+      ],
+      "accent_color": "#CA9341",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
