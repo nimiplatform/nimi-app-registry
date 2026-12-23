@@ -11,6 +11,7 @@
   "license": "GPL-2.0-or-later",
   "visibility": "public",
   "distribution_modes": [
+    "desktop",
     "hosted-web"
   ],
   "origin": "open-source-adapted",
