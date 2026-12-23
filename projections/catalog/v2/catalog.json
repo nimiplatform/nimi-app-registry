@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "df2fcab63b467e3533be2f8eb01616202c570c9015eed185ceb48b4ec814f252",
+  "revision": "f69080885719dcd3619b69676561c32f699999a69a6d22be5c5df1f67336b6b1",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1070,6 +1070,40 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:52:05.919Z",
       "published_at": "2026-12-14T19:52:05.919Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.open-pencil",
+      "slug": "open-pencil",
+      "publisher_id": "nimi-official",
+      "display_name": "OpenPencil",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "OpenPencil",
+        "url": "https://github.com/open-pencil/open-pencil"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
