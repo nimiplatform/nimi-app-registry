@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "422873396608e79185eb16353a13e3a27d5f6c7381d27d48b8b7e3a9fae5a545",
+  "revision": "03a6f5560810636b37bb1f7945d4eafb7f54b3258e7e3c237515f97ce0aa8a76",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -971,10 +971,19 @@
       "slug": "magicmirror",
       "publisher_id": "nimi-official",
       "display_name": "MagicMirror²",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "MagicMirror²",
+        "zh": "MagicMirror² 魔镜"
+      },
+      "taglines": {
+        "en": "One glance at the time and what comes next",
+        "zh": "抬眼看时间，也看下一件事"
+      },
+      "summaries": {
+        "en": "Arrange a clock, upcoming events and weather on a dark browser display. Set the time format, add a local event and export your layout.",
+        "zh": "在深色网页面板上摆放时钟、近期日程和天气。设置时间格式，添加本地活动，再导出布局配置。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "MagicMirror²",
@@ -990,15 +999,17 @@
         "audio.synthesize",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "local-first"
+      ],
+      "accent_color": "#759FCB",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
