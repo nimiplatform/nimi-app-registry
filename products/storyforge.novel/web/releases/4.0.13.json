@@ -1,0 +1,47 @@
+{
+  "app_id": "storyforge.novel",
+  "client_id": "storyforge.novel.web",
+  "version": "4.0.13",
+  "source_revision": 1,
+  "commit_sha": "198c5314439e4ceb0584a0e18ee43ecdf564afa3",
+  "release_id": 494065114,
+  "asset_id": 926013004,
+  "size": 31598327,
+  "sha256": "d0f49f9a67d4f5ce289198e28c629d148a50f541cd5422636e73039a94f0464f",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "text.embed"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "private"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}

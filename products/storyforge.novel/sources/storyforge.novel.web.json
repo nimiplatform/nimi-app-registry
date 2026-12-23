@@ -1,0 +1,14 @@
+{
+  "client_id": "storyforge.novel.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "text.embed"
+  ],
+  "stable_version": "4.0.13"
+}
