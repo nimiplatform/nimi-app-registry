@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "7b398a66a422e7fbc9e46cd98bc2c24eb27cb4a6432847d1032c7ddb0e71f290",
+  "revision": "3ad026f0e8955a26a06fdbe629ac27a2f692840e01045a5cbc1e2bbde25f1deb",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -3037,11 +3037,22 @@
         "url": "https://github.com/liketrek/TREK"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "5.3.1",
+          "size": 37652430,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "text.generate"
       ],

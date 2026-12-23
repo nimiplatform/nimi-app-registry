@@ -1007,6 +1007,27 @@
           "path": "descriptors/io.github.nimiplatform.parchment/2026.8.23.json"
         }
       }
+    },
+    "io.github.nimiplatform.trek": {
+      "display_name": "TREK",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "TREK",
+        "url": "https://github.com/liketrek/TREK"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.trek@5.3.1",
+          "path": "descriptors/io.github.nimiplatform.trek/5.3.1.json"
+        }
+      }
     }
   }
 }
