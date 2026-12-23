@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.molstar@6.0.2",
+  "publisher_submission": {
+    "pull_number": 356,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.molstar/6.0.2.json",
+    "head_sha": "f1efbc8d97daa8c6cbe4946ff6e94ebd026088f5"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-23T13:33:56.288Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.molstar",
+    "display_name": "Mol* 3D Molecular Workbench",
+    "version": "6.0.2",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/molstar",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "aa42900c6ea7bfcf22d25a4c369025e01a526c66501fd9193f9a8aecee7a0753"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v6.0.2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/molstar/rulesets/30291358",
+      "commit_sha": "6a66f86d2c9ad3385ddc8918706e321154589e3a",
+      "release_id": 494443964,
+      "release_url": "https://github.com/nimiplatform/molstar/releases/tag/v6.0.2",
+      "release_notes_url": "https://github.com/nimiplatform/molstar/releases/tag/v6.0.2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927507982,
+      "asset_name": "io.github.nimiplatform.molstar-6.0.2.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/molstar/releases/download/v6.0.2/io.github.nimiplatform.molstar-6.0.2.candidate.json",
+      "size": 1015,
+      "sha256": "cef37c70252c12e1a5a9eb1dc93913bc581f5d9faf1269f3c0e4d4205b7525f1"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/molstar/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927507671,
+        "asset_name": "io.github.nimiplatform.molstar-6.0.2-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/molstar/releases/download/v6.0.2/io.github.nimiplatform.molstar-6.0.2-desktop-universal.nimiapp",
+        "size": 2761147,
+        "sha256": "dba5671311830d1eccdc0594b62599b442de2987bf6c31a3473d1af31e4bb8e0",
+        "app_info": {
+          "asset_id": 927507840,
+          "asset_name": "io.github.nimiplatform.molstar-6.0.2-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/molstar/releases/download/v6.0.2/io.github.nimiplatform.molstar-6.0.2-desktop-universal.app-info.json",
+          "size": 56938,
+          "sha256": "25f939f917ea3d7a40347fec5f7658e8d880545636e68e2d01618d49575efbd2"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/molstar/attestations/sha256:dba5671311830d1eccdc0594b62599b442de2987bf6c31a3473d1af31e4bb8e0"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "unmoderated-shared-content"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}

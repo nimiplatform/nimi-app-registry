@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.opendaw@0.5.2",
+  "publisher_submission": {
+    "pull_number": 373,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.opendaw/0.5.2.json",
+    "head_sha": "f725ec2f70d5b2b232fd1a21d83436d238f5619c"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-23T13:33:56.288Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.opendaw",
+    "display_name": "openDAW Studio",
+    "version": "0.5.2",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/openDAW",
+      "license": {
+        "spdx_expression": "AGPL-3.0-or-later",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.5.2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/openDAW/rulesets/30291371",
+      "commit_sha": "0ce9b030b0ca78f63d062c6d03246e19c06083e9",
+      "release_id": 494454302,
+      "release_url": "https://github.com/nimiplatform/openDAW/releases/tag/v0.5.2",
+      "release_notes_url": "https://github.com/nimiplatform/openDAW/releases/tag/v0.5.2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927548961,
+      "asset_name": "io.github.nimiplatform.opendaw-0.5.2.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/openDAW/releases/download/v0.5.2/io.github.nimiplatform.opendaw-0.5.2.candidate.json",
+      "size": 1015,
+      "sha256": "2a5bf2084f71673cd9bb220ba8e983d4022e74ffef7250509ff2d2423fbb528a"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "music.generate",
+      "audio.separate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/openDAW/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927548540,
+        "asset_name": "io.github.nimiplatform.opendaw-0.5.2-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/openDAW/releases/download/v0.5.2/io.github.nimiplatform.opendaw-0.5.2-desktop-universal.nimiapp",
+        "size": 8994471,
+        "sha256": "ef865793eb18b3b16d73dfd85ac15f770274f05d3ade0f8c033ca8965876c517",
+        "app_info": {
+          "asset_id": 927548842,
+          "asset_name": "io.github.nimiplatform.opendaw-0.5.2-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/openDAW/releases/download/v0.5.2/io.github.nimiplatform.opendaw-0.5.2-desktop-universal.app-info.json",
+          "size": 69248,
+          "sha256": "6c5debbad3b7f8f53c3aa6562a20843ec6eecab2b71ff8a1cf66a896b14c3182"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/openDAW/attestations/sha256:ef865793eb18b3b16d73dfd85ac15f770274f05d3ade0f8c033ca8965876c517"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "not-applicable",
+            "exposure": "in-app-only",
+            "in_product_notice": "present",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "user-confirmed"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "unmoderated-shared-content"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [
+          "crash-diagnostics",
+          "usage-analytics"
+        ],
+        "third_party_account": "optional",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
