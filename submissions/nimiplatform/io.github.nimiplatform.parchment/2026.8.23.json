@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.parchment",
+    "display_name": "Parchment",
+    "version": "2026.8.23",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/parchment",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "c12fea9d912cc2ac6dbf8c577053f5ba254ce8706eb772123adbd0be77a2e8b3"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v2026.8.23",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/parchment/rulesets/30291394",
+      "commit_sha": "a5a10c27c8aead4040d22fc36b58db16c42e0167",
+      "release_id": 494452009,
+      "release_url": "https://github.com/nimiplatform/parchment/releases/tag/v2026.8.23",
+      "release_notes_url": "https://github.com/nimiplatform/parchment/releases/tag/v2026.8.23",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927539293,
+      "asset_name": "io.github.nimiplatform.parchment-2026.8.23.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/parchment/releases/download/v2026.8.23/io.github.nimiplatform.parchment-2026.8.23.candidate.json",
+      "size": 1039,
+      "sha256": "2f923f1d8c7bc9bfb1df915d3dc243e8788d4aa169a3677c9642cd23482eecb8"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "image.generate",
+      "audio.synthesize"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/parchment/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927538900,
+        "asset_name": "io.github.nimiplatform.parchment-2026.8.23-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/parchment/releases/download/v2026.8.23/io.github.nimiplatform.parchment-2026.8.23-desktop-universal.nimiapp",
+        "size": 5779784,
+        "sha256": "929a385e425050eb235c92a3b7d46b9151eecff8727fd019c8d122ceb584e804",
+        "app_info": {
+          "asset_id": 927539127,
+          "asset_name": "io.github.nimiplatform.parchment-2026.8.23-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/parchment/releases/download/v2026.8.23/io.github.nimiplatform.parchment-2026.8.23-desktop-universal.app-info.json",
+          "size": 27627,
+          "sha256": "26367f2492650bbd40a9b6601358c26ea6bd27af8349c0d169b895aff0000959"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/parchment/attestations/sha256:929a385e425050eb235c92a3b7d46b9151eecff8727fd019c8d122ceb584e804"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "not-applicable",
+            "exposure": "in-app-only",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "violence",
+        "frightening-content"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
