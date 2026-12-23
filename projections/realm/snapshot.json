@@ -1068,6 +1068,39 @@
       "display_name": "ShiJing",
       "publisher": "nimiplatform"
     },
+    "nimi.stage.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume",
+        "agent.local"
+      ],
+      "capability_contract_refs": [
+        "video.portrait.animate",
+        "realtime.interact",
+        "video.transform",
+        "video.upscale",
+        "image.generate",
+        "video.generate",
+        "audio.synthesize",
+        "voice.create",
+        "audio.sound_effect.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T08:24:41.223Z"
+      },
+      "role": "app",
+      "origin": "https://stage.nimi.xyz",
+      "redirect_uri": "https://stage.nimi.xyz/",
+      "app_id": "nimi.stage",
+      "display_name": "Stage",
+      "publisher": "nimiplatform"
+    },
     "nimi.storybook.web": {
       "kind": "web",
       "source_revision": 1,
