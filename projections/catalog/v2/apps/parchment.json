@@ -24,11 +24,22 @@
       "url": "https://github.com/curiousdannii/parchment"
     },
     "distribution_modes": [
+      "desktop",
       "hosted-web"
     ],
     "bundled_target": null,
-    "pc_targets": [],
-    "pc_target_releases": {},
+    "pc_targets": [
+      "desktop-universal"
+    ],
+    "pc_target_releases": {
+      "desktop-universal": {
+        "version": "2026.8.23",
+        "size": 5779784,
+        "os": "any",
+        "arch": "any",
+        "runtime_kind": "managed-web"
+      }
+    },
     "capabilities": [
       "audio.synthesize",
       "image.generate",
@@ -69,7 +80,20 @@
   },
   "license": "MIT",
   "repository": "https://github.com/nimiplatform/parchment",
-  "native_info": {},
+  "native_info": {
+    "desktop-universal": {
+      "version": "2026.8.23",
+      "app_info": {
+        "asset_id": 927539127,
+        "asset_name": "io.github.nimiplatform.parchment-2026.8.23-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/parchment/releases/download/v2026.8.23/io.github.nimiplatform.parchment-2026.8.23-desktop-universal.app-info.json",
+        "size": 27627,
+        "sha256": "26367f2492650bbd40a9b6601358c26ea6bd27af8349c0d169b895aff0000959"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
   "web_info": {
     "version": "2026.8.23",
     "safety_profile": {

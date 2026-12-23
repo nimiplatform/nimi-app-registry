@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "0.1.9",
-        "size": 469434,
+        "version": "0.1.10",
+        "size": 471065,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -81,13 +81,13 @@
   "repository": "https://github.com/nimiplatform/nimiapp-realm-world-studio",
   "native_info": {
     "desktop-universal": {
-      "version": "0.1.9",
+      "version": "0.1.10",
       "app_info": {
-        "asset_id": 876452852,
-        "asset_name": "nimi.realm-world-studio-0.1.9-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/nimiapp-realm-world-studio/releases/download/v0.1.9/nimi.realm-world-studio-0.1.9-desktop-universal.app-info.json",
-        "size": 257120,
-        "sha256": "970895daf9d3fb3fa6169bdc31043795923e1d7ee2c3984523084923338a65e1"
+        "asset_id": 927502198,
+        "asset_name": "nimi.realm-world-studio-0.1.10-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-realm-world-studio/releases/download/v0.1.10/nimi.realm-world-studio-0.1.10-desktop-universal.app-info.json",
+        "size": 260186,
+        "sha256": "0ea01dfa63653b6f44f396407a2376f5dafeade0a258bbfeb014a610cdb149c2"
       },
       "trust_tier": "first-party",
       "safety_declared": true

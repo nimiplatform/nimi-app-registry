@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "0.0.1",
-        "size": 12617121,
+        "version": "0.0.3",
+        "size": 12623198,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -80,13 +80,13 @@
   "repository": "https://github.com/nimiplatform/chatbox",
   "native_info": {
     "desktop-universal": {
-      "version": "0.0.1",
+      "version": "0.0.3",
       "app_info": {
-        "asset_id": 876752681,
-        "asset_name": "io.github.nimiplatform.chatbox-0.0.1-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/chatbox/releases/download/v0.0.1/io.github.nimiplatform.chatbox-0.0.1-desktop-universal.app-info.json",
-        "size": 309325,
-        "sha256": "98e15c89c1ce4e13039c59fdff6404320d220aa775fc7cb58ab9b6790d632782"
+        "asset_id": 927545760,
+        "asset_name": "io.github.nimiplatform.chatbox-0.0.3-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/chatbox/releases/download/v0.0.3/io.github.nimiplatform.chatbox-0.0.3-desktop-universal.app-info.json",
+        "size": 309603,
+        "sha256": "322b63bb680e45b7e9bd1a138fc4d503a254e0f63f16e813eb1446f357651e67"
       },
       "trust_tier": "first-party",
       "safety_declared": true

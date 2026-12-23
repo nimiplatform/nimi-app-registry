@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "windows-x86_64": {
-        "version": "2.3.0",
-        "size": 557608825,
+        "version": "2.3.1",
+        "size": 557801912,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -89,13 +89,13 @@
   "repository": "https://github.com/nimiplatform/deer-flow",
   "native_info": {
     "windows-x86_64": {
-      "version": "2.3.0",
+      "version": "2.3.1",
       "app_info": {
-        "asset_id": 878547769,
-        "asset_name": "io.github.nimiplatform.deer-flow-2.3.0-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/deer-flow/releases/download/v2.3.0/io.github.nimiplatform.deer-flow-2.3.0-windows-x86_64.app-info.json",
-        "size": 29942,
-        "sha256": "87b8720d26d6345e39a7ab5752e458b73fb1b2a38a2d79898639607b0a1deda9"
+        "asset_id": 927571550,
+        "asset_name": "io.github.nimiplatform.deer-flow-2.3.1-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/deer-flow/releases/download/v2.3.1/io.github.nimiplatform.deer-flow-2.3.1-windows-x86_64.app-info.json",
+        "size": 30319,
+        "sha256": "2e5bb9234146b630149bcce353eb42ab62a24668051547c91fce66067ccdaabb"
       },
       "trust_tier": "first-party",
       "safety_declared": true
