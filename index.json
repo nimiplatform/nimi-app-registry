@@ -13,8 +13,8 @@
       },
       "latest_admitted_release_by_target": {
         "desktop-universal": {
-          "descriptor_id": "nimi.inscape@0.1.10",
-          "path": "descriptors/nimi.inscape/0.1.10.json"
+          "descriptor_id": "nimi.inscape@0.1.11",
+          "path": "descriptors/nimi.inscape/0.1.11.json"
         }
       }
     },
