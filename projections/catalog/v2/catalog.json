@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "aacb14ab16974f24b6cc763e32557225f540f1dcd14159956437a505acdd40b6",
+  "revision": "d515c88b6b9c2d4642892419ca658d7e89189c14f6bc7a19d81a480caf76eb8c",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -203,10 +203,19 @@
       "slug": "calino",
       "publisher_id": "nimi-official",
       "display_name": "Calino",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Calino",
+        "zh": "Calino 日历"
+      },
+      "taglines": {
+        "en": "Give a plan a time and a place",
+        "zh": "从一个约定排到整月日程"
+      },
+      "summaries": {
+        "en": "Schedule events on a local calendar and move between a month grid and an agenda. Try planning a week in your browser without an account.",
+        "zh": "在本地日历记录活动，切换月历或议程查看安排。无需账号，就能在浏览器里规划一周。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Calino",
@@ -221,15 +230,18 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "local-first",
+        "notes"
+      ],
+      "accent_color": "#99522F",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
