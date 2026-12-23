@@ -1,0 +1,153 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.trek",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-trek-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/TREK/rulesets/30294512",
+    "commit_sha": "5ff0fa0d7c22b029ba9d071e991c1a058f8cc6a9",
+    "release_id": 494106488,
+    "release_url": "https://github.com/nimiplatform/TREK/releases/tag/storefront-trek-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926185050,
+    "asset_name": "io.github.nimiplatform.trek-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/TREK/releases/download/storefront-trek-v1/io.github.nimiplatform.trek-storefront-1.json",
+    "size": 5823,
+    "sha256": "72b7a4b87fa5b24d3cbfd22ad313a4512c03e8c5f92fb59fcec60f05e68650d5",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/TREK/attestations/sha256:72b7a4b87fa5b24d3cbfd22ad313a4512c03e8c5f92fb59fcec60f05e68650d5"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926185195,
+    "asset_name": "io.github.nimiplatform.trek-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/TREK/releases/download/storefront-trek-v1/io.github.nimiplatform.trek-storefront-1-media.zip",
+    "size": 469395,
+    "sha256": "64d3563c1eeb9f562fe9de0c689898c91103af8186155825d1a03ed5dab64982",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/TREK/attestations/sha256:64d3563c1eeb9f562fe9de0c689898c91103af8186155825d1a03ed5dab64982"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "lifestyle",
+    "secondary_genres": [],
+    "tag_ids": [
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#246575",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "TREK",
+        "tagline": "Plan the stops, pack the bag and follow the budget.",
+        "summary": "Plan daily stops, check what is packed and track trip costs in your browser. Explore the sample itinerary for Kyoto and Osaka before building your own.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "TREK",
+        "tagline": "从每天去哪儿，到行李带什么、旅费花多少。",
+        "summary": "按天安排停靠地点，核对行李，记录旅费。可以先试用京都和大阪的示例行程，再着手规划自己的旅行。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 14965,
+          "sha256": "aee3c475fc7e4ca7c854c98813abfc4320df6e9ae4c87f82ea06e870c2adbad0"
+        },
+        "alt": {
+          "en": "TREK",
+          "zh": "TREK"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 261455,
+          "sha256": "b212126e329d57821184c4f75c474ea142c41406f4ca8b65a977a57660e9feee"
+        },
+        "alt": {
+          "en": "TREK above a mountain trail with a dashed route and a destination pin.",
+          "zh": "TREK 字标与群山间的虚线路线和目的地图钉。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 261455,
+          "sha256": "b212126e329d57821184c4f75c474ea142c41406f4ca8b65a977a57660e9feee"
+        },
+        "alt": {
+          "en": "TREK above a mountain trail with a dashed route and a destination pin.",
+          "zh": "TREK 字标与群山间的虚线路线和目的地图钉。"
+        }
+      },
+      "showcase": [
+        {
+          "id": "packing",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 83069,
+            "sha256": "76eb327ed7cb9473106bc1b452d6bb7d2124eb61c409ea3712b30c9b597c4e8b"
+          },
+          "title": {
+            "en": "Check the packing list",
+            "zh": "核对行李清单"
+          },
+          "caption": {
+            "en": "The Kyoto and Osaka sample groups eight items by category, with two already packed.",
+            "zh": "京都和大阪示例行程的 8 件物品按类别分组，已有 2 件勾选为已打包。"
+          },
+          "alt": {
+            "en": "Packing list with documents, clothing, essentials and electronics in separate groups.",
+            "zh": "行李清单分成证件、衣物、必需品和电子用品四组。"
+          }
+        },
+        {
+          "id": "total",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 109036,
+            "sha256": "6aeaf9cc2c591085979e7548b2ed6200808693699b424faf3424bf9b0c4a6939"
+          },
+          "title": {
+            "en": "Review trip costs",
+            "zh": "核对旅行费用"
+          },
+          "caption": {
+            "en": "Editing the sample souvenir expense to ¥8,800 brings the trip total to ¥111,500.",
+            "zh": "将示例中的纪念品支出改为 8,800 日元后，行程总费用变为 111,500 日元。"
+          },
+          "alt": {
+            "en": "Costs shows five sample expenses and a category breakdown in Japanese yen.",
+            "zh": "费用页列出 5 笔示例支出和按类别统计的日元金额。"
+          }
+        }
+      ]
+    }
+  }
+}
