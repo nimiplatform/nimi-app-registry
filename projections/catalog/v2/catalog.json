@@ -1,16 +1,25 @@
 {
   "schema_version": 2,
-  "revision": "81af13f7debeacf63e0f417f2d568154c03c5fe48b182b8206a9cec4087c1520",
+  "revision": "422873396608e79185eb16353a13e3a27d5f6c7381d27d48b8b7e3a9fae5a545",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
       "slug": "actual",
       "publisher_id": "nimi-official",
       "display_name": "Actual Budget",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Actual Budget",
+        "zh": "Actual 预算记账"
+      },
+      "taglines": {
+        "en": "Plan the month, then follow the money",
+        "zh": "从月度预算查到每一笔支出"
+      },
+      "summaries": {
+        "en": "Give each spending category a budget and check what remains. Try a sample ledger in your browser before starting your own.",
+        "zh": "按类别分配每月预算，查看各项支出和余额。先在浏览器里试用示例账本，再创建自己的账本。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Actual Budget",
@@ -26,15 +35,17 @@
         "document.ocr",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "local-first"
+      ],
+      "accent_color": "#6844C9",
+      "surface_tone": "vivid",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
@@ -99,10 +110,19 @@
       "slug": "asbplayer",
       "publisher_id": "nimi-official",
       "display_name": "asbplayer",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "asbplayer",
+        "zh": "asbplayer 字幕精听工坊"
+      },
+      "taglines": {
+        "en": "Practice a conversation one line at a time",
+        "zh": "跟着时间轴逐句练习对话"
+      },
+      "summaries": {
+        "en": "Open a local subtitle file, jump to individual lines and tailor the text for reading. Download a timed SRT to keep practicing.",
+        "zh": "打开本地字幕，按时间跳到想练的一句，调整文字样式，再下载带时间码的 SRT。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "asbplayer",
@@ -118,15 +138,22 @@
         "audio.transcribe",
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "research-learning",
+      "secondary_genres": [
+        "video-media"
+      ],
+      "tag_ids": [
+        "learning",
+        "text",
+        "video",
+        "local-first"
+      ],
+      "accent_color": "#CB1461",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
@@ -192,10 +219,19 @@
       "slug": "calino",
       "publisher_id": "nimi-official",
       "display_name": "Calino",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Calino",
+        "zh": "Calino 日历"
+      },
+      "taglines": {
+        "en": "Give a plan a time and a place",
+        "zh": "从一个约定排到整月日程"
+      },
+      "summaries": {
+        "en": "Schedule events on a local calendar and move between a month grid and an agenda. Try planning a week in your browser without an account.",
+        "zh": "在本地日历记录活动，切换月历或议程查看安排。无需账号，就能在浏览器里规划一周。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Calino",
@@ -210,15 +246,18 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "local-first",
+        "notes"
+      ],
+      "accent_color": "#99522F",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
@@ -226,10 +265,19 @@
       "slug": "cboard",
       "publisher_id": "nimi-official",
       "display_name": "Cboard AAC",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Cboard AAC",
+        "zh": "Cboard 沟通板"
+      },
+      "taglines": {
+        "en": "Choose pictures to say what you need",
+        "zh": "用图卡说出自己的需要"
+      },
+      "summaries": {
+        "en": "Build a message with picture tiles on a communication board. Answer a question, open a topic and change the last symbol before sharing your message.",
+        "zh": "点选沟通板上的图卡来回答问题、表达需要。可进入主题图板，随时撤回最后一个符号。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Cboard AAC",
@@ -246,15 +294,21 @@
         "image.generate",
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "lifestyle",
+      "secondary_genres": [
+        "research-learning"
+      ],
+      "tag_ids": [
+        "text",
+        "image",
+        "local-first"
+      ],
+      "accent_color": "#5C38C5",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
@@ -540,10 +594,19 @@
       "slug": "drawnix",
       "publisher_id": "nimi-official",
       "display_name": "Drawnix",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Drawnix",
+        "zh": "Drawnix 白板"
+      },
+      "taglines": {
+        "en": "Turn an outline into a map you can rearrange",
+        "zh": "把提纲变成能随手调整的思维导图"
+      },
+      "summaries": {
+        "en": "Sketch a flowchart or paste Markdown notes into a whiteboard. Preview the branches of a mind map, place them on the canvas and keep editing.",
+        "zh": "在白板上画流程图，也可以粘贴 Markdown 提纲。先预览思维导图的分支，再放到画布上继续编辑。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Drawnix",
@@ -559,15 +622,20 @@
         "image.generate",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "diagrams",
+        "notes",
+        "editing",
+        "local-first"
+      ],
+      "accent_color": "#7352E8",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
@@ -575,10 +643,19 @@
       "slug": "gdevelop",
       "publisher_id": "nimi-official",
       "display_name": "GDevelop",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "GDevelop",
+        "zh": "GDevelop 游戏引擎"
+      },
+      "taglines": {
+        "en": "Build a 2D scene and decide how it behaves",
+        "zh": "搭建二维场景，设定游戏里的动作"
+      },
+      "summaries": {
+        "en": "Start a 2D game in the browser. Choose scene objects, set up actions in a visual event sheet and preview your project in a separate window.",
+        "zh": "在浏览器中制作二维游戏。选择场景对象，用可视化事件表设置动作，再打开独立窗口预览项目。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "GDevelop",
@@ -595,15 +672,21 @@
         "image.generate",
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "creative-studio",
+      "secondary_genres": [
+        "ai-games"
+      ],
+      "tag_ids": [
+        "creativity",
+        "editing",
+        "learning"
+      ],
+      "accent_color": "#623DE1",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 2,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
@@ -611,10 +694,19 @@
       "slug": "hydra",
       "publisher_id": "nimi-official",
       "display_name": "Hydra Video Synth",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Hydra Video Synth",
+        "zh": "Hydra 视频合成器"
+      },
+      "taglines": {
+        "en": "Write a few lines and watch the pattern move",
+        "zh": "写几行代码，让图案动起来"
+      },
+      "summaries": {
+        "en": "Code moving visuals over a live WebGL canvas. Combine waves, noise and geometric shapes, then run the sketch again to see what each change does.",
+        "zh": "在 WebGL 画布上用代码制作动态影像。组合波纹、噪声和几何图形，修改参数后重新运行，观察画面的变化。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Hydra Video Synth",
@@ -629,15 +721,21 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "video-media",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "video",
+        "creativity",
+        "editing"
+      ],
+      "accent_color": "#9967EF",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
