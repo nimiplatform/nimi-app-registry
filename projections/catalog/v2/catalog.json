@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "466f27e280943e7a914075c3aa8731ea6974b73db1dfb6e046d55e47bd6bffd3",
+  "revision": "1f9773a3544426ba27d684a806ed7579f88c261a2a46bfff90bd87c1460d6a1c",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2451,6 +2451,40 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:59:32.949Z",
       "published_at": "2026-12-14T19:59:32.949Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.trek",
+      "slug": "trek",
+      "publisher_id": "nimi-official",
+      "display_name": "TREK",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "TREK",
+        "url": "https://github.com/liketrek/TREK"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
