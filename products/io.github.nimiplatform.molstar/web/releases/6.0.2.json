@@ -1,0 +1,48 @@
+{
+  "app_id": "io.github.nimiplatform.molstar",
+  "client_id": "io.github.nimiplatform.molstar.web",
+  "version": "6.0.2",
+  "source_revision": 1,
+  "commit_sha": "6a66f86d2c9ad3385ddc8918706e321154589e3a",
+  "release_id": 494331274,
+  "asset_id": 927087636,
+  "size": 2754627,
+  "sha256": "96909dad01cae6fd35c9bc3f66d680206915be86ec5f6685a1625c4af6ee99bc",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [
+      "unmoderated-shared-content"
+    ],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
