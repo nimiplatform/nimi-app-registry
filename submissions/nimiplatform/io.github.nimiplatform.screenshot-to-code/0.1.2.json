@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.screenshot-to-code",
+    "display_name": "Screenshot to Code",
+    "version": "0.1.2",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/screenshot-to-code",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "a264aef6acfaf75d9dcf0600a984f0f0ad0a36c2961013f530e2367d66201fd7"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/screenshot-to-code/rulesets/29434865",
+      "commit_sha": "6dedcc67c4b0af268bddeb9d5d18b6a92deece14",
+      "release_id": 494442481,
+      "release_url": "https://github.com/nimiplatform/screenshot-to-code/releases/tag/v0.1.2",
+      "release_notes_url": "https://github.com/nimiplatform/screenshot-to-code/releases/tag/v0.1.2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927501675,
+      "asset_name": "io.github.nimiplatform.screenshot-to-code-0.1.2.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/screenshot-to-code/releases/download/v0.1.2/io.github.nimiplatform.screenshot-to-code-0.1.2.candidate.json",
+      "size": 1059,
+      "sha256": "670eae66a29a84e97ae4ffe7e5e8d18175e3ab369f6d62aea727657481c26641"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "image.generate",
+      "vision.locate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927501364,
+        "asset_name": "io.github.nimiplatform.screenshot-to-code-0.1.2-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/screenshot-to-code/releases/download/v0.1.2/io.github.nimiplatform.screenshot-to-code-0.1.2-desktop-universal.nimiapp",
+        "size": 1239467,
+        "sha256": "baa9e1cb033653f1f3fd117a67f22caca238a71e2b3691f64aed11d43a852109",
+        "app_info": {
+          "asset_id": 927501552,
+          "asset_name": "io.github.nimiplatform.screenshot-to-code-0.1.2-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/screenshot-to-code/releases/download/v0.1.2/io.github.nimiplatform.screenshot-to-code-0.1.2-desktop-universal.app-info.json",
+          "size": 38646,
+          "sha256": "e01cccb62f36109308acc54a9b130c77efc2f6a373143bde536a8c6c26592f87"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/screenshot-to-code/attestations/sha256:baa9e1cb033653f1f3fd117a67f22caca238a71e2b3691f64aed11d43a852109"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
