@@ -16,7 +16,7 @@
     "audio.synthesize",
     "audio.transcribe"
   ],
-  "stable_version": "2.3.0",
+  "stable_version": "2.3.1",
   "review": {
     "decision": "approved",
     "adjudicator_login": "snowzane",

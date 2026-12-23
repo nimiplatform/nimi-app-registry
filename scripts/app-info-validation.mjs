@@ -8,6 +8,7 @@ export const STOREFRONT_LOCALE_PATTERN = /^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$/u;
 export const SUPPORTED_CARRIERS = Object.freeze(['managed-web', 'native', 'web', 'mobile']);
 export const SUPPORTED_SURFACE_TONES = Object.freeze(['light', 'dark', 'auto']);
 export const SUPPORTED_ACCESS_MODES = Object.freeze(['auth-required', 'guest-preview']);
+const SUPPORTED_EMBODIMENT_FORMATS = new Set(['vrm', 'vrma', 'live2d', 'image', 'self', 'glb']);
 export const SUPPORTED_SLOT_ROUTES = Object.freeze(['local', 'cloud', 'external']);
 export const SUPPORTED_REMOTE_ACCESS_MODES = Object.freeze(['direct', 'pc-app-tunnel']);
 export const SUPPORTED_TUNNEL_ROUTE_METHODS = Object.freeze(['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'HEAD', 'OPTIONS']);
@@ -50,6 +51,27 @@ export function validateV2Carriers(carriers, label = 'App info carriers') {
       throw new Error(`${label} contains an invalid or duplicate carrier: ${String(item)}`);
     }
     seen.add(item);
+  }
+}
+
+export function validateV2CrossOriginIsolation(value, carriers, label) {
+  if (value === undefined) return;
+  if (typeof value !== 'boolean') throw new Error(`${label} cross_origin_isolation must be a boolean`);
+  if (value && !carriers.includes('managed-web') && !carriers.includes('web')) {
+    throw new Error(`${label} cross_origin_isolation requires a managed-web or web carrier`);
+  }
+}
+
+function validateEmbodimentFormats(formats, appAccess, carriers) {
+  const allowed = appAccess.includes('agent.embodiment');
+  if (formats === undefined && !allowed) return;
+  if (!allowed || !carriers.some(carrier => carrier === 'native' || carrier === 'managed-web')) {
+    throw new Error('App info embodiment_formats requires agent.embodiment and a Desktop carrier');
+  }
+  if (!Array.isArray(formats) || !formats.length || new Set(formats).size !== formats.length
+    || formats.some(format => !SUPPORTED_EMBODIMENT_FORMATS.has(format))
+    || (formats.includes('vrma') && !formats.includes('vrm'))) {
+    throw new Error('App info embodiment_formats requires distinct supported formats. VRMA requires VRM.');
   }
 }
 
@@ -163,7 +185,7 @@ export function validateV2TunnelRoutePath(routePath, label = 'remote_access rout
   }
 }
 
-const SHARED_APP_INFO_FIELDS = ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'carriers', 'surface_tone', 'access_mode', 'accepts_pc_work_handoff', 'ai_slots', 'remote_access', 'safety_profile', 'localization'];
+const SHARED_APP_INFO_FIELDS = ['display_name', 'summary', 'icon', 'readme_markdown', 'release_notes_markdown', 'carriers', 'surface_tone', 'access_mode', 'accepts_pc_work_handoff', 'embodiment_formats', 'ai_slots', 'remote_access', 'safety_profile', 'localization'];
 
 export function validateV2RemoteAccess(remoteAccess, appAccess = [], label = 'App info remote_access') {
   if (remoteAccess === undefined) return;
@@ -242,6 +264,7 @@ export function validatePublishedAppInfo(raw, candidate, target) {
     'access_mode',
     'app_access',
     'accepts_pc_work_handoff',
+    'embodiment_formats',
     'ai_slots',
     'capability_contract_refs',
     'remote_access',
@@ -259,6 +282,7 @@ export function validatePublishedAppInfo(raw, candidate, target) {
     if (!isDeepStrictEqual(info[field], candidate[field])) fail(field);
   }
   validateV2Carriers(info.carriers);
+  validateEmbodimentFormats(info.embodiment_formats, info.app_access, info.carriers);
   if (info.accepts_pc_work_handoff !== undefined && typeof info.accepts_pc_work_handoff !== 'boolean') fail('accepts_pc_work_handoff');
   if (info.accepts_pc_work_handoff && (!info.carriers.some((carrier) => carrier === 'native' || carrier === 'managed-web')
     || !Array.isArray(info.app_access) || !info.app_access.includes('agent.body.pc'))) fail('accepts_pc_work_handoff');
