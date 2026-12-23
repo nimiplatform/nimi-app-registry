@@ -32,8 +32,8 @@
     ],
     "pc_target_releases": {
       "windows-x86_64": {
-        "version": "0.5.11",
-        "size": 406545189,
+        "version": "0.5.13",
+        "size": 402013746,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -86,13 +86,13 @@
   "repository": "https://github.com/nimiplatform/VoiceStudio",
   "native_info": {
     "windows-x86_64": {
-      "version": "0.5.11",
+      "version": "0.5.13",
       "app_info": {
-        "asset_id": 878665051,
-        "asset_name": "nimiplatform.voicestudio-0.5.11-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/v0.5.11/nimiplatform.voicestudio-0.5.11-windows-x86_64.app-info.json",
-        "size": 184759,
-        "sha256": "0303ce2bbdadf20316b787d813b96beadf65012b6712e55a0ead0e239ae6b806"
+        "asset_id": 928385252,
+        "asset_name": "nimiplatform.voicestudio-0.5.13-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/v0.5.13/nimiplatform.voicestudio-0.5.13-windows-x86_64.app-info.json",
+        "size": 185156,
+        "sha256": "510b42c8af3d2b9e3dd153f661af4729162b6df214e026ec9a8ab37816c44c33"
       },
       "trust_tier": "first-party",
       "safety_declared": true

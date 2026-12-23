@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.circuitjs1@5.0.7",
+  "publisher_submission": {
+    "pull_number": 363,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.circuitjs1/5.0.7.json",
+    "head_sha": "903cec381d6a92f2d4186aadfb5abf4d5c187fbb"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-23T13:33:56.288Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.circuitjs1",
+    "display_name": "CircuitJS1",
+    "version": "5.0.7",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/circuitjs1",
+      "license": {
+        "spdx_expression": "GPL-2.0-or-later",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v5.0.7",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/circuitjs1/rulesets/30291238",
+      "commit_sha": "1c221d25eabc440958e1d95671d0e2b31e111700",
+      "release_id": 494449201,
+      "release_url": "https://github.com/nimiplatform/circuitjs1/releases/tag/v5.0.7",
+      "release_notes_url": "https://github.com/nimiplatform/circuitjs1/releases/tag/v5.0.7",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927528284,
+      "asset_name": "io.github.nimiplatform.circuitjs1-5.0.7.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/circuitjs1/releases/download/v5.0.7/io.github.nimiplatform.circuitjs1-5.0.7.candidate.json",
+      "size": 1027,
+      "sha256": "2dc302aafa60958bc37c08ac8f45c4bab0297d7bc54bd73aaaca1884d48ca44e"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/circuitjs1/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927528026,
+        "asset_name": "io.github.nimiplatform.circuitjs1-5.0.7-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/circuitjs1/releases/download/v5.0.7/io.github.nimiplatform.circuitjs1-5.0.7-desktop-universal.nimiapp",
+        "size": 1128387,
+        "sha256": "ca959baff93466ced45a0d8f575a1f6f9cf6574dc5e765de044ebad528a81550",
+        "app_info": {
+          "asset_id": 927528135,
+          "asset_name": "io.github.nimiplatform.circuitjs1-5.0.7-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/circuitjs1/releases/download/v5.0.7/io.github.nimiplatform.circuitjs1-5.0.7-desktop-universal.app-info.json",
+          "size": 91922,
+          "sha256": "b07dadbf12bd8797e19afc0cd261e7a458afd542fc69ecf36fe0f0c80cb582c5"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/circuitjs1/attestations/sha256:ca959baff93466ced45a0d8f575a1f6f9cf6574dc5e765de044ebad528a81550"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": false,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}

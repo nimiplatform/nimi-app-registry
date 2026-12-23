@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "aa708c9d143312c15deb703e2465601d4efbb771e980af733818978f1d54d899",
+  "revision": "0e7a87eaa728d0cd33e4a35291ad78a8149ea0b9b26ef7fd2699b955f2a91bb5",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -26,11 +26,22 @@
         "url": "https://github.com/actualbudget/actual"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "26.12.1",
+          "size": 5158802,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "document.ocr",
         "text.generate"
@@ -129,11 +140,22 @@
         "url": "https://github.com/asbplayer/asbplayer"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "1.25.1",
+          "size": 3652846,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "audio.transcribe",
         "text.generate"
@@ -189,8 +211,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "1.0.4",
-          "size": 7391345,
+          "version": "1.0.5",
+          "size": 7394811,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -284,11 +306,22 @@
         "url": "https://github.com/cboard-org/cboard"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.3",
+          "size": 22961821,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "audio.synthesize",
         "image.generate",
@@ -344,8 +377,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.0.1",
-          "size": 12617121,
+          "version": "0.0.3",
+          "size": 12623198,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -392,11 +425,22 @@
         "url": "https://github.com/pfalstad/circuitjs1"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "5.0.7",
+          "size": 1128387,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "text.generate"
       ],
@@ -625,11 +669,22 @@
         "url": "https://github.com/plait-board/drawnix"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.0.5",
+          "size": 1965137,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "image.generate",
         "text.generate"
@@ -725,11 +780,22 @@
         "url": "https://github.com/hydra-synth/hydra"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "1.5.3",
+          "size": 3555884,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "text.generate"
       ],
@@ -783,8 +849,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.10",
-          "size": 1238005,
+          "version": "0.1.11",
+          "size": 1239154,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -839,8 +905,8 @@
       ],
       "pc_target_releases": {
         "windows-x86_64": {
-          "version": "2.0.2",
-          "size": 1350244553,
+          "version": "2.0.3",
+          "size": 1350436781,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -896,8 +962,8 @@
       ],
       "pc_target_releases": {
         "windows-x86_64": {
-          "version": "0.1.3",
-          "size": 222570451,
+          "version": "0.1.5",
+          "size": 218097823,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -953,8 +1019,8 @@
       ],
       "pc_target_releases": {
         "windows-x86_64": {
-          "version": "0.1.4",
-          "size": 230068616,
+          "version": "0.1.5",
+          "size": 225592900,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -1002,11 +1068,22 @@
         "url": "https://github.com/MagicMirrorOrg/MagicMirror"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "2.38.1",
+          "size": 2500948,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "audio.synthesize",
         "text.generate"
@@ -1114,11 +1191,22 @@
         "url": "https://github.com/molstar/molstar"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "6.0.2",
+          "size": 2761147,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "text.generate"
       ],
@@ -1455,8 +1543,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.6",
-          "size": 7940685,
+          "version": "0.1.7",
+          "size": 7942117,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -1634,8 +1722,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.0",
-          "size": 5212115,
+          "version": "0.1.1",
+          "size": 5220637,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -1816,8 +1904,8 @@
       ],
       "pc_target_releases": {
         "windows-x86_64": {
-          "version": "1.12.8",
-          "size": 310550000,
+          "version": "1.12.9",
+          "size": 310759411,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -1878,8 +1966,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.11",
-          "size": 907198,
+          "version": "0.1.13",
+          "size": 907643,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -2053,15 +2141,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.1.13",
-          "size": 146893642,
+          "version": "0.1.14",
+          "size": 147096789,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.1.13",
-          "size": 185131808,
+          "version": "0.1.14",
+          "size": 185365226,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -2110,11 +2198,22 @@
         "url": "https://github.com/IraSoro/peri"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "2.6.8",
+          "size": 653489,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "text.generate"
       ],
@@ -2233,8 +2332,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "2.18.2",
-          "size": 2398258,
+          "version": "2.18.3",
+          "size": 2402090,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -2288,11 +2387,22 @@
         "url": "https://github.com/RealKai42/qwerty-learner"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.1.0",
+          "size": 21740211,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "audio.synthesize",
         "text.generate"
@@ -2344,8 +2454,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.9",
-          "size": 791313,
+          "version": "0.1.10",
+          "size": 916447,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -2402,8 +2512,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.9",
-          "size": 469434,
+          "version": "0.1.10",
+          "size": 471065,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -2460,8 +2570,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.1",
-          "size": 1194305,
+          "version": "0.1.2",
+          "size": 1239467,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -2520,8 +2630,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.13",
-          "size": 2343646,
+          "version": "0.1.14",
+          "size": 2344227,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -2703,8 +2813,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "0.1.13",
-          "size": 2363945,
+          "version": "0.1.14",
+          "size": 2367122,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
@@ -2925,8 +3035,8 @@
       ],
       "pc_target_releases": {
         "windows-x86_64": {
-          "version": "0.5.11",
-          "size": 406545189,
+          "version": "0.5.13",
+          "size": 402013746,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
