@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.bolt-diy",
+    "display_name": "bolt.diy",
+    "version": "1.0.6",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/bolt.diy",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "312c7a6557ba76d33134e7b4634f6c94c5c76c6bc2b5fe5fb1a37f0a2552efc1"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v1.0.6",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/bolt.diy/rulesets/29435903",
+      "commit_sha": "86434176e846bcd685090f1a62ca7ca9fa0fbcc7",
+      "release_id": 495329329,
+      "release_url": "https://github.com/nimiplatform/bolt.diy/releases/tag/v1.0.6",
+      "release_notes_url": "https://github.com/nimiplatform/bolt.diy/releases/tag/v1.0.6",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 930880212,
+      "asset_name": "io.github.nimiplatform.bolt-diy-1.0.6.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/bolt.diy/releases/download/v1.0.6/io.github.nimiplatform.bolt-diy-1.0.6.candidate.json",
+      "size": 1019,
+      "sha256": "6c10c77046203d8746ede6ed7b540ea98447b050debba368c79e6a9f45e330f2"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 930879993,
+        "asset_name": "io.github.nimiplatform.bolt-diy-1.0.6-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/bolt.diy/releases/download/v1.0.6/io.github.nimiplatform.bolt-diy-1.0.6-desktop-universal.nimiapp",
+        "size": 7396602,
+        "sha256": "7fd837acc913dafe32c3acd2dd91dcfdbd120bc62aaf4362f3b1ce3a7828b092",
+        "app_info": {
+          "asset_id": 930880113,
+          "asset_name": "io.github.nimiplatform.bolt-diy-1.0.6-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/bolt.diy/releases/download/v1.0.6/io.github.nimiplatform.bolt-diy-1.0.6-desktop-universal.app-info.json",
+          "size": 35626,
+          "sha256": "dca4ea56cb1f2aa6b3d31cb0be8ea6cd072c047f84598bfacd997dd77a669f44"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/bolt.diy/attestations/sha256:7fd837acc913dafe32c3acd2dd91dcfdbd120bc62aaf4362f3b1ce3a7828b092"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
