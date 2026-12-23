@@ -1049,6 +1049,27 @@
           "path": "descriptors/nimi.community.youth-fantasy-engine/3.9.6.json"
         }
       }
+    },
+    "io.github.nimiplatform.calino": {
+      "display_name": "Calino",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Calino",
+        "url": "https://github.com/Ivan-Malinovski/calino"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.calino@0.44.1",
+          "path": "descriptors/io.github.nimiplatform.calino/0.44.1.json"
+        }
+      }
     }
   }
 }
