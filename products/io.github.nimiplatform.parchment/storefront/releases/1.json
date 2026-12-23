@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.parchment",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-parchment-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/parchment/rulesets/30294488",
+    "commit_sha": "a5a10c27c8aead4040d22fc36b58db16c42e0167",
+    "release_id": 494105876,
+    "release_url": "https://github.com/nimiplatform/parchment/releases/tag/storefront-parchment-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926183790,
+    "asset_name": "io.github.nimiplatform.parchment-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/parchment/releases/download/storefront-parchment-v1/io.github.nimiplatform.parchment-storefront-1.json",
+    "size": 5874,
+    "sha256": "ec5ab28e96b3dfa29871a56b8aad93b77b518a70af37eabd87332954b5c2565d",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/parchment/attestations/sha256:ec5ab28e96b3dfa29871a56b8aad93b77b518a70af37eabd87332954b5c2565d"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926183931,
+    "asset_name": "io.github.nimiplatform.parchment-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/parchment/releases/download/storefront-parchment-v1/io.github.nimiplatform.parchment-storefront-1-media.zip",
+    "size": 465431,
+    "sha256": "6c7f7e716862d4d03cd57f50a56ccc6f151e9f83804daed3dc35f7d7d9ca761f",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/parchment/attestations/sha256:6c7f7e716862d4d03cd57f50a56ccc6f151e9f83804daed3dc35f7d7d9ca761f"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "ai-games",
+    "secondary_genres": [],
+    "tag_ids": [
+      "interactive-fiction",
+      "text"
+    ],
+    "brand": {
+      "accent_color": "#AE4B25",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Parchment",
+        "tagline": "Type a direction and see where the story takes you.",
+        "summary": "Play interactive fiction in your browser. Start the sample adventure or open a story file, enter commands and return to a saved turn.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "Parchment 互动小说",
+        "tagline": "敲下一个方向，看看故事通往哪里。",
+        "summary": "在浏览器中读互动小说。尝试示例冒险，或打开自己的故事文件。输入指令探索场景，存档后可以回到之前的回合。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 14077,
+          "sha256": "910a4b7911e93f1edf1ecc883794c994f57d26fdfde0e2be2a18a7ea98f9a1f1"
+        },
+        "alt": {
+          "en": "Parchment",
+          "zh": "Parchment 互动小说"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 336592,
+          "sha256": "f05c1490d137283e30b39082ed0dc1eba9a69e1189c4a7b7f78c3a70ab32ab20"
+        },
+        "alt": {
+          "en": "Parchment, a command prompt and a mountain sunset framed by a cave entrance.",
+          "zh": "Parchment 字标与命令提示符，洞口外是落日和山谷。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 336592,
+          "sha256": "f05c1490d137283e30b39082ed0dc1eba9a69e1189c4a7b7f78c3a70ab32ab20"
+        },
+        "alt": {
+          "en": "Parchment, a command prompt and a mountain sunset framed by a cave entrance.",
+          "zh": "Parchment 字标与命令提示符，洞口外是落日和山谷。"
+        }
+      },
+      "showcase": [
+        {
+          "id": "explore",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 42658,
+            "sha256": "e011110495b470ebfcf26c97c041e3ebeeda0559cd0bdd3f161de71c5d38f0b4"
+          },
+          "title": {
+            "en": "Step inside",
+            "zh": "走进小屋"
+          },
+          "caption": {
+            "en": "In Colossal Cave Adventure, entering “east” takes you from the end of the road into a building.",
+            "zh": "在示例故事 Colossal Cave Adventure 中输入 east，从路的尽头走进小屋。"
+          },
+          "alt": {
+            "en": "The transcript shows the east command and Inside Building on move one.",
+            "zh": "故事正文显示 east 指令，第一回合的位置变成 Inside Building。"
+          }
+        },
+        {
+          "id": "restore",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 71234,
+            "sha256": "4fe8cb9e9a0ce15622f8d1c38cdd1bea8adcde18b6b3d3df45531055f6705b4f"
+          },
+          "title": {
+            "en": "Return to a saved turn",
+            "zh": "回到存档的回合"
+          },
+          "caption": {
+            "en": "After walking west, enter “restore” and choose the saved game to return to the building.",
+            "zh": "向西走后输入 restore，选择之前的存档，即可回到小屋。"
+          },
+          "alt": {
+            "en": "The save dialog lists bluebell.glksave over the adventure transcript.",
+            "zh": "故事上方的读档窗口中列出 bluebell.glksave。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-23T07:18:12.682Z"
+  }
+}

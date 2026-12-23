@@ -5,10 +5,19 @@
     "slug": "youth-fantasy-engine",
     "publisher_id": "nimi-official",
     "display_name": "Youth Fantasy Engine",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Youth Fantasy Engine",
+      "zh": "青春幻想引擎"
+    },
+    "taglines": {
+      "en": "Look up a character without leaving the chapter.",
+      "zh": "写到谁，就在正文旁翻看谁的角色卡。"
+    },
+    "summaries": {
+      "en": "Keep character cards and chapter drafts side by side. Check a first appearance while writing, save a scene and export the chapter as text.",
+      "zh": "一边写长篇，一边查看角色卡和人物初次登场的章节。改完一段正文后，可以单独导出这一章的文本。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "Youth Fantasy Engine",
@@ -24,15 +33,20 @@
       "text.embed",
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "creative-studio",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "creativity",
+      "text",
+      "editing",
+      "notes"
+    ],
+    "accent_color": "#CA9341",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-23T07:18:12.682Z",
+    "published_at": "2026-12-23T07:18:12.682Z",
     "blocked": false
   },
   "publisher": {
@@ -96,5 +110,167 @@
       "intended_audience": "teen"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "nimi.community.youth-fantasy-engine",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-youth-fantasy-engine-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/youth-fantasy-engine/rulesets/30294539",
+      "commit_sha": "8d27fef6a1581eec374c5cf01190d51866e52390",
+      "release_id": 494106712,
+      "release_url": "https://github.com/nimiplatform/youth-fantasy-engine/releases/tag/storefront-youth-fantasy-engine-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 926185507,
+      "asset_name": "nimi.community.youth-fantasy-engine-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/youth-fantasy-engine/releases/download/storefront-youth-fantasy-engine-v1/nimi.community.youth-fantasy-engine-storefront-1.json",
+      "size": 6163,
+      "sha256": "403fb4b19d82cb9c2e5c65a3baff8590a1ffcc77c484e22ad29fd35e81246981",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/youth-fantasy-engine/attestations/sha256:403fb4b19d82cb9c2e5c65a3baff8590a1ffcc77c484e22ad29fd35e81246981"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 926185610,
+      "asset_name": "nimi.community.youth-fantasy-engine-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/youth-fantasy-engine/releases/download/storefront-youth-fantasy-engine-v1/nimi.community.youth-fantasy-engine-storefront-1-media.zip",
+      "size": 1160289,
+      "sha256": "6cd0113654c1b7dc512f6322df869a38b5ecfa38b2007c31e302c6eae081bb0a",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/youth-fantasy-engine/attestations/sha256:6cd0113654c1b7dc512f6322df869a38b5ecfa38b2007c31e302c6eae081bb0a"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "creative-studio",
+      "secondary_genres": [],
+      "tag_ids": [
+        "creativity",
+        "text",
+        "editing",
+        "notes"
+      ],
+      "brand": {
+        "accent_color": "#CA9341",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Youth Fantasy Engine",
+          "tagline": "Look up a character without leaving the chapter.",
+          "summary": "Keep character cards and chapter drafts side by side. Check a first appearance while writing, save a scene and export the chapter as text.",
+          "highlights_count": 1
+        },
+        "zh": {
+          "display_name": "青春幻想引擎",
+          "tagline": "写到谁，就在正文旁翻看谁的角色卡。",
+          "summary": "一边写长篇，一边查看角色卡和人物初次登场的章节。改完一段正文后，可以单独导出这一章的文本。",
+          "highlights_count": 1
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 136470,
+            "sha256": "3f030fe36031983efa136927741ddcb462355f1c66db4934f0aaf02e938d2dee"
+          },
+          "alt": {
+            "en": "Youth Fantasy Engine",
+            "zh": "青春幻想引擎"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 416285,
+            "sha256": "dec7d6a4677114d5bb98d7c290c79b0f4282e0d2a11bd4c8f20703be5bb604e3"
+          },
+          "alt": {
+            "en": "Youth Fantasy Engine in Chinese and English above a golden river and moonlit peaks.",
+            "zh": "青春幻想引擎的中英文字标与月下群峰、金色河流。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 416285,
+            "sha256": "dec7d6a4677114d5bb98d7c290c79b0f4282e0d2a11bd4c8f20703be5bb604e3"
+          },
+          "alt": {
+            "en": "Youth Fantasy Engine in Chinese and English above a golden river and moonlit peaks.",
+            "zh": "青春幻想引擎的中英文字标与月下群峰、金色河流。"
+          }
+        },
+        "showcase": [
+          {
+            "id": "cast",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 318069,
+              "sha256": "d61efe83db78b30b80c2566f6a49dc1f5ff1b9ff5f42d4f7bd5ed0bf5405c4ab"
+            },
+            "title": {
+              "en": "Check a first appearance",
+              "zh": "查找首次出场"
+            },
+            "caption": {
+              "en": "In the Chinese sample novel, open Chen Yuan’s card to check where the character first appears.",
+              "zh": "在中文示例小说中展开陈渊的角色卡，查找首次出场的章节。"
+            },
+            "alt": {
+              "en": "Chen Yuan’s expanded character card beside the chapter list and Chinese manuscript.",
+              "zh": "章节目录和中文正文之间展开了陈渊的角色卡。"
+            }
+          },
+          {
+            "id": "export",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 288595,
+              "sha256": "29259712be438575f1f809d3ab16910eefc8d19cc9d1504280c379d06afecf9c"
+            },
+            "title": {
+              "en": "Take a chapter with you",
+              "zh": "单独导出一章"
+            },
+            "caption": {
+              "en": "After adding a line to the sample, choose the current chapter from the export menu.",
+              "zh": "给示例章节添上一句后，在导出菜单中选择只导出本章。"
+            },
+            "alt": {
+              "en": "An export menu is open above the chapter editor, with a current-chapter option.",
+              "zh": "章节编辑器上方打开导出菜单，其中有仅导出本章的选项。"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-23T07:18:12.682Z"
+    }
+  }
 }
