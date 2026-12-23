@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.cboard",
+    "display_name": "Cboard AAC",
+    "version": "0.1.3",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/cboard",
+      "license": {
+        "spdx_expression": "GPL-3.0-only",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.3",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/cboard/rulesets/30291218",
+      "commit_sha": "2ea6e375c79d23ac5c3139e97f5b909895dc5089",
+      "release_id": 494444382,
+      "release_url": "https://github.com/nimiplatform/cboard/releases/tag/v0.1.3",
+      "release_notes_url": "https://github.com/nimiplatform/cboard/releases/tag/v0.1.3",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927509931,
+      "asset_name": "io.github.nimiplatform.cboard-0.1.3.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/cboard/releases/download/v0.1.3/io.github.nimiplatform.cboard-0.1.3.candidate.json",
+      "size": 1012,
+      "sha256": "453015716d356eae4835efee943cde47b43ebdb47306f15dfbc14ee17f3fd843"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "audio.synthesize",
+      "image.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/cboard/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927509546,
+        "asset_name": "io.github.nimiplatform.cboard-0.1.3-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/cboard/releases/download/v0.1.3/io.github.nimiplatform.cboard-0.1.3-desktop-universal.nimiapp",
+        "size": 22961821,
+        "sha256": "f4eb5501a664c6a43ce481e35ef3111183f736cac20a8841142c18e5703f8459",
+        "app_info": {
+          "asset_id": 927509771,
+          "asset_name": "io.github.nimiplatform.cboard-0.1.3-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/cboard/releases/download/v0.1.3/io.github.nimiplatform.cboard-0.1.3-desktop-universal.app-info.json",
+          "size": 81070,
+          "sha256": "a75dd5c667be040e9eaa747f85ec583be310260d15ff20c0394b8e314298989f"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/cboard/attestations/sha256:f4eb5501a664c6a43ce481e35ef3111183f736cac20a8841142c18e5703f8459"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "not-applicable",
+            "exposure": "in-app-only",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [
+          "health"
+        ],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
