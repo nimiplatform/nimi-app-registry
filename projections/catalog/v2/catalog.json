@@ -1,7 +1,42 @@
 {
   "schema_version": 2,
-  "revision": "af09530336e5cbbdfc54e35ac2f995ed14bf8f1a2b9d230810e16ec74258c30d",
+  "revision": "0b52016037e8e01af424d79a9150989cf8ab338b7e7b0366d1b51a60d4264804",
   "products": [
+    {
+      "app_id": "io.github.nimiplatform.actual",
+      "slug": "actual",
+      "publisher_id": "nimi-official",
+      "display_name": "Actual Budget",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Actual Budget",
+        "url": "https://github.com/actualbudget/actual"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "document.ocr",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
     {
       "app_id": "io.github.nimiplatform.anything-llm",
       "slug": "anything-llm",
@@ -47,6 +82,41 @@
         "text.embed",
         "text.generate",
         "text.rerank"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.asbplayer",
+      "slug": "asbplayer",
+      "publisher_id": "nimi-official",
+      "display_name": "asbplayer",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "asbplayer",
+        "url": "https://github.com/asbplayer/asbplayer"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.transcribe",
+        "text.generate"
       ],
       "primary_genre": null,
       "secondary_genres": [],
@@ -115,6 +185,40 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:34:28.773Z",
       "published_at": "2026-12-14T18:34:28.773Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.calino",
+      "slug": "calino",
+      "publisher_id": "nimi-official",
+      "display_name": "Calino",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Calino",
+        "url": "https://github.com/Ivan-Malinovski/calino"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
@@ -359,6 +463,77 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:49:54.161Z",
       "published_at": "2026-12-14T19:49:54.161Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.drawnix",
+      "slug": "drawnix",
+      "publisher_id": "nimi-official",
+      "display_name": "Drawnix",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Drawnix",
+        "url": "https://github.com/plait-board/drawnix"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.gdevelop",
+      "slug": "gdevelop",
+      "publisher_id": "nimi-official",
+      "display_name": "GDevelop",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "GDevelop",
+        "url": "https://github.com/4ian/GDevelop"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.sound_effect.generate",
+        "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
@@ -822,7 +997,8 @@
         "url": "https://github.com/ChatGPTNextWeb/NextChat"
       },
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
@@ -1069,6 +1245,53 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:52:05.919Z",
       "published_at": "2026-12-14T19:52:05.919Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.open-pencil",
+      "slug": "open-pencil",
+      "publisher_id": "nimi-official",
+      "display_name": "OpenPencil",
+      "names": {
+        "en": "OpenPencil",
+        "zh": "OpenPencil"
+      },
+      "taglines": {
+        "en": "Edit interface designs in your browser",
+        "zh": "在浏览器中编辑界面设计"
+      },
+      "summaries": {
+        "en": "Open a design file, adjust components and typography, then export selected layers as artwork or code.",
+        "zh": "打开设计文件，调整组件与文字排版，再将选中的图层导出为图片或代码。"
+      },
+      "default_locale": "en",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "OpenPencil",
+        "url": "https://github.com/open-pencil/open-pencil"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": "creative-studio",
+      "secondary_genres": [],
+      "tag_ids": [
+        "editing",
+        "image",
+        "local-first"
+      ],
+      "accent_color": "#167C76",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T05:54:56.368Z",
+      "published_at": "2026-12-23T05:54:56.368Z",
       "blocked": false
     },
     {
