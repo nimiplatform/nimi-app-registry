@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.asbplayer",
+    "display_name": "asbplayer",
+    "version": "1.25.1",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/asbplayer",
+      "license": {
+        "spdx_expression": "AGPL-3.0-or-later",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v1.25.1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/asbplayer/rulesets/30291175",
+      "commit_sha": "4f2b3d5401fa673b55502f975209ac6d33262791",
+      "release_id": 494450175,
+      "release_url": "https://github.com/nimiplatform/asbplayer/releases/tag/v1.25.1",
+      "release_notes_url": "https://github.com/nimiplatform/asbplayer/releases/tag/v1.25.1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927532001,
+      "asset_name": "io.github.nimiplatform.asbplayer-1.25.1.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/asbplayer/releases/download/v1.25.1/io.github.nimiplatform.asbplayer-1.25.1.candidate.json",
+      "size": 1028,
+      "sha256": "739513abb3f5fedb1c481b536e94b02bc860cf84a2f50655ec79f390f4fabdce"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "audio.transcribe"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/asbplayer/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927531719,
+        "asset_name": "io.github.nimiplatform.asbplayer-1.25.1-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/asbplayer/releases/download/v1.25.1/io.github.nimiplatform.asbplayer-1.25.1-desktop-universal.nimiapp",
+        "size": 3652846,
+        "sha256": "28ffeb17f0266f752fa10cdc465717164f5b3865e01927df2025e782e6662c1c",
+        "app_info": {
+          "asset_id": 927531873,
+          "asset_name": "io.github.nimiplatform.asbplayer-1.25.1-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/asbplayer/releases/download/v1.25.1/io.github.nimiplatform.asbplayer-1.25.1-desktop-universal.app-info.json",
+          "size": 236184,
+          "sha256": "602c484caa9f7c37f94c2fa7403e7e20dfe23d931178b4350faf2138d63ef225"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/asbplayer/attestations/sha256:28ffeb17f0266f752fa10cdc465717164f5b3865e01927df2025e782e6662c1c"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
