@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "be36b35323f55206855672f57f67af44fb78da810d371f6d9d584f24e789077f",
+  "revision": "6e4744c7b9dbef03efbf709181cb5869755974931b10dfe3e9ba341434fc622c",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -463,6 +463,41 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:49:54.161Z",
       "published_at": "2026-12-14T19:49:54.161Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.drawnix",
+      "slug": "drawnix",
+      "publisher_id": "nimi-official",
+      "display_name": "Drawnix",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Drawnix",
+        "url": "https://github.com/plait-board/drawnix"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
