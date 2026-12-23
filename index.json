@@ -885,6 +885,27 @@
           "path": "descriptors/io.github.nimiplatform.qwerty-learner/0.1.0.json"
         }
       }
+    },
+    "io.github.nimiplatform.actual": {
+      "display_name": "Actual Budget",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Actual Budget",
+        "url": "https://github.com/actualbudget/actual"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.actual@26.12.1",
+          "path": "descriptors/io.github.nimiplatform.actual/26.12.1.json"
+        }
+      }
     }
   }
 }

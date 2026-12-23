@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "34456311c3d3d52e1aeebc763711f00221e24bcdaaefd165c692e54ff52b056d",
+  "revision": "0e7a87eaa728d0cd33e4a35291ad78a8149ea0b9b26ef7fd2699b955f2a91bb5",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -26,11 +26,22 @@
         "url": "https://github.com/actualbudget/actual"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "26.12.1",
+          "size": 5158802,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "document.ocr",
         "text.generate"
