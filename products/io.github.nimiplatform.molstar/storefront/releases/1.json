@@ -1,0 +1,162 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.molstar",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-molstar-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/molstar/rulesets/30294451",
+    "commit_sha": "a311f11937ec44cc5425e688eb1c073342b4c744",
+    "release_id": 494101186,
+    "release_url": "https://github.com/nimiplatform/molstar/releases/tag/storefront-molstar-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926172210,
+    "asset_name": "io.github.nimiplatform.molstar-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/molstar/releases/download/storefront-molstar-v1/io.github.nimiplatform.molstar-storefront-1.json",
+    "size": 6094,
+    "sha256": "a97fb0e9db4230b7a462251614b0a79e527ca3a16917f356b0b8d580d64599ad",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/molstar/attestations/sha256:a97fb0e9db4230b7a462251614b0a79e527ca3a16917f356b0b8d580d64599ad"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926172370,
+    "asset_name": "io.github.nimiplatform.molstar-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/molstar/releases/download/storefront-molstar-v1/io.github.nimiplatform.molstar-storefront-1-media.zip",
+    "size": 1150321,
+    "sha256": "cab4691935bed61445859fad0b58d9e5698a53c764775e1b63d99b8e76ab884d",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/molstar/attestations/sha256:cab4691935bed61445859fad0b58d9e5698a53c764775e1b63d99b8e76ab884d"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "research-learning",
+    "secondary_genres": [],
+    "tag_ids": [
+      "research",
+      "learning",
+      "notes"
+    ],
+    "brand": {
+      "accent_color": "#087DA6",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Mol* 3D Molecular Workbench",
+        "tagline": "Follow a protein fold down to a single residue.",
+        "summary": "Explore a 3D protein in your browser. Rotate a built-in sample or open a structure file, select a residue and save a view alongside your notes.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "Mol* 3D 分子结构工作台",
+        "tagline": "从整条蛋白质的折叠看到一个残基。",
+        "summary": "在浏览器里旋转蛋白质三维模型，切换显示方式、选中残基，再分别导出结构图和观察笔记。可从内置样例或本地结构文件开始。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 36663,
+          "sha256": "63947112f68d3dfc735e43f6f66d4ea7729b67f7b3d0ebefff5bfc7e318e0781"
+        },
+        "alt": {
+          "en": "Mol* 3D Molecular Workbench",
+          "zh": "Mol* 3D 分子结构工作台"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 682464,
+          "sha256": "6c5f7f740ebe3ca12f39fcbef655154d1e665334169f76e74955f111ea232d59"
+        },
+        "alt": {
+          "en": "Mol* beside a blue and turquoise ball-and-stick illustration.",
+          "zh": "Mol* 字标旁是一组蓝绿色的球棍模型插画。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 682464,
+          "sha256": "6c5f7f740ebe3ca12f39fcbef655154d1e665334169f76e74955f111ea232d59"
+        },
+        "alt": {
+          "en": "Mol* beside a blue and turquoise ball-and-stick illustration.",
+          "zh": "Mol* 字标旁是一组蓝绿色的球棍模型插画。"
+        }
+      },
+      "showcase": [
+        {
+          "id": "cartoon",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": false,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 138168,
+            "sha256": "5bcfa8748af580ea5a1b4c281eae14faa6461a7f8e7ca4ee665775d9d801dd3e"
+          },
+          "title": {
+            "en": "Trace the fold",
+            "zh": "看清折叠走向"
+          },
+          "caption": {
+            "en": "The built-in 1CRN example opens as a ribbon. Drag in the viewer to turn the protein.",
+            "zh": "打开内置的 1CRN 样例，拖动视窗中的丝带模型，从不同角度观察蛋白质。"
+          },
+          "alt": {
+            "en": "Green crambin ribbon with a sequence strip above the 3D view.",
+            "zh": "绿色的 Crambin 丝带模型，上方显示氨基酸序列。"
+          }
+        },
+        {
+          "id": "residue",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": false,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 292156,
+            "sha256": "fd6705af06069b07c1f9c6bd7f49ff7f73ba8876066b4977f25d93f38c370dcd"
+          },
+          "title": {
+            "en": "Select a residue",
+            "zh": "选中一个残基"
+          },
+          "caption": {
+            "en": "Switch to Spacefill and turn on selection mode. The side panel shows your selection.",
+            "zh": "切换到 Spacefill 并打开选择模式，点选残基后可在侧栏查看选中数量。"
+          },
+          "alt": {
+            "en": "A magenta outline marks one selected residue on the rotated 1CRN model.",
+            "zh": "旋转后的 1CRN 球形模型中，一个残基带有紫红色轮廓。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-23T07:18:12.682Z"
+  }
+}
