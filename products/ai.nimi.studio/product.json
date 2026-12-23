@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "app_id": "ai.nimi.studio",
+  "slug": "nimi2d",
+  "display_name": "Nimi 2D Studio",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/nimi2d",
+  "repository_id": 1499557815,
+  "owner_id": 263632129,
+  "license": "MIT",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "nimi-official",
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
