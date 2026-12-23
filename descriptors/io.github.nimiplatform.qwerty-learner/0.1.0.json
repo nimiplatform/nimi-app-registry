@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.qwerty-learner@0.1.0",
+  "publisher_submission": {
+    "pull_number": 368,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.qwerty-learner/0.1.0.json",
+    "head_sha": "8bf054f11cfd629ca4fce4c37a235a9c32030c66"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-23T13:33:56.288Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.qwerty-learner",
+    "display_name": "Qwerty Learner",
+    "version": "0.1.0",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/qwerty-learner",
+      "license": {
+        "spdx_expression": "GPL-3.0",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.0",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/qwerty-learner/rulesets/30291441",
+      "commit_sha": "b4a4a689f9ab11121eca609d7de01d4aa1f64eec",
+      "release_id": 494451144,
+      "release_url": "https://github.com/nimiplatform/qwerty-learner/releases/tag/v0.1.0",
+      "release_notes_url": "https://github.com/nimiplatform/qwerty-learner/releases/tag/v0.1.0",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927535788,
+      "asset_name": "io.github.nimiplatform.qwerty-learner-0.1.0.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/qwerty-learner/releases/download/v0.1.0/io.github.nimiplatform.qwerty-learner-0.1.0.candidate.json",
+      "size": 1045,
+      "sha256": "95cf057d1757e95f60f16d388626efd02f214175a554a9cdedc295443d596406"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "audio.synthesize"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/qwerty-learner/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927535417,
+        "asset_name": "io.github.nimiplatform.qwerty-learner-0.1.0-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/qwerty-learner/releases/download/v0.1.0/io.github.nimiplatform.qwerty-learner-0.1.0-desktop-universal.nimiapp",
+        "size": 21740211,
+        "sha256": "d16ae2fb20ab62f5137c578ab583aa2e5eb470d8e84fb134cac416efe208628a",
+        "app_info": {
+          "asset_id": 927535669,
+          "asset_name": "io.github.nimiplatform.qwerty-learner-0.1.0-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/qwerty-learner/releases/download/v0.1.0/io.github.nimiplatform.qwerty-learner-0.1.0-desktop-universal.app-info.json",
+          "size": 138935,
+          "sha256": "8b43120b9597cfcea99b275d27b3a5ffe24d02e50675832d50201ee10da9c61f"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/qwerty-learner/attestations/sha256:d16ae2fb20ab62f5137c578ab583aa2e5eb470d8e84fb134cac416efe208628a"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "not-applicable",
+            "exposure": "in-app-only",
+            "in_product_notice": "present",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
