@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "fdbf9ebb59867fc4ff57dab549e7aff529821c6a5fdc955484ea2ab60ee40421",
+  "revision": "26d262c2794a813d8335df3a4b9df2e113c5060290b0b0da9e4600a6fa277167",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -729,11 +729,22 @@
         "url": "https://github.com/4ian/GDevelop"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "5.6.291",
+          "size": 20009592,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "audio.sound_effect.generate",
         "image.generate",
