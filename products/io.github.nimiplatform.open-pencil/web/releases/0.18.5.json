@@ -1,0 +1,60 @@
+{
+  "app_id": "io.github.nimiplatform.open-pencil",
+  "client_id": "io.github.nimiplatform.open-pencil.web",
+  "version": "0.18.5",
+  "source_revision": 1,
+  "commit_sha": "27cdf8f6015954e60302016e1226625654035476",
+  "release_id": 493949390,
+  "asset_id": 925457824,
+  "size": 13346440,
+  "sha256": "37bdfb4e23255bc0c2291120786cadc227a09dd361b4966873287d830051863d",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "user-confirmed"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "user-confirmed"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [
+      "unmoderated-shared-content"
+    ],
+    "data_practices": {
+      "commercial_features": [
+        "subscription"
+      ],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
