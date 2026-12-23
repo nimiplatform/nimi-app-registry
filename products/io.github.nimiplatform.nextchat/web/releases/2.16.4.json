@@ -1,0 +1,74 @@
+{
+  "app_id": "io.github.nimiplatform.nextchat",
+  "client_id": "io.github.nimiplatform.nextchat.web",
+  "version": "2.16.4",
+  "source_revision": 1,
+  "commit_sha": "bfa40848c06fdbba56e51f1ad2ff098f8b10501c",
+  "release_id": 493935288,
+  "asset_id": 925394139,
+  "size": 3333564,
+  "sha256": "da79d68602f4a876970aa6f9013d672249ee288b0d074d9e26e09d9406ad2933",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "image.generate",
+    "audio.synthesize",
+    "realtime.interact"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "user-confirmed"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "user-confirmed"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-hosted-release",
+    "decided_at": "2026-12-23T03:30:02.595Z"
+  }
+}
