@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "8400ff5f56b20ed8599c0c5d6fbb5799bb80b06a251c55aee335a1dfd419cde4",
+  "revision": "5c03caba28421663420425f6fc32506a24aa4c71751d2c30dcef13f6aa78703d",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -226,10 +226,19 @@
       "slug": "cboard",
       "publisher_id": "nimi-official",
       "display_name": "Cboard AAC",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Cboard AAC",
+        "zh": "Cboard 沟通板"
+      },
+      "taglines": {
+        "en": "Choose pictures to say what you need",
+        "zh": "用图卡说出自己的需要"
+      },
+      "summaries": {
+        "en": "Build a message with picture tiles on a communication board. Answer a question, open a topic and change the last symbol before sharing your message.",
+        "zh": "点选沟通板上的图卡来回答问题、表达需要。可进入主题图板，随时撤回最后一个符号。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Cboard AAC",
@@ -246,15 +255,21 @@
         "image.generate",
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "lifestyle",
+      "secondary_genres": [
+        "research-learning"
+      ],
+      "tag_ids": [
+        "text",
+        "image",
+        "local-first"
+      ],
+      "accent_color": "#5C38C5",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
