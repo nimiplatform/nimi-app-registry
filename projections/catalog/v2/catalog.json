@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "4db8de737ab48793f2275a897f1552e1a33e95ce7c2c8984542d4059c212a059",
+  "revision": "a919e7785a7fab1d1937e14546d04e227fa095e99341c3aa9552f815d688b135",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -312,6 +312,40 @@
       "active_revision": 2,
       "updated_at": "2026-12-14T19:05:06.625Z",
       "published_at": "2026-12-14T19:05:06.625Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.circuitjs1",
+      "slug": "circuitjs1",
+      "publisher_id": "nimi-official",
+      "display_name": "CircuitJS1",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "CircuitJS1",
+        "url": "https://github.com/pfalstad/circuitjs1"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
