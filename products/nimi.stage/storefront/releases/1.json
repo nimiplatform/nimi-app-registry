@@ -1,0 +1,172 @@
+{
+  "schema_version": 2,
+  "app_id": "nimi.stage",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-stage-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-stage/rulesets/30301826",
+    "commit_sha": "17121ce24cc9807bd056437ba13cf47f39d96caa",
+    "release_id": 494228028,
+    "release_url": "https://github.com/nimiplatform/nimiapp-stage/releases/tag/storefront-stage-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926693082,
+    "asset_name": "nimi.stage-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-stage/releases/download/storefront-stage-v1/nimi.stage-storefront-1.json",
+    "size": 12598,
+    "sha256": "dd038a8c163b535a161e73b51f9c76092a8d9f2bcbf601e7b64a83663a26a004",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-stage/attestations/sha256:dd038a8c163b535a161e73b51f9c76092a8d9f2bcbf601e7b64a83663a26a004"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926693217,
+    "asset_name": "nimi.stage-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/nimiapp-stage/releases/download/storefront-stage-v1/nimi.stage-storefront-1-media.zip",
+    "size": 1092540,
+    "sha256": "6fce5b60082c23cf5146e4235ff0b048ab983e422ee733ffc6f3f654815579c6",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/nimiapp-stage/attestations/sha256:6fce5b60082c23cf5146e4235ff0b048ab983e422ee733ffc6f3f654815579c6"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "video-media",
+    "secondary_genres": [
+      "companions-chat",
+      "audio-music"
+    ],
+    "tag_ids": [
+      "video",
+      "voice",
+      "conversation",
+      "audio",
+      "image",
+      "editing"
+    ],
+    "brand": {
+      "accent_color": "#A63C29",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Stage",
+        "tagline": "Give a portrait a speaking role.",
+        "summary": "Create a character portrait, talk to a partner on stage, and produce video and audio.",
+        "highlights_count": 2
+      },
+      "zh": {
+        "display_name": "Stage",
+        "tagline": "选一张肖像，让画中人开口。",
+        "summary": "为角色设计肖像，和舞台上的伙伴对话，制作视频、配音和音效。",
+        "highlights_count": 2
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 4380,
+          "sha256": "5878ef37ac25d2b8d357ef48228003e519afe9569d5d2ebfd998db6029dee09e"
+        },
+        "alt": {
+          "en": "Stage",
+          "zh": "Stage"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1600,
+          "height": 900,
+          "size": 258032,
+          "sha256": "d325a3049c799e07b3ef267e8440df4575be289f61c1d1d1c023b8eec4d178b3"
+        },
+        "alt": {
+          "en": "A stitched puppet steps up to a vintage microphone between red velvet curtains.",
+          "zh": "红丝绒幕布之间，布偶站在聚光灯下，向复古麦克风张开双臂。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/webp",
+          "width": 1680,
+          "height": 720,
+          "size": 188166,
+          "sha256": "43b83f74ce01c0836ef50718d2eaac6345fd5eebe950f8ce55f25b18498c61fc"
+        },
+        "focal_point": {
+          "x": 0.78,
+          "y": 0.51
+        },
+        "alt": {
+          "en": "A projector lights a theater stage with a microphone and a marionette control bar.",
+          "zh": "放映机的光束投向剧场舞台，麦克风旁垂着提线木偶的操纵杆。"
+        }
+      },
+      "showcase": [
+        {
+          "id": "portrait-preview",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1424,
+            "height": 801,
+            "size": 595499,
+            "sha256": "86b1e886bbdb898142c845d58d34f92f434db0f91ec33caaee6655c00d809888"
+          },
+          "title": {
+            "en": "The traveling puppet theater",
+            "zh": "布偶的巡演故事"
+          },
+          "caption": {
+            "en": "The imported portrait appears on stage before the session starts. The puppet’s instructions say to pause for a question after each act.",
+            "zh": "访客导入布偶肖像，写下开场设定，让它讲述木偶剧团巡演的故事，每幕结束后停下来等观众提问。画面是开演前的预览。"
+          },
+          "alt": {
+            "en": "Live performance shows a puppet beside a microphone on the left and the character instructions for a hosted conversation on the right.",
+            "zh": "「Live performance」左侧是站在麦克风旁的布偶，右侧是托管对话的人物设定输入框。"
+          }
+        },
+        {
+          "id": "portrait-draft",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1424,
+            "height": 801,
+            "size": 45377,
+            "sha256": "0e36ab348f9bf6f761d40a4c63302305b3833ccb21cd70e990ebb2a99e4f4c4c"
+          },
+          "title": {
+            "en": "A portrait in words",
+            "zh": "用文字勾勒布偶肖像"
+          },
+          "caption": {
+            "en": "Draft a portrait of a stitched puppet at a brass microphone between deep red curtains. No image has been generated yet.",
+            "zh": "在肖像草稿里写下布偶的针脚、黄铜麦克风和深红色幕布。此时还没有生成图片。"
+          },
+          "alt": {
+            "en": "In Production, the Character portrait form contains a description of a puppet. The Result panel is empty.",
+            "zh": "「Production」页面左侧的角色肖像表单已填入布偶描述，右侧结果区仍为空。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-23T08:24:41.223Z"
+  }
+}
