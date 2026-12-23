@@ -728,6 +728,30 @@
       "display_name": "Screenshot to Code",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.trek.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://trek.nimi.xyz",
+      "redirect_uri": "https://trek.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.trek",
+      "display_name": "TREK",
+      "publisher": "nimiplatform"
+    },
     "moneyprinterturbo.studio.web": {
       "kind": "web",
       "source_revision": 1,
