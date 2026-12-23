@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "0b52016037e8e01af424d79a9150989cf8ab338b7e7b0366d1b51a60d4264804",
+  "revision": "dbe5203e079d707e37b0407462782f1529bb05fd65a83828f2c54492c2889770",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -523,6 +523,40 @@
       "capabilities": [
         "audio.sound_effect.generate",
         "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.hydra",
+      "slug": "hydra",
+      "publisher_id": "nimi-official",
+      "display_name": "Hydra Video Synth",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Hydra Video Synth",
+        "url": "https://github.com/hydra-synth/hydra"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
         "text.generate"
       ],
       "primary_genre": null,
