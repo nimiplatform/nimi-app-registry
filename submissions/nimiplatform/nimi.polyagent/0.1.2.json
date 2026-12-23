@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "nimi.polyagent",
+    "display_name": "PolyAgent",
+    "version": "0.1.2",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/nimiapp-polyagent",
+      "license": {
+        "spdx_expression": "Apache-2.0",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/nimiapp-polyagent/rulesets/24936182",
+      "commit_sha": "e02bb840a46045a7f42bba1f0564b5e27aa14883",
+      "release_id": 495345442,
+      "release_url": "https://github.com/nimiplatform/nimiapp-polyagent/releases/tag/v0.1.2",
+      "release_notes_url": "https://github.com/nimiplatform/nimiapp-polyagent/releases/tag/v0.1.2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 930957829,
+      "asset_name": "nimi.polyagent-0.1.2.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/nimiapp-polyagent/releases/download/v0.1.2/nimi.polyagent-0.1.2.candidate.json",
+      "size": 1997,
+      "sha256": "17bd023cdf825ed3a25a75542ba9c946db3f420385b9408fc95e13e107c8a120"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "agent.work",
+      "integration.consume",
+      "app.activity"
+    ],
+    "capability_contract_refs": [],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "A few kilobytes per configured executor.",
+          "path_pattern": "macOS Keychain / ai.nimi.polyagent.executor.secrets / executor-*",
+          "purpose": "Executor bearer and Relayer credential. Ordinary configuration stores only references."
+        },
+        {
+          "expected_size_band": "One 32-byte secret per imported signer.",
+          "path_pattern": "macOS Keychain / ai.nimi.polyagent.polymarket.signer / polyagent-*",
+          "purpose": "User-imported Polymarket signing key, stored directly as a Keychain item. App metadata uses Nimi managed storage; no plaintext key file."
+        },
+        {
+          "expected_size_band": "Typically KiB to MiB of JSON, grows with orders.",
+          "path_pattern": "<user-home>/.polyagent-executor/**",
+          "purpose": "Selected external executor submission journal, signed order material and process lock. Contains no wallet private key. A user-selected executor state directory can replace this root."
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/nimiapp-polyagent/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 930955835,
+        "asset_name": "nimi.polyagent-0.1.2-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-polyagent/releases/download/v0.1.2/nimi.polyagent-0.1.2-macos-aarch64.nimiapp",
+        "size": 188356872,
+        "sha256": "1269a6d135e44cea96a42090a22d32b4b7f4a01c602954c5acabc1813b387cfe",
+        "app_info": {
+          "asset_id": 930957566,
+          "asset_name": "nimi.polyagent-0.1.2-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/nimiapp-polyagent/releases/download/v0.1.2/nimi.polyagent-0.1.2-macos-aarch64.app-info.json",
+          "size": 47927,
+          "sha256": "5a28498e84fef0fc94867e69a4ff6be06b390c320b8a05fd118d172e515cfbf8"
+        },
+        "runtime_entry": "payload/nimiapp-polyagent-shell.app/Contents/MacOS/nimiapp-polyagent-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/nimiapp-polyagent/attestations/sha256:1269a6d135e44cea96a42090a22d32b4b7f4a01c602954c5acabc1813b387cfe"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 930956552,
+        "asset_name": "nimi.polyagent-0.1.2-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-polyagent/releases/download/v0.1.2/nimi.polyagent-0.1.2-windows-x86_64.nimiapp",
+        "size": 227471020,
+        "sha256": "4bb6a4a32ec2529d8f620aeac0bed7a59b4dfc19083bccf8d6ec983a16c44a58",
+        "app_info": {
+          "asset_id": 930957703,
+          "asset_name": "nimi.polyagent-0.1.2-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/nimiapp-polyagent/releases/download/v0.1.2/nimi.polyagent-0.1.2-windows-x86_64.app-info.json",
+          "size": 47928,
+          "sha256": "7437b5d31fec5a23a4754d1a10edb52c5dfd6fc54bb109c25e5aca3dbcc591db"
+        },
+        "runtime_entry": "payload/nimiapp-polyagent-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/nimiapp-polyagent/attestations/sha256:4bb6a4a32ec2529d8f620aeac0bed7a59b4dfc19083bccf8d6ec983a16c44a58"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "gambling"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [
+          "financial"
+        ],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "adult"
+    }
+  }
+}
