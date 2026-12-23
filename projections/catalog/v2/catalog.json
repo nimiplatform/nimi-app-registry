@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "f69080885719dcd3619b69676561c32f699999a69a6d22be5c5df1f67336b6b1",
+  "revision": "c5964b8c74abf360572123cafd85141b0411f16d089cad75acec2bd227b41582",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -1077,10 +1077,19 @@
       "slug": "open-pencil",
       "publisher_id": "nimi-official",
       "display_name": "OpenPencil",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "OpenPencil",
+        "zh": "OpenPencil"
+      },
+      "taglines": {
+        "en": "Edit interface designs in your browser",
+        "zh": "在浏览器中编辑界面设计"
+      },
+      "summaries": {
+        "en": "Open a design file, adjust components and typography, then export selected layers as artwork or code.",
+        "zh": "打开设计文件，调整组件与文字排版，再将选中的图层导出为图片或代码。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "OpenPencil",
@@ -1095,15 +1104,19 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "editing",
+        "image",
+        "local-first"
+      ],
+      "accent_color": "#167C76",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T05:54:56.368Z",
+      "published_at": "2026-12-23T05:54:56.368Z",
       "blocked": false
     },
     {
