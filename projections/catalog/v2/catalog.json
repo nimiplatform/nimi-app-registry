@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "e4be2ec71dba0b44d00e927ba2b0099a06bf4c357bfff402349b6e7b9c865054",
+  "revision": "46166a1b347b7e3268bbb0a923edd7d740d8ac0f6d48742f531420a31984a876",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2257,10 +2257,19 @@
       "slug": "qwerty-learner",
       "publisher_id": "nimi-official",
       "display_name": "Qwerty Learner",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Qwerty Learner",
+        "zh": "Qwerty Learner"
+      },
+      "taglines": {
+        "en": "See which words slow you down.",
+        "zh": "从一次错键找到该复习的词。"
+      },
+      "summaries": {
+        "en": "Practice vocabulary at the keyboard. Type words from a built-in wordbook, check your accuracy and revisit individual mistakes in the Error Book.",
+        "zh": "边打字边记单词。从内置词库选择章节，跟着提示练习拼写，查看准确率，再到错题本复习打错的词。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Qwerty Learner",
@@ -2276,15 +2285,18 @@
         "audio.synthesize",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "research-learning",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "learning",
+        "text"
+      ],
+      "accent_color": "#5668D9",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
