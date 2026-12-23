@@ -801,6 +801,27 @@
           "path": "descriptors/io.github.nimiplatform.drawnix/0.0.5.json"
         }
       }
+    },
+    "io.github.nimiplatform.hydra": {
+      "display_name": "Hydra Video Synth",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Hydra Video Synth",
+        "url": "https://github.com/hydra-synth/hydra"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.hydra@1.5.3",
+          "path": "descriptors/io.github.nimiplatform.hydra/1.5.3.json"
+        }
+      }
     }
   }
 }
