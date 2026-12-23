@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "2e070102d08e9c2ba517c8ab9287130e48fd1defb6d3d9bf45f3aec355f2a694",
+  "revision": "af09530336e5cbbdfc54e35ac2f995ed14bf8f1a2b9d230810e16ec74258c30d",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
