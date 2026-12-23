@@ -780,6 +780,27 @@
           "path": "descriptors/io.github.nimiplatform.asbplayer/1.25.1.json"
         }
       }
+    },
+    "io.github.nimiplatform.drawnix": {
+      "display_name": "Drawnix",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Drawnix",
+        "url": "https://github.com/plait-board/drawnix"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.drawnix@0.0.5",
+          "path": "descriptors/io.github.nimiplatform.drawnix/0.0.5.json"
+        }
+      }
     }
   }
 }
