@@ -262,6 +262,13 @@ test('verifyHostedBundle enforces v2 web bundle metadata, shell_bootstrap parity
 
   // Valid v2 hosted Web bundle passes.
   verifyHostedBundle(makeZip(), product, source, release);
+  for (const value of [true, false]) {
+    verifyHostedBundle(makeZip({ cross_origin_isolation: value }), product, source, release);
+  }
+  for (const value of [null, 1, 'true', {}]) {
+    assert.throws(() => verifyHostedBundle(makeZip({ cross_origin_isolation: value }), product, source, release), /cross_origin_isolation/u);
+  }
+  assert.throws(() => verifyHostedBundle(makeZip({ crossOriginIsolation: true }), product, source, release), /unsupported fields/u);
 
   // Missing shell_bootstrap fails closed.
   const withoutBootstrap = makeBundleInfo();
