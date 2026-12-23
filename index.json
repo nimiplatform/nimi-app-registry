@@ -843,6 +843,27 @@
           "path": "descriptors/io.github.nimiplatform.magicmirror/2.38.1.json"
         }
       }
+    },
+    "io.github.nimiplatform.peri": {
+      "display_name": "Peri",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Peri",
+        "url": "https://github.com/IraSoro/peri"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.peri@2.6.8",
+          "path": "descriptors/io.github.nimiplatform.peri/2.6.8.json"
+        }
+      }
     }
   }
 }
