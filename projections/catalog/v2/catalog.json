@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "03a6f5560810636b37bb1f7945d4eafb7f54b3258e7e3c237515f97ce0aa8a76",
+  "revision": "ff9f915e7dbd4418ec0d374d41ea12128b5c5b43b23dc14be56dbad3139c0118",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -1642,10 +1642,19 @@
       "slug": "opendaw",
       "publisher_id": "nimi-official",
       "display_name": "openDAW Studio",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "openDAW Studio",
+        "zh": "openDAW 音乐工作站"
+      },
+      "taglines": {
+        "en": "From a handful of clips to a stereo mix.",
+        "zh": "把几段音频混成一首立体声作品。"
+      },
+      "summaries": {
+        "en": "Arrange audio clips on a browser timeline, adjust the mix and export a WAV. Save a project here to pick up the session later.",
+        "zh": "在浏览器的多轨时间线上编排音频，调节音量并混音导出 WAV。工程可以保存在本机，方便下次接着制作。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "openDAW Studio",
@@ -1662,15 +1671,19 @@
         "music.generate",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "audio-music",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "audio",
+        "editing",
+        "creativity"
+      ],
+      "accent_color": "#35D6C5",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
