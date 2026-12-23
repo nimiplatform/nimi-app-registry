@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "8d5417280437d184c454944ce92b63d0fa013f1b907a67becb9081b5e6603750",
+  "revision": "4754c0a361c7af23dc01f4e7a3d1e503efaad4a8474233ac2a5e087859c8b793",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2673,10 +2673,19 @@
       "slug": "storyforge",
       "publisher_id": "nimi-official",
       "display_name": "StoryForge Novel",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "StoryForge Novel",
+        "zh": "StoryForge 故事熔炉（小说工作台）"
+      },
+      "taglines": {
+        "en": "Keep the cast connected to the manuscript.",
+        "zh": "让正文里的名字连回角色档案。"
+      },
+      "summaries": {
+        "en": "Write a novel chapter by chapter. Create character profiles, link them to names in the manuscript and export a project backup that keeps those references intact.",
+        "zh": "按章节写小说，给角色建档，在正文里插入关联姓名。导出项目备份再重新导入后，仍可沿用人物引用。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "StoryForge Novel",
@@ -2692,15 +2701,20 @@
         "text.embed",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "creative-studio",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "creativity",
+        "text",
+        "editing",
+        "local-first"
+      ],
+      "accent_color": "#D77C54",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
