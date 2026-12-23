@@ -1,0 +1,22 @@
+{
+  "client_id": "nimi.stage.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "agent.local"
+  ],
+  "capability_contract_refs": [
+    "video.portrait.animate",
+    "realtime.interact",
+    "video.transform",
+    "video.upscale",
+    "image.generate",
+    "video.generate",
+    "audio.synthesize",
+    "voice.create",
+    "audio.sound_effect.generate"
+  ],
+  "stable_version": "0.1.7"
+}

@@ -1,0 +1,87 @@
+{
+  "app_id": "nimi.stage",
+  "client_id": "nimi.stage.web",
+  "version": "0.1.7",
+  "source_revision": 1,
+  "commit_sha": "7f099174250b058ff8113a9a16803939ffac50bf",
+  "release_id": 494222582,
+  "asset_id": 926670500,
+  "size": 342370,
+  "sha256": "cc37c26424662f4242f3a729afbf1fead4754b4753551c1936798bfbb4c39c18",
+  "app_access": [
+    "runtime.consume",
+    "agent.local"
+  ],
+  "capability_contract_refs": [
+    "video.portrait.animate",
+    "realtime.interact",
+    "video.transform",
+    "video.upscale",
+    "image.generate",
+    "video.generate",
+    "audio.synthesize",
+    "voice.create",
+    "audio.sound_effect.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "not-applicable",
+          "exposure": "in-app-only",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "video",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [
+        "realistic-face-manipulation",
+        "realistic-voice-replication"
+      ],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": false,
+      "sensitive_data_categories": [
+        "biometric"
+      ],
+      "telemetry": [
+        "crash-diagnostics",
+        "usage-analytics"
+      ],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
