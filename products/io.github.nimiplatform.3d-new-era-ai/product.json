@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.3d-new-era-ai",
+  "slug": "3d-new-era-ai",
+  "display_name": "3D New Era AI",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/3d-new-era-ai",
+  "repository_id": 1502544764,
+  "owner_id": 263632129,
+  "license": "MIT OR Apache-2.0",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "3D New Era AI",
+    "url": "https://github.com/3dneweraai/3d-new-era-ai"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

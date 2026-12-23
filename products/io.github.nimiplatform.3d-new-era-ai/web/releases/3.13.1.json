@@ -1,0 +1,46 @@
+{
+  "app_id": "io.github.nimiplatform.3d-new-era-ai",
+  "client_id": "io.github.nimiplatform.3d-new-era-ai.web",
+  "version": "3.13.1",
+  "source_revision": 1,
+  "commit_sha": "e5c428d1af6124ddbd820a9b126dc172e465dc5e",
+  "release_id": 494251690,
+  "asset_id": 926785380,
+  "size": 19919541,
+  "sha256": "0fbcc8382c7f1c6feb0ecb7e812c0e270488335922299cf79ac73e016a514b39",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "present",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": false,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
