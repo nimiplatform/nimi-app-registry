@@ -555,6 +555,84 @@ function schemaRootRequiringDeclaration(t) {
 
 const maintainerContext = { pullNumber: 42, actorLogin: 'registry-maintainer', actorId: 9876, finalizerPermission: 'maintain', candidateCheckPassed: true };
 
+test('first desktop finalization for a hosted Web product adds only desktop to the reviewed identity', async (t) => {
+  const { root } = repository(t);
+  const app = { ...candidate(), safety_profile: safetyProfile() };
+  const directory = `products/${app.app_id}`;
+  const productPath = `${directory}/product.json`;
+  const product = {
+    schema_version: 2, app_id: app.app_id, slug: 'example-app', display_name: app.display_name,
+    repository: app.source.repository, publisher: 'publisher', publisher_id: 'publisher', repository_id: 101, owner_id: 11,
+    distribution_modes: ['hosted-web'], visibility: 'public', origin: 'community', license: 'MIT',
+    kill_switch: { active: false, reason: null, revision: 0 },
+  };
+  const web = {
+    client_id: app.app_id + '.web', source_revision: 1,
+    app_access: app.app_access, capability_contract_refs: app.capability_contract_refs,
+    review: descriptor(app, 'a'.repeat(40)).admission.review,
+  };
+  writeJson(root, productPath, product);
+  writeJson(root, `${directory}/sources/${web.client_id}.json`, {
+    ...web, kind: 'hosted-web', status: 'active', stable_version: '1.0.0',
+  });
+  writeJson(root, `${directory}/web/releases/1.0.0.json`, {
+    ...web, app_id: app.app_id, version: '1.0.0', commit_sha: 'a'.repeat(40),
+    release_id: 10, asset_id: 20, size: 5000, sha256: 'a'.repeat(64), safety_profile: app.safety_profile,
+  });
+  writeJson(root, 'index.json', { schema_version: 1, apps: {} });
+  execFileSync(process.execPath, [path.join(projectRoot, 'scripts/project-sources.mjs'), '--write'], { cwd: root });
+  const baseSha = commit(root, 'approved hosted Web product');
+  const submission = addPublisherSubmission(root, app);
+  const dual = { ...product, distribution_modes: ['desktop', 'hosted-web'] };
+  const finalize = (nextProduct, extraPath) => {
+    git(root, 'checkout', '-q', submission.publisherHeadSha);
+    writeJson(root, productPath, nextProduct);
+    if (extraPath) writeJson(root, extraPath, product);
+    const { headSha } = addFinalization(root, submission);
+    return { root, schemaRoot, baseSha, headSha, context: maintainerContext };
+  };
+  const valid = finalize(dual);
+  const result = await validatePullRequestTransition(valid);
+  assert.equal(result.mode, 'maintainer-finalization');
+  assert.deepEqual(result.newProduct, dual);
+  await assert.rejects(validatePullRequestTransition({
+    ...valid, context: { ...maintainerContext, candidateCheckPassed: false },
+  }), /successful base-owned validate-registry/u);
+
+  for (const change of [
+    { owner_id: 12 }, { repository_id: 102 }, { slug: 'renamed' }, { visibility: 'hidden' },
+    { repository: 'https://github.com/publisher/different-app' },
+    { kill_switch: { active: false, reason: null, revision: 1 } },
+    { distribution_modes: ['desktop', 'hosted-web', 'bundled'],
+      bundled_target: { bundled_in: 'nimi-home-desktop', min_host_version: '0.4.0' } },
+  ]) {
+    await assert.rejects(validatePullRequestTransition(finalize({ ...dual, ...change })), /only add desktop/u);
+  }
+  await assert.rejects(validatePullRequestTransition(finalize(dual, 'other.json')), /unexpected paths/u);
+
+  git(root, 'checkout', '-q', baseSha);
+  writeJson(root, productPath, dual);
+  const premature = addPublisherSubmission(root, app);
+  await assert.rejects(validatePullRequestTransition({
+    ...valid, headSha: addFinalization(root, premature).headSha,
+  }), /checked publisher candidate changed unexpected paths/u);
+
+  git(root, 'checkout', '-q', baseSha);
+  const otherRepo = JSON.parse(JSON.stringify(app).replaceAll(app.source.repository, 'https://github.com/publisher/other'));
+  const mismatch = addPublisherSubmission(root, otherRepo);
+  writeJson(root, productPath, dual);
+  await assert.rejects(validatePullRequestTransition({
+    ...valid, headSha: addFinalization(root, mismatch).headSha,
+  }), /descriptor publisher differs from its product/u);
+
+  git(root, 'checkout', '-q', valid.headSha);
+  const later = addPublisherSubmission(root, nextVersion(app, '1.2.4'));
+  writeJson(root, productPath, { ...dual, distribution_modes: ['hosted-web', 'desktop'] });
+  await assert.rejects(validatePullRequestTransition({
+    ...valid, baseSha: valid.headSha, headSha: addFinalization(root, later).headSha,
+  }), /only add desktop/u);
+});
+
 test('one v1 schema admits historical undeclared descriptors next to declared ones and rejects invalid declarations', async (t) => {
   const { root } = repository(t);
   const historical = candidate();
