@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "bd47ce3d7756211048357a1bab29201a912f5e32babe9b4f1663b63b631c1a81",
+  "revision": "e4be2ec71dba0b44d00e927ba2b0099a06bf4c357bfff402349b6e7b9c865054",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2757,10 +2757,19 @@
       "slug": "trek",
       "publisher_id": "nimi-official",
       "display_name": "TREK",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "TREK",
+        "zh": "TREK"
+      },
+      "taglines": {
+        "en": "Plan the stops, pack the bag and follow the budget.",
+        "zh": "从每天去哪儿，到行李带什么、旅费花多少。"
+      },
+      "summaries": {
+        "en": "Plan daily stops, check what is packed and track trip costs in your browser. Explore the sample itinerary for Kyoto and Osaka before building your own.",
+        "zh": "按天安排停靠地点，核对行李，记录旅费。可以先试用京都和大阪的示例行程，再着手规划自己的旅行。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "TREK",
@@ -2775,15 +2784,17 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "local-first"
+      ],
+      "accent_color": "#246575",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
