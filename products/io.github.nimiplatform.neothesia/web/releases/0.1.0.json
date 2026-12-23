@@ -1,0 +1,47 @@
+{
+  "app_id": "io.github.nimiplatform.neothesia",
+  "client_id": "io.github.nimiplatform.neothesia.web",
+  "version": "0.1.0",
+  "source_revision": 1,
+  "commit_sha": "f085afe5dd0e0ff9105781cf01fe3582ea3bebe0",
+  "release_id": 494245242,
+  "asset_id": 926761292,
+  "size": 129253,
+  "sha256": "36bab70e1f97aa5dab63d4bf84dc419bd8598af03f973728a92aba0bdd556ef3",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "present",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": false,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
