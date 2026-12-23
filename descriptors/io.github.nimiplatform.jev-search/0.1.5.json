@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.jev-search@0.1.5",
+  "publisher_submission": {
+    "pull_number": 359,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.jev-search/0.1.5.json",
+    "head_sha": "072deb0e72e9b67c32a151bd6f902eb5f9a81e93"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-23T13:33:56.288Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.jev-search",
+    "display_name": "Jev Search",
+    "version": "0.1.5",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/jev-search",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "6ddbee32133009b21da4e67387d18769fb77755df0acb763e272c309ed845098"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.5",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/jev-search/rulesets/25118766",
+      "commit_sha": "bb8ece707a1196da4ba23232689b61873e0e79a5",
+      "release_id": 494444947,
+      "release_url": "https://github.com/nimiplatform/jev-search/releases/tag/v0.1.5",
+      "release_notes_url": "https://github.com/nimiplatform/jev-search/releases/tag/v0.1.5",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927515151,
+      "asset_name": "io.github.nimiplatform.jev-search-0.1.5.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/jev-search/releases/download/v0.1.5/io.github.nimiplatform.jev-search-0.1.5.candidate.json",
+      "size": 1112,
+      "sha256": "a86934ea00d7a50310422b56dff80aa44c3f2320b2b3533e800ddef42b811599"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.provide",
+      "integration.consume"
+    ],
+    "capability_contract_refs": [
+      "text.decide"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/jev-search/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 927512015,
+        "asset_name": "io.github.nimiplatform.jev-search-0.1.5-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/jev-search/releases/download/v0.1.5/io.github.nimiplatform.jev-search-0.1.5-windows-x86_64.nimiapp",
+        "size": 218097823,
+        "sha256": "76706e1b16de9f467ea91ad8de44efdb32b3a86b2643b69936056aa021a45c30",
+        "app_info": {
+          "asset_id": 927514969,
+          "asset_name": "io.github.nimiplatform.jev-search-0.1.5-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/jev-search/releases/download/v0.1.5/io.github.nimiplatform.jev-search-0.1.5-windows-x86_64.app-info.json",
+          "size": 60869,
+          "sha256": "cb7229b45ceaeaae8fcc3a0079104f1069995d7c0427051d7f486022c3084446"
+        },
+        "runtime_entry": "payload/jev-search-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/jev-search/attestations/sha256:76706e1b16de9f467ea91ad8de44efdb32b3a86b2643b69936056aa021a45c30"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "not-applicable",
+            "exposure": "in-app-only",
+            "in_product_notice": "present",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "unmoderated-shared-content"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "required",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}

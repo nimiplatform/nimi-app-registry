@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "2.18.2",
-        "size": 2398258,
+        "version": "2.18.3",
+        "size": 2402090,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -87,13 +87,13 @@
   "repository": "https://github.com/nimiplatform/prompt-optimizer",
   "native_info": {
     "desktop-universal": {
-      "version": "2.18.2",
+      "version": "2.18.3",
       "app_info": {
-        "asset_id": 878300239,
-        "asset_name": "io.github.nimiplatform.prompt-optimizer-2.18.2-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/prompt-optimizer/releases/download/v2.18.2/io.github.nimiplatform.prompt-optimizer-2.18.2-desktop-universal.app-info.json",
-        "size": 288015,
-        "sha256": "ab135f9869a1916dab5897ff9b707ed4fa3cd4990f7c93d4dcfcf192a37126fe"
+        "asset_id": 927524447,
+        "asset_name": "io.github.nimiplatform.prompt-optimizer-2.18.3-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/prompt-optimizer/releases/download/v2.18.3/io.github.nimiplatform.prompt-optimizer-2.18.3-desktop-universal.app-info.json",
+        "size": 288591,
+        "sha256": "04e513749b29cf359fdc93af7517e748c56efc740da60bf71eb82d97f4f78ea4"
       },
       "trust_tier": "first-party",
       "safety_declared": true
