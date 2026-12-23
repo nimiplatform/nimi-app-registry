@@ -677,12 +677,13 @@ export async function validatePullRequestTransition(options) {
   const descriptorPath = descriptorAdds[0].path;
   const appId = descriptorPathPattern.exec(descriptorPath)[1];
   const productPath = 'products/' + appId + '/product.json';
-  const productAddition = changes.filter(c => c.path === productPath && c.status === 'A');
-  exactChanges(changes, [
+  const productChange = changes.find(c => c.path === productPath && (c.status === 'A' || c.status === 'M'));
+  const admissionChanges = [
     { status: 'A', path: descriptorPath },
     { status: 'M', path: 'index.json' },
-    ...productAddition,
-  ], 'final pull-request projection');
+  ];
+  if (productChange) admissionChanges.push(productChange);
+  exactChanges(changes, admissionChanges, 'final pull-request projection');
 
   const parentLine = gitOutput(gitRoot, ['rev-list', '--parents', '-n', '1', headSha]).split(/\s+/u);
   if (parentLine.length !== 2) fail('maintainer finalization commit must have exactly one parent');
@@ -709,9 +710,7 @@ export async function validatePullRequestTransition(options) {
   }
   exactChanges(finalizationChanges, [
     { status: 'D', path: submissionPath },
-    { status: 'A', path: descriptorPath },
-    { status: 'M', path: 'index.json' },
-    ...productAddition,
+    ...admissionChanges,
   ], 'maintainer finalization commit');
 
   const submission = readJsonAt(gitRoot, publisherHeadSha, submissionPath, submissionPath);
@@ -722,8 +721,20 @@ export async function validatePullRequestTransition(options) {
     fail('approved descriptor candidate must exactly equal the checked publisher submission candidate');
   }
   requireSafetyProfileForNewAdmission(descriptor.candidate, policy, descriptorPath);
+  const baseIndex = readJsonAt(gitRoot, baseSha, 'index.json', 'index.json');
+  const newProduct = productChange && readJsonAt(gitRoot, headSha, productPath, productPath);
+  if (productChange?.status === 'M') {
+    const previous = readJsonAt(gitRoot, baseSha, productPath, productPath);
+    const modes = newProduct?.distribution_modes;
+    const desktop = Array.isArray(modes) ? modes.indexOf('desktop') : -1;
+    if (baseIndex.apps[appId] || !previous.distribution_modes.includes('hosted-web') ||
+        previous.distribution_modes.includes('desktop') || desktop < 0 ||
+        !sameSemanticValue(previous, { ...newProduct, distribution_modes: modes.toSpliced(desktop, 1) })) {
+      fail(`first desktop finalization may only add desktop to distribution_modes of the existing hosted Web product ${appId}`);
+    }
+  }
   const carrierTransition = validateFinalizationIndexScope(
-    readJsonAt(gitRoot, baseSha, 'index.json', 'index.json'),
+    baseIndex,
     readJsonAt(gitRoot, headSha, 'index.json', 'index.json'),
     descriptor,
     descriptorPath,
@@ -741,7 +752,7 @@ export async function validatePullRequestTransition(options) {
 
   await validateRegistryTree(root, { schemaRoot: options.schemaRoot, allowSubmissions: false });
   return Object.freeze({ mode: 'maintainer-finalization', descriptorPath, submissionPath, publisherHeadSha,
-    ...(productAddition.length ? { newProduct: readJsonAt(gitRoot, headSha, productPath, productPath) } : {}),
+    ...(newProduct ? { newProduct } : {}),
     ...(carrierTransition ? { carrierTransition } : {}),
     declaration: declarationReview(gitRoot, baseSha, descriptor.candidate) });
 }
