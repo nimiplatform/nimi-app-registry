@@ -1,6 +1,31 @@
 {
   "schema_version": 1,
   "clients": {
+    "io.github.nimiplatform.actual.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "document.ocr"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://actual.nimi.xyz",
+      "redirect_uri": "https://actual.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.actual",
+      "display_name": "Actual Budget",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.ai-pose-gallery-zh.web": {
       "kind": "web",
       "source_revision": 1,
