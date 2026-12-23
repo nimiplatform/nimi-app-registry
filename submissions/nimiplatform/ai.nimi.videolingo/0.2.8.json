@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "ai.nimi.videolingo",
+    "display_name": "VideoLingo",
+    "version": "0.2.8",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/VideoLingo",
+      "license": {
+        "spdx_expression": "Apache-2.0",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.2.8",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/VideoLingo/rulesets/25119761",
+      "commit_sha": "1407f9159bedd461473c8b6f535596bb02cc71c6",
+      "release_id": 494446509,
+      "release_url": "https://github.com/nimiplatform/VideoLingo/releases/tag/v0.2.8",
+      "release_notes_url": "https://github.com/nimiplatform/VideoLingo/releases/tag/v0.2.8",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927522509,
+      "asset_name": "ai.nimi.videolingo-0.2.8.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/VideoLingo/releases/download/v0.2.8/ai.nimi.videolingo-0.2.8.candidate.json",
+      "size": 2006,
+      "sha256": "c76b90411163454727f6f8abe7d2a57c4c25275b56a0b08f81d186e888665a35"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel"
+    ],
+    "capability_contract_refs": [
+      "audio.transcribe",
+      "text.generate",
+      "text.annotate",
+      "audio.separate",
+      "audio.synthesize",
+      "voice.create"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_media",
+        "private_prompts_and_transcripts"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "media",
+        "tunnel"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/VideoLingo/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart VideoLingo from Nimi after checking the reported error, PC tunnel status, and AI model bindings. Interrupted jobs are not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 927518126,
+        "asset_name": "ai.nimi.videolingo-0.2.8-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/VideoLingo/releases/download/v0.2.8/ai.nimi.videolingo-0.2.8-macos-aarch64.nimiapp",
+        "size": 316611789,
+        "sha256": "6e00f2fc1b31b5032bef08331ae2a2999741a44b403e87112445a9ea0e0bf8ac",
+        "app_info": {
+          "asset_id": 927522157,
+          "asset_name": "ai.nimi.videolingo-0.2.8-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/VideoLingo/releases/download/v0.2.8/ai.nimi.videolingo-0.2.8-macos-aarch64.app-info.json",
+          "size": 307018,
+          "sha256": "f141f87a87429e1b1af58efeb0619c60363c283a54ef109776d68915e19b2367"
+        },
+        "runtime_entry": "payload/videolingo-shell.app/Contents/MacOS/videolingo-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/VideoLingo/attestations/sha256:6e00f2fc1b31b5032bef08331ae2a2999741a44b403e87112445a9ea0e0bf8ac"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 927521194,
+        "asset_name": "ai.nimi.videolingo-0.2.8-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/VideoLingo/releases/download/v0.2.8/ai.nimi.videolingo-0.2.8-windows-x86_64.nimiapp",
+        "size": 388732554,
+        "sha256": "0bbaf497ca561c1f92d36fddc4d9f11007b83141e9dfbe82bf89d1fce75e4b8a",
+        "app_info": {
+          "asset_id": 927522337,
+          "asset_name": "ai.nimi.videolingo-0.2.8-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/VideoLingo/releases/download/v0.2.8/ai.nimi.videolingo-0.2.8-windows-x86_64.app-info.json",
+          "size": 307019,
+          "sha256": "c684689441a00bfdce50002b5ad6e19212ec099d1a4f7614233dd1827ed3343d"
+        },
+        "runtime_entry": "payload/videolingo-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/VideoLingo/attestations/sha256:0bbaf497ca561c1f92d36fddc4d9f11007b83141e9dfbe82bf89d1fce75e4b8a"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "video",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [
+          "realistic-voice-replication"
+        ],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
