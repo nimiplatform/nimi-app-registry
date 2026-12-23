@@ -1,4 +1,4 @@
-import { validatePublishedAppInfo, validateSharedTargetAppInfo } from './app-info-validation.mjs';
+import { validatePublishedAppInfo, validateSharedTargetAppInfo, validateV2CrossOriginIsolation } from './app-info-validation.mjs';
 import { isUtf8 } from 'node:buffer';
 import childProcess from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -1087,6 +1087,7 @@ function validateNimiAppArchiveEntries(entries, candidate, target, sourceLicense
   if (!sameValue(declaration.app_access || [], candidate.app_access)) fail(`${label} App Access declaration does not match the candidate`);
   if (!Buffer.isBuffer(infoBytes) || !entries.get('app-info.json').bytes.equals(infoBytes)) fail(`${label} App info sidecar differs from archive`);
   const info = validatePublishedAppInfo(infoBytes, candidate, target);
+  validateV2CrossOriginIsolation(declaration.cross_origin_isolation, info.carriers, `${label} nimi.app.yaml`);
   const { accepts_pc_work_handoff: acceptsHandoff = false } = declaration;
   if (acceptsHandoff !== (info.accepts_pc_work_handoff === true)) {
     fail(`${label} App info differs from declaration accepts_pc_work_handoff`);
@@ -1100,7 +1101,7 @@ function validateNimiAppArchiveEntries(entries, candidate, target, sourceLicense
   if (!sameValue(normalizeStoragePolicy(declaration.storage_policy), normalizeStoragePolicy(info.storage_policy))) {
     fail(`${label} App info differs from declaration storage_policy`);
   }
-  for (const field of ['display_name', 'carriers', 'surface_tone', 'access_mode', 'ai_slots', 'capability_contract_refs', 'remote_access', 'safety_profile']) {
+  for (const field of ['display_name', 'carriers', 'surface_tone', 'access_mode', 'embodiment_formats', 'ai_slots', 'capability_contract_refs', 'remote_access', 'safety_profile']) {
     if (!sameValue(declaration[field], info[field])) fail(`${label} App info differs from declaration ${field}`);
   }
   const archivedLicenseSha = createHash('sha256').update(entries.get('LICENSE').bytes).digest('hex');
