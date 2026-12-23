@@ -1,0 +1,154 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.qwerty-learner",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-qwerty-learner-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/qwerty-learner/rulesets/30294520",
+    "commit_sha": "b4a4a689f9ab11121eca609d7de01d4aa1f64eec",
+    "release_id": 494106268,
+    "release_url": "https://github.com/nimiplatform/qwerty-learner/releases/tag/storefront-qwerty-learner-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926184616,
+    "asset_name": "io.github.nimiplatform.qwerty-learner-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/qwerty-learner/releases/download/storefront-qwerty-learner-v1/io.github.nimiplatform.qwerty-learner-storefront-1.json",
+    "size": 5707,
+    "sha256": "60432ee9bb572e3fc7040e78bc9fd05fedf34029e6ff7004d00d5fdb64817b6c",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/qwerty-learner/attestations/sha256:60432ee9bb572e3fc7040e78bc9fd05fedf34029e6ff7004d00d5fdb64817b6c"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926184757,
+    "asset_name": "io.github.nimiplatform.qwerty-learner-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/qwerty-learner/releases/download/storefront-qwerty-learner-v1/io.github.nimiplatform.qwerty-learner-storefront-1-media.zip",
+    "size": 621148,
+    "sha256": "e1adf77330f13aa8f6ac2ee05541c616e148fe6e76c04ce13bfbc156709f50c6",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/qwerty-learner/attestations/sha256:e1adf77330f13aa8f6ac2ee05541c616e148fe6e76c04ce13bfbc156709f50c6"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "research-learning",
+    "secondary_genres": [],
+    "tag_ids": [
+      "learning",
+      "text"
+    ],
+    "brand": {
+      "accent_color": "#5668D9",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Qwerty Learner",
+        "tagline": "See which words slow you down.",
+        "summary": "Practice vocabulary at the keyboard. Type words from a built-in wordbook, check your accuracy and revisit individual mistakes in the Error Book.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "Qwerty Learner",
+        "tagline": "从一次错键找到该复习的词。",
+        "summary": "边打字边记单词。从内置词库选择章节，跟着提示练习拼写，查看准确率，再到错题本复习打错的词。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 71968,
+          "sha256": "ec24c0c2d98d9fb072d637a27d79a4c621551b3e2259896fa60cec1b45a52a16"
+        },
+        "alt": {
+          "en": "Qwerty Learner",
+          "zh": "Qwerty Learner"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 418847,
+          "sha256": "fd4d9b0232dfc9f3c5c3cb1a9f35392c939351bae0957c03067852d04fc48c9e"
+        },
+        "alt": {
+          "en": "Qwerty Learner beside rows of white and blue letter keys.",
+          "zh": "Qwerty Learner 字标旁排列着蓝白色字母键。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 418847,
+          "sha256": "fd4d9b0232dfc9f3c5c3cb1a9f35392c939351bae0957c03067852d04fc48c9e"
+        },
+        "alt": {
+          "en": "Qwerty Learner beside rows of white and blue letter keys.",
+          "zh": "Qwerty Learner 字标旁排列着蓝白色字母键。"
+        }
+      },
+      "showcase": [
+        {
+          "id": "type",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 66750,
+            "sha256": "32a0dfb95f318832a8b204af8ec923a9e73cb5e2e258738d7b0aa6b9699c650d"
+          },
+          "title": {
+            "en": "Practice a word",
+            "zh": "跟着提示拼写"
+          },
+          "caption": {
+            "en": "Type “discourage” in the sample CET-4 session. The counters update as you work through the chapter.",
+            "zh": "在四级词库示例中练习 discourage，随时查看本章输入速度和准确率。"
+          },
+          "alt": {
+            "en": "The word discourage, its phonetic spelling and Chinese meanings above the practice statistics.",
+            "zh": "练习页显示 discourage、音标和中文释义，下方是输入统计。"
+          }
+        },
+        {
+          "id": "errors",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 62713,
+            "sha256": "620b615bfd24ca1504b2cd260060400b5e4a76e1a48b2948f98412eda57b88de"
+          },
+          "title": {
+            "en": "Review a mistake",
+            "zh": "查看错词记录"
+          },
+          "caption": {
+            "en": "The sample record for “cancel” shows two attempts, one correct and one incorrect.",
+            "zh": "示例中 cancel 共练习两次，一次正确，一次出错。"
+          },
+          "alt": {
+            "en": "The Error Book entry for cancel shows its meaning and attempt counts.",
+            "zh": "错题本中的 cancel 详情卡，列有释义和练习次数。"
+          }
+        }
+      ]
+    }
+  }
+}
