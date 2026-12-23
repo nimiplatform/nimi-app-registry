@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.opendaw",
+  "slug": "opendaw",
+  "display_name": "openDAW Studio",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/openDAW",
+  "repository_id": 1501589159,
+  "owner_id": 263632129,
+  "license": "AGPL-3.0-or-later",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "openDAW Studio",
+    "url": "https://github.com/andremichelle/openDAW"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
