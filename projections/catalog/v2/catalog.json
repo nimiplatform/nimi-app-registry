@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "0a436ba75244c913b30c7ad2fb7672947d7c075da1e652f13ac73379ea0ef8f0",
+  "revision": "422873396608e79185eb16353a13e3a27d5f6c7381d27d48b8b7e3a9fae5a545",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -694,10 +694,19 @@
       "slug": "hydra",
       "publisher_id": "nimi-official",
       "display_name": "Hydra Video Synth",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Hydra Video Synth",
+        "zh": "Hydra 视频合成器"
+      },
+      "taglines": {
+        "en": "Write a few lines and watch the pattern move",
+        "zh": "写几行代码，让图案动起来"
+      },
+      "summaries": {
+        "en": "Code moving visuals over a live WebGL canvas. Combine waves, noise and geometric shapes, then run the sketch again to see what each change does.",
+        "zh": "在 WebGL 画布上用代码制作动态影像。组合波纹、噪声和几何图形，修改参数后重新运行，观察画面的变化。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Hydra Video Synth",
@@ -712,15 +721,21 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "video-media",
+      "secondary_genres": [
+        "creative-studio"
+      ],
+      "tag_ids": [
+        "video",
+        "creativity",
+        "editing"
+      ],
+      "accent_color": "#9967EF",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
