@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "2228a395af2c1d1a8cdaf76097ed07f8fcbc2e7440f7523007dad7c0b3ae30e8",
+  "revision": "1f39375d36d606bb9cee6e6f392a47b95264e76519ab3bb1092566d7b9384003",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -1755,6 +1755,42 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:41:36.467Z",
       "published_at": "2026-12-14T18:41:36.467Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.parchment",
+      "slug": "parchment",
+      "publisher_id": "nimi-official",
+      "display_name": "Parchment",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Parchment",
+        "url": "https://github.com/curiousdannii/parchment"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.synthesize",
+        "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
