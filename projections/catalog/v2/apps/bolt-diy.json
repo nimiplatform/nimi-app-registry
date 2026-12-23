@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "1.0.4",
-        "size": 7391345,
+        "version": "1.0.5",
+        "size": 7394811,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -81,13 +81,13 @@
   "repository": "https://github.com/nimiplatform/bolt.diy",
   "native_info": {
     "desktop-universal": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "app_info": {
-        "asset_id": 877909152,
-        "asset_name": "io.github.nimiplatform.bolt-diy-1.0.4-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/bolt.diy/releases/download/v1.0.4/io.github.nimiplatform.bolt-diy-1.0.4-desktop-universal.app-info.json",
-        "size": 34415,
-        "sha256": "74f968dbbd363781b886cea380ea7beb34d0201e60d291f57348bdcfe58e8f6b"
+        "asset_id": 927502026,
+        "asset_name": "io.github.nimiplatform.bolt-diy-1.0.5-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/bolt.diy/releases/download/v1.0.5/io.github.nimiplatform.bolt-diy-1.0.5-desktop-universal.app-info.json",
+        "size": 34710,
+        "sha256": "86cd256772791a5a634434c9b099924275a9f7fc8ca2c5d87c79cd5c01b16181"
       },
       "trust_tier": "first-party",
       "safety_declared": true

@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "0.1.1",
-        "size": 1194305,
+        "version": "0.1.2",
+        "size": 1239467,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -83,13 +83,13 @@
   "repository": "https://github.com/nimiplatform/screenshot-to-code",
   "native_info": {
     "desktop-universal": {
-      "version": "0.1.1",
+      "version": "0.1.2",
       "app_info": {
-        "asset_id": 876701926,
-        "asset_name": "io.github.nimiplatform.screenshot-to-code-0.1.1-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/screenshot-to-code/releases/download/v0.1.1/io.github.nimiplatform.screenshot-to-code-0.1.1-desktop-universal.app-info.json",
-        "size": 38460,
-        "sha256": "dc3c88c3830fb53e2f6abac049bd4269ca1c5da9393f159e070481fb3ca46d4e"
+        "asset_id": 927501552,
+        "asset_name": "io.github.nimiplatform.screenshot-to-code-0.1.2-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/screenshot-to-code/releases/download/v0.1.2/io.github.nimiplatform.screenshot-to-code-0.1.2-desktop-universal.app-info.json",
+        "size": 38646,
+        "sha256": "e01cccb62f36109308acc54a9b130c77efc2f6a373143bde536a8c6c26592f87"
       },
       "trust_tier": "first-party",
       "safety_declared": true
