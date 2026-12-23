@@ -102,7 +102,7 @@
     }
   },
   "web_info": {
-    "version": "2.3.0",
+    "version": "2.3.1",
     "safety_profile": {
       "ai": {
         "direct_interaction": true,
