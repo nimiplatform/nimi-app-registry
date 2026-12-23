@@ -98,8 +98,8 @@
       },
       "latest_admitted_release_by_target": {
         "desktop-universal": {
-          "descriptor_id": "nimi.odd-bureau@0.1.6",
-          "path": "descriptors/nimi.odd-bureau/0.1.6.json"
+          "descriptor_id": "nimi.odd-bureau@0.1.7",
+          "path": "descriptors/nimi.odd-bureau/0.1.7.json"
         }
       }
     },
@@ -182,8 +182,8 @@
       },
       "latest_admitted_release_by_target": {
         "desktop-universal": {
-          "descriptor_id": "io.github.nimiplatform.opencut@0.1.0",
-          "path": "descriptors/io.github.nimiplatform.opencut/0.1.0.json"
+          "descriptor_id": "io.github.nimiplatform.opencut@0.1.1",
+          "path": "descriptors/io.github.nimiplatform.opencut/0.1.1.json"
         }
       }
     },
@@ -220,8 +220,8 @@
       },
       "latest_admitted_release_by_target": {
         "desktop-universal": {
-          "descriptor_id": "nimi.storybook@0.1.13",
-          "path": "descriptors/nimi.storybook/0.1.13.json"
+          "descriptor_id": "nimi.storybook@0.1.14",
+          "path": "descriptors/nimi.storybook/0.1.14.json"
         }
       }
     },
@@ -262,8 +262,8 @@
       },
       "latest_admitted_release_by_target": {
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.jev-ultrafast@0.1.4",
-          "path": "descriptors/io.github.nimiplatform.jev-ultrafast/0.1.4.json"
+          "descriptor_id": "io.github.nimiplatform.jev-ultrafast@0.1.5",
+          "path": "descriptors/io.github.nimiplatform.jev-ultrafast/0.1.5.json"
         }
       }
     },
@@ -308,8 +308,8 @@
       },
       "latest_admitted_release_by_target": {
         "windows-x86_64": {
-          "descriptor_id": "ai.nimi.openwhispr@1.12.8",
-          "path": "descriptors/ai.nimi.openwhispr/1.12.8.json"
+          "descriptor_id": "ai.nimi.openwhispr@1.12.9",
+          "path": "descriptors/ai.nimi.openwhispr/1.12.9.json"
         }
       }
     },
@@ -375,12 +375,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "nimi.parentos@0.1.13",
-          "path": "descriptors/nimi.parentos/0.1.13.json"
+          "descriptor_id": "nimi.parentos@0.1.14",
+          "path": "descriptors/nimi.parentos/0.1.14.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "nimi.parentos@0.1.13",
-          "path": "descriptors/nimi.parentos/0.1.13.json"
+          "descriptor_id": "nimi.parentos@0.1.14",
+          "path": "descriptors/nimi.parentos/0.1.14.json"
         }
       }
     },
@@ -425,8 +425,8 @@
       },
       "latest_admitted_release_by_target": {
         "windows-x86_64": {
-          "descriptor_id": "nimiplatform.voicestudio@0.5.11",
-          "path": "descriptors/nimiplatform.voicestudio/0.5.11.json"
+          "descriptor_id": "nimiplatform.voicestudio@0.5.12",
+          "path": "descriptors/nimiplatform.voicestudio/0.5.12.json"
         }
       }
     },
@@ -694,6 +694,27 @@
         "windows-x86_64": {
           "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.5",
           "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.5.json"
+        }
+      }
+    },
+    "io.github.nimiplatform.circuitjs1": {
+      "display_name": "CircuitJS1",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "CircuitJS1",
+        "url": "https://github.com/pfalstad/circuitjs1"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.circuitjs1@5.0.7",
+          "path": "descriptors/io.github.nimiplatform.circuitjs1/5.0.7.json"
         }
       }
     }
