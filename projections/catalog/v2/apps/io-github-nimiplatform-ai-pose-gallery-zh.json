@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "windows-x86_64": {
-        "version": "2.0.2",
-        "size": 1350244553,
+        "version": "2.0.3",
+        "size": 1350436781,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -80,13 +80,13 @@
   "repository": "https://github.com/nimiplatform/ai-pose-gallery-zh",
   "native_info": {
     "windows-x86_64": {
-      "version": "2.0.2",
+      "version": "2.0.3",
       "app_info": {
-        "asset_id": 880432987,
-        "asset_name": "io.github.nimiplatform.ai-pose-gallery-zh-2.0.2-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/download/v2.0.2/io.github.nimiplatform.ai-pose-gallery-zh-2.0.2-windows-x86_64.app-info.json",
-        "size": 13575,
-        "sha256": "9a5fbf4c5e33272538f5f3135fa03caf50269cd000e9f41f8af2814542b9dc8a"
+        "asset_id": 927536840,
+        "asset_name": "io.github.nimiplatform.ai-pose-gallery-zh-2.0.3-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/ai-pose-gallery-zh/releases/download/v2.0.3/io.github.nimiplatform.ai-pose-gallery-zh-2.0.3-windows-x86_64.app-info.json",
+        "size": 13732,
+        "sha256": "f866da147db25dc6bd0fcd3430ff6fa5c55ee8a6fd61bb96bd47db84fa559e98"
       },
       "trust_tier": "first-party",
       "safety_declared": true

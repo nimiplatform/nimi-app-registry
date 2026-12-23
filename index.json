@@ -617,8 +617,8 @@
       },
       "latest_admitted_release_by_target": {
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.ai-pose-gallery-zh@2.0.2",
-          "path": "descriptors/io.github.nimiplatform.ai-pose-gallery-zh/2.0.2.json"
+          "descriptor_id": "io.github.nimiplatform.ai-pose-gallery-zh@2.0.3",
+          "path": "descriptors/io.github.nimiplatform.ai-pose-gallery-zh/2.0.3.json"
         }
       }
     },
