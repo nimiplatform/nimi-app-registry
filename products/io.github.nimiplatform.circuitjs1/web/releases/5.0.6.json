@@ -1,0 +1,46 @@
+{
+  "app_id": "io.github.nimiplatform.circuitjs1",
+  "client_id": "io.github.nimiplatform.circuitjs1.web",
+  "version": "5.0.6",
+  "source_revision": 1,
+  "commit_sha": "52909fcf7811463d0794f5a62b9073501620eabf",
+  "release_id": 494034578,
+  "asset_id": 925867553,
+  "size": 1117022,
+  "sha256": "cf03ab2d94cbe4ce6fb81637e372272d9fa657a22399d918e2281ab1e17f8a75",
+  "app_access": [
+    "runtime.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": false,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.circuitjs1",
+  "slug": "circuitjs1",
+  "display_name": "CircuitJS1",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/circuitjs1",
+  "repository_id": 1501824529,
+  "owner_id": 263632129,
+  "license": "GPL-2.0-or-later",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "CircuitJS1",
+    "url": "https://github.com/pfalstad/circuitjs1"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
