@@ -822,6 +822,27 @@
           "path": "descriptors/io.github.nimiplatform.hydra/1.5.3.json"
         }
       }
+    },
+    "io.github.nimiplatform.magicmirror": {
+      "display_name": "MagicMirror²",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "MagicMirror²",
+        "url": "https://github.com/MagicMirrorOrg/MagicMirror"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.magicmirror@2.38.1",
+          "path": "descriptors/io.github.nimiplatform.magicmirror/2.38.1.json"
+        }
+      }
     }
   }
 }
