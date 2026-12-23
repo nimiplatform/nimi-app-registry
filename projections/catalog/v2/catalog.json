@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "a919e7785a7fab1d1937e14546d04e227fa095e99341c3aa9552f815d688b135",
+  "revision": "81af13f7debeacf63e0f417f2d568154c03c5fe48b182b8206a9cec4087c1520",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2483,6 +2483,41 @@
       "active_revision": 2,
       "updated_at": "2026-12-14T18:33:33.287Z",
       "published_at": "2026-12-14T18:33:33.287Z",
+      "blocked": false
+    },
+    {
+      "app_id": "storyforge.novel",
+      "slug": "storyforge",
+      "publisher_id": "nimi-official",
+      "display_name": "StoryForge Novel",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "StoryForge Novel",
+        "url": "https://github.com/yuanbw2025/storyforge"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
