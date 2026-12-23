@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "5ebcef576c53a3f067f16a2cd3639c05b36a671b52b44174169de81122defe22",
+  "revision": "8241d8a22bef00a2d66333b16431506ad1fa3399330f04b97d491fa62dd9e0e5",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -82,6 +82,41 @@
         "text.embed",
         "text.generate",
         "text.rerank"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.asbplayer",
+      "slug": "asbplayer",
+      "publisher_id": "nimi-official",
+      "display_name": "asbplayer",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "asbplayer",
+        "url": "https://github.com/asbplayer/asbplayer"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.transcribe",
+        "text.generate"
       ],
       "primary_genre": null,
       "secondary_genres": [],
