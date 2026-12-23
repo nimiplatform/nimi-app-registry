@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.opencut",
+    "display_name": "OpenCut",
+    "version": "0.1.1",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/OpenCut",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "05ab02fd3151198e3c0a698a3b7abfa6149c7bec26230f47c80c4dc5b6dc263f"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/OpenCut/rulesets/29462450",
+      "commit_sha": "f570fc443f1ae4a4204f4e9924ff5c645525fff0",
+      "release_id": 494440156,
+      "release_url": "https://github.com/nimiplatform/OpenCut/releases/tag/v0.1.1",
+      "release_notes_url": "https://github.com/nimiplatform/OpenCut/releases/tag/v0.1.1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927491722,
+      "asset_name": "io.github.nimiplatform.opencut-0.1.1.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/OpenCut/releases/download/v0.1.1/io.github.nimiplatform.opencut-0.1.1.candidate.json",
+      "size": 1015,
+      "sha256": "183d5493e9795cff4510bf2889bc10732f654ca6bd2cc890a8f0727f91c44aa4"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "audio.transcribe"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927491477,
+        "asset_name": "io.github.nimiplatform.opencut-0.1.1-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/OpenCut/releases/download/v0.1.1/io.github.nimiplatform.opencut-0.1.1-desktop-universal.nimiapp",
+        "size": 5220637,
+        "sha256": "a787615d36d3f05f8ea9fc6ce47689b94ba8b9cd7a0a25a280c871168cc3532a",
+        "app_info": {
+          "asset_id": 927491628,
+          "asset_name": "io.github.nimiplatform.opencut-0.1.1-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/OpenCut/releases/download/v0.1.1/io.github.nimiplatform.opencut-0.1.1-desktop-universal.app-info.json",
+          "size": 17127,
+          "sha256": "ca85ec52f9c6a3c429a3179818b2ae87d4bcf89543a55e0700bd13cee0069ced"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/OpenCut/attestations/sha256:a787615d36d3f05f8ea9fc6ce47689b94ba8b9cd7a0a25a280c871168cc3532a"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
