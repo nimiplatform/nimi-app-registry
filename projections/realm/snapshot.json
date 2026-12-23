@@ -125,6 +125,32 @@
       "display_name": "Calino",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.cboard.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "audio.synthesize",
+        "image.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://cboard.nimi.xyz",
+      "redirect_uri": "https://cboard.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.cboard",
+      "display_name": "Cboard AAC",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.chatbox.web": {
       "kind": "web",
       "source_revision": 1,
@@ -148,6 +174,30 @@
       "redirect_uri": "https://chatbox.nimi.xyz/",
       "app_id": "io.github.nimiplatform.chatbox",
       "display_name": "Chatbox",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.circuitjs1.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://circuitjs1.nimi.xyz",
+      "redirect_uri": "https://circuitjs1.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.circuitjs1",
+      "display_name": "CircuitJS1",
       "publisher": "nimiplatform"
     },
     "io.github.nimiplatform.data-formulator.web": {
@@ -231,6 +281,56 @@
       "display_name": "Drawnix",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.gdevelop.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "image.generate",
+        "audio.sound_effect.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://gdevelop.nimi.xyz",
+      "redirect_uri": "https://gdevelop.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.gdevelop",
+      "display_name": "GDevelop",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.hydra.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://hydra.nimi.xyz",
+      "redirect_uri": "https://hydra.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.hydra",
+      "display_name": "Hydra Video Synth",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.jev-search.web": {
       "kind": "web",
       "source_revision": 1,
@@ -282,6 +382,55 @@
       "redirect_uri": "https://jev-ultrafast.nimi.xyz/",
       "app_id": "io.github.nimiplatform.jev-ultrafast",
       "display_name": "Jev Ultrafast",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.magicmirror.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "audio.synthesize"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://magicmirror.nimi.xyz",
+      "redirect_uri": "https://magicmirror.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.magicmirror",
+      "display_name": "MagicMirror²",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.molstar.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://molstar.nimi.xyz",
+      "redirect_uri": "https://molstar.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.molstar",
+      "display_name": "Mol* 3D Molecular Workbench",
       "publisher": "nimiplatform"
     },
     "io.github.nimiplatform.next-ai-draw-io.web": {
@@ -446,6 +595,32 @@
       "display_name": "OpenCut",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.opendaw.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "music.generate",
+        "audio.separate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://opendaw.nimi.xyz",
+      "redirect_uri": "https://opendaw.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.opendaw",
+      "display_name": "openDAW Studio",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.paperless-ai.web": {
       "kind": "web",
       "source_revision": 1,
@@ -472,6 +647,56 @@
       "redirect_uri": "https://paperless-ai.nimi.xyz/",
       "app_id": "io.github.nimiplatform.paperless-ai",
       "display_name": "Paperless-AI",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.parchment.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "image.generate",
+        "audio.synthesize"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://parchment.nimi.xyz",
+      "redirect_uri": "https://parchment.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.parchment",
+      "display_name": "Parchment",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.peri.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://peri.nimi.xyz",
+      "redirect_uri": "https://peri.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.peri",
+      "display_name": "Peri",
       "publisher": "nimiplatform"
     },
     "io.github.nimiplatform.presenton.web": {
@@ -527,6 +752,32 @@
       "display_name": "Prompt Optimizer",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.qwerty-learner.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume",
+        "integration.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "audio.synthesize"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://qwerty-learner.nimi.xyz",
+      "redirect_uri": "https://qwerty-learner.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.qwerty-learner",
+      "display_name": "Qwerty Learner",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.screenshot-to-code.web": {
       "kind": "web",
       "source_revision": 1,
@@ -551,6 +802,30 @@
       "redirect_uri": "https://screenshot-to-code.nimi.xyz/",
       "app_id": "io.github.nimiplatform.screenshot-to-code",
       "display_name": "Screenshot to Code",
+      "publisher": "nimiplatform"
+    },
+    "io.github.nimiplatform.trek.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://trek.nimi.xyz",
+      "redirect_uri": "https://trek.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.trek",
+      "display_name": "TREK",
       "publisher": "nimiplatform"
     },
     "moneyprinterturbo.studio.web": {
@@ -584,6 +859,31 @@
       "redirect_uri": "https://moneyprinterturbo.nimi.xyz/",
       "app_id": "moneyprinterturbo.studio",
       "display_name": "MoneyPrinterTurbo",
+      "publisher": "nimiplatform"
+    },
+    "nimi.community.youth-fantasy-engine.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "text.embed"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://youth-fantasy-engine.nimi.xyz",
+      "redirect_uri": "https://youth-fantasy-engine.nimi.xyz/",
+      "app_id": "nimi.community.youth-fantasy-engine",
+      "display_name": "Youth Fantasy Engine",
       "publisher": "nimiplatform"
     },
     "nimi.inscape.web": {
@@ -900,6 +1200,31 @@
       "redirect_uri": "https://sillytavern.nimi.xyz/",
       "app_id": "org.nimiplatform.sillytavern",
       "display_name": "SillyTavern",
+      "publisher": "nimiplatform"
+    },
+    "storyforge.novel.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "text.embed"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://storyforge.nimi.xyz",
+      "redirect_uri": "https://storyforge.nimi.xyz/",
+      "app_id": "storyforge.novel",
+      "display_name": "StoryForge Novel",
       "publisher": "nimiplatform"
     }
   }

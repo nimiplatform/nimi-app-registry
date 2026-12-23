@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "6e4744c7b9dbef03efbf709181cb5869755974931b10dfe3e9ba341434fc622c",
+  "revision": "81af13f7debeacf63e0f417f2d568154c03c5fe48b182b8206a9cec4087c1520",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -222,6 +222,42 @@
       "blocked": false
     },
     {
+      "app_id": "io.github.nimiplatform.cboard",
+      "slug": "cboard",
+      "publisher_id": "nimi-official",
+      "display_name": "Cboard AAC",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Cboard AAC",
+        "url": "https://github.com/cboard-org/cboard"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.synthesize",
+        "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
       "app_id": "io.github.nimiplatform.chatbox",
       "slug": "chatbox",
       "publisher_id": "nimi-official",
@@ -276,6 +312,40 @@
       "active_revision": 2,
       "updated_at": "2026-12-14T19:05:06.625Z",
       "published_at": "2026-12-14T19:05:06.625Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.circuitjs1",
+      "slug": "circuitjs1",
+      "publisher_id": "nimi-official",
+      "display_name": "CircuitJS1",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "CircuitJS1",
+        "url": "https://github.com/pfalstad/circuitjs1"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
@@ -487,6 +557,76 @@
       "pc_target_releases": {},
       "capabilities": [
         "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.gdevelop",
+      "slug": "gdevelop",
+      "publisher_id": "nimi-official",
+      "display_name": "GDevelop",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "GDevelop",
+        "url": "https://github.com/4ian/GDevelop"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.sound_effect.generate",
+        "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.hydra",
+      "slug": "hydra",
+      "publisher_id": "nimi-official",
+      "display_name": "Hydra Video Synth",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Hydra Video Synth",
+        "url": "https://github.com/hydra-synth/hydra"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
         "text.generate"
       ],
       "primary_genre": null,
@@ -729,6 +869,41 @@
       "blocked": false
     },
     {
+      "app_id": "io.github.nimiplatform.magicmirror",
+      "slug": "magicmirror",
+      "publisher_id": "nimi-official",
+      "display_name": "MagicMirror²",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "MagicMirror²",
+        "url": "https://github.com/MagicMirrorOrg/MagicMirror"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.synthesize",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
       "app_id": "io.github.nimiplatform.meetily",
       "slug": "meetily",
       "publisher_id": "nimi-official",
@@ -792,6 +967,40 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:36:33.791Z",
       "published_at": "2026-12-14T18:36:33.791Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.molstar",
+      "slug": "molstar",
+      "publisher_id": "nimi-official",
+      "display_name": "Mol* 3D Molecular Workbench",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Mol* 3D Molecular Workbench",
+        "url": "https://github.com/molstar/molstar"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
@@ -1320,6 +1529,42 @@
       "blocked": false
     },
     {
+      "app_id": "io.github.nimiplatform.opendaw",
+      "slug": "opendaw",
+      "publisher_id": "nimi-official",
+      "display_name": "openDAW Studio",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "openDAW Studio",
+        "url": "https://github.com/andremichelle/openDAW"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.separate",
+        "music.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
       "app_id": "openmontage.studio",
       "slug": "openmontage",
       "publisher_id": "nimi-official",
@@ -1583,6 +1828,42 @@
       "blocked": false
     },
     {
+      "app_id": "io.github.nimiplatform.parchment",
+      "slug": "parchment",
+      "publisher_id": "nimi-official",
+      "display_name": "Parchment",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Parchment",
+        "url": "https://github.com/curiousdannii/parchment"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.synthesize",
+        "image.generate",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
       "app_id": "nimi.parentos",
       "slug": "parentos",
       "publisher_id": "nimi-official",
@@ -1644,6 +1925,40 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:29:25.266Z",
       "published_at": "2026-12-14T18:29:25.266Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.peri",
+      "slug": "peri",
+      "publisher_id": "nimi-official",
+      "display_name": "Peri",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Peri",
+        "url": "https://github.com/IraSoro/peri"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
@@ -1776,6 +2091,41 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:42:52.843Z",
       "published_at": "2026-12-14T18:42:52.843Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.qwerty-learner",
+      "slug": "qwerty-learner",
+      "publisher_id": "nimi-official",
+      "display_name": "Qwerty Learner",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Qwerty Learner",
+        "url": "https://github.com/RealKai42/qwerty-learner"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "audio.synthesize",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
@@ -2136,6 +2486,41 @@
       "blocked": false
     },
     {
+      "app_id": "storyforge.novel",
+      "slug": "storyforge",
+      "publisher_id": "nimi-official",
+      "display_name": "StoryForge Novel",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "StoryForge Novel",
+        "url": "https://github.com/yuanbw2025/storyforge"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
       "app_id": "io.github.nimiplatform.toonflow-app",
       "slug": "toonflow-app",
       "publisher_id": "nimi-official",
@@ -2209,6 +2594,40 @@
       "blocked": false
     },
     {
+      "app_id": "io.github.nimiplatform.trek",
+      "slug": "trek",
+      "publisher_id": "nimi-official",
+      "display_name": "TREK",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "TREK",
+        "url": "https://github.com/liketrek/TREK"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
       "app_id": "nimiplatform.voicestudio",
       "slug": "voicestudio",
       "publisher_id": "nimi-official",
@@ -2269,6 +2688,41 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:08:57.740Z",
       "published_at": "2026-12-14T19:08:57.740Z",
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.community.youth-fantasy-engine",
+      "slug": "youth-fantasy-engine",
+      "publisher_id": "nimi-official",
+      "display_name": "Youth Fantasy Engine",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Youth Fantasy Engine",
+        "url": "https://github.com/tgxy2026/youth-fantasy-engine"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
