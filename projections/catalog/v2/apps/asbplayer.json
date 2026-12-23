@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "1.25.1",
-        "size": 3652846,
+        "version": "1.25.2",
+        "size": 3652547,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -85,13 +85,13 @@
   "repository": "https://github.com/nimiplatform/asbplayer",
   "native_info": {
     "desktop-universal": {
-      "version": "1.25.1",
+      "version": "1.25.2",
       "app_info": {
-        "asset_id": 927531873,
-        "asset_name": "io.github.nimiplatform.asbplayer-1.25.1-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/asbplayer/releases/download/v1.25.1/io.github.nimiplatform.asbplayer-1.25.1-desktop-universal.app-info.json",
-        "size": 236184,
-        "sha256": "602c484caa9f7c37f94c2fa7403e7e20dfe23d931178b4350faf2138d63ef225"
+        "asset_id": 929013682,
+        "asset_name": "io.github.nimiplatform.asbplayer-1.25.2-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/asbplayer/releases/download/v1.25.2/io.github.nimiplatform.asbplayer-1.25.2-desktop-universal.app-info.json",
+        "size": 236256,
+        "sha256": "0a355ab96fc370a0538defe7acd95837eabc6be39c221fbd7ca3d614fc8443b1"
       },
       "trust_tier": "first-party",
       "safety_declared": true

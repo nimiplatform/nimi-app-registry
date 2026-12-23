@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "2b601d9b277240d807f8c6704c724e4afeb1ead109df26b505281b1ff98a208a",
+  "revision": "07828fb8a2a88ad53e4e77d2d062bde09ddcaf0aed86adf32c8d9950b227e6e2",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -149,8 +149,8 @@
       ],
       "pc_target_releases": {
         "desktop-universal": {
-          "version": "1.25.1",
-          "size": 3652846,
+          "version": "1.25.2",
+          "size": 3652547,
           "os": "any",
           "arch": "any",
           "runtime_kind": "managed-web"
