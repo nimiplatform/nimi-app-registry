@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "ff9f915e7dbd4418ec0d374d41ea12128b5c5b43b23dc14be56dbad3139c0118",
+  "revision": "8582382caf8dc15ceb5323f80bbed426aa0b3e8269c1fd7f224111e9fc1eca49",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -1083,10 +1083,19 @@
       "slug": "molstar",
       "publisher_id": "nimi-official",
       "display_name": "Mol* 3D Molecular Workbench",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Mol* 3D Molecular Workbench",
+        "zh": "Mol* 3D 分子结构工作台"
+      },
+      "taglines": {
+        "en": "Follow a protein fold down to a single residue.",
+        "zh": "从整条蛋白质的折叠看到一个残基。"
+      },
+      "summaries": {
+        "en": "Explore a 3D protein in your browser. Rotate a built-in sample or open a structure file, select a residue and save a view alongside your notes.",
+        "zh": "在浏览器里旋转蛋白质三维模型，切换显示方式、选中残基，再分别导出结构图和观察笔记。可从内置样例或本地结构文件开始。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Mol* 3D Molecular Workbench",
@@ -1101,15 +1110,19 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "research-learning",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "research",
+        "learning",
+        "notes"
+      ],
+      "accent_color": "#087DA6",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
