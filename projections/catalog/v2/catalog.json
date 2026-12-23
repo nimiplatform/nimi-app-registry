@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "0a56eaeef00c540d14bc40a488584c58000641c8206e2a0f5f643241ecbeca44",
+  "revision": "0a436ba75244c913b30c7ad2fb7672947d7c075da1e652f13ac73379ea0ef8f0",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -110,10 +110,19 @@
       "slug": "asbplayer",
       "publisher_id": "nimi-official",
       "display_name": "asbplayer",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "asbplayer",
+        "zh": "asbplayer 字幕精听工坊"
+      },
+      "taglines": {
+        "en": "Practice a conversation one line at a time",
+        "zh": "跟着时间轴逐句练习对话"
+      },
+      "summaries": {
+        "en": "Open a local subtitle file, jump to individual lines and tailor the text for reading. Download a timed SRT to keep practicing.",
+        "zh": "打开本地字幕，按时间跳到想练的一句，调整文字样式，再下载带时间码的 SRT。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "asbplayer",
@@ -129,15 +138,22 @@
         "audio.transcribe",
         "text.generate"
       ],
-      "primary_genre": null,
-      "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "primary_genre": "research-learning",
+      "secondary_genres": [
+        "video-media"
+      ],
+      "tag_ids": [
+        "learning",
+        "text",
+        "video",
+        "local-first"
+      ],
+      "accent_color": "#CB1461",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {

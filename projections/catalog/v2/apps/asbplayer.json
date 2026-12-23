@@ -5,10 +5,19 @@
     "slug": "asbplayer",
     "publisher_id": "nimi-official",
     "display_name": "asbplayer",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "asbplayer",
+      "zh": "asbplayer 字幕精听工坊"
+    },
+    "taglines": {
+      "en": "Practice a conversation one line at a time",
+      "zh": "跟着时间轴逐句练习对话"
+    },
+    "summaries": {
+      "en": "Open a local subtitle file, jump to individual lines and tailor the text for reading. Download a timed SRT to keep practicing.",
+      "zh": "打开本地字幕，按时间跳到想练的一句，调整文字样式，再下载带时间码的 SRT。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "asbplayer",
@@ -24,15 +33,22 @@
       "audio.transcribe",
       "text.generate"
     ],
-    "primary_genre": null,
-    "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "primary_genre": "research-learning",
+    "secondary_genres": [
+      "video-media"
+    ],
+    "tag_ids": [
+      "learning",
+      "text",
+      "video",
+      "local-first"
+    ],
+    "accent_color": "#CB1461",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-23T07:18:12.682Z",
+    "published_at": "2026-12-23T07:18:12.682Z",
     "blocked": false
   },
   "publisher": {
@@ -89,5 +105,173 @@
       "intended_audience": "general"
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.asbplayer",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-asbplayer-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/asbplayer/rulesets/30294363",
+      "commit_sha": "76af11c83721acff39e4d928acf392dee1ef25d1",
+      "release_id": 494099814,
+      "release_url": "https://github.com/nimiplatform/asbplayer/releases/tag/storefront-asbplayer-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 926167226,
+      "asset_name": "io.github.nimiplatform.asbplayer-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/asbplayer/releases/download/storefront-asbplayer-v1/io.github.nimiplatform.asbplayer-storefront-1.json",
+      "size": 5766,
+      "sha256": "ab0bbf23e4aff05857c891adec7620f7c86cfab8860360f34c6ff3db29042c6b",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/asbplayer/attestations/sha256:ab0bbf23e4aff05857c891adec7620f7c86cfab8860360f34c6ff3db29042c6b"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 926167386,
+      "asset_name": "io.github.nimiplatform.asbplayer-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/asbplayer/releases/download/storefront-asbplayer-v1/io.github.nimiplatform.asbplayer-storefront-1-media.zip",
+      "size": 533559,
+      "sha256": "2bc29c0b8933d059e2dc32cad931d74142815ee2066fc8a460ddd21abebefc37",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/asbplayer/attestations/sha256:2bc29c0b8933d059e2dc32cad931d74142815ee2066fc8a460ddd21abebefc37"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "research-learning",
+      "secondary_genres": [
+        "video-media"
+      ],
+      "tag_ids": [
+        "learning",
+        "text",
+        "video",
+        "local-first"
+      ],
+      "brand": {
+        "accent_color": "#CB1461",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "asbplayer",
+          "tagline": "Practice a conversation one line at a time",
+          "summary": "Open a local subtitle file, jump to individual lines and tailor the text for reading. Download a timed SRT to keep practicing.",
+          "highlights_count": 1
+        },
+        "zh": {
+          "display_name": "asbplayer 字幕精听工坊",
+          "tagline": "跟着时间轴逐句练习对话",
+          "summary": "打开本地字幕，按时间跳到想练的一句，调整文字样式，再下载带时间码的 SRT。",
+          "highlights_count": 1
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 145745,
+            "sha256": "638e43ff2e72da5f52ed96be0e7d10b5ba8fb4e863ea96bdfe02b74de010e4ba"
+          },
+          "alt": {
+            "en": "asbplayer",
+            "zh": "asbplayer 字幕精听工坊"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 152364,
+            "sha256": "f07209263a5afdea7fe0b4f50c04b2dd1b6c1264744d03fd72f08e384896d5dd"
+          },
+          "alt": {
+            "en": "asbplayer with a pink waveform and subtitle cues on a dark timeline",
+            "zh": "asbplayer 标志旁的粉色波形与字幕时间轴"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 152364,
+            "sha256": "f07209263a5afdea7fe0b4f50c04b2dd1b6c1264744d03fd72f08e384896d5dd"
+          },
+          "alt": {
+            "en": "asbplayer with a pink waveform and subtitle cues on a dark timeline",
+            "zh": "asbplayer 标志旁的粉色波形与字幕时间轴"
+          },
+          "focal_point": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "showcase": [
+          {
+            "id": "cues",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 103216,
+              "sha256": "c5c417d8c95581e091c802671ec947a9a86a419918e2bf2b0b786a054cf7c892"
+            },
+            "title": {
+              "en": "Find a line",
+              "zh": "定位一句话"
+            },
+            "caption": {
+              "en": "Select a cue to jump to its start time. The highlighted line helps you follow a conversation as it plays.",
+              "zh": "选择某行字幕就能跳到对应时间。跟着高亮行阅读对话，随时回看上一句。"
+            },
+            "alt": {
+              "en": "Sample dialogue from To the Harbor with the fourth subtitle selected at 16 seconds",
+              "zh": "示例对话 To the Harbor 中，第 16 秒的第四句字幕已高亮"
+            }
+          },
+          {
+            "id": "appearance",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 131364,
+              "sha256": "2560c71258816e0cf33f65eb1610f4fcaa04685dbc14418666faaf52d8dd7351"
+            },
+            "title": {
+              "en": "Make subtitles easier to read",
+              "zh": "调出易读的字幕"
+            },
+            "caption": {
+              "en": "Preview the font size, weight and outline under Subtitle Appearance. Check which subtitle tracks the changes will affect.",
+              "zh": "在字幕外观设置里预览字号、粗细和描边，调整前先确认改动会应用到哪些字幕轨。"
+            },
+            "alt": {
+              "en": "Subtitle Appearance settings with a sample text preview and controls for color, size and outline",
+              "zh": "字幕外观设置显示示例文字、颜色、字号和描边选项"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-23T07:18:12.682Z"
+    }
+  }
 }
