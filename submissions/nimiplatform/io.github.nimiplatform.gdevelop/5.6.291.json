@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.gdevelop",
+    "display_name": "GDevelop",
+    "version": "5.6.291",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/GDevelop",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "0620d885ddbc88e952f99090d767de08671b6a81e5c10900ef5b949531460b92"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v5.6.291",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/GDevelop/rulesets/30291293",
+      "commit_sha": "aee7b62a60771c97da2e41bba75237d21bf79dc9",
+      "release_id": 494456305,
+      "release_url": "https://github.com/nimiplatform/GDevelop/releases/tag/v5.6.291",
+      "release_notes_url": "https://github.com/nimiplatform/GDevelop/releases/tag/v5.6.291",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927556079,
+      "asset_name": "io.github.nimiplatform.gdevelop-5.6.291.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/GDevelop/releases/download/v5.6.291/io.github.nimiplatform.gdevelop-5.6.291.candidate.json",
+      "size": 1029,
+      "sha256": "42ede4d4307e28d64e99c9663560232647b27983c8d5750fd759b81a3774e12e"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "image.generate",
+      "audio.sound_effect.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/GDevelop/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927555730,
+        "asset_name": "io.github.nimiplatform.gdevelop-5.6.291-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/GDevelop/releases/download/v5.6.291/io.github.nimiplatform.gdevelop-5.6.291-desktop-universal.nimiapp",
+        "size": 20009592,
+        "sha256": "1746996cc86b246868fe64c0db42b010ff540ba07f24ce44857d90224a3b99c6",
+        "app_info": {
+          "asset_id": 927555952,
+          "asset_name": "io.github.nimiplatform.gdevelop-5.6.291-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/GDevelop/releases/download/v5.6.291/io.github.nimiplatform.gdevelop-5.6.291-desktop-universal.app-info.json",
+          "size": 260641,
+          "sha256": "0a245c96e9542df8374ac4e0b53a4b0bc6f5525453fe8d025f7c01ba4b9edb32"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/GDevelop/attestations/sha256:1746996cc86b246868fe64c0db42b010ff540ba07f24ce44857d90224a3b99c6"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "user-confirmed"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "violence"
+      ],
+      "data_practices": {
+        "commercial_features": [
+          "purchase",
+          "subscription"
+        ],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [
+          "crash-diagnostics"
+        ],
+        "third_party_account": "optional",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
