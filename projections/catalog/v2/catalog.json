@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "8241d8a22bef00a2d66333b16431506ad1fa3399330f04b97d491fa62dd9e0e5",
+  "revision": "be36b35323f55206855672f57f67af44fb78da810d371f6d9d584f24e789077f",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -185,6 +185,40 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:34:28.773Z",
       "published_at": "2026-12-14T18:34:28.773Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.calino",
+      "slug": "calino",
+      "publisher_id": "nimi-official",
+      "display_name": "Calino",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Calino",
+        "url": "https://github.com/Ivan-Malinovski/calino"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {

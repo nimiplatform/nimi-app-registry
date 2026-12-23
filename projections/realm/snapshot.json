@@ -101,6 +101,30 @@
       "display_name": "bolt.diy",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.calino.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://calino.nimi.xyz",
+      "redirect_uri": "https://calino.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.calino",
+      "display_name": "Calino",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.chatbox.web": {
       "kind": "web",
       "source_revision": 1,
