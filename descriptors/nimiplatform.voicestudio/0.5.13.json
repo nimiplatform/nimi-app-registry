@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "nimiplatform.voicestudio@0.5.13",
+  "publisher_submission": {
+    "pull_number": 389,
+    "path": "submissions/nimiplatform/nimiplatform.voicestudio/0.5.13.json",
+    "head_sha": "e7b958f5b25d6b091e99ec3ee2db2bec199d8d77"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-23T14:12:12.835Z"
+    }
+  },
+  "candidate": {
+    "app_id": "nimiplatform.voicestudio",
+    "display_name": "VoiceStudio",
+    "version": "0.5.13",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/VoiceStudio",
+      "license": {
+        "spdx_expression": "AGPL-3.0-only",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.5.13",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/VoiceStudio/rulesets/25062459",
+      "commit_sha": "9d726457895874fd1a00ad0ff1c11feb3225740d",
+      "release_id": 494682408,
+      "release_url": "https://github.com/nimiplatform/VoiceStudio/releases/tag/v0.5.13",
+      "release_notes_url": "https://github.com/nimiplatform/VoiceStudio/releases/tag/v0.5.13",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 928385377,
+      "asset_name": "nimiplatform.voicestudio-0.5.13.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/v0.5.13/nimiplatform.voicestudio-0.5.13.candidate.json",
+      "size": 1082,
+      "sha256": "7b895379d43077b6ef115f19b32beb2e9f6987179083d6c3d50a6aaf0360a359"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel"
+    ],
+    "capability_contract_refs": [
+      "audio.synthesize",
+      "audio.transcribe",
+      "voice.create",
+      "text.generate",
+      "audio.separate"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Varies with imported and generated media",
+          "path_pattern": "%APPDATA%/OmniVoice",
+          "purpose": "VoiceStudio voices, media, projects and business settings"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status"
+      ],
+      "redaction_rules": [
+        "credentials"
+      ],
+      "issue_categories": [
+        "startup",
+        "runtime"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi. If the problem persists, reinstall the current admitted release."
+    },
+    "targets": [
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 928383960,
+        "asset_name": "nimiplatform.voicestudio-0.5.13-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/v0.5.13/nimiplatform.voicestudio-0.5.13-windows-x86_64.nimiapp",
+        "size": 402013746,
+        "sha256": "dd337bde9e17344dff2f44f1e9f5cbe4f4d99721a78c5c3b2ef5a51bb2292583",
+        "app_info": {
+          "asset_id": 928385252,
+          "asset_name": "nimiplatform.voicestudio-0.5.13-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/VoiceStudio/releases/download/v0.5.13/nimiplatform.voicestudio-0.5.13-windows-x86_64.app-info.json",
+          "size": 185156,
+          "sha256": "510b42c8af3d2b9e3dd153f661af4729162b6df214e026ec9a8ab37816c44c33"
+        },
+        "runtime_entry": "payload/voicestudio-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/VoiceStudio/attestations/sha256:dd337bde9e17344dff2f44f1e9f5cbe4f4d99721a78c5c3b2ef5a51bb2292583"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "video",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [
+          "realistic-voice-replication"
+        ],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [
+          "usage-analytics"
+        ],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}

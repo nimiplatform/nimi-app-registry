@@ -425,8 +425,8 @@
       },
       "latest_admitted_release_by_target": {
         "windows-x86_64": {
-          "descriptor_id": "nimiplatform.voicestudio@0.5.12",
-          "path": "descriptors/nimiplatform.voicestudio/0.5.12.json"
+          "descriptor_id": "nimiplatform.voicestudio@0.5.13",
+          "path": "descriptors/nimiplatform.voicestudio/0.5.13.json"
         }
       }
     },
