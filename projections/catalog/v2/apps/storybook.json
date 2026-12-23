@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "0.1.13",
-        "size": 2363945,
+        "version": "0.1.14",
+        "size": 2367122,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -79,13 +79,13 @@
   "repository": "https://github.com/nimiplatform/nimiapp-storybook",
   "native_info": {
     "desktop-universal": {
-      "version": "0.1.13",
+      "version": "0.1.14",
       "app_info": {
-        "asset_id": 876498364,
-        "asset_name": "nimi.storybook-0.1.13-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/nimiapp-storybook/releases/download/v0.1.13/nimi.storybook-0.1.13-desktop-universal.app-info.json",
-        "size": 307743,
-        "sha256": "a6580c58438177b4624d13b8c8032499a9199c01012cbaee4fb3045fc6f6d826"
+        "asset_id": 927489451,
+        "asset_name": "nimi.storybook-0.1.14-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-storybook/releases/download/v0.1.14/nimi.storybook-0.1.14-desktop-universal.app-info.json",
+        "size": 316250,
+        "sha256": "3a9288e394a8a99f904f9e5ee2b1fcf428eab4b453f16ae4a248b6c1f9cbc1e8"
       },
       "trust_tier": "first-party",
       "safety_declared": true
