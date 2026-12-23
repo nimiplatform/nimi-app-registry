@@ -96,7 +96,7 @@
     }
   },
   "web_info": {
-    "version": "0.1.6",
+    "version": "0.1.7",
     "safety_profile": {
       "ai": {
         "direct_interaction": true,

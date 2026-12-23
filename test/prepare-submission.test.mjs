@@ -49,6 +49,7 @@ function fixture(t, change = () => {}, options = { safetyProfile: SAFETY_PROFILE
     ai_slots: [],
     capability_contract_refs: [],
     storage_policy: { kind: 'nimi-mediated-default' },
+    ...options.declaration,
     ...(options.safetyProfile ? { safety_profile: options.safetyProfile } : {}),
   };
   const info = {
@@ -69,6 +70,7 @@ function fixture(t, change = () => {}, options = { safetyProfile: SAFETY_PROFILE
     ai_slots: declaration.ai_slots,
     capability_contract_refs: declaration.capability_contract_refs,
     storage_policy: { kind: 'nimi-mediated-default', os_storage_disclosure: null },
+    embodiment_formats: options.formats,
     ...(options.safetyProfile ? { safety_profile: options.safetyProfile } : {}),
   };
   const nativeTrust = { posture: 'production-unsigned', windows_authenticode: 'unsigned', certificate_subject: null };
@@ -122,6 +124,22 @@ function fixture(t, change = () => {}, options = { safetyProfile: SAFETY_PROFILE
   const input = { publisher: { github_namespace: 'publisher', namespace_kind: 'organization', assurance: 'pseudonymous', verified_domain_ref: null, kyc_ref: null }, license_files: ['LICENSE'], package: { kind: 'nimiapp', runtime_kind: 'native', registration_mode: 'app-managed', sandbox_ref: 'ordinary-user-process-no-sandbox' }, support: { diagnostics_bundle_fields: ['app_version'], redaction_rules: ['credentials'], issue_categories: ['startup'], escalation_url: `${repository}/issues`, kill_switch_visibility: 'visible', recovery_instructions: 'Restart the App from Nimi.' }, update_channel: 'stable', rollback_marker: 'none' };
   return { repository, tag, input, release, calls, fetchCalls, apiCommands, commands, verification, responses, assets, api, license };
 }
+
+test('native package and immutable App info must declare identical embodiment formats', async t => {
+  const formats = ['vrm', 'vrma', 'glb'];
+  const prepare = (embodiment_formats) => prepareSubmission(fixture(t, undefined, {
+    safetyProfile: SAFETY_PROFILE, formats, declaration: { app_access: ['agent.embodiment'], embodiment_formats },
+  }));
+  assert.deepEqual((await prepare(formats)).candidate.app_access, ['agent.embodiment']);
+  for (const mismatch of [undefined, ['vrm'], ['glb', 'vrm', 'vrma']]) {
+    await assert.rejects(prepare(mismatch), /App info differs from declaration embodiment_formats/u);
+  }
+});
+
+test('native-only packages cannot enable cross-origin isolation', async t => {
+  const f = fixture(t, undefined, { safetyProfile: SAFETY_PROFILE, declaration: { cross_origin_isolation: true } });
+  await assert.rejects(prepareSubmission(f), /cross_origin_isolation/u);
+});
 
 test('submission preparation rejects a PC handoff mismatch in the immutable target info', async t => {
   const secondFile = 'second.app-info.json';
