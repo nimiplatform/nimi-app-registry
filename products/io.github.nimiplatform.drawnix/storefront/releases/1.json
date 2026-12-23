@@ -1,0 +1,160 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.drawnix",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-drawnix-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/drawnix/rulesets/30294383",
+    "commit_sha": "fbbc6323d43dceb546997b7a4eb7a010624cba23",
+    "release_id": 494100051,
+    "release_url": "https://github.com/nimiplatform/drawnix/releases/tag/storefront-drawnix-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926168299,
+    "asset_name": "io.github.nimiplatform.drawnix-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/drawnix/releases/download/storefront-drawnix-v1/io.github.nimiplatform.drawnix-storefront-1.json",
+    "size": 5774,
+    "sha256": "ed2c4ddb717ee064e2c0724857fbf7f62a050b2f5dda3b1013aa74c48b56b299",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/drawnix/attestations/sha256:ed2c4ddb717ee064e2c0724857fbf7f62a050b2f5dda3b1013aa74c48b56b299"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926168461,
+    "asset_name": "io.github.nimiplatform.drawnix-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/drawnix/releases/download/storefront-drawnix-v1/io.github.nimiplatform.drawnix-storefront-1-media.zip",
+    "size": 313178,
+    "sha256": "4d0c69adb3977a6c3d6edf03a86e553b0f3723d327f301badff592fd687cdb1a",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/drawnix/attestations/sha256:4d0c69adb3977a6c3d6edf03a86e553b0f3723d327f301badff592fd687cdb1a"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "creative-studio",
+    "secondary_genres": [],
+    "tag_ids": [
+      "diagrams",
+      "notes",
+      "editing",
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#7352E8",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Drawnix",
+        "tagline": "Turn an outline into a map you can rearrange",
+        "summary": "Sketch a flowchart or paste Markdown notes into a whiteboard. Preview the branches of a mind map, place them on the canvas and keep editing.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "Drawnix 白板",
+        "tagline": "把提纲变成能随手调整的思维导图",
+        "summary": "在白板上画流程图，也可以粘贴 Markdown 提纲。先预览思维导图的分支，再放到画布上继续编辑。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 90934,
+          "sha256": "11220983e6ce9df8ff2a1621eea6512b7882434b35c3ea9d2c2300ef421cde40"
+        },
+        "alt": {
+          "en": "Drawnix",
+          "zh": "Drawnix 白板"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 109195,
+          "sha256": "afb68a5c1e4b85f6a8950a8fa6025d02846733645a796f4a3ec248dd5da11104"
+        },
+        "alt": {
+          "en": "Drawnix beside a branching diagram in coral, violet and blue",
+          "zh": "Drawnix 标志和珊瑚红、紫色、蓝色的导图分支"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 109195,
+          "sha256": "afb68a5c1e4b85f6a8950a8fa6025d02846733645a796f4a3ec248dd5da11104"
+        },
+        "alt": {
+          "en": "Drawnix beside a branching diagram in coral, violet and blue",
+          "zh": "Drawnix 标志和珊瑚红、紫色、蓝色的导图分支"
+        },
+        "focal_point": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "outline",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 75079,
+            "sha256": "e04874f310f226c8b0a563799066b95d960bc3faed9c0b93d34ba7ebca3b85ac"
+          },
+          "title": {
+            "en": "Preview a written outline",
+            "zh": "预览文字提纲"
+          },
+          "caption": {
+            "en": "Paste a heading and indented bullets into the Markdown editor. Check the branches in the preview before inserting the map.",
+            "zh": "把标题和缩进列表粘贴到 Markdown 编辑框，在预览区检查分支层次，再插入画布。"
+          },
+          "alt": {
+            "en": "Manually entered weekend market outline with a preview of its mind map in the Chinese editor",
+            "zh": "中文编辑器中的周末市集示例，左侧为手写提纲，右侧为导图预览"
+          }
+        },
+        {
+          "id": "board",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 37100,
+            "sha256": "857e39780bbd38de211f42cf1fdbeef288141a9200f66750e73e0f8a662fc044"
+          },
+          "title": {
+            "en": "Open the map on the board",
+            "zh": "在画布上展开导图"
+          },
+          "caption": {
+            "en": "Insert the map and close the panel. Follow each branch from the main topic to individual tasks, then adjust the nodes as your plans change.",
+            "zh": "插入导图后关闭面板。从中心主题沿分支查看各项任务，计划有变就继续调整节点。"
+          },
+          "alt": {
+            "en": "Sample weekend market map on the whiteboard with branches for stalls, venue and activities",
+            "zh": "白板上的周末市集示例导图，分为摊位、场地和活动三组"
+          }
+        }
+      ]
+    }
+  }
+}
