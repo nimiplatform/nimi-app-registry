@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "0e7a87eaa728d0cd33e4a35291ad78a8149ea0b9b26ef7fd2699b955f2a91bb5",
+  "revision": "fdbf9ebb59867fc4ff57dab549e7aff529821c6a5fdc955484ea2ab60ee40421",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -1774,11 +1774,22 @@
         "url": "https://github.com/andremichelle/openDAW"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "0.5.2",
+          "size": 8994471,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "audio.separate",
         "music.generate",

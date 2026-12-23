@@ -906,6 +906,27 @@
           "path": "descriptors/io.github.nimiplatform.actual/26.12.1.json"
         }
       }
+    },
+    "io.github.nimiplatform.opendaw": {
+      "display_name": "openDAW Studio",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "openDAW Studio",
+        "url": "https://github.com/andremichelle/openDAW"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.opendaw@0.5.2",
+          "path": "descriptors/io.github.nimiplatform.opendaw/0.5.2.json"
+        }
+      }
     }
   }
 }
