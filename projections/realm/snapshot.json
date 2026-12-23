@@ -125,6 +125,32 @@
       "display_name": "Calino",
       "publisher": "nimiplatform"
     },
+    "io.github.nimiplatform.cboard.web": {
+      "kind": "web",
+      "source_revision": 1,
+      "status": "active",
+      "app_access": [
+        "runtime.consume"
+      ],
+      "capability_contract_refs": [
+        "text.generate",
+        "audio.synthesize",
+        "image.generate"
+      ],
+      "review": {
+        "decision": "approved",
+        "adjudicator_login": "snowzane",
+        "adjudicator_actor_id": 1681360,
+        "reason_code": "maintainer-authorized-hosted-release",
+        "decided_at": "2026-12-23T05:54:56.368Z"
+      },
+      "role": "app",
+      "origin": "https://cboard.nimi.xyz",
+      "redirect_uri": "https://cboard.nimi.xyz/",
+      "app_id": "io.github.nimiplatform.cboard",
+      "display_name": "Cboard AAC",
+      "publisher": "nimiplatform"
+    },
     "io.github.nimiplatform.chatbox.web": {
       "kind": "web",
       "source_revision": 1,
