@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "2c34a9f3029ef5935137fd7dfda89dad38e2dc126152a795aee4ab0b07b0457d",
+  "revision": "cd90998c3879b2f6101d48621a3714502bcc71e14b7a03a1256a8395e03679b9",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -897,6 +897,40 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T18:36:33.791Z",
       "published_at": "2026-12-14T18:36:33.791Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.molstar",
+      "slug": "molstar",
+      "publisher_id": "nimi-official",
+      "display_name": "Mol* 3D Molecular Workbench",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Mol* 3D Molecular Workbench",
+        "url": "https://github.com/molstar/molstar"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
