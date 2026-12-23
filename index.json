@@ -965,6 +965,27 @@
           "path": "descriptors/nimi.stage/0.1.7.json"
         }
       }
+    },
+    "storyforge.novel": {
+      "display_name": "StoryForge Novel",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "StoryForge Novel",
+        "url": "https://github.com/yuanbw2025/storyforge"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "storyforge.novel@4.0.13",
+          "path": "descriptors/storyforge.novel/4.0.13.json"
+        }
+      }
     }
   }
 }
