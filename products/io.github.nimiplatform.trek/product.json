@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.trek",
+  "slug": "trek",
+  "display_name": "TREK",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/TREK",
+  "repository_id": 1501831347,
+  "owner_id": 263632129,
+  "license": "AGPL-3.0-only",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "TREK",
+    "url": "https://github.com/liketrek/TREK"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
