@@ -470,6 +470,14 @@ test('validateNimiAppArchive and validateAggregate enforce managed-web 0o644 ent
 
   const licenseDigests = new Set([sha256(Buffer.from(licenseText))]);
   validateNimiAppArchive(validZip, candidate, candidate.targets[0], licenseDigests, infoBytes);
+  for (const value of [true, false]) {
+    const isolated = buildArchive({ extraDeclaration: { cross_origin_isolation: value } });
+    validateNimiAppArchive(isolated, candidate, candidate.targets[0], licenseDigests, infoBytes);
+  }
+  for (const value of [null, 1, 'false']) {
+    const invalid = buildArchive({ extraDeclaration: { cross_origin_isolation: value } });
+    assert.throws(() => validateNimiAppArchive(invalid, candidate, candidate.targets[0], licenseDigests, infoBytes), /cross_origin_isolation/u);
+  }
   validateNimiAppArchive(buildArchive({ extraDeclaration: { accepts_pc_work_handoff: false } }), candidate, candidate.targets[0], licenseDigests, infoBytes);
   for (const value of [true, null, 'false']) {
     const wrongReceiver = buildArchive({ extraDeclaration: { accepts_pc_work_handoff: value } });
