@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "3ad026f0e8955a26a06fdbe629ac27a2f692840e01045a5cbc1e2bbde25f1deb",
+  "revision": "db0a774f5604c697abe874643730f595ea5cfa9cd4c5ed29c4c6e094bf6d66ed",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -3156,11 +3156,22 @@
         "url": "https://github.com/tgxy2026/youth-fantasy-engine"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "3.9.6",
+          "size": 2723085,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "text.embed",
         "text.generate"

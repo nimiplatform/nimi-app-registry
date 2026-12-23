@@ -1028,6 +1028,27 @@
           "path": "descriptors/io.github.nimiplatform.trek/5.3.1.json"
         }
       }
+    },
+    "nimi.community.youth-fantasy-engine": {
+      "display_name": "Youth Fantasy Engine",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Youth Fantasy Engine",
+        "url": "https://github.com/tgxy2026/youth-fantasy-engine"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "nimi.community.youth-fantasy-engine@3.9.6",
+          "path": "descriptors/nimi.community.youth-fantasy-engine/3.9.6.json"
+        }
+      }
     }
   }
 }
