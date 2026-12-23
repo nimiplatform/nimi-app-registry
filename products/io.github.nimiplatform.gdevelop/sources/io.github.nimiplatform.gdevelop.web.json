@@ -11,7 +11,7 @@
     "image.generate",
     "audio.sound_effect.generate"
   ],
-  "stable_version": "5.6.290",
+  "stable_version": "5.6.291",
   "review": {
     "decision": "approved",
     "adjudicator_login": "snowzane",

@@ -59,7 +59,7 @@
   "repository": "https://github.com/nimiplatform/cboard",
   "native_info": {},
   "web_info": {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "safety_profile": {
       "ai": {
         "direct_interaction": true,
