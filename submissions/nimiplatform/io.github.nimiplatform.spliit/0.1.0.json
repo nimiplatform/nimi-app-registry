@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.spliit",
+    "display_name": "Spliit",
+    "version": "0.1.0",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/spliit",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "464d117b1d1aa6b6493d74ba942ce467d6ded6d1fefa84bb44b3206b116149b9"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.0",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/spliit/rulesets/30303617",
+      "commit_sha": "756e2a60514d4eb5a5087e1f522119566efca982",
+      "release_id": 494245765,
+      "release_url": "https://github.com/nimiplatform/spliit/releases/tag/v0.1.0",
+      "release_notes_url": "https://github.com/nimiplatform/spliit/releases/tag/v0.1.0",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 926763625,
+      "asset_name": "io.github.nimiplatform.spliit-0.1.0.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/spliit/releases/download/v0.1.0/io.github.nimiplatform.spliit-0.1.0.candidate.json",
+      "size": 1010,
+      "sha256": "aac19e8a18dacb33cb0694ff23f675099149d6033ba800a19d407173e7e1e40e"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "document.ocr"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/spliit/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 926763375,
+        "asset_name": "io.github.nimiplatform.spliit-0.1.0-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/spliit/releases/download/v0.1.0/io.github.nimiplatform.spliit-0.1.0-desktop-universal.nimiapp",
+        "size": 504274,
+        "sha256": "4cd33fa8caba42b300e85b211cd658e4cde4612ccaf67b898eeb6439609d75c7",
+        "app_info": {
+          "asset_id": 926763517,
+          "asset_name": "io.github.nimiplatform.spliit-0.1.0-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/spliit/releases/download/v0.1.0/io.github.nimiplatform.spliit-0.1.0-desktop-universal.app-info.json",
+          "size": 39789,
+          "sha256": "928a071f679f3513a9f46125303d290291b39875f10838d03ca0118624bcc6a0"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/spliit/attestations/sha256:4cd33fa8caba42b300e85b211cd658e4cde4612ccaf67b898eeb6439609d75c7"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "present",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": false,
+        "sensitive_data_categories": [
+          "financial"
+        ],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "private"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
