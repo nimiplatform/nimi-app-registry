@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "4c1f13d5522b59d190f1304cee1e0c066dad54b86960e1f70477c969ac13999e",
+  "revision": "495bb3b86d91430425670b721ef03511e33bf577b07d80ec7513935dba54b685",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2893,11 +2893,22 @@
         "url": "https://github.com/yuanbw2025/storyforge"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "desktop-universal"
+      ],
+      "pc_target_releases": {
+        "desktop-universal": {
+          "version": "4.0.13",
+          "size": 31584337,
+          "os": "any",
+          "arch": "any",
+          "runtime_kind": "managed-web"
+        }
+      },
       "capabilities": [
         "text.embed",
         "text.generate"
