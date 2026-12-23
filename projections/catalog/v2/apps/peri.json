@@ -1,0 +1,266 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.peri",
+    "slug": "peri",
+    "publisher_id": "nimi-official",
+    "display_name": "Peri",
+    "names": {
+      "en": "Peri",
+      "zh": "Peri 经期记录"
+    },
+    "taglines": {
+      "en": "A calendar for your period history.",
+      "zh": "用一页日历记下每次经期。"
+    },
+    "summaries": {
+      "en": "Mark period days on a calendar and review the length of each entry. Keep guest records in this browser and export a copy when you choose.",
+      "zh": "在日历上标记经期，回看每次记录持续了几天。访客记录保存在当前浏览器中，可以自行导出副本。"
+    },
+    "default_locale": "en",
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Peri",
+      "url": "https://github.com/IraSoro/peri"
+    },
+    "distribution_modes": [
+      "hosted-web"
+    ],
+    "bundled_target": null,
+    "pc_targets": [],
+    "pc_target_releases": {},
+    "capabilities": [
+      "text.generate"
+    ],
+    "primary_genre": "lifestyle",
+    "secondary_genres": [],
+    "tag_ids": [
+      "local-first",
+      "self-reflection"
+    ],
+    "accent_color": "#5841B5",
+    "surface_tone": "light",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-23T07:18:12.682Z",
+    "published_at": "2026-12-23T07:18:12.682Z",
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/peri",
+  "native_info": {},
+  "web_info": {
+    "version": "2.6.8",
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": false,
+        "sensitive_data_categories": [
+          "health"
+        ],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  },
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.peri",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-peri-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/peri/rulesets/30294500",
+      "commit_sha": "1677715a73867e4e0322972b0ae9bd994893a225",
+      "release_id": 494105102,
+      "release_url": "https://github.com/nimiplatform/peri/releases/tag/storefront-peri-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 926182215,
+      "asset_name": "io.github.nimiplatform.peri-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/peri/releases/download/storefront-peri-v1/io.github.nimiplatform.peri-storefront-1.json",
+      "size": 5768,
+      "sha256": "6d499339686836f1ef36229feb3bd9dbab9f52d893620e79c1933dfb08d11dc4",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/peri/attestations/sha256:6d499339686836f1ef36229feb3bd9dbab9f52d893620e79c1933dfb08d11dc4"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 926182339,
+      "asset_name": "io.github.nimiplatform.peri-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/peri/releases/download/storefront-peri-v1/io.github.nimiplatform.peri-storefront-1-media.zip",
+      "size": 527141,
+      "sha256": "f0e8c1669f2b14884ab2d00dd8be483f529f4614ea86e93c38b2066071944e87",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/peri/attestations/sha256:f0e8c1669f2b14884ab2d00dd8be483f529f4614ea86e93c38b2066071944e87"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "lifestyle",
+      "secondary_genres": [],
+      "tag_ids": [
+        "local-first",
+        "self-reflection"
+      ],
+      "brand": {
+        "accent_color": "#5841B5",
+        "surface_tone": "light"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Peri",
+          "tagline": "A calendar for your period history.",
+          "summary": "Mark period days on a calendar and review the length of each entry. Keep guest records in this browser and export a copy when you choose.",
+          "highlights_count": 1
+        },
+        "zh": {
+          "display_name": "Peri 经期记录",
+          "tagline": "用一页日历记下每次经期。",
+          "summary": "在日历上标记经期，回看每次记录持续了几天。访客记录保存在当前浏览器中，可以自行导出副本。",
+          "highlights_count": 1
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 56268,
+            "sha256": "d690f1f2bfcfaf40e5aa52a9012e66e154ea1d91ba76724af569633389292f65"
+          },
+          "alt": {
+            "en": "Peri",
+            "zh": "Peri 经期记录"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 398850,
+            "sha256": "acc8150b47424bf639ff7e9b3a13f5295781af6a447c47ddea0bfe3559dc040f"
+          },
+          "alt": {
+            "en": "Peri beside a crescent moon, stars and a lavender ring of dots.",
+            "zh": "Peri 字标旁的弯月、星星和一圈浅紫色圆点。"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 398850,
+            "sha256": "acc8150b47424bf639ff7e9b3a13f5295781af6a447c47ddea0bfe3559dc040f"
+          },
+          "alt": {
+            "en": "Peri beside a crescent moon, stars and a lavender ring of dots.",
+            "zh": "Peri 字标旁的弯月、星星和一圈浅紫色圆点。"
+          }
+        },
+        "showcase": [
+          {
+            "id": "dates",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 54422,
+              "sha256": "972845dd8c3d1ba61cf43d9ef88286076e9993541e593bf7ca3a5ef7155dc4a0"
+            },
+            "title": {
+              "en": "Mark the days",
+              "zh": "标记日期"
+            },
+            "caption": {
+              "en": "This fictional example selects December 5 through 7 on the welcome calendar.",
+              "zh": "虚构示例在初始日历上选中了 12 月 5 日至 7 日。"
+            },
+            "alt": {
+              "en": "Three dates are circled on the December calendar above Continue.",
+              "zh": "12 月日历中连续三天被圈选，下方有继续按钮。"
+            }
+          },
+          {
+            "id": "details",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 16731,
+              "sha256": "652bd966bcc86feed932ff9132883f6e1b3623d1c1107803fc5e65b4811237c0"
+            },
+            "title": {
+              "en": "Review the entry",
+              "zh": "回看经期长度"
+            },
+            "caption": {
+              "en": "Details shows a three-day period for the fictional entry starting December 5.",
+              "zh": "详情页显示这条虚构记录从 12 月 5 日开始，经期持续 3 天。"
+            },
+            "alt": {
+              "en": "The Details tab shows a period length of 3 days and a December 5 start date.",
+              "zh": "详情页显示经期长度为 3 天，开始日期为 12 月 5 日。"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-23T07:18:12.682Z"
+    }
+  }
+}

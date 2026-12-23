@@ -1,0 +1,299 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.gdevelop",
+    "slug": "gdevelop",
+    "publisher_id": "nimi-official",
+    "display_name": "GDevelop",
+    "names": {
+      "en": "GDevelop",
+      "zh": "GDevelop 游戏引擎"
+    },
+    "taglines": {
+      "en": "Build a 2D scene and decide how it behaves",
+      "zh": "搭建二维场景，设定游戏里的动作"
+    },
+    "summaries": {
+      "en": "Start a 2D game in the browser. Choose scene objects, set up actions in a visual event sheet and preview your project in a separate window.",
+      "zh": "在浏览器中制作二维游戏。选择场景对象，用可视化事件表设置动作，再打开独立窗口预览项目。"
+    },
+    "default_locale": "en",
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "GDevelop",
+      "url": "https://github.com/4ian/GDevelop"
+    },
+    "distribution_modes": [
+      "hosted-web"
+    ],
+    "bundled_target": null,
+    "pc_targets": [],
+    "pc_target_releases": {},
+    "capabilities": [
+      "audio.sound_effect.generate",
+      "image.generate",
+      "text.generate"
+    ],
+    "primary_genre": "creative-studio",
+    "secondary_genres": [
+      "ai-games"
+    ],
+    "tag_ids": [
+      "creativity",
+      "editing",
+      "learning"
+    ],
+    "accent_color": "#623DE1",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 2,
+    "updated_at": "2026-12-23T07:18:12.682Z",
+    "published_at": "2026-12-23T07:18:12.682Z",
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "MIT",
+  "repository": "https://github.com/nimiplatform/GDevelop",
+  "native_info": {},
+  "web_info": {
+    "version": "5.6.291",
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "user-confirmed"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "violence"
+      ],
+      "data_practices": {
+        "commercial_features": [
+          "purchase",
+          "subscription"
+        ],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [
+          "crash-diagnostics"
+        ],
+        "third_party_account": "optional",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  },
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.gdevelop",
+    "revision": 2,
+    "release": {
+      "tag": "storefront-gdevelop-v2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/GDevelop/rulesets/30294871",
+      "commit_sha": "d18702c9663deb5690c81ee9c9e7dfff5c4663e9",
+      "release_id": 494122002,
+      "release_url": "https://github.com/nimiplatform/GDevelop/releases/tag/storefront-gdevelop-v2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 926248638,
+      "asset_name": "io.github.nimiplatform.gdevelop-storefront-2.json",
+      "asset_url": "https://github.com/nimiplatform/GDevelop/releases/download/storefront-gdevelop-v2/io.github.nimiplatform.gdevelop-storefront-2.json",
+      "size": 6077,
+      "sha256": "2b41d1b3c62f37b5c6f8ccff578a131a8aeba3e6c2dce5e8853688ae71236edd",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/GDevelop/attestations/sha256:2b41d1b3c62f37b5c6f8ccff578a131a8aeba3e6c2dce5e8853688ae71236edd"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 926248777,
+      "asset_name": "io.github.nimiplatform.gdevelop-storefront-2-media.zip",
+      "asset_url": "https://github.com/nimiplatform/GDevelop/releases/download/storefront-gdevelop-v2/io.github.nimiplatform.gdevelop-storefront-2-media.zip",
+      "size": 480761,
+      "sha256": "94e0d55352a737b631da3032433d750fe017918322c099cc03401f01c2b6c11c",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/GDevelop/attestations/sha256:94e0d55352a737b631da3032433d750fe017918322c099cc03401f01c2b6c11c"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "creative-studio",
+      "secondary_genres": [
+        "ai-games"
+      ],
+      "tag_ids": [
+        "creativity",
+        "editing",
+        "learning"
+      ],
+      "brand": {
+        "accent_color": "#623DE1",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "GDevelop",
+          "tagline": "Build a 2D scene and decide how it behaves",
+          "summary": "Start a 2D game in the browser. Choose scene objects, set up actions in a visual event sheet and preview your project in a separate window.",
+          "highlights_count": 1
+        },
+        "zh": {
+          "display_name": "GDevelop 游戏引擎",
+          "tagline": "搭建二维场景，设定游戏里的动作",
+          "summary": "在浏览器中制作二维游戏。选择场景对象，用可视化事件表设置动作，再打开独立窗口预览项目。",
+          "highlights_count": 1
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 189409,
+            "sha256": "1e9f4a27077cf285f84c60af0e4ecf6735e4dc464ae123249bbfec8ae0105578"
+          },
+          "alt": {
+            "en": "GDevelop",
+            "zh": "GDevelop 游戏引擎"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 129498,
+            "sha256": "a4bb327c5971bc5775c25fe14015659b791077935d315536fdd7cd53a3ca266b"
+          },
+          "alt": {
+            "en": "GDevelop with a pixel landscape, golden collectibles and a flag against a setting sun",
+            "zh": "GDevelop 标志和像素风景，落日前有金色收集物和一面旗帜"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 129498,
+            "sha256": "a4bb327c5971bc5775c25fe14015659b791077935d315536fdd7cd53a3ca266b"
+          },
+          "alt": {
+            "en": "GDevelop with a pixel landscape, golden collectibles and a flag against a setting sun",
+            "zh": "GDevelop 标志和像素风景，落日前有金色收集物和一面旗帜"
+          },
+          "focal_point": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "showcase": [
+          {
+            "id": "objects",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 86291,
+              "sha256": "ae899db61ff540ff7d350667870c2790f187d4e17e93f3062a32bddf30a11fdf"
+            },
+            "title": {
+              "en": "Choose a scene object",
+              "zh": "选择场景对象"
+            },
+            "caption": {
+              "en": "Open Add object and choose New object from scratch to explore built-in object types, including sprites, tile maps and text.",
+              "zh": "点击添加对象，再选从零创建，查看精灵、瓦片地图和文字等内置对象类型。"
+            },
+            "alt": {
+              "en": "New object dialog for a sample project showing built-in sprite, tile map and text options",
+              "zh": "示例项目的新建对象窗口，列出精灵、瓦片地图和文本等选项"
+            }
+          },
+          {
+            "id": "actions",
+            "kind": "poster",
+            "target_carrier": "hosted-web",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1440,
+              "height": 810,
+              "size": 74693,
+              "sha256": "05b7ba0db0a50ee36268e4b59b79e2f096c5a78e884d2a27db591d223bdad765"
+            },
+            "title": {
+              "en": "Set a background color",
+              "zh": "设置场景背景色"
+            },
+            "caption": {
+              "en": "Add an event, select a scene action and enter a color. Confirm to place the new action on the event sheet.",
+              "zh": "在事件表中添加事件，选择场景动作并输入颜色。确认后，这个动作就会出现在事件表中。"
+            },
+            "alt": {
+              "en": "Sample game event editor with Background color selected and a blue RGB value entered",
+              "zh": "示例游戏的事件编辑器选中背景色动作，右侧填入蓝色的 RGB 值"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-23T07:18:12.682Z"
+    }
+  }
+}
