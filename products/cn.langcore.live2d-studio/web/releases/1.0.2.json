@@ -1,0 +1,65 @@
+{
+  "app_id": "cn.langcore.live2d-studio",
+  "client_id": "cn.langcore.live2d-studio.web",
+  "version": "1.0.2",
+  "source_revision": 1,
+  "commit_sha": "83e3e3eb59f7ba7162f378bde5e15328769792a6",
+  "release_id": 494074328,
+  "asset_id": 926051869,
+  "size": 35346278,
+  "sha256": "bcf7dc26527d327f9e17050bfd8b88e1533dcbbbeece0746b87170797880d660",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide"
+  ],
+  "capability_contract_refs": [
+    "image.generate",
+    "text.generate",
+    "audio.synthesize"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "not-applicable",
+          "exposure": "in-app-only",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "image",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "not-applicable",
+          "exposure": "in-app-only",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": false,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
