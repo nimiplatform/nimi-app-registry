@@ -492,12 +492,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "moneyprinterturbo.studio@0.1.4",
-          "path": "descriptors/moneyprinterturbo.studio/0.1.4.json"
+          "descriptor_id": "moneyprinterturbo.studio@0.1.5",
+          "path": "descriptors/moneyprinterturbo.studio/0.1.5.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "moneyprinterturbo.studio@0.1.4",
-          "path": "descriptors/moneyprinterturbo.studio/0.1.4.json"
+          "descriptor_id": "moneyprinterturbo.studio@0.1.5",
+          "path": "descriptors/moneyprinterturbo.studio/0.1.5.json"
         }
       }
     },
