@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.chatbox",
+    "display_name": "Chatbox",
+    "version": "0.0.3",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/chatbox",
+      "license": {
+        "spdx_expression": "GPL-3.0-only",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.0.3",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/chatbox/rulesets/29435467",
+      "commit_sha": "a2d8baff322cf660810c569d520943d9e765af26",
+      "release_id": 494453515,
+      "release_url": "https://github.com/nimiplatform/chatbox/releases/tag/v0.0.3",
+      "release_notes_url": "https://github.com/nimiplatform/chatbox/releases/tag/v0.0.3",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927545929,
+      "asset_name": "io.github.nimiplatform.chatbox-0.0.3.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/chatbox/releases/download/v0.0.3/io.github.nimiplatform.chatbox-0.0.3.candidate.json",
+      "size": 1017,
+      "sha256": "017dfa5fa7b7953394d572f8e885c2159dce14e21af8a8b34b68f03fef62bdc2"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "image.generate"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927545476,
+        "asset_name": "io.github.nimiplatform.chatbox-0.0.3-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/chatbox/releases/download/v0.0.3/io.github.nimiplatform.chatbox-0.0.3-desktop-universal.nimiapp",
+        "size": 12623198,
+        "sha256": "66377da3843e27448a4007da772e9585d2c1d71423b28c7130dbca2fc3beef49",
+        "app_info": {
+          "asset_id": 927545760,
+          "asset_name": "io.github.nimiplatform.chatbox-0.0.3-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/chatbox/releases/download/v0.0.3/io.github.nimiplatform.chatbox-0.0.3-desktop-universal.app-info.json",
+          "size": 309603,
+          "sha256": "322b63bb680e45b7e9bd1a138fc4d503a254e0f63f16e813eb1446f357651e67"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/chatbox/attestations/sha256:66377da3843e27448a4007da772e9585d2c1d71423b28c7130dbca2fc3beef49"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
