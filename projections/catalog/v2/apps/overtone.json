@@ -96,7 +96,7 @@
     }
   },
   "web_info": {
-    "version": "0.1.11",
+    "version": "0.1.13",
     "safety_profile": {
       "ai": {
         "direct_interaction": true,
@@ -119,7 +119,9 @@
             "publication_control": "not-applicable"
           }
         ],
-        "risk_features": [],
+        "risk_features": [
+          "realistic-voice-replication"
+        ],
         "subject_notice": "not-applicable"
       },
       "content_descriptors": [],
