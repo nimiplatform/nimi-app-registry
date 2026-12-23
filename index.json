@@ -375,12 +375,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "nimi.parentos@0.1.13",
-          "path": "descriptors/nimi.parentos/0.1.13.json"
+          "descriptor_id": "nimi.parentos@0.1.14",
+          "path": "descriptors/nimi.parentos/0.1.14.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "nimi.parentos@0.1.13",
-          "path": "descriptors/nimi.parentos/0.1.13.json"
+          "descriptor_id": "nimi.parentos@0.1.14",
+          "path": "descriptors/nimi.parentos/0.1.14.json"
         }
       }
     },
