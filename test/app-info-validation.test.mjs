@@ -245,6 +245,33 @@ test('one release cannot advertise PC work handoff on only one desktop target', 
   assert.throws(() => validateSharedTargetAppInfo([mac, linux]), /accepts_pc_work_handoff/);
 });
 
+test('embodiment access requires a desktop carrier and distinct supported formats', () => {
+  const check = (embodiment_formats, carriers = ['native'], app_access = ['agent.embodiment']) => {
+    const { raw, candidate, target } = fixture({ declaration: { app_access }, info: { carriers, embodiment_formats } });
+    return validatePublishedAppInfo(raw, candidate, target);
+  };
+  const formats = ['vrm', 'vrma', 'glb', 'live2d', 'image', 'self'];
+  for (const carrier of ['native', 'managed-web']) {
+    assert.deepEqual(check(formats, [carrier]).embodiment_formats, formats);
+  }
+  for (const invalid of [undefined, null, 'vrm', [], ['vrma'], ['vrm', 'vrm'], ['VRM'], ['vrm', 1]]) {
+    assert.throws(() => check(invalid), /embodiment_formats/u);
+  }
+  assert.throws(() => check(formats, ['web', 'mobile']), /embodiment_formats/u);
+  assert.throws(() => check(formats, ['native'], []), /embodiment_formats/u);
+});
+
+test('desktop targets must agree on the same ordered embodiment formats', () => {
+  const { info } = fixture({ declaration: { app_access: ['agent.embodiment'] }, info: { embodiment_formats: ['vrm', 'vrma', 'glb'] } });
+  const mac = { targetId: info.target_id, info };
+  const windows = { targetId: 'windows-x86_64', info: { ...info, target_id: 'windows-x86_64' } };
+  validateSharedTargetAppInfo([mac, windows]);
+  for (const formats of [undefined, ['vrm'], ['glb', 'vrm', 'vrma']]) {
+    windows.info.embodiment_formats = formats;
+    assert.throws(() => validateSharedTargetAppInfo([mac, windows]), /embodiment_formats/u);
+  }
+});
+
 test('tunnel paths admit an encoded space but reject raw whitespace and nested encoding', async () => {
   const { validateV2TunnelRoutePath } = await import('../scripts/app-info-validation.mjs');
   assert.doesNotThrow(() => validateV2TunnelRoutePath('/User%20Avatars/:file'));
