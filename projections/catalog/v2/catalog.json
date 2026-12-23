@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "2eda6f4d0b73e0c016c8ed9c726f9619071d52709a4689a7e00bce81677d655e",
+  "revision": "8b1b6c5ca25085691c49a8388e6cc9ceddf603ff66825a7404b4485886f12936",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2583,6 +2583,41 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:08:57.740Z",
       "published_at": "2026-12-14T19:08:57.740Z",
+      "blocked": false
+    },
+    {
+      "app_id": "nimi.community.youth-fantasy-engine",
+      "slug": "youth-fantasy-engine",
+      "publisher_id": "nimi-official",
+      "display_name": "Youth Fantasy Engine",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Youth Fantasy Engine",
+        "url": "https://github.com/tgxy2026/youth-fantasy-engine"
+      },
+      "distribution_modes": [
+        "hosted-web"
+      ],
+      "bundled_target": null,
+      "pc_targets": [],
+      "pc_target_releases": {},
+      "capabilities": [
+        "text.embed",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
