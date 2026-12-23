@@ -1,0 +1,19 @@
+{
+  "client_id": "ai.nimi.videolingo.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "remote.tunnel"
+  ],
+  "capability_contract_refs": [
+    "audio.transcribe",
+    "text.generate",
+    "text.annotate",
+    "audio.separate",
+    "audio.synthesize",
+    "voice.create"
+  ],
+  "stable_version": "0.2.8"
+}

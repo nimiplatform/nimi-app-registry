@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "ai.nimi.videolingo",
+  "slug": "videolingo",
+  "display_name": "VideoLingo",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/VideoLingo",
+  "repository_id": 1368438208,
+  "owner_id": 263632129,
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "VideoLingo",
+    "url": "https://github.com/Huanshere/VideoLingo"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
