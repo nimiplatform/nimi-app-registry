@@ -1,5 +1,27 @@
 {
   "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.jev-search@0.1.5",
+  "publisher_submission": {
+    "pull_number": 359,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.jev-search/0.1.5.json",
+    "head_sha": "072deb0e72e9b67c32a151bd6f902eb5f9a81e93"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-23T13:33:56.288Z"
+    }
+  },
   "candidate": {
     "app_id": "io.github.nimiplatform.jev-search",
     "display_name": "Jev Search",
