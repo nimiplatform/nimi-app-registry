@@ -119,8 +119,8 @@
       },
       "latest_admitted_release_by_target": {
         "desktop-universal": {
-          "descriptor_id": "io.github.nimiplatform.screenshot-to-code@0.1.1",
-          "path": "descriptors/io.github.nimiplatform.screenshot-to-code/0.1.1.json"
+          "descriptor_id": "io.github.nimiplatform.screenshot-to-code@0.1.2",
+          "path": "descriptors/io.github.nimiplatform.screenshot-to-code/0.1.2.json"
         }
       }
     },
