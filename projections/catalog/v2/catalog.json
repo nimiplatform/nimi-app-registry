@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "9282daaec9d68ee0c28038851920b71f19bd5e4edae6cd9aee7b9bdbbe8065f8",
+  "revision": "df2fcab63b467e3533be2f8eb01616202c570c9015eed185ceb48b4ec814f252",
   "products": [
     {
       "app_id": "io.github.nimiplatform.anything-llm",
@@ -822,7 +822,8 @@
         "url": "https://github.com/ChatGPTNextWeb/NextChat"
       },
       "distribution_modes": [
-        "desktop"
+        "desktop",
+        "hosted-web"
       ],
       "bundled_target": null,
       "pc_targets": [
