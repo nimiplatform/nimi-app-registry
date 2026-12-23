@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "20e54de9f7dd3aaaa40d76d202560efac890d14d163a4e3e89935537aa86907a",
+  "revision": "bd47ce3d7756211048357a1bab29201a912f5e32babe9b4f1663b63b631c1a81",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -2079,10 +2079,19 @@
       "slug": "peri",
       "publisher_id": "nimi-official",
       "display_name": "Peri",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Peri",
+        "zh": "Peri 经期记录"
+      },
+      "taglines": {
+        "en": "A calendar for your period history.",
+        "zh": "用一页日历记下每次经期。"
+      },
+      "summaries": {
+        "en": "Mark period days on a calendar and review the length of each entry. Keep guest records in this browser and export a copy when you choose.",
+        "zh": "在日历上标记经期，回看每次记录持续了几天。访客记录保存在当前浏览器中，可以自行导出副本。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Peri",
@@ -2097,15 +2106,18 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "local-first",
+        "self-reflection"
+      ],
+      "accent_color": "#5841B5",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
