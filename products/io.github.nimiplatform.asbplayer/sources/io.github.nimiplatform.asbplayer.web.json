@@ -10,7 +10,7 @@
     "text.generate",
     "audio.transcribe"
   ],
-  "stable_version": "1.25.2",
+  "stable_version": "1.25.3",
   "review": {
     "decision": "approved",
     "adjudicator_login": "snowzane",
