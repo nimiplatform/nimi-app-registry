@@ -30,8 +30,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "0.1.6",
-        "size": 7940685,
+        "version": "0.1.7",
+        "size": 7942117,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -83,13 +83,13 @@
   "repository": "https://github.com/nimiplatform/nimiapp-odd-bureau",
   "native_info": {
     "desktop-universal": {
-      "version": "0.1.6",
+      "version": "0.1.7",
       "app_info": {
-        "asset_id": 876719683,
-        "asset_name": "nimi.odd-bureau-0.1.6-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/nimiapp-odd-bureau/releases/download/v0.1.6/nimi.odd-bureau-0.1.6-desktop-universal.app-info.json",
-        "size": 71831,
-        "sha256": "642efe86c547ee4fd2fd7a06487a7d671fc9e680bd4116fad2baf1fcb2631ab6"
+        "asset_id": 927488741,
+        "asset_name": "nimi.odd-bureau-0.1.7-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-odd-bureau/releases/download/v0.1.7/nimi.odd-bureau-0.1.7-desktop-universal.app-info.json",
+        "size": 72140,
+        "sha256": "5a0e39aa54bd65aa80cf514d61f06d20caed2b79df7176c50f502d60e90f23c5"
       },
       "trust_tier": "first-party",
       "safety_declared": true

@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "windows-x86_64": {
-        "version": "0.1.3",
-        "size": 222570451,
+        "version": "0.1.5",
+        "size": 218097823,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -80,13 +80,13 @@
   "repository": "https://github.com/nimiplatform/jev-search",
   "native_info": {
     "windows-x86_64": {
-      "version": "0.1.3",
+      "version": "0.1.5",
       "app_info": {
-        "asset_id": 876703035,
-        "asset_name": "io.github.nimiplatform.jev-search-0.1.3-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/jev-search/releases/download/v0.1.3/io.github.nimiplatform.jev-search-0.1.3-windows-x86_64.app-info.json",
-        "size": 60529,
-        "sha256": "9eb49369274bcc09efaa350de1ba38039cf7fa6bfa2409b4b42078f76ecfa477"
+        "asset_id": 927514969,
+        "asset_name": "io.github.nimiplatform.jev-search-0.1.5-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/jev-search/releases/download/v0.1.5/io.github.nimiplatform.jev-search-0.1.5-windows-x86_64.app-info.json",
+        "size": 60869,
+        "sha256": "cb7229b45ceaeaae8fcc3a0079104f1069995d7c0427051d7f486022c3084446"
       },
       "trust_tier": "first-party",
       "safety_declared": true
