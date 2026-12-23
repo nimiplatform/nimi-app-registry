@@ -927,6 +927,27 @@
           "path": "descriptors/io.github.nimiplatform.opendaw/0.5.2.json"
         }
       }
+    },
+    "io.github.nimiplatform.gdevelop": {
+      "display_name": "GDevelop",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "GDevelop",
+        "url": "https://github.com/4ian/GDevelop"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.gdevelop@5.6.291",
+          "path": "descriptors/io.github.nimiplatform.gdevelop/5.6.291.json"
+        }
+      }
     }
   }
 }
