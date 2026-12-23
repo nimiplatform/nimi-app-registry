@@ -1,0 +1,162 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.opendaw",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-opendaw-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/openDAW/rulesets/30294464",
+    "commit_sha": "0ce9b030b0ca78f63d062c6d03246e19c06083e9",
+    "release_id": 494111027,
+    "release_url": "https://github.com/nimiplatform/openDAW/releases/tag/storefront-opendaw-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926201755,
+    "asset_name": "io.github.nimiplatform.opendaw-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/openDAW/releases/download/storefront-opendaw-v1/io.github.nimiplatform.opendaw-storefront-1.json",
+    "size": 6041,
+    "sha256": "954b8955016d9fec487f02a34278afe3ddf3f5dd63fbd8adcfbaf5f594110346",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/openDAW/attestations/sha256:954b8955016d9fec487f02a34278afe3ddf3f5dd63fbd8adcfbaf5f594110346"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926201892,
+    "asset_name": "io.github.nimiplatform.opendaw-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/openDAW/releases/download/storefront-opendaw-v1/io.github.nimiplatform.opendaw-storefront-1-media.zip",
+    "size": 748290,
+    "sha256": "d77262de4e8b3f3e8716d7a526510f76a794a96437e7707dc2028c6f680b73bd",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/openDAW/attestations/sha256:d77262de4e8b3f3e8716d7a526510f76a794a96437e7707dc2028c6f680b73bd"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "audio-music",
+    "secondary_genres": [],
+    "tag_ids": [
+      "audio",
+      "editing",
+      "creativity"
+    ],
+    "brand": {
+      "accent_color": "#35D6C5",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "openDAW Studio",
+        "tagline": "From a handful of clips to a stereo mix.",
+        "summary": "Arrange audio clips on a browser timeline, adjust the mix and export a WAV. Save a project here to pick up the session later.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "openDAW 音乐工作站",
+        "tagline": "把几段音频混成一首立体声作品。",
+        "summary": "在浏览器的多轨时间线上编排音频，调节音量并混音导出 WAV。工程可以保存在本机，方便下次接着制作。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 19552,
+          "sha256": "a17343adc03431943e955d08a216738aa1040e0d0673d66d477d016cc1c255be"
+        },
+        "alt": {
+          "en": "openDAW Studio",
+          "zh": "openDAW 音乐工作站"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 541536,
+          "sha256": "f7130361b0145e0418992225b9eb7241be36c466d6562d17a9507964d16730eb"
+        },
+        "alt": {
+          "en": "openDAW lettering, three faders and a cyan and amber waveform.",
+          "zh": "openDAW 字标与三支推子，背景是青色和橙色波形。"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 541536,
+          "sha256": "f7130361b0145e0418992225b9eb7241be36c466d6562d17a9507964d16730eb"
+        },
+        "alt": {
+          "en": "openDAW lettering, three faders and a cyan and amber waveform.",
+          "zh": "openDAW 字标与三支推子，背景是青色和橙色波形。"
+        }
+      },
+      "showcase": [
+        {
+          "id": "tracks",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 85700,
+            "sha256": "1f5927f01afed96460b898efd88b81a037e6d117546d4a4209f54461c974da3c"
+          },
+          "title": {
+            "en": "Arrange three tracks",
+            "zh": "编排三条音轨"
+          },
+          "caption": {
+            "en": "Three locally created clips share the same starting beat. Follow the playhead across their waveforms.",
+            "zh": "三段本地制作的示例音频从同一拍开始，播放指针沿波形前进。"
+          },
+          "alt": {
+            "en": "Bluebell, Ember and Glass waveforms aligned on the openDAW timeline.",
+            "zh": "openDAW 时间线上对齐的 Bluebell、Ember 和 Glass 波形。"
+          }
+        },
+        {
+          "id": "render",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 100632,
+            "sha256": "1b4ec0d7110279d31a94debfd00ddec6a9059263cc5bc09c3771eee08524afa2"
+          },
+          "title": {
+            "en": "Export a stereo WAV",
+            "zh": "导出立体声 WAV"
+          },
+          "caption": {
+            "en": "Open Export Mixdown and choose a range, channel layout and sample rate for the file.",
+            "zh": "在 Export Mixdown 窗口里设置导出范围、声道和采样率。"
+          },
+          "alt": {
+            "en": "The Export Mixdown dialog shows WAV and stereo settings over three audio tracks.",
+            "zh": "三条音轨上方的混音导出窗口显示 WAV 和立体声设置。"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-23T07:18:12.682Z"
+  }
+}

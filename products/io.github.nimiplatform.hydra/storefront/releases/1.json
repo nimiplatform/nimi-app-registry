@@ -1,0 +1,168 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.hydra",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-hydra-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/hydra/rulesets/30294421",
+    "commit_sha": "35664b2f57484ca74c1d3ad8f11095de3ad0e7c0",
+    "release_id": 494100511,
+    "release_url": "https://github.com/nimiplatform/hydra/releases/tag/storefront-hydra-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926170526,
+    "asset_name": "io.github.nimiplatform.hydra-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/hydra/releases/download/storefront-hydra-v1/io.github.nimiplatform.hydra-storefront-1.json",
+    "size": 5793,
+    "sha256": "cd947f2d963fb679d33179640ec2b51604fc775c34b9b6c957ad0c328774ddee",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/hydra/attestations/sha256:cd947f2d963fb679d33179640ec2b51604fc775c34b9b6c957ad0c328774ddee"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926170633,
+    "asset_name": "io.github.nimiplatform.hydra-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/hydra/releases/download/storefront-hydra-v1/io.github.nimiplatform.hydra-storefront-1-media.zip",
+    "size": 2343979,
+    "sha256": "c5d6b1526bbb98ad79ea6d2db9aa22b0af0fdce6efb9b7ff687a3c127ce69944",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/hydra/attestations/sha256:c5d6b1526bbb98ad79ea6d2db9aa22b0af0fdce6efb9b7ff687a3c127ce69944"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "video-media",
+    "secondary_genres": [
+      "creative-studio"
+    ],
+    "tag_ids": [
+      "video",
+      "creativity",
+      "editing"
+    ],
+    "brand": {
+      "accent_color": "#9967EF",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Hydra Video Synth",
+        "tagline": "Write a few lines and watch the pattern move",
+        "summary": "Code moving visuals over a live WebGL canvas. Combine waves, noise and geometric shapes, then run the sketch again to see what each change does.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "Hydra 视频合成器",
+        "tagline": "写几行代码，让图案动起来",
+        "summary": "在 WebGL 画布上用代码制作动态影像。组合波纹、噪声和几何图形，修改参数后重新运行，观察画面的变化。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 353057,
+          "sha256": "30e063fff9fae13a0bbbd3a5592b614c4222718b6229730583819d63f1e46de3"
+        },
+        "alt": {
+          "en": "Hydra Video Synth",
+          "zh": "Hydra 视频合成器"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 1146115,
+          "sha256": "38338177f61d43806011b46533c387eaccb6ff026d454a7b885b4b9b13ee865d"
+        },
+        "alt": {
+          "en": "Hydra Video Synth beside a luminous spiral of multicolored lines",
+          "zh": "Hydra Video Synth 标志与彩色发光线条组成的螺旋"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 1146115,
+          "sha256": "38338177f61d43806011b46533c387eaccb6ff026d454a7b885b4b9b13ee865d"
+        },
+        "alt": {
+          "en": "Hydra Video Synth beside a luminous spiral of multicolored lines",
+          "zh": "Hydra Video Synth 标志与彩色发光线条组成的螺旋"
+        },
+        "focal_point": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "oscillator",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 659626,
+            "sha256": "3d3b0384a748472cc21dfd18c7ddd9f00c92d29711932e8e9f0143207e471409"
+          },
+          "title": {
+            "en": "Bend a wave",
+            "zh": "让波纹弯曲"
+          },
+          "caption": {
+            "en": "Start with an oscillator, rotate the pattern and use noise to bend its stripes. Change the frequency to bring the bands closer together.",
+            "zh": "从振荡器开始，旋转图案，再用噪声扭曲条纹。调整频率，看看色带间距如何变化。"
+          },
+          "alt": {
+            "en": "Original example code above an undulating WebGL pattern in blue and green",
+            "zh": "原创示例代码和在 WebGL 画布上起伏的蓝绿色波纹"
+          }
+        },
+        {
+          "id": "kaleidoscope",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 184311,
+            "sha256": "a0a7511742b008ec5884a7e77a3c7c5a080d32705dfc18ebafea25660be31093"
+          },
+          "title": {
+            "en": "Build a kaleidoscope",
+            "zh": "组合万花筒图案"
+          },
+          "caption": {
+            "en": "Repeat a hexagon and apply kaleidoscope symmetry. Multiply it by a colorful oscillator to light up the edges.",
+            "zh": "重复排列六边形，叠加万花筒对称效果，再与彩色振荡器的输出相乘，让边缘显出颜色。"
+          },
+          "alt": {
+            "en": "Sample live sketch of colorful mirrored hexagons on a black canvas beside the code",
+            "zh": "黑色画布上呈镜像排列的彩色六边形，左侧显示示例代码"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-23T07:18:12.682Z"
+  }
+}
