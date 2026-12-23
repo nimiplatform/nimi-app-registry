@@ -91,12 +91,20 @@ new approved source record by themselves.
   maintainer may add one final commit to that same PR, including when that
   maintainer authored the publisher submission. The commit deletes the
   submission, adds one immutable descriptor below
-  `descriptors/<app_id>/<version>.json`, and updates `index.json`. For the first native admission of a new product, the maintainer also adds its product identity and verified repository ownership.
+  `descriptors/<app_id>/<version>.json`, and updates `index.json`. For a new
+  product, the maintainer also adds its identity and verified repository ownership.
+- When an existing hosted Web product gets its first desktop release, the
+  maintainer adds `desktop` to `distribution_modes` in that product's
+  `product.json` in the same final commit as its first index row. Keep all
+  existing modes in order and every other field unchanged. Run
+  `pnpm project:catalog` and `pnpm check`, then include the updated catalog
+  projections in that commit. The validator rechecks repository ownership.
+  Later desktop releases leave `product.json` unchanged.
 - Automation validates facts and transitions. It never selects `approved` or
   authors a human decision.
 - Existing descriptors are append-only. A new App version requires a new
   publisher Release, submission, review, and descriptor.
-- A maintainer finalization changes only the admitted App's `display_name` and
+- In `index.json`, a maintainer finalization changes only the admitted App's `display_name` and
   the target pointers its candidate carries (plus a new row initialized with an
   inactive kill switch at revision 0). Other rows and existing policy stay
   semantically identical; formatting or key order is not a change.
