@@ -717,6 +717,27 @@
           "path": "descriptors/io.github.nimiplatform.circuitjs1/5.0.7.json"
         }
       }
+    },
+    "io.github.nimiplatform.molstar": {
+      "display_name": "Mol* 3D Molecular Workbench",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Mol* 3D Molecular Workbench",
+        "url": "https://github.com/molstar/molstar"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "desktop-universal": {
+          "descriptor_id": "io.github.nimiplatform.molstar@6.0.2",
+          "path": "descriptors/io.github.nimiplatform.molstar/6.0.2.json"
+        }
+      }
     }
   }
 }
