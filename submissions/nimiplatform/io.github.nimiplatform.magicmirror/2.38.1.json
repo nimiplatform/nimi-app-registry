@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.magicmirror",
+    "display_name": "MagicMirror²",
+    "version": "2.38.1",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/MagicMirror",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "5983fe9d81dde50c6af95f44238d6fbf535e30360a4632ab9f51f550e4694fa5"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v2.38.1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/MagicMirror/rulesets/30291339",
+      "commit_sha": "6e1a01655f3dc6b882ad5e9ea10e923f37108c10",
+      "release_id": 494450093,
+      "release_url": "https://github.com/nimiplatform/MagicMirror/releases/tag/v2.38.1",
+      "release_notes_url": "https://github.com/nimiplatform/MagicMirror/releases/tag/v2.38.1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 927531800,
+      "asset_name": "io.github.nimiplatform.magicmirror-2.38.1.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/MagicMirror/releases/download/v2.38.1/io.github.nimiplatform.magicmirror-2.38.1.candidate.json",
+      "size": 1035,
+      "sha256": "53e6040802e9a258de130281f01a34ac4b346529f638b5bdedb2b787cd938641"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "managed-web",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "nimi-managed-web-v1"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "audio.synthesize"
+    ],
+    "storage_policy": {
+      "kind": "nimi-mediated-default",
+      "os_storage_disclosure": null
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/MagicMirror/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "desktop-universal",
+        "os": "any",
+        "arch": "any",
+        "asset_id": 927531368,
+        "asset_name": "io.github.nimiplatform.magicmirror-2.38.1-desktop-universal.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/MagicMirror/releases/download/v2.38.1/io.github.nimiplatform.magicmirror-2.38.1-desktop-universal.nimiapp",
+        "size": 2500948,
+        "sha256": "5bde8553cc86d43aefe594a7a93996d8ad18329b4172bd9d2141d63936989b32",
+        "app_info": {
+          "asset_id": 927531649,
+          "asset_name": "io.github.nimiplatform.magicmirror-2.38.1-desktop-universal.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/MagicMirror/releases/download/v2.38.1/io.github.nimiplatform.magicmirror-2.38.1-desktop-universal.app-info.json",
+          "size": 64342,
+          "sha256": "98fec17af6aa8549bfccae89ec94184eb8382ff24e7d02cd8ac0b161e4d0e6e9"
+        },
+        "runtime_entry": "payload/index.html",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/MagicMirror/attestations/sha256:5bde8553cc86d43aefe594a7a93996d8ad18329b4172bd9d2141d63936989b32"
+        ],
+        "execution_profile_ref": "nimi-managed-web-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "not-applicable",
+            "exposure": "in-app-only",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "not-applicable",
+            "exposure": "in-app-only",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [
+          "precise-location"
+        ],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
