@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.magicmirror",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-magicmirror-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/MagicMirror/rulesets/30294435",
+    "commit_sha": "6e1a01655f3dc6b882ad5e9ea10e923f37108c10",
+    "release_id": 494100966,
+    "release_url": "https://github.com/nimiplatform/MagicMirror/releases/tag/storefront-magicmirror-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 926171729,
+    "asset_name": "io.github.nimiplatform.magicmirror-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/MagicMirror/releases/download/storefront-magicmirror-v1/io.github.nimiplatform.magicmirror-storefront-1.json",
+    "size": 5880,
+    "sha256": "186a3b8ea51dceae2f04d1bf2170da3cd45f7406f79f63814f6729cdbd10e403",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/MagicMirror/attestations/sha256:186a3b8ea51dceae2f04d1bf2170da3cd45f7406f79f63814f6729cdbd10e403"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 926171882,
+    "asset_name": "io.github.nimiplatform.magicmirror-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/MagicMirror/releases/download/storefront-magicmirror-v1/io.github.nimiplatform.magicmirror-storefront-1-media.zip",
+    "size": 386639,
+    "sha256": "a80b709cca0c5b46e6017695df4407f965ffa032d9c94592b00cf0052ac9a1f4",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/MagicMirror/attestations/sha256:a80b709cca0c5b46e6017695df4407f965ffa032d9c94592b00cf0052ac9a1f4"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "lifestyle",
+    "secondary_genres": [],
+    "tag_ids": [
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#759FCB",
+      "surface_tone": "dark"
+    },
+    "locales": {
+      "en": {
+        "display_name": "MagicMirror²",
+        "tagline": "One glance at the time and what comes next",
+        "summary": "Arrange a clock, upcoming events and weather on a dark browser display. Set the time format, add a local event and export your layout.",
+        "highlights_count": 1
+      },
+      "zh": {
+        "display_name": "MagicMirror² 魔镜",
+        "tagline": "抬眼看时间，也看下一件事",
+        "summary": "在深色网页面板上摆放时钟、近期日程和天气。设置时间格式，添加本地活动，再导出布局配置。",
+        "highlights_count": 1
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 42172,
+          "sha256": "0c6055ebef0834a75d108360f46a75a9c526a2cd5947751116adbeb7a4dcc585"
+        },
+        "alt": {
+          "en": "MagicMirror²",
+          "zh": "MagicMirror² 魔镜"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 136769,
+          "sha256": "3f4cef4291b1d832e8c98122d1fca04f57768e1cb201b7166a98f0628d347ed3"
+        },
+        "alt": {
+          "en": "MagicMirror² and a fine analog clock face over a midnight blue background",
+          "zh": "深蓝色背景上的 MagicMirror² 标志和纤细的模拟钟面"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 136769,
+          "sha256": "3f4cef4291b1d832e8c98122d1fca04f57768e1cb201b7166a98f0628d347ed3"
+        },
+        "alt": {
+          "en": "MagicMirror² and a fine analog clock face over a midnight blue background",
+          "zh": "深蓝色背景上的 MagicMirror² 标志和纤细的模拟钟面"
+        },
+        "focal_point": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "setup",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 121548,
+            "sha256": "7ac31939781c4969bf4e939325fca782ec84d6d8eca02e17ead82b4393a58bbc"
+          },
+          "title": {
+            "en": "Set up the clock and agenda",
+            "zh": "设置时钟与日程"
+          },
+          "caption": {
+            "en": "Open Mirror Setup, switch to a 12-hour clock and add an event with a date. Export the configuration to keep a copy.",
+            "zh": "在镜面设置里切换到 12 小时制，添加一条带日期的活动，再导出配置留存。"
+          },
+          "alt": {
+            "en": "Mirror Setup drawer with a sample Lantern walk event and a 12-hour clock selected",
+            "zh": "镜面设置面板中已选 12 小时制，并添加了示例日程 Lantern walk"
+          }
+        },
+        {
+          "id": "display",
+          "kind": "poster",
+          "target_carrier": "hosted-web",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1440,
+            "height": 810,
+            "size": 85280,
+            "sha256": "4aaab1171a7dd7477c4675e22ff16614a773aafd231f57172ce9f199049afc84"
+          },
+          "title": {
+            "en": "Read the finished display",
+            "zh": "查看设置后的面板"
+          },
+          "caption": {
+            "en": "Close the drawer to see your next event beside the clock. The weather shown here is a labeled local preview.",
+            "zh": "关闭设置面板，查看时钟和下一场活动。画面中的天气标有本地预览，供示例展示。"
+          },
+          "alt": {
+            "en": "Sample dark dashboard with a clock, an upcoming lantern walk and local preview weather for New York",
+            "zh": "深色示例面板显示时钟、即将参加的提灯夜游和纽约的本地预览天气"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-23T07:18:12.682Z"
+  }
+}
