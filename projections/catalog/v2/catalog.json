@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "8582382caf8dc15ceb5323f80bbed426aa0b3e8269c1fd7f224111e9fc1eca49",
+  "revision": "20e54de9f7dd3aaaa40d76d202560efac890d14d163a4e3e89935537aa86907a",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -1967,10 +1967,19 @@
       "slug": "parchment",
       "publisher_id": "nimi-official",
       "display_name": "Parchment",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Parchment",
+        "zh": "Parchment 互动小说"
+      },
+      "taglines": {
+        "en": "Type a direction and see where the story takes you.",
+        "zh": "敲下一个方向，看看故事通往哪里。"
+      },
+      "summaries": {
+        "en": "Play interactive fiction in your browser. Start the sample adventure or open a story file, enter commands and return to a saved turn.",
+        "zh": "在浏览器中读互动小说。尝试示例冒险，或打开自己的故事文件。输入指令探索场景，存档后可以回到之前的回合。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Parchment",
@@ -1987,15 +1996,18 @@
         "image.generate",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "ai-games",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "interactive-fiction",
+        "text"
+      ],
+      "accent_color": "#AE4B25",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
