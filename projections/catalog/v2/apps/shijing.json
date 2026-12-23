@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "0.1.13",
-        "size": 2343646,
+        "version": "0.1.14",
+        "size": 2344227,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -79,13 +79,13 @@
   "repository": "https://github.com/nimiplatform/nimiapp-shijing",
   "native_info": {
     "desktop-universal": {
-      "version": "0.1.13",
+      "version": "0.1.14",
       "app_info": {
-        "asset_id": 876466624,
-        "asset_name": "nimi.shijing-0.1.13-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/nimiapp-shijing/releases/download/v0.1.13/nimi.shijing-0.1.13-desktop-universal.app-info.json",
-        "size": 417948,
-        "sha256": "0e1ebd3a63a9cbce19181cc4c269cab25e0c36a6182488df06aeca4435f03226"
+        "asset_id": 927502406,
+        "asset_name": "nimi.shijing-0.1.14-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/nimiapp-shijing/releases/download/v0.1.14/nimi.shijing-0.1.14-desktop-universal.app-info.json",
+        "size": 421700,
+        "sha256": "451c910e8174a1e026613e4be934e69e1423d0a0fa540ff0c3c6877daa5ace98"
       },
       "trust_tier": "first-party",
       "safety_declared": true
