@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "d6411e872c96f1ccacbbfe2e9e33c39e98fbec91e363d7c3207a018c388c02f8",
+  "revision": "8d5417280437d184c454944ce92b63d0fa013f1b907a67becb9081b5e6603750",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -373,10 +373,19 @@
       "slug": "circuitjs1",
       "publisher_id": "nimi-official",
       "display_name": "CircuitJS1",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "CircuitJS1",
+        "zh": "CircuitJS1 电路仿真器"
+      },
+      "taglines": {
+        "en": "Flip a switch and follow the waveform",
+        "zh": "拨动开关，跟着波形看电路变化"
+      },
+      "summaries": {
+        "en": "Experiment with circuit examples in the browser. Change a component or close a switch and watch voltage and current change on the schematic and scopes.",
+        "zh": "在浏览器里试验示例电路。调节元件参数或闭合开关，从电路图和示波器观察电压、电流变化。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "CircuitJS1",
@@ -391,15 +400,18 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "research-learning",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "learning",
+        "diagrams"
+      ],
+      "accent_color": "#21BB8E",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-23T07:18:12.682Z",
+      "published_at": "2026-12-23T07:18:12.682Z",
       "blocked": false
     },
     {
