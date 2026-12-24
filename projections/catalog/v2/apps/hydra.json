@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "1.5.3",
-        "size": 3555884,
+        "version": "1.5.4",
+        "size": 3558283,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -83,13 +83,13 @@
   "repository": "https://github.com/nimiplatform/hydra",
   "native_info": {
     "desktop-universal": {
-      "version": "1.5.3",
+      "version": "1.5.4",
       "app_info": {
-        "asset_id": 927532290,
-        "asset_name": "io.github.nimiplatform.hydra-1.5.3-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/hydra/releases/download/v1.5.3/io.github.nimiplatform.hydra-1.5.3-desktop-universal.app-info.json",
-        "size": 512267,
-        "sha256": "1a591a010b34f90e5029887689d82ab104679702af626b19fb65541ec4cf0e73"
+        "asset_id": 930871747,
+        "asset_name": "io.github.nimiplatform.hydra-1.5.4-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/hydra/releases/download/v1.5.4/io.github.nimiplatform.hydra-1.5.4-desktop-universal.app-info.json",
+        "size": 514167,
+        "sha256": "7d55fdea59fa73ee61db7a9c7bf81b63c03c9c31ca6f26d944f2af6079e21579"
       },
       "trust_tier": "first-party",
       "safety_declared": true

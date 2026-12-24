@@ -161,8 +161,8 @@
       },
       "latest_admitted_release_by_target": {
         "desktop-universal": {
-          "descriptor_id": "io.github.nimiplatform.bolt-diy@1.0.5",
-          "path": "descriptors/io.github.nimiplatform.bolt-diy/1.0.5.json"
+          "descriptor_id": "io.github.nimiplatform.bolt-diy@1.0.6",
+          "path": "descriptors/io.github.nimiplatform.bolt-diy/1.0.6.json"
         }
       }
     },
@@ -818,8 +818,8 @@
       },
       "latest_admitted_release_by_target": {
         "desktop-universal": {
-          "descriptor_id": "io.github.nimiplatform.hydra@1.5.3",
-          "path": "descriptors/io.github.nimiplatform.hydra/1.5.3.json"
+          "descriptor_id": "io.github.nimiplatform.hydra@1.5.4",
+          "path": "descriptors/io.github.nimiplatform.hydra/1.5.4.json"
         }
       }
     },
@@ -923,8 +923,8 @@
       },
       "latest_admitted_release_by_target": {
         "desktop-universal": {
-          "descriptor_id": "io.github.nimiplatform.opendaw@0.5.2",
-          "path": "descriptors/io.github.nimiplatform.opendaw/0.5.2.json"
+          "descriptor_id": "io.github.nimiplatform.opendaw@0.5.3",
+          "path": "descriptors/io.github.nimiplatform.opendaw/0.5.3.json"
         }
       }
     },
