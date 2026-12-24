@@ -33,8 +33,8 @@
     ],
     "pc_target_releases": {
       "desktop-universal": {
-        "version": "0.5.2",
-        "size": 8994471,
+        "version": "0.5.3",
+        "size": 8994582,
         "os": "any",
         "arch": "any",
         "runtime_kind": "managed-web"
@@ -83,13 +83,13 @@
   "repository": "https://github.com/nimiplatform/openDAW",
   "native_info": {
     "desktop-universal": {
-      "version": "0.5.2",
+      "version": "0.5.3",
       "app_info": {
-        "asset_id": 927548842,
-        "asset_name": "io.github.nimiplatform.opendaw-0.5.2-desktop-universal.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/openDAW/releases/download/v0.5.2/io.github.nimiplatform.opendaw-0.5.2-desktop-universal.app-info.json",
-        "size": 69248,
-        "sha256": "6c5debbad3b7f8f53c3aa6562a20843ec6eecab2b71ff8a1cf66a896b14c3182"
+        "asset_id": 930821451,
+        "asset_name": "io.github.nimiplatform.opendaw-0.5.3-desktop-universal.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/openDAW/releases/download/v0.5.3/io.github.nimiplatform.opendaw-0.5.3-desktop-universal.app-info.json",
+        "size": 69329,
+        "sha256": "3705eb754993b5d32ee011a629a036e01ae336660b21e2ef5a24a70b21b5e01b"
       },
       "trust_tier": "first-party",
       "safety_declared": true
