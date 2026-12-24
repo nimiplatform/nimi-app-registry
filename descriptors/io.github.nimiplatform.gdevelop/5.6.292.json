@@ -1,5 +1,27 @@
 {
   "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.gdevelop@5.6.292",
+  "publisher_submission": {
+    "pull_number": 403,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.gdevelop/5.6.292.json",
+    "head_sha": "a2e7cab1f2ea8eb9710fcb3f5fbc78b0632d137c"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-24T07:49:35.675Z"
+    }
+  },
   "candidate": {
     "app_id": "io.github.nimiplatform.gdevelop",
     "display_name": "GDevelop",
