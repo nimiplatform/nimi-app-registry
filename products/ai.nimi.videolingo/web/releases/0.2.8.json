@@ -1,0 +1,70 @@
+{
+  "app_id": "ai.nimi.videolingo",
+  "client_id": "ai.nimi.videolingo.web",
+  "version": "0.2.8",
+  "source_revision": 1,
+  "commit_sha": "1407f9159bedd461473c8b6f535596bb02cc71c6",
+  "release_id": 493976383,
+  "asset_id": 925588048,
+  "size": 631614,
+  "sha256": "d54767f2e7cd190bd5ddc16036688890606edfe3177b779e2bc3d96d3bd7c891",
+  "app_access": [
+    "runtime.consume",
+    "remote.tunnel"
+  ],
+  "capability_contract_refs": [
+    "audio.transcribe",
+    "text.generate",
+    "text.annotate",
+    "audio.separate",
+    "audio.synthesize",
+    "voice.create"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "audio",
+          "publication_control": "not-applicable"
+        },
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "video",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [
+        "realistic-voice-replication"
+      ],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "optional",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
