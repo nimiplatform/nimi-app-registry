@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.neothesia",
+  "slug": "neothesia",
+  "display_name": "Neothesia",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/Neothesia",
+  "repository_id": 1502611274,
+  "owner_id": 263632129,
+  "license": "GPL-3.0-or-later",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Neothesia",
+    "url": "https://github.com/PolyMeilex/Neothesia"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
