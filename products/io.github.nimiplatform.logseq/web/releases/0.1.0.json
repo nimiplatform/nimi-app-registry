@@ -1,0 +1,47 @@
+{
+  "app_id": "io.github.nimiplatform.logseq",
+  "client_id": "io.github.nimiplatform.logseq.web",
+  "version": "0.1.0",
+  "source_revision": 1,
+  "commit_sha": "ebd73b9d2b79b62c9986169fa54a6b2e8ec049c1",
+  "release_id": 494466276,
+  "asset_id": 927592199,
+  "size": 151889,
+  "sha256": "f402f0833ca3343d25913170f4bb3f06a398b6ab95a68d8b96503a73941516d4",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "present",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": false,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
