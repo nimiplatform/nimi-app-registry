@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.pdfmathtranslate",
+  "slug": "pdfmathtranslate",
+  "display_name": "PDFMathTranslate",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/PDFMathTranslate",
+  "repository_id": 1479647791,
+  "owner_id": 263632129,
+  "license": "AGPL-3.0-only",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "PDFMathTranslate",
+    "url": "https://github.com/PDFMathTranslate/PDFMathTranslate"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
