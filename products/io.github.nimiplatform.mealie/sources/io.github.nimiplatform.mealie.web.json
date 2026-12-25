@@ -1,0 +1,16 @@
+{
+  "client_id": "io.github.nimiplatform.mealie.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "audio.transcribe"
+  ],
+  "stable_version": "3.31.5"
+}

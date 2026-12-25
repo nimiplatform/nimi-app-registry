@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.mealie",
+  "slug": "mealie",
+  "display_name": "Mealie",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/mealie",
+  "repository_id": 1479175149,
+  "owner_id": 263632129,
+  "license": "AGPL-3.0-only",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Mealie",
+    "url": "https://github.com/mealie-recipes/mealie"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

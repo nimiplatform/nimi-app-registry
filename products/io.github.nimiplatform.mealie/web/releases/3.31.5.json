@@ -1,0 +1,52 @@
+{
+  "app_id": "io.github.nimiplatform.mealie",
+  "client_id": "io.github.nimiplatform.mealie.web",
+  "version": "3.31.5",
+  "source_revision": 1,
+  "commit_sha": "55d9ff6c21bf0f2ec3e39dbc4ceae6effc0eb424",
+  "release_id": 493928792,
+  "asset_id": 925364935,
+  "size": 133122,
+  "sha256": "318b5f7748fb7c7b9d782bd40227b59e5348ba542080aff5388fc6a2d3c13e2d",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide",
+    "integration.consume"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "audio.transcribe"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "publishable",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "user-confirmed"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [
+      "drugs-alcohol",
+      "unmoderated-shared-content"
+    ],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "public"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
