@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.breezy-weather",
+  "slug": "breezy-weather",
+  "display_name": "Breezy Weather (Open-Meteo)",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/breezy-weather",
+  "repository_id": 1502614550,
+  "owner_id": 263632129,
+  "license": "LGPL-3.0-only",
+  "visibility": "public",
+  "distribution_modes": [
+    "hosted-web"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Breezy Weather",
+    "url": "https://github.com/breezy-weather/breezy-weather"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}

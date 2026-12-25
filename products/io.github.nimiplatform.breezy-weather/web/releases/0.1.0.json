@@ -1,0 +1,47 @@
+{
+  "app_id": "io.github.nimiplatform.breezy-weather",
+  "client_id": "io.github.nimiplatform.breezy-weather.web",
+  "version": "0.1.0",
+  "source_revision": 1,
+  "commit_sha": "aa5f814c024306ca1985d30193b01fac47936a98",
+  "release_id": 494466190,
+  "asset_id": 927591934,
+  "size": 101984,
+  "sha256": "8375d6cb6278bf3695c6d8907a47498b583557297c2433525f9d97c3fcccf990",
+  "app_access": [
+    "runtime.consume",
+    "integration.provide"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "present",
+      "outputs": [
+        {
+          "export_visible_marking": "absent",
+          "exposure": "exportable",
+          "in_product_notice": "present",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": true,
+      "sensitive_data_categories": [],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
