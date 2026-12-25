@@ -1,0 +1,16 @@
+{
+  "client_id": "ai.nimi.studio.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "agent.work",
+    "integration.provide"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "image.generate"
+  ],
+  "stable_version": "0.1.20"
+}
