@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "15b8cbe7c7b55052d4ff8acb63171273c3906c26e0296c82f7f2bb3ae5282bb8",
+  "revision": "040f3081b7b203d7930470ec295234192110c873ed92d60a280c9f0867b31be1",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -561,11 +561,30 @@
         "url": "https://github.com/HKUDS/DeepTutor"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "1.6.27",
+          "size": 458296197,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "1.6.27",
+          "size": 515343046,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
       "capabilities": [
         "audio.synthesize",
         "audio.transcribe",
