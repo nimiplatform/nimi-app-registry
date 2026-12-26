@@ -1,0 +1,17 @@
+{
+  "client_id": "io.github.nimiplatform.reactive-resume.web",
+  "kind": "hosted-web",
+  "source_revision": 1,
+  "status": "active",
+  "app_access": [
+    "runtime.consume",
+    "integration.consume",
+    "integration.provide"
+  ],
+  "capability_contract_refs": [
+    "text.generate",
+    "audio.transcribe",
+    "audio.synthesize"
+  ],
+  "stable_version": "6.1.7"
+}
