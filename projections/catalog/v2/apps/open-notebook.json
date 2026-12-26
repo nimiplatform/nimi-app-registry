@@ -34,15 +34,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "1.15.3",
-        "size": 298585706,
+        "version": "1.15.4",
+        "size": 296492590,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "1.15.3",
-        "size": 353993800,
+        "version": "1.15.4",
+        "size": 354206311,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -92,25 +92,25 @@
   "repository": "https://github.com/nimiplatform/open-notebook",
   "native_info": {
     "macos-aarch64": {
-      "version": "1.15.3",
+      "version": "1.15.4",
       "app_info": {
-        "asset_id": 878013539,
-        "asset_name": "io.github.nimiplatform.open-notebook-1.15.3-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/open-notebook/releases/download/v1.15.3/io.github.nimiplatform.open-notebook-1.15.3-macos-aarch64.app-info.json",
-        "size": 57469,
-        "sha256": "d2971e3aa306b660914cbd68f57bd60bc40bce083400af621ac7efa1363b6924"
+        "asset_id": 940789928,
+        "asset_name": "io.github.nimiplatform.open-notebook-1.15.4-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/open-notebook/releases/download/v1.15.4/io.github.nimiplatform.open-notebook-1.15.4-macos-aarch64.app-info.json",
+        "size": 57611,
+        "sha256": "4a2a4421a63621e20453cb5d7bc7b3f0e2472b9289656d5dd3ebf43a8c6630d8"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "1.15.3",
+      "version": "1.15.4",
       "app_info": {
-        "asset_id": 878013619,
-        "asset_name": "io.github.nimiplatform.open-notebook-1.15.3-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/open-notebook/releases/download/v1.15.3/io.github.nimiplatform.open-notebook-1.15.3-windows-x86_64.app-info.json",
-        "size": 57470,
-        "sha256": "41ac2471f0eb5fabf70140d892a4598ab168eb08ddecb47e44d9f879d7841929"
+        "asset_id": 940790007,
+        "asset_name": "io.github.nimiplatform.open-notebook-1.15.4-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/open-notebook/releases/download/v1.15.4/io.github.nimiplatform.open-notebook-1.15.4-windows-x86_64.app-info.json",
+        "size": 57612,
+        "sha256": "8c093a1fa76451a6d7567edb9e6975797d3d3c611f51b36f1c0e758addc8947a"
       },
       "trust_tier": "first-party",
       "safety_declared": true
