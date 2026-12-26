@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.donetick@0.1.93",
+  "publisher_submission": {
+    "pull_number": 407,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.donetick/0.1.93.json",
+    "head_sha": "c0c1be42a193fe5a2b5243053d2ed232da351e91"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-26T05:04:56.421Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.donetick",
+    "display_name": "Donetick",
+    "version": "0.1.93",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/donetick",
+      "license": {
+        "spdx_expression": "AGPL-3.0",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "20b067f86de375aae6db0f283ab2e65de24d537733b89bd58432c101259d84cf"
+          },
+          {
+            "path": "LICENSE.md",
+            "sha256": "20b067f86de375aae6db0f283ab2e65de24d537733b89bd58432c101259d84cf"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.93",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/donetick/rulesets/30291545",
+      "commit_sha": "1f0ff115f199bac2a41a31bd2f6e4e95f4dd4f11",
+      "release_id": 497800324,
+      "release_url": "https://github.com/nimiplatform/donetick/releases/tag/v0.1.93",
+      "release_notes_url": "https://github.com/nimiplatform/donetick/releases/tag/v0.1.93",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 943161453,
+      "asset_name": "io.github.nimiplatform.donetick-0.1.93.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/donetick/releases/download/v0.1.93/io.github.nimiplatform.donetick-0.1.93.candidate.json",
+      "size": 2113,
+      "sha256": "230cdb7f4d1e0bc3d41630f86669e4debc2f8fc41b4831c834c7f76631e24e4a"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "A few MB to tens of MB depending on completion history",
+          "path_pattern": "Electron userData within the Nimi host profile (donetick-data/donetick.db)",
+          "purpose": "Local SQLite household chores, recurring schedules, completion history, fair rotation progress, labels, projects, things, and member profiles"
+        },
+        {
+          "expected_size_band": "A few MB to hundreds of MB depending on attached photos",
+          "path_pattern": "Electron userData within the Nimi host profile (donetick-data/storage/)",
+          "purpose": "Local chore photo attachments and profile images"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/donetick/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 943159803,
+        "asset_name": "io.github.nimiplatform.donetick-0.1.93-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/donetick/releases/download/v0.1.93/io.github.nimiplatform.donetick-0.1.93-macos-aarch64.nimiapp",
+        "size": 157997909,
+        "sha256": "65eca91ebe78dd344d8e3d44d98a68131a1974400d89f5bb8a0038a5aeaa5f8f",
+        "app_info": {
+          "asset_id": 943161285,
+          "asset_name": "io.github.nimiplatform.donetick-0.1.93-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/donetick/releases/download/v0.1.93/io.github.nimiplatform.donetick-0.1.93-macos-aarch64.app-info.json",
+          "size": 132677,
+          "sha256": "f5f53d53313c791714b848f61b50edffcde51e19d1db7e047523d1a80dd0265d"
+        },
+        "runtime_entry": "payload/donetick-nimi-shell.app/Contents/MacOS/donetick-nimi-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/donetick/attestations/sha256:65eca91ebe78dd344d8e3d44d98a68131a1974400d89f5bb8a0038a5aeaa5f8f"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 943160250,
+        "asset_name": "io.github.nimiplatform.donetick-0.1.93-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/donetick/releases/download/v0.1.93/io.github.nimiplatform.donetick-0.1.93-windows-x86_64.nimiapp",
+        "size": 199404267,
+        "sha256": "295a42364e66bd7a5584bf3a1f832b52a08fa36fe7f50754e0846d91062075e1",
+        "app_info": {
+          "asset_id": 943161381,
+          "asset_name": "io.github.nimiplatform.donetick-0.1.93-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/donetick/releases/download/v0.1.93/io.github.nimiplatform.donetick-0.1.93-windows-x86_64.app-info.json",
+          "size": 132678,
+          "sha256": "f9a4195520ecd1c2d77aa661e38f7f70a90add1c01e599484298bdb2bbceee17"
+        },
+        "runtime_entry": "payload/donetick-nimi-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/donetick/attestations/sha256:295a42364e66bd7a5584bf3a1f832b52a08fa36fe7f50754e0846d91062075e1"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "not-applicable",
+            "exposure": "in-app-only",
+            "in_product_notice": "present",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}

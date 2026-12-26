@@ -34,15 +34,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "0.40.2",
-        "size": 139036314,
+        "version": "0.40.4",
+        "size": 137901599,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "0.40.2",
-        "size": 177447495,
+        "version": "0.40.4",
+        "size": 177684853,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -97,25 +97,25 @@
   "repository": "https://github.com/nimiplatform/note-gen",
   "native_info": {
     "macos-aarch64": {
-      "version": "0.40.2",
+      "version": "0.40.4",
       "app_info": {
-        "asset_id": 878223213,
-        "asset_name": "io.github.nimiplatform.note-gen-0.40.2-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.2/io.github.nimiplatform.note-gen-0.40.2-macos-aarch64.app-info.json",
-        "size": 69948,
-        "sha256": "00b6495f84db75446aacc74deabfe1d5f7c46136f0ea40694322caabdae3a768"
+        "asset_id": 939636943,
+        "asset_name": "io.github.nimiplatform.note-gen-0.40.4-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.4/io.github.nimiplatform.note-gen-0.40.4-macos-aarch64.app-info.json",
+        "size": 71986,
+        "sha256": "0dcf285035207525781e993b417e0208c0a1cdb956e1d2c379c9942b9fb6f905"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "0.40.2",
+      "version": "0.40.4",
       "app_info": {
-        "asset_id": 878223292,
-        "asset_name": "io.github.nimiplatform.note-gen-0.40.2-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.2/io.github.nimiplatform.note-gen-0.40.2-windows-x86_64.app-info.json",
-        "size": 69949,
-        "sha256": "bd5c898274fe1474e509202d3e0abc332befab918b44b2277268aaf01bb8e175"
+        "asset_id": 939637038,
+        "asset_name": "io.github.nimiplatform.note-gen-0.40.4-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.4/io.github.nimiplatform.note-gen-0.40.4-windows-x86_64.app-info.json",
+        "size": 71987,
+        "sha256": "7d070fd403e2156033d207dfab17999ec564c01e8fd6fbeeaf0d879940405b12"
       },
       "trust_tier": "first-party",
       "safety_declared": true
