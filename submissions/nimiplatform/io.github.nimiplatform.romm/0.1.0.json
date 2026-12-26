@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.romm",
+    "display_name": "RomM",
+    "version": "0.1.0",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/romm",
+      "license": {
+        "spdx_expression": "AGPL-3.0-only",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.1.0",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/romm/rulesets/30291694",
+      "commit_sha": "d590548a28d01f302641556dac48a14ca0021e3e",
+      "release_id": 495253846,
+      "release_url": "https://github.com/nimiplatform/romm/releases/tag/v0.1.0",
+      "release_notes_url": "https://github.com/nimiplatform/romm/releases/tag/v0.1.0",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 930546467,
+      "asset_name": "io.github.nimiplatform.romm-0.1.0.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/romm/releases/download/v0.1.0/io.github.nimiplatform.romm-0.1.0.candidate.json",
+      "size": 2064,
+      "sha256": "8a46b878573249a63f01bb19a600b0e236dfdbd2ee9439c308bd5e7517002c01"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.provide"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Under 64 KiB",
+          "path_pattern": "Electron userData within the Nimi host profile (romm-companion/connection.json)",
+          "purpose": "Stores your configured RomM server URL, server version, verified user summary, and Electron safeStorage-encrypted auth credentials (never written in plaintext; if OS encryption is unavailable, credentials stay in memory for the current session only and any legacy plaintext secrets are purged) used solely by the scoped main-process proxy"
+        },
+        {
+          "expected_size_band": "Under 64 KiB",
+          "path_pattern": "Electron userData within the Nimi host profile (romm-companion/proxy-allowlist.json)",
+          "purpose": "Machine-local allowlist restricting the main-process RomM proxy strictly to your configured HTTP/HTTPS RomM server origin (cleared on disk when disconnected or operating in session-only mode)"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/romm/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 930543932,
+        "asset_name": "io.github.nimiplatform.romm-0.1.0-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/romm/releases/download/v0.1.0/io.github.nimiplatform.romm-0.1.0-macos-aarch64.nimiapp",
+        "size": 131354635,
+        "sha256": "87555c286fdb43da5e8124f40edce99c33f0cbe2bfd7812db0c6b97eb6336262",
+        "app_info": {
+          "asset_id": 930546243,
+          "asset_name": "io.github.nimiplatform.romm-0.1.0-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/romm/releases/download/v0.1.0/io.github.nimiplatform.romm-0.1.0-macos-aarch64.app-info.json",
+          "size": 70229,
+          "sha256": "dc491b8e3757c6b3cb2e8edf92e156becba51230dc7f5434b813b989d202e26a"
+        },
+        "runtime_entry": "payload/romm-nimi-shell.app/Contents/MacOS/romm-nimi-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/romm/attestations/sha256:87555c286fdb43da5e8124f40edce99c33f0cbe2bfd7812db0c6b97eb6336262"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 930545692,
+        "asset_name": "io.github.nimiplatform.romm-0.1.0-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/romm/releases/download/v0.1.0/io.github.nimiplatform.romm-0.1.0-windows-x86_64.nimiapp",
+        "size": 169801227,
+        "sha256": "1452a33f9f19024f4f71d573cebaf6799c1f05e641e45550cc1b3226a9e10c69",
+        "app_info": {
+          "asset_id": 930546351,
+          "asset_name": "io.github.nimiplatform.romm-0.1.0-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/romm/releases/download/v0.1.0/io.github.nimiplatform.romm-0.1.0-windows-x86_64.app-info.json",
+          "size": 70230,
+          "sha256": "418313f823da1fd13090b20963d18850a3f182dbf1e23a0f83b77a2a13e15ff0"
+        },
+        "runtime_entry": "payload/romm-nimi-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/romm/attestations/sha256:1452a33f9f19024f4f71d573cebaf6799c1f05e641e45550cc1b3226a9e10c69"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "present",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "required",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
