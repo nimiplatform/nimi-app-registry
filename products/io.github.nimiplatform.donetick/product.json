@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.donetick",
+  "slug": "donetick",
+  "display_name": "Donetick",
+  "publisher": "nimiplatform",
+  "publisher_id": "nimi-official",
+  "repository": "https://github.com/nimiplatform/donetick",
+  "repository_id": 1501854127,
+  "owner_id": 263632129,
+  "license": "AGPL-3.0",
+  "visibility": "public",
+  "distribution_modes": [
+    "desktop"
+  ],
+  "origin": "open-source-adapted",
+  "upstream": {
+    "name": "Donetick",
+    "url": "https://github.com/donetick/donetick"
+  },
+  "kill_switch": {
+    "active": false,
+    "revision": 0,
+    "reason": null
+  }
+}
