@@ -1120,6 +1120,31 @@
           "path": "descriptors/io.github.nimiplatform.donetick/0.1.93.json"
         }
       }
+    },
+    "io.github.nimiplatform.homebox": {
+      "display_name": "Homebox",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Homebox",
+        "url": "https://github.com/sysadminsmedia/homebox"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.homebox@0.27.2",
+          "path": "descriptors/io.github.nimiplatform.homebox/0.27.2.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.homebox@0.27.2",
+          "path": "descriptors/io.github.nimiplatform.homebox/0.27.2.json"
+        }
+      }
     }
   }
 }
