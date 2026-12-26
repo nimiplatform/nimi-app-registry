@@ -24,15 +24,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "1.20.5",
-        "size": 652872976,
+        "version": "1.20.6",
+        "size": 652872635,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "1.20.5",
-        "size": 765899816,
+        "version": "1.20.6",
+        "size": 765899509,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -80,25 +80,25 @@
   "repository": "https://github.com/nimiplatform/anything-llm",
   "native_info": {
     "macos-aarch64": {
-      "version": "1.20.5",
+      "version": "1.20.6",
       "app_info": {
-        "asset_id": 942006905,
-        "asset_name": "io.github.nimiplatform.anything-llm-1.20.5-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.5/io.github.nimiplatform.anything-llm-1.20.5-macos-aarch64.app-info.json",
-        "size": 64879,
-        "sha256": "f4dcc4c1b2c2db16b6b5b0a1ecfc9512293b157fbaa47f24348ef438e232aee3"
+        "asset_id": 944988075,
+        "asset_name": "io.github.nimiplatform.anything-llm-1.20.6-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.6/io.github.nimiplatform.anything-llm-1.20.6-macos-aarch64.app-info.json",
+        "size": 65075,
+        "sha256": "936a741088d541b39c295725165ca71c854eee998d037ff666264549de1af01f"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "1.20.5",
+      "version": "1.20.6",
       "app_info": {
-        "asset_id": 942006975,
-        "asset_name": "io.github.nimiplatform.anything-llm-1.20.5-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.5/io.github.nimiplatform.anything-llm-1.20.5-windows-x86_64.app-info.json",
-        "size": 64880,
-        "sha256": "26581dfafdfdf0f1d4224d75f42f9700b856fe18c541b6e9fcd18c2df7bae8e0"
+        "asset_id": 944988151,
+        "asset_name": "io.github.nimiplatform.anything-llm-1.20.6-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.6/io.github.nimiplatform.anything-llm-1.20.6-windows-x86_64.app-info.json",
+        "size": 65076,
+        "sha256": "d60ab252be4f5d903cd4a7d50a3ee5a98bc48e464292546ebf4ad4f237f604cc"
       },
       "trust_tier": "first-party",
       "safety_declared": true
