@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.note-gen",
+    "display_name": "NoteGen",
+    "version": "0.40.4",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/note-gen",
+      "license": {
+        "spdx_expression": "GPL-3.0-only",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "b55c98ae197475e699fccf634d9fff328b4552cc7143f9e7055f5bc71e55a949"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.40.4",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/note-gen/rulesets/29454013",
+      "commit_sha": "72cb272861d869708cb5d15e000bd06d167c0dcf",
+      "release_id": 497136583,
+      "release_url": "https://github.com/nimiplatform/note-gen/releases/tag/v0.40.4",
+      "release_notes_url": "https://github.com/nimiplatform/note-gen/releases/tag/v0.40.4",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 939637172,
+      "asset_name": "io.github.nimiplatform.note-gen-0.40.4.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.4/io.github.nimiplatform.note-gen-0.40.4.candidate.json",
+      "size": 2096,
+      "sha256": "152c45bfaed01c8737198eda92e9ed28c8416c18e45007876128c9551c784b56"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.provide",
+      "integration.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "text.embed",
+      "text.rerank",
+      "audio.transcribe",
+      "document.ocr",
+      "audio.synthesize"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Depends on the number of notes and attached media",
+          "path_pattern": "NoteGen workspace selected by the user",
+          "purpose": "Markdown notes and attachments retained on the user's PC"
+        },
+        {
+          "expected_size_band": "Depends on the number and size of saved attachments",
+          "path_pattern": "NoteGen desktop profile",
+          "purpose": "Records, conversation history, pictures, thumbnails and recordings on this PC"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 939635408,
+        "asset_name": "io.github.nimiplatform.note-gen-0.40.4-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.4/io.github.nimiplatform.note-gen-0.40.4-macos-aarch64.nimiapp",
+        "size": 137901599,
+        "sha256": "57ba9a834daead41eca0868aa396327b6b8a268b285391b73bc23325968f3e73",
+        "app_info": {
+          "asset_id": 939636943,
+          "asset_name": "io.github.nimiplatform.note-gen-0.40.4-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.4/io.github.nimiplatform.note-gen-0.40.4-macos-aarch64.app-info.json",
+          "size": 71986,
+          "sha256": "0dcf285035207525781e993b417e0208c0a1cdb956e1d2c379c9942b9fb6f905"
+        },
+        "runtime_entry": "payload/note-gen-shell.app/Contents/MacOS/note-gen-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/note-gen/attestations/sha256:57ba9a834daead41eca0868aa396327b6b8a268b285391b73bc23325968f3e73"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 939636367,
+        "asset_name": "io.github.nimiplatform.note-gen-0.40.4-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.4/io.github.nimiplatform.note-gen-0.40.4-windows-x86_64.nimiapp",
+        "size": 177684853,
+        "sha256": "be7f00a0bd9a039fc0b066a3b9386ecf2dffd1ccb1070781c751cf37fa94c779",
+        "app_info": {
+          "asset_id": 939637038,
+          "asset_name": "io.github.nimiplatform.note-gen-0.40.4-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/note-gen/releases/download/v0.40.4/io.github.nimiplatform.note-gen-0.40.4-windows-x86_64.app-info.json",
+          "size": 71987,
+          "sha256": "7d070fd403e2156033d207dfab17999ec564c01e8fd6fbeeaf0d879940405b12"
+        },
+        "runtime_entry": "payload/note-gen-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/note-gen/attestations/sha256:be7f00a0bd9a039fc0b066a3b9386ecf2dffd1ccb1070781c751cf37fa94c779"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "not-applicable",
+            "exposure": "in-app-only",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [
+          "purchase"
+        ],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [
+          "usage-analytics"
+        ],
+        "third_party_account": "optional",
+        "user_content_sharing": "private"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
