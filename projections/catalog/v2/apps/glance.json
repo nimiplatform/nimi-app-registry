@@ -5,10 +5,19 @@
     "slug": "glance",
     "publisher_id": "nimi-official",
     "display_name": "Glance",
-    "names": {},
-    "taglines": {},
-    "summaries": {},
-    "default_locale": null,
+    "names": {
+      "en": "Glance",
+      "zh": "Glance 个人仪表盘"
+    },
+    "taglines": {
+      "en": "Check today’s tasks and headlines in one place",
+      "zh": "看今天的安排，也看订阅的新消息"
+    },
+    "summaries": {
+      "en": "Put your calendar, tasks, feeds and bookmarks on one dashboard. Ask for a briefing from what you see or rearrange widgets with a YAML editor.",
+      "zh": "把日历、待办、订阅和书签放在同一个仪表盘。可以根据当前页面生成简报，也可以编辑 YAML 调整小组件。"
+    },
+    "default_locale": "en",
     "origin": "open-source-adapted",
     "upstream": {
       "name": "Glance",
@@ -41,15 +50,18 @@
     "capabilities": [
       "text.generate"
     ],
-    "primary_genre": null,
+    "primary_genre": "lifestyle",
     "secondary_genres": [],
-    "tag_ids": [],
-    "accent_color": null,
-    "surface_tone": null,
-    "has_storefront": false,
-    "active_revision": null,
-    "updated_at": null,
-    "published_at": null,
+    "tag_ids": [
+      "local-first",
+      "text"
+    ],
+    "accent_color": "#D8C38A",
+    "surface_tone": "dark",
+    "has_storefront": true,
+    "active_revision": 1,
+    "updated_at": "2026-12-26T06:08:54.592Z",
+    "published_at": "2026-12-26T06:08:54.592Z",
     "blocked": false
   },
   "publisher": {
@@ -99,5 +111,169 @@
       "safety_declared": true
     }
   },
-  "storefront_release": null
+  "storefront_release": {
+    "schema_version": 2,
+    "app_id": "io.github.nimiplatform.glance",
+    "revision": 1,
+    "release": {
+      "tag": "storefront-glance-v1",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/glance/rulesets/30541729",
+      "commit_sha": "6da83411faa85c798d64aa81ffbb113d0fdf74cb",
+      "release_id": 498072754,
+      "release_url": "https://github.com/nimiplatform/glance/releases/tag/storefront-glance-v1",
+      "immutable": true,
+      "prerelease": false
+    },
+    "manifest_asset": {
+      "asset_id": 944625937,
+      "asset_name": "io.github.nimiplatform.glance-storefront-1.json",
+      "asset_url": "https://github.com/nimiplatform/glance/releases/download/storefront-glance-v1/io.github.nimiplatform.glance-storefront-1.json",
+      "size": 7515,
+      "sha256": "3f84982fcdd52f1174bfa9002a1bffdff9d1eda49bc3bc9cabfd113f77959eec",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/glance/attestations/sha256:3f84982fcdd52f1174bfa9002a1bffdff9d1eda49bc3bc9cabfd113f77959eec"
+      ]
+    },
+    "media_archive": {
+      "asset_id": 944626079,
+      "asset_name": "io.github.nimiplatform.glance-storefront-1-media.zip",
+      "asset_url": "https://github.com/nimiplatform/glance/releases/download/storefront-glance-v1/io.github.nimiplatform.glance-storefront-1-media.zip",
+      "size": 316181,
+      "sha256": "264cc7c2c258e5862e2a0d533d7d932176a53a186b6afdc2a84fb61f7e2a0971",
+      "provenance_attestation_refs": [
+        "https://api.github.com/repos/nimiplatform/glance/attestations/sha256:264cc7c2c258e5862e2a0d533d7d932176a53a186b6afdc2a84fb61f7e2a0971"
+      ]
+    },
+    "summary_snapshot": {
+      "default_locale": "en",
+      "primary_genre": "lifestyle",
+      "secondary_genres": [],
+      "tag_ids": [
+        "local-first",
+        "text"
+      ],
+      "brand": {
+        "accent_color": "#D8C38A",
+        "surface_tone": "dark"
+      },
+      "locales": {
+        "en": {
+          "display_name": "Glance",
+          "tagline": "Check today’s tasks and headlines in one place",
+          "summary": "Put your calendar, tasks, feeds and bookmarks on one dashboard. Ask for a briefing from what you see or rearrange widgets with a YAML editor.",
+          "highlights_count": 3
+        },
+        "zh": {
+          "display_name": "Glance 个人仪表盘",
+          "tagline": "看今天的安排，也看订阅的新消息",
+          "summary": "把日历、待办、订阅和书签放在同一个仪表盘。可以根据当前页面生成简报，也可以编辑 YAML 调整小组件。",
+          "highlights_count": 3
+        }
+      },
+      "media_slots": {
+        "icon": {
+          "default": {
+            "media_type": "image/png",
+            "width": 512,
+            "height": 512,
+            "size": 8445,
+            "sha256": "d3ec4fac5910ff78f31885ad12ad709ee43dcde916c741aa529b3f2eb8a7ca45"
+          },
+          "alt": {
+            "en": "Glance",
+            "zh": "Glance 个人仪表盘"
+          }
+        },
+        "capsule_wide": {
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 34253,
+            "sha256": "b43bd88169b65f872240a74b7503bd0b49f7732f5238bd3927d08db04b9e734a"
+          },
+          "alt": {
+            "en": "Glance wordmark and an arrow pointing out of a gold tile",
+            "zh": "Glance 名称与金色方块中的斜向箭头"
+          }
+        },
+        "hero_banner": {
+          "default": {
+            "media_type": "image/png",
+            "width": 2100,
+            "height": 900,
+            "size": 28061,
+            "sha256": "7034cc15de3a054649a25c13419c46a088c55cefdc186232936bdcef01365bc5"
+          },
+          "alt": {
+            "en": "The Glance arrow surrounded by gold and slate tiles on a dark background",
+            "zh": "深色背景上，金色与灰紫色方块围绕 Glance 箭头排列"
+          },
+          "focal_point": {
+            "x": 0.74,
+            "y": 0.5
+          }
+        },
+        "showcase": [
+          {
+            "id": "widgets",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": true,
+            "default": {
+              "media_type": "image/png",
+              "width": 1600,
+              "height": 900,
+              "size": 103205,
+              "sha256": "f7f4d54cf188bf1da17dc4bba89ec19beffff55495d47788b1f17b308cfada9a"
+            },
+            "title": {
+              "en": "Clocks, tasks and dates",
+              "zh": "世界时钟、待办和日历"
+            },
+            "caption": {
+              "en": "Three examples from the Glance widget guide show how to compare times, track tasks and check a date.",
+              "zh": "Glance 指南中的三个小组件示例，分别展示时差、待办进度和日历。"
+            },
+            "alt": {
+              "en": "Separate examples of a world clock, a task list with two completed items and a February calendar",
+              "zh": "分别展示世界时钟、已勾选两项的待办清单和二月月历的示例图"
+            }
+          },
+          {
+            "id": "startpage",
+            "kind": "poster",
+            "target_carrier": "desktop",
+            "is_fictional_sample": false,
+            "default": {
+              "media_type": "image/png",
+              "width": 1600,
+              "height": 900,
+              "size": 141135,
+              "sha256": "903077e984a1df25a38aa9e4741bfeb4940832dc5ebe95e3f61bdaec382856d2"
+            },
+            "title": {
+              "en": "Keep links within reach",
+              "zh": "常用链接随手可查"
+            },
+            "caption": {
+              "en": "On the desktop Startpage, search the web, open daily links and reference guides, or jot down a quick task.",
+              "zh": "在桌面版 Startpage 里搜索网页，打开常用链接或参考指南，也可以随手记下临时待办。"
+            },
+            "alt": {
+              "en": "Glance desktop showing Quick search, Daily and Reference bookmarks and an empty Quick Tasks list",
+              "zh": "Glance 桌面起始页显示搜索框、Daily 和 Reference 两组书签，以及空的 Quick Tasks 清单"
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-storefront",
+      "decided_at": "2026-12-26T06:08:54.592Z"
+    }
+  }
 }

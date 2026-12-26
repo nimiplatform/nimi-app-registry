@@ -14,7 +14,7 @@
     "audio.synthesize",
     "realtime.interact"
   ],
-  "stable_version": "2.16.5",
+  "stable_version": "2.16.7",
   "review": {
     "decision": "approved",
     "adjudicator_login": "snowzane",

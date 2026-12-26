@@ -34,15 +34,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "1.19.9",
-        "size": 345043410,
+        "version": "1.19.10",
+        "size": 338144979,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "1.19.9",
-        "size": 378644298,
+        "version": "1.19.10",
+        "size": 373433590,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -92,25 +92,25 @@
   "repository": "https://github.com/nimiplatform/SillyTavern",
   "native_info": {
     "macos-aarch64": {
-      "version": "1.19.9",
+      "version": "1.19.10",
       "app_info": {
-        "asset_id": 878263403,
-        "asset_name": "org.nimiplatform.sillytavern-1.19.9-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.9/org.nimiplatform.sillytavern-1.19.9-macos-aarch64.app-info.json",
-        "size": 122947,
-        "sha256": "9af5136e4cc1bc314bd037a8b68760944700d0ed98105c48f0f4cfce74a50787"
+        "asset_id": 941465735,
+        "asset_name": "org.nimiplatform.sillytavern-1.19.10-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.10/org.nimiplatform.sillytavern-1.19.10-macos-aarch64.app-info.json",
+        "size": 123058,
+        "sha256": "bbde7e40691b25ebb32cd87174436ce326632201ed238d696fb0df92626bd2e3"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "1.19.9",
+      "version": "1.19.10",
       "app_info": {
-        "asset_id": 878263537,
-        "asset_name": "org.nimiplatform.sillytavern-1.19.9-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.9/org.nimiplatform.sillytavern-1.19.9-windows-x86_64.app-info.json",
-        "size": 122948,
-        "sha256": "0183c00c43b81f3c6ca008b51d48190f54b1dfa028d6292e5aabbc8427e51815"
+        "asset_id": 941465904,
+        "asset_name": "org.nimiplatform.sillytavern-1.19.10-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.10/org.nimiplatform.sillytavern-1.19.10-windows-x86_64.app-info.json",
+        "size": 123059,
+        "sha256": "b8953d55793e0052341eae4ba0273db826cf8d7b0bbf1865fecdb61279d3be1a"
       },
       "trust_tier": "first-party",
       "safety_declared": true
