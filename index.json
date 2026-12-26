@@ -1070,6 +1070,31 @@
           "path": "descriptors/io.github.nimiplatform.calino/0.44.1.json"
         }
       }
+    },
+    "io.github.nimiplatform.glance": {
+      "display_name": "Glance",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Glance",
+        "url": "https://github.com/glanceapp/glance"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.glance@0.8.9",
+          "path": "descriptors/io.github.nimiplatform.glance/0.8.9.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.glance@0.8.9",
+          "path": "descriptors/io.github.nimiplatform.glance/0.8.9.json"
+        }
+      }
     }
   }
 }
