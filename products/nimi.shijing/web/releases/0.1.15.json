@@ -1,0 +1,51 @@
+{
+  "app_id": "nimi.shijing",
+  "client_id": "nimi.shijing.web",
+  "version": "0.1.15",
+  "source_revision": 1,
+  "commit_sha": "050ad660f8cdfa606e13372cb82f81389c91e7ff",
+  "release_id": 498045644,
+  "asset_id": 944474180,
+  "size": 2334851,
+  "sha256": "2b176448ef087424c19b01c1fb22602969c5cac71d08f918e41cb10b0d871271",
+  "app_access": [
+    "runtime.consume",
+    "app.activity"
+  ],
+  "capability_contract_refs": [
+    "text.generate"
+  ],
+  "safety_profile": {
+    "ai": {
+      "direct_interaction": true,
+      "interaction_notice": "absent",
+      "outputs": [
+        {
+          "export_visible_marking": "not-applicable",
+          "exposure": "in-app-only",
+          "in_product_notice": "absent",
+          "machine_readable_marking": "absent",
+          "modality": "text",
+          "publication_control": "not-applicable"
+        }
+      ],
+      "risk_features": [],
+      "subject_notice": "not-applicable"
+    },
+    "content_descriptors": [],
+    "data_practices": {
+      "commercial_features": [],
+      "publisher_direct_external_network": false,
+      "sensitive_data_categories": [
+        "precise-location",
+        "health",
+        "financial"
+      ],
+      "telemetry": [],
+      "third_party_account": "none",
+      "user_content_sharing": "none"
+    },
+    "high_impact_decision_uses": [],
+    "intended_audience": "general"
+  }
+}
