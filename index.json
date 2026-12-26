@@ -1095,6 +1095,31 @@
           "path": "descriptors/io.github.nimiplatform.glance/0.8.9.json"
         }
       }
+    },
+    "io.github.nimiplatform.donetick": {
+      "display_name": "Donetick",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Donetick",
+        "url": "https://github.com/donetick/donetick"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.donetick@0.1.93",
+          "path": "descriptors/io.github.nimiplatform.donetick/0.1.93.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.donetick@0.1.93",
+          "path": "descriptors/io.github.nimiplatform.donetick/0.1.93.json"
+        }
+      }
     }
   }
 }

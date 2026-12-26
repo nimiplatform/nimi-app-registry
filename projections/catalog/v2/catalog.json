@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "2c327ee55e7e611d508a1f027351d8795a382790be9a477662b0d9cf5c02b898",
+  "revision": "ed92937e39709fb5f8019e53c4c7a8159e30d77f6547b52d3fe218c38120bc5c",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -654,6 +654,58 @@
       "active_revision": 1,
       "updated_at": "2026-12-14T19:49:54.161Z",
       "published_at": "2026-12-14T19:49:54.161Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.donetick",
+      "slug": "donetick",
+      "publisher_id": "nimi-official",
+      "display_name": "Donetick",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Donetick",
+        "url": "https://github.com/donetick/donetick"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.1.93",
+          "size": 157997909,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.1.93",
+          "size": 199404267,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
