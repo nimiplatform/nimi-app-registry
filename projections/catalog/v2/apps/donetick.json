@@ -1,0 +1,103 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.donetick",
+    "slug": "donetick",
+    "publisher_id": "nimi-official",
+    "display_name": "Donetick",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Donetick",
+      "url": "https://github.com/donetick/donetick"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.1.93",
+        "size": 157997909,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.1.93",
+        "size": 199404267,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "AGPL-3.0",
+  "repository": "https://github.com/nimiplatform/donetick",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.1.93",
+      "app_info": {
+        "asset_id": 943161285,
+        "asset_name": "io.github.nimiplatform.donetick-0.1.93-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/donetick/releases/download/v0.1.93/io.github.nimiplatform.donetick-0.1.93-macos-aarch64.app-info.json",
+        "size": 132677,
+        "sha256": "f5f53d53313c791714b848f61b50edffcde51e19d1db7e047523d1a80dd0265d"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.1.93",
+      "app_info": {
+        "asset_id": 943161381,
+        "asset_name": "io.github.nimiplatform.donetick-0.1.93-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/donetick/releases/download/v0.1.93/io.github.nimiplatform.donetick-0.1.93-windows-x86_64.app-info.json",
+        "size": 132678,
+        "sha256": "f9a4195520ecd1c2d77aa661e38f7f70a90add1c01e599484298bdb2bbceee17"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

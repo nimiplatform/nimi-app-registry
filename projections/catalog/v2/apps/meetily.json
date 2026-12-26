@@ -33,15 +33,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "0.5.0",
-        "size": 132492894,
+        "version": "0.5.1",
+        "size": 131303204,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "0.5.0",
-        "size": 170778794,
+        "version": "0.5.1",
+        "size": 170968992,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -89,25 +89,25 @@
   "repository": "https://github.com/nimiplatform/meetily",
   "native_info": {
     "macos-aarch64": {
-      "version": "0.5.0",
+      "version": "0.5.1",
       "app_info": {
-        "asset_id": 878143646,
-        "asset_name": "io.github.nimiplatform.meetily-0.5.0-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.0/io.github.nimiplatform.meetily-0.5.0-macos-aarch64.app-info.json",
-        "size": 102671,
-        "sha256": "7b72c59282c97a890447a0c4a80cb2055d77e0f5ccdacf329520cddee431b2ed"
+        "asset_id": 940569287,
+        "asset_name": "io.github.nimiplatform.meetily-0.5.1-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.1/io.github.nimiplatform.meetily-0.5.1-macos-aarch64.app-info.json",
+        "size": 102871,
+        "sha256": "82b61593a80cbc943a79c641cbb64f17f227f3a1c14fcb886ef30ff8286875ac"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "0.5.0",
+      "version": "0.5.1",
       "app_info": {
-        "asset_id": 878143706,
-        "asset_name": "io.github.nimiplatform.meetily-0.5.0-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.0/io.github.nimiplatform.meetily-0.5.0-windows-x86_64.app-info.json",
-        "size": 102672,
-        "sha256": "a371c9b80849159c379921a9585f1198b9599490297ed20cc48d1e814c6cdaf2"
+        "asset_id": 940569385,
+        "asset_name": "io.github.nimiplatform.meetily-0.5.1-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/meetily/releases/download/v0.5.1/io.github.nimiplatform.meetily-0.5.1-windows-x86_64.app-info.json",
+        "size": 102872,
+        "sha256": "54c031dc8ed7d374fb8cca6a76efd7a0178558681cb58893fc7fd91dfd8b0a65"
       },
       "trust_tier": "first-party",
       "safety_declared": true

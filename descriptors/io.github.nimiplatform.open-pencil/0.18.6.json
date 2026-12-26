@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.open-pencil@0.18.6",
+  "publisher_submission": {
+    "pull_number": 408,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.open-pencil/0.18.6.json",
+    "head_sha": "35f668fd5ac63a22860e6fb128aa35d04a06b33d"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-26T05:04:56.421Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.open-pencil",
+    "display_name": "OpenPencil",
+    "version": "0.18.6",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/open-pencil",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "38ac54d3b48ccb6b3c0044b37bec1d75c21c3dc38b34a5a8c52a3cea34ba514b"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.18.6",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/open-pencil/rulesets/29467367",
+      "commit_sha": "bd05f96072fc41c139e4805e8af016b5053d0393",
+      "release_id": 497653963,
+      "release_url": "https://github.com/nimiplatform/open-pencil/releases/tag/v0.18.6",
+      "release_notes_url": "https://github.com/nimiplatform/open-pencil/releases/tag/v0.18.6",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 942381394,
+      "asset_name": "io.github.nimiplatform.open-pencil-0.18.6.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/open-pencil/releases/download/v0.18.6/io.github.nimiplatform.open-pencil-0.18.6.candidate.json",
+      "size": 2126,
+      "sha256": "e3d45447b2216ea43e271361d03ecfba44ee1f1d16f78d4336f1f85a25631037"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.provide",
+      "integration.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Varies with canvas size and embedded images.",
+          "path_pattern": "User-selected design documents and exports",
+          "purpose": "Open and save editable designs, images and code exports."
+        },
+        {
+          "expected_size_band": "Kilobytes for settings to hundreds of megabytes for artwork.",
+          "path_pattern": "OpenPencil renderer profile or browser origin storage",
+          "purpose": "Remember editor preferences, chats, drafts and recovery data on this device."
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 942379530,
+        "asset_name": "io.github.nimiplatform.open-pencil-0.18.6-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/open-pencil/releases/download/v0.18.6/io.github.nimiplatform.open-pencil-0.18.6-macos-aarch64.nimiapp",
+        "size": 146279682,
+        "sha256": "fa3563fda28b43e8374bb0e63005f4a3d6f9ef1a0f201fb2f057d5b9a198a9f7",
+        "app_info": {
+          "asset_id": 942381194,
+          "asset_name": "io.github.nimiplatform.open-pencil-0.18.6-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/open-pencil/releases/download/v0.18.6/io.github.nimiplatform.open-pencil-0.18.6-macos-aarch64.app-info.json",
+          "size": 41497,
+          "sha256": "ca7d30e854e7ac7e52a248e8d184826327351c662aaf68f62dfb05a86c826220"
+        },
+        "runtime_entry": "payload/open-pencil-shell.app/Contents/MacOS/open-pencil-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/open-pencil/attestations/sha256:fa3563fda28b43e8374bb0e63005f4a3d6f9ef1a0f201fb2f057d5b9a198a9f7"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 942379867,
+        "asset_name": "io.github.nimiplatform.open-pencil-0.18.6-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/open-pencil/releases/download/v0.18.6/io.github.nimiplatform.open-pencil-0.18.6-windows-x86_64.nimiapp",
+        "size": 186027867,
+        "sha256": "eaf195cca38b59059c165c8051d73699f08041863647be673a7a4500e1d976f2",
+        "app_info": {
+          "asset_id": 942381282,
+          "asset_name": "io.github.nimiplatform.open-pencil-0.18.6-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/open-pencil/releases/download/v0.18.6/io.github.nimiplatform.open-pencil-0.18.6-windows-x86_64.app-info.json",
+          "size": 41498,
+          "sha256": "4f1194d3341f1768c9be5083ffc4744757e3ee9c640336db83078049a823853d"
+        },
+        "runtime_entry": "payload/open-pencil-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/open-pencil/attestations/sha256:eaf195cca38b59059c165c8051d73699f08041863647be673a7a4500e1d976f2"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "user-confirmed"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "user-confirmed"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "unmoderated-shared-content"
+      ],
+      "data_practices": {
+        "commercial_features": [
+          "subscription"
+        ],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
