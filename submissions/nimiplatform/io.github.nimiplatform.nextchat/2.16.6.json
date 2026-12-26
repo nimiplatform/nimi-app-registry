@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.nextchat",
+    "display_name": "NextChat",
+    "version": "2.16.6",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/NextChat",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "abe83c6910b9437f7342b2184c213678b4adbb191d323e0244336039abbccc01"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v2.16.6",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/NextChat/rulesets/29460431",
+      "commit_sha": "e3d4a525a5e5935e6292df6f09be41b699d40b89",
+      "release_id": 497519590,
+      "release_url": "https://github.com/nimiplatform/NextChat/releases/tag/v2.16.6",
+      "release_notes_url": "https://github.com/nimiplatform/NextChat/releases/tag/v2.16.6",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 941652908,
+      "asset_name": "io.github.nimiplatform.nextchat-2.16.6.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.6/io.github.nimiplatform.nextchat-2.16.6.candidate.json",
+      "size": 2098,
+      "sha256": "8c05d344486a2add431ca3bb429c1baf65f15c7b818c709fa8be62471770702f"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.provide",
+      "integration.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "image.generate",
+      "audio.synthesize",
+      "realtime.interact"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Depends on attached media and conversation length",
+          "path_pattern": "User-selected backup and export destinations",
+          "purpose": "Conversation transcripts, images and workspace backups"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 941651721,
+        "asset_name": "io.github.nimiplatform.nextchat-2.16.6-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.6/io.github.nimiplatform.nextchat-2.16.6-macos-aarch64.nimiapp",
+        "size": 133540427,
+        "sha256": "1e147f697cbc84d5062460cf2cbdc34fb029091f1182e524aea7f356307ec78c",
+        "app_info": {
+          "asset_id": 941652733,
+          "asset_name": "io.github.nimiplatform.nextchat-2.16.6-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.6/io.github.nimiplatform.nextchat-2.16.6-macos-aarch64.app-info.json",
+          "size": 102081,
+          "sha256": "fd4ee3de070b1e3dd2f3a81100876714d2578310859a5338de589309a0443f3f"
+        },
+        "runtime_entry": "payload/nextchat-shell.app/Contents/MacOS/nextchat-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/NextChat/attestations/sha256:1e147f697cbc84d5062460cf2cbdc34fb029091f1182e524aea7f356307ec78c"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 941652121,
+        "asset_name": "io.github.nimiplatform.nextchat-2.16.6-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.6/io.github.nimiplatform.nextchat-2.16.6-windows-x86_64.nimiapp",
+        "size": 173172329,
+        "sha256": "bb3578609de439d2bb37fd21381fce1a1a060a160e6bcd954f977260ddd453bd",
+        "app_info": {
+          "asset_id": 941652826,
+          "asset_name": "io.github.nimiplatform.nextchat-2.16.6-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.6/io.github.nimiplatform.nextchat-2.16.6-windows-x86_64.app-info.json",
+          "size": 102082,
+          "sha256": "0d76520d18ecb3a3471275c81a935835576ae29f56d2e4413b15927d38319495"
+        },
+        "runtime_entry": "payload/nextchat-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/NextChat/attestations/sha256:bb3578609de439d2bb37fd21381fce1a1a060a160e6bcd954f977260ddd453bd"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "user-confirmed"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "user-confirmed"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
