@@ -34,15 +34,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "2.16.2",
-        "size": 134720489,
+        "version": "2.16.7",
+        "size": 133549324,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "2.16.2",
-        "size": 172967132,
+        "version": "2.16.7",
+        "size": 173181268,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -94,25 +94,25 @@
   "repository": "https://github.com/nimiplatform/NextChat",
   "native_info": {
     "macos-aarch64": {
-      "version": "2.16.2",
+      "version": "2.16.7",
       "app_info": {
-        "asset_id": 879576151,
-        "asset_name": "io.github.nimiplatform.nextchat-2.16.2-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.2/io.github.nimiplatform.nextchat-2.16.2-macos-aarch64.app-info.json",
-        "size": 100441,
-        "sha256": "a24980d14f5617b1ce9e29f7b1bfb87757b629e419b7667fecbecd4922044ac1"
+        "asset_id": 945009933,
+        "asset_name": "io.github.nimiplatform.nextchat-2.16.7-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.7/io.github.nimiplatform.nextchat-2.16.7-macos-aarch64.app-info.json",
+        "size": 105831,
+        "sha256": "2093f50f6aa6063c741ea5a4ebfa2ccae7712becc59efe16b7690617d3425ac1"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "2.16.2",
+      "version": "2.16.7",
       "app_info": {
-        "asset_id": 879576253,
-        "asset_name": "io.github.nimiplatform.nextchat-2.16.2-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.2/io.github.nimiplatform.nextchat-2.16.2-windows-x86_64.app-info.json",
-        "size": 100442,
-        "sha256": "d568a839a3493ad17b49535ccf1d62ae0626743cc1e1c84e42efbb444e8ba240"
+        "asset_id": 945010050,
+        "asset_name": "io.github.nimiplatform.nextchat-2.16.7-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/NextChat/releases/download/v2.16.7/io.github.nimiplatform.nextchat-2.16.7-windows-x86_64.app-info.json",
+        "size": 105832,
+        "sha256": "4b53dfeeb2ec0afa2938b4641d47287a4966d7d834b23c86bfa8c491ecc3642e"
       },
       "trust_tier": "first-party",
       "safety_declared": true
