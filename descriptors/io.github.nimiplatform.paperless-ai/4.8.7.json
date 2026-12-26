@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.paperless-ai@4.8.7",
+  "publisher_submission": {
+    "pull_number": 416,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.paperless-ai/4.8.7.json",
+    "head_sha": "167baff736dbcc7b81f7a1b83c67acc50d2a721d"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-26T05:04:56.421Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.paperless-ai",
+    "display_name": "Paperless-AI",
+    "version": "4.8.7",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/paperless-ai",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "9299d8eec638f8ca9d3eec883d80f8f716fbae88969acc57abd70bb9e6733efe"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v4.8.7",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/paperless-ai/rulesets/29455935",
+      "commit_sha": "d51d7cbfd80602bdba519a43d29a100f2614da3e",
+      "release_id": 497529769,
+      "release_url": "https://github.com/nimiplatform/paperless-ai/releases/tag/v4.8.7",
+      "release_notes_url": "https://github.com/nimiplatform/paperless-ai/releases/tag/v4.8.7",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 941707839,
+      "asset_name": "io.github.nimiplatform.paperless-ai-4.8.7.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/paperless-ai/releases/download/v4.8.7/io.github.nimiplatform.paperless-ai-4.8.7.candidate.json",
+      "size": 2129,
+      "sha256": "40cfe42eee853a93880da3e93645c836055aab5a19e449a391080e734983607f"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "integration.provide",
+      "integration.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "text.embed",
+      "document.ocr"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Varies with the number and size of archived documents",
+          "path_pattern": "Paperless-AI archive directory in the selected desktop profile",
+          "purpose": "Original documents, derived PDFs, search index, accounts and configuration"
+        },
+        {
+          "expected_size_band": "Up to the size of the selected archive",
+          "path_pattern": "User-selected archive, watch and export directories",
+          "purpose": "Document import, storage and export"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 941705431,
+        "asset_name": "io.github.nimiplatform.paperless-ai-4.8.7-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/paperless-ai/releases/download/v4.8.7/io.github.nimiplatform.paperless-ai-4.8.7-macos-aarch64.nimiapp",
+        "size": 178813202,
+        "sha256": "d824a00cbe95b5696d274f293d940cfb433cc33c3fbf66759853698afc8fccf1",
+        "app_info": {
+          "asset_id": 941707590,
+          "asset_name": "io.github.nimiplatform.paperless-ai-4.8.7-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/paperless-ai/releases/download/v4.8.7/io.github.nimiplatform.paperless-ai-4.8.7-macos-aarch64.app-info.json",
+          "size": 65587,
+          "sha256": "fb12f02727a038e55564a8d6a930b0ebac9a94ef846afba27ceec1ced79d90ff"
+        },
+        "runtime_entry": "payload/paperless-ai-shell.app/Contents/MacOS/paperless-ai-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/paperless-ai/attestations/sha256:d824a00cbe95b5696d274f293d940cfb433cc33c3fbf66759853698afc8fccf1"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 941706489,
+        "asset_name": "io.github.nimiplatform.paperless-ai-4.8.7-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/paperless-ai/releases/download/v4.8.7/io.github.nimiplatform.paperless-ai-4.8.7-windows-x86_64.nimiapp",
+        "size": 217577911,
+        "sha256": "ef56240b4ec78882849d3d5d326c8e474ce60743e65ea09c356ee920ebef66df",
+        "app_info": {
+          "asset_id": 941707712,
+          "asset_name": "io.github.nimiplatform.paperless-ai-4.8.7-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/paperless-ai/releases/download/v4.8.7/io.github.nimiplatform.paperless-ai-4.8.7-windows-x86_64.app-info.json",
+          "size": 65588,
+          "sha256": "9aef7d57172be6ef605ebc227ad9507f37bdc7d04feaa9a172c3f26dfdd95d36"
+        },
+        "runtime_entry": "payload/paperless-ai-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/paperless-ai/attestations/sha256:ef56240b4ec78882849d3d5d326c8e474ce60743e65ea09c356ee920ebef66df"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "automatic"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [
+          "health",
+          "financial",
+          "government-identifier"
+        ],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "private"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}

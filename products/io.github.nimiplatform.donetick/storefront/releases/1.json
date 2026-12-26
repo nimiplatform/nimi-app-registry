@@ -1,0 +1,165 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.donetick",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-donetick-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/donetick/rulesets/30541735",
+    "commit_sha": "2c850a3f3fed4807fd7b15e16c1dc709dd336a41",
+    "release_id": 498074799,
+    "release_url": "https://github.com/nimiplatform/donetick/releases/tag/storefront-donetick-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 944636939,
+    "asset_name": "io.github.nimiplatform.donetick-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/donetick/releases/download/storefront-donetick-v1/io.github.nimiplatform.donetick-storefront-1.json",
+    "size": 7401,
+    "sha256": "cf5b1d6408ee2e4e6f111f6a7fc09a7d40e772146ae8fddb4723de28160cc5c4",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/donetick/attestations/sha256:cf5b1d6408ee2e4e6f111f6a7fc09a7d40e772146ae8fddb4723de28160cc5c4"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 944637083,
+    "asset_name": "io.github.nimiplatform.donetick-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/donetick/releases/download/storefront-donetick-v1/io.github.nimiplatform.donetick-storefront-1-media.zip",
+    "size": 1191541,
+    "sha256": "70986e3bb3b4b2b4f2f8e708334936946da17fe95f247504e0a47a0ae1977eee",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/donetick/attestations/sha256:70986e3bb3b4b2b4f2f8e708334936946da17fe95f247504e0a47a0ae1977eee"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "lifestyle",
+    "secondary_genres": [],
+    "tag_ids": [
+      "family",
+      "local-first"
+    ],
+    "brand": {
+      "accent_color": "#087F85",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Donetick",
+        "tagline": "Know what’s due and whose turn it is",
+        "summary": "Schedule recurring chores, rotate assignments and check completion history. Turn a maintenance reminder into a task draft when you need one.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "Donetick 家庭家务与维护排程",
+        "tagline": "家务什么时候做，这次轮到谁",
+        "summary": "设定家务周期，安排家人轮班，查看完成记录。需要时也能把一句维护提醒整理成任务草稿。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 62163,
+          "sha256": "08fb79f90ec0bc7bb7836244e7ee798fb8512a9b79140d6d0f09ba8f44d92bc5"
+        },
+        "alt": {
+          "en": "Donetick",
+          "zh": "Donetick 家庭家务与维护排程"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 125644,
+          "sha256": "d9862820ccb5bcabe267ac06f58632c86b925d5c515978fcfd7bd5dd0a2306d7"
+        },
+        "alt": {
+          "en": "Donetick name beside a smiling clipboard with a check mark",
+          "zh": "Donetick 名称与带勾号的笑脸写字板"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 2100,
+          "height": 900,
+          "size": 129046,
+          "sha256": "4a6b068d4d8ad815a26d3cda9f20bc41111a00e637db547cd58b9a9e9169552f"
+        },
+        "alt": {
+          "en": "The Donetick clipboard and colorful arcs on a pale mint background",
+          "zh": "浅薄荷色背景上的 Donetick 写字板和彩色弧线"
+        },
+        "focal_point": {
+          "x": 0.74,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "chores",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 413679,
+            "sha256": "8cc65d97b95b1d044a0aec4b5e8dd97bad549e256e285f575cdaba20f9d16df5"
+          },
+          "title": {
+            "en": "Compare household assignments",
+            "zh": "看看每个人分到哪些家务"
+          },
+          "caption": {
+            "en": "The four starter chores range from daily cleaning to a filter check every 60 days. Alex and Jordan each have two tasks.",
+            "zh": "四项示例家务中，既有每天的清洁，也有每 60 天一次的滤网检查。Alex 和 Jordan 各负责两项。"
+          },
+          "alt": {
+            "en": "Four recurring chores grouped by due date, with an assignment chart and calendar on the right",
+            "zh": "四项周期家务按到期时间分组，右侧是按成员统计的任务数和日历"
+          }
+        },
+        {
+          "id": "schedule",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 459927,
+            "sha256": "d07a1fb922cff21f171580a1e1f3acaf7f90e73efb3eaef3d3f832ccb6d6545a"
+          },
+          "title": {
+            "en": "Check a weekly chore",
+            "zh": "查看每周家务安排"
+          },
+          "caption": {
+            "en": "Open the weekly trash and recycling task to check the due date, see whose turn it is and read the instructions.",
+            "zh": "打开每周的垃圾清运和回收任务，核对到期日、负责人和具体步骤。"
+          },
+          "alt": {
+            "en": "The weekly trash and recycling task shows Alex as assignee, a due date, a description and a link to the task history",
+            "zh": "每周垃圾清运和回收任务的负责人是 Alex，旁边列出到期日、任务说明和历史记录入口"
+          }
+        }
+      ]
+    }
+  },
+  "review": {
+    "decision": "approved",
+    "adjudicator_login": "snowzane",
+    "adjudicator_actor_id": 1681360,
+    "reason_code": "maintainer-authorized-storefront",
+    "decided_at": "2026-12-26T06:08:54.592Z"
+  }
+}

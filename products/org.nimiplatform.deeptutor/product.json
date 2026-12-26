@@ -11,6 +11,7 @@
   "license": "Apache-2.0",
   "visibility": "public",
   "distribution_modes": [
+    "desktop",
     "hosted-web"
   ],
   "origin": "open-source-adapted",
