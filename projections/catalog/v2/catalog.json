@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "38ed7e3b2b343985364e90e46e27a73604edc496f7ac506f086958f7731f46d9",
+  "revision": "9754c77a32a988ea1059a96b85deb1a5c77f7c9f2fe0bdd204dc9435383ef2fb",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -1845,11 +1845,30 @@
         "url": "https://github.com/open-pencil/open-pencil"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.18.6",
+          "size": 146279682,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.18.6",
+          "size": 186027867,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
       "capabilities": [
         "text.generate"
       ],
