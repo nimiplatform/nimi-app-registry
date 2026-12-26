@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "ed92937e39709fb5f8019e53c4c7a8159e30d77f6547b52d3fe218c38120bc5c",
+  "revision": "c94bbaa81736b5c10b95588fc17de1fc074afe66ee6f38019ad9a781fc8365a3",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -869,6 +869,59 @@
         }
       },
       "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.homebox",
+      "slug": "homebox",
+      "publisher_id": "nimi-official",
+      "display_name": "Homebox",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Homebox",
+        "url": "https://github.com/sysadminsmedia/homebox"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.27.2",
+          "size": 168027474,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.27.2",
+          "size": 210723186,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "document.ocr",
         "text.generate"
       ],
       "primary_genre": null,
