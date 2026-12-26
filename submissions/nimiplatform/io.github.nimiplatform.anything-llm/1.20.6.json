@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.anything-llm",
+    "display_name": "AnythingLLM",
+    "version": "1.20.6",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/anything-llm",
+      "license": {
+        "spdx_expression": "MIT",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "782d2dc18a1ed9028ca992520f42b2e0b6187807da0d14455b8ae608e2e5692e"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v1.20.6",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/anything-llm/rulesets/29430462",
+      "commit_sha": "ae86a77f2895b4a5ebfa88eedc44e8e9315b8ad0",
+      "release_id": 498134490,
+      "release_url": "https://github.com/nimiplatform/anything-llm/releases/tag/v1.20.6",
+      "release_notes_url": "https://github.com/nimiplatform/anything-llm/releases/tag/v1.20.6",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 944988266,
+      "asset_name": "io.github.nimiplatform.anything-llm-1.20.6.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.6/io.github.nimiplatform.anything-llm-1.20.6.candidate.json",
+      "size": 2136,
+      "sha256": "665a5dc4a575998e2d575a819debdff9a9e8b0cc0f35a9a5ab4c628853c0631d"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "text.embed",
+      "text.rerank",
+      "image.generate",
+      "audio.transcribe",
+      "audio.synthesize"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Determined by document and index sizes",
+          "path_pattern": "AnythingLLM workspace under the Nimi Electron host profile",
+          "purpose": "Workspace SQLite database, document uploads and extracted text, chat history and local vector indexes"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 944985078,
+        "asset_name": "io.github.nimiplatform.anything-llm-1.20.6-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.6/io.github.nimiplatform.anything-llm-1.20.6-macos-aarch64.nimiapp",
+        "size": 652872635,
+        "sha256": "7ae0c80a86f37948e0f70b1a131e2685082b3973443656a38aa6cba342a16519",
+        "app_info": {
+          "asset_id": 944988075,
+          "asset_name": "io.github.nimiplatform.anything-llm-1.20.6-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.6/io.github.nimiplatform.anything-llm-1.20.6-macos-aarch64.app-info.json",
+          "size": 65075,
+          "sha256": "936a741088d541b39c295725165ca71c854eee998d037ff666264549de1af01f"
+        },
+        "runtime_entry": "payload/anything-llm-shell.app/Contents/MacOS/anything-llm-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/anything-llm/attestations/sha256:7ae0c80a86f37948e0f70b1a131e2685082b3973443656a38aa6cba342a16519"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 944986622,
+        "asset_name": "io.github.nimiplatform.anything-llm-1.20.6-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.6/io.github.nimiplatform.anything-llm-1.20.6-windows-x86_64.nimiapp",
+        "size": 765899509,
+        "sha256": "ba1b981e7e9483ec16e22859a5fc194530f9a1278f770262d25f4bc574bf65f4",
+        "app_info": {
+          "asset_id": 944988151,
+          "asset_name": "io.github.nimiplatform.anything-llm-1.20.6-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/anything-llm/releases/download/v1.20.6/io.github.nimiplatform.anything-llm-1.20.6-windows-x86_64.app-info.json",
+          "size": 65076,
+          "sha256": "d60ab252be4f5d903cd4a7d50a3ee5a98bc48e464292546ebf4ad4f237f604cc"
+        },
+        "runtime_entry": "payload/anything-llm-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/anything-llm/attestations/sha256:ba1b981e7e9483ec16e22859a5fc194530f9a1278f770262d25f4bc574bf65f4"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "unmoderated-shared-content"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [
+          "contacts"
+        ],
+        "telemetry": [
+          "usage-analytics"
+        ],
+        "third_party_account": "optional",
+        "user_content_sharing": "private"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
