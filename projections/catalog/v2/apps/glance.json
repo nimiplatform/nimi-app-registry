@@ -1,0 +1,103 @@
+{
+  "schema_version": 2,
+  "product": {
+    "app_id": "io.github.nimiplatform.glance",
+    "slug": "glance",
+    "publisher_id": "nimi-official",
+    "display_name": "Glance",
+    "names": {},
+    "taglines": {},
+    "summaries": {},
+    "default_locale": null,
+    "origin": "open-source-adapted",
+    "upstream": {
+      "name": "Glance",
+      "url": "https://github.com/glanceapp/glance"
+    },
+    "distribution_modes": [
+      "desktop"
+    ],
+    "bundled_target": null,
+    "pc_targets": [
+      "macos-aarch64",
+      "windows-x86_64"
+    ],
+    "pc_target_releases": {
+      "macos-aarch64": {
+        "version": "0.8.9",
+        "size": 135888294,
+        "os": "macos",
+        "arch": "arm64",
+        "runtime_kind": "native"
+      },
+      "windows-x86_64": {
+        "version": "0.8.9",
+        "size": 176245528,
+        "os": "windows",
+        "arch": "x86_64",
+        "runtime_kind": "native"
+      }
+    },
+    "capabilities": [
+      "text.generate"
+    ],
+    "primary_genre": null,
+    "secondary_genres": [],
+    "tag_ids": [],
+    "accent_color": null,
+    "surface_tone": null,
+    "has_storefront": false,
+    "active_revision": null,
+    "updated_at": null,
+    "published_at": null,
+    "blocked": false
+  },
+  "publisher": {
+    "schema_version": 2,
+    "publisher_id": "nimi-official",
+    "github_namespaces": [
+      "nimiplatform"
+    ],
+    "display_name": {
+      "en": "Nimi",
+      "zh": "Nimi 官方"
+    },
+    "bio": {
+      "en": "Apps and open-source adaptations maintained by Nimi.",
+      "zh": "由 Nimi 维护和发布的应用与开源适配版本。"
+    },
+    "website_url": "https://nimi.ai",
+    "support_url": "https://github.com/nimiplatform",
+    "verification_tier": "first-party",
+    "avatar": null
+  },
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/nimiplatform/glance",
+  "native_info": {
+    "macos-aarch64": {
+      "version": "0.8.9",
+      "app_info": {
+        "asset_id": 940009592,
+        "asset_name": "io.github.nimiplatform.glance-0.8.9-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/glance/releases/download/v0.8.9/io.github.nimiplatform.glance-0.8.9-macos-aarch64.app-info.json",
+        "size": 60268,
+        "sha256": "38a5bd0542c2ca557f5000c3280dc586d5dd6f65d6d9394d49009ebbe3ff66b7"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    },
+    "windows-x86_64": {
+      "version": "0.8.9",
+      "app_info": {
+        "asset_id": 940009712,
+        "asset_name": "io.github.nimiplatform.glance-0.8.9-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/glance/releases/download/v0.8.9/io.github.nimiplatform.glance-0.8.9-windows-x86_64.app-info.json",
+        "size": 60269,
+        "sha256": "621e5743bf2bf7b5e11a97190d8d4680970ac722822d4fdf5ff495117618437b"
+      },
+      "trust_tier": "first-party",
+      "safety_declared": true
+    }
+  },
+  "storefront_release": null
+}

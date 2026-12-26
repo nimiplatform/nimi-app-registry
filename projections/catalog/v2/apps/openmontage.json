@@ -34,15 +34,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "0.1.5",
-        "size": 452332391,
+        "version": "0.1.7",
+        "size": 448011531,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "0.1.5",
-        "size": 520404692,
+        "version": "0.1.7",
+        "size": 520387924,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -96,25 +96,25 @@
   "repository": "https://github.com/nimiplatform/OpenMontage",
   "native_info": {
     "macos-aarch64": {
-      "version": "0.1.5",
+      "version": "0.1.7",
       "app_info": {
-        "asset_id": 877964788,
-        "asset_name": "openmontage.studio-0.1.5-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/OpenMontage/releases/download/v0.1.5/openmontage.studio-0.1.5-macos-aarch64.app-info.json",
-        "size": 361099,
-        "sha256": "5ede199d7116b20d00510c14153a9145b0d35750cc284992717d50628484078d"
+        "asset_id": 941385701,
+        "asset_name": "openmontage.studio-0.1.7-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/OpenMontage/releases/download/v0.1.7/openmontage.studio-0.1.7-macos-aarch64.app-info.json",
+        "size": 361326,
+        "sha256": "496fe9f610a87be1f35715fc8a3e1da6cb61a0d5cb51b4c4577bac50715e1252"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "0.1.5",
+      "version": "0.1.7",
       "app_info": {
-        "asset_id": 877964871,
-        "asset_name": "openmontage.studio-0.1.5-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/OpenMontage/releases/download/v0.1.5/openmontage.studio-0.1.5-windows-x86_64.app-info.json",
-        "size": 361100,
-        "sha256": "5120a331a99a000c19859c6fa553dbb155e218161f296817a72532a8bf5e21b8"
+        "asset_id": 941385814,
+        "asset_name": "openmontage.studio-0.1.7-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/OpenMontage/releases/download/v0.1.7/openmontage.studio-0.1.7-windows-x86_64.app-info.json",
+        "size": 361327,
+        "sha256": "8efb6657be63c6692faffb14e6a90df75825de41ceec66863cd25d91e3a57c5c"
       },
       "trust_tier": "first-party",
       "safety_declared": true
