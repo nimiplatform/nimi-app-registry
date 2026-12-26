@@ -1,0 +1,159 @@
+{
+  "schema_version": 2,
+  "app_id": "io.github.nimiplatform.homebox",
+  "revision": 1,
+  "release": {
+    "tag": "storefront-homebox-v1",
+    "tag_protection_ref": "https://api.github.com/repos/nimiplatform/homebox/rulesets/30541751",
+    "commit_sha": "7aee6c2e57746ae7cfcaae693345b8b7d46686b2",
+    "release_id": 498077658,
+    "release_url": "https://github.com/nimiplatform/homebox/releases/tag/storefront-homebox-v1",
+    "immutable": true,
+    "prerelease": false
+  },
+  "manifest_asset": {
+    "asset_id": 944653116,
+    "asset_name": "io.github.nimiplatform.homebox-storefront-1.json",
+    "asset_url": "https://github.com/nimiplatform/homebox/releases/download/storefront-homebox-v1/io.github.nimiplatform.homebox-storefront-1.json",
+    "size": 7367,
+    "sha256": "81b80af4b02a1787402beee41b0b5d97b10733397196d5ba415c2d2f4a596135",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/homebox/attestations/sha256:81b80af4b02a1787402beee41b0b5d97b10733397196d5ba415c2d2f4a596135"
+    ]
+  },
+  "media_archive": {
+    "asset_id": 944653243,
+    "asset_name": "io.github.nimiplatform.homebox-storefront-1-media.zip",
+    "asset_url": "https://github.com/nimiplatform/homebox/releases/download/storefront-homebox-v1/io.github.nimiplatform.homebox-storefront-1-media.zip",
+    "size": 716821,
+    "sha256": "522ae463ff901b81a572198d38bbbbae31b1fd2a1ead7c5fb3f23757d1a9c1d5",
+    "provenance_attestation_refs": [
+      "https://api.github.com/repos/nimiplatform/homebox/attestations/sha256:522ae463ff901b81a572198d38bbbbae31b1fd2a1ead7c5fb3f23757d1a9c1d5"
+    ]
+  },
+  "summary_snapshot": {
+    "default_locale": "en",
+    "primary_genre": "lifestyle",
+    "secondary_genres": [],
+    "tag_ids": [
+      "family",
+      "local-first",
+      "image"
+    ],
+    "brand": {
+      "accent_color": "#305F49",
+      "surface_tone": "light"
+    },
+    "locales": {
+      "en": {
+        "display_name": "Homebox",
+        "tagline": "Remember where you put it and when the warranty ends",
+        "summary": "Find belongings by room, tag or label. Keep photos, purchase details, warranties and maintenance history with each item.",
+        "highlights_count": 3
+      },
+      "zh": {
+        "display_name": "Homebox 家庭物品资产管理",
+        "tagline": "放在哪里，保修到哪天，都能查到",
+        "summary": "按房间或标签查找家里的物品，把照片、购买信息、保修到期日和维修记录放在同一份档案里。",
+        "highlights_count": 3
+      }
+    },
+    "media_slots": {
+      "icon": {
+        "default": {
+          "media_type": "image/png",
+          "width": 512,
+          "height": 512,
+          "size": 26689,
+          "sha256": "9223300c953fe4382b5dd2b0d353b802f049626391cd8bbaa39df9c21a1daca0"
+        },
+        "alt": {
+          "en": "Homebox",
+          "zh": "Homebox 家庭物品资产管理"
+        }
+      },
+      "capsule_wide": {
+        "default": {
+          "media_type": "image/png",
+          "width": 1600,
+          "height": 900,
+          "size": 56503,
+          "sha256": "92f56be71979ec55c515411242f259d285886d4b3ecb2b37788fc7b74026f73d"
+        },
+        "alt": {
+          "en": "Homebox wordmark and an open box with a green label",
+          "zh": "Homebox 名称与贴有绿色标签的开口纸箱"
+        }
+      },
+      "hero_banner": {
+        "default": {
+          "media_type": "image/png",
+          "width": 2100,
+          "height": 900,
+          "size": 50951,
+          "sha256": "51eeba6258c1b52d0713cce52d624fead8ea5e48287523f1b85fd9f8846cad04"
+        },
+        "alt": {
+          "en": "An open Homebox carton framed by green shelf lines",
+          "zh": "绿色置物架线条之间的 Homebox 开口纸箱"
+        },
+        "focal_point": {
+          "x": 0.74,
+          "y": 0.5
+        }
+      },
+      "showcase": [
+        {
+          "id": "overview",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 315803,
+            "sha256": "c20b49892791a916a0c9b9b22cc0088299c40bdde3f55248c6cdd55dd830076c"
+          },
+          "title": {
+            "en": "Browse your home by room",
+            "zh": "按房间查看物品"
+          },
+          "caption": {
+            "en": "The sample household has eight locations and six tags. Kitchen holds one item, the recently added coffee pot.",
+            "zh": "这个示例家庭设有八个位置和六个标签。厨房里有一件物品，就是最近添加的手冲咖啡壶。"
+          },
+          "alt": {
+            "en": "The desktop overview lists a coffee pot, eight storage locations and six tags. Kitchen is marked with a count of one.",
+            "zh": "桌面首页列出一把手冲咖啡壶、八个存放位置和六个标签。Kitchen 旁标有数字 1。"
+          }
+        },
+        {
+          "id": "item",
+          "kind": "poster",
+          "target_carrier": "desktop",
+          "is_fictional_sample": true,
+          "default": {
+            "media_type": "image/png",
+            "width": 1600,
+            "height": 900,
+            "size": 265793,
+            "sha256": "3646dca0001caf9b3471f7d2d43b411e63ed98c8db640d8c09704b0e8701cd96"
+          },
+          "title": {
+            "en": "Know which shelf to check",
+            "zh": "记清放在哪一层"
+          },
+          "caption": {
+            "en": "The record for this 600 ml coffee pot says to look on the second shelf in the coffee corner, beside the dripper and filter papers.",
+            "zh": "这把 600 毫升的咖啡壶收在咖啡角的第二层，滤杯和滤纸就在旁边。打开档案就能查到这条备注。"
+          },
+          "alt": {
+            "en": "The sample coffee pot record shows its kitchen location, storage note, quantity and maintenance tab",
+            "zh": "手冲咖啡壶示例档案显示厨房位置、收纳备注、数量和维护页签"
+          }
+        }
+      ]
+    }
+  }
+}
