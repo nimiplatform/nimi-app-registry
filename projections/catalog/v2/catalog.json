@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "ca6b5fe11af937333f1d274562c20ab60ef78a7c23a315c75738481560eb9787",
+  "revision": "ef22883c912889739a44b02d9d4d6e9c34f30efe2f57e4a8a60638262e5889a9",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -3160,15 +3160,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "2.0.5",
-          "size": 249004956,
+          "version": "2.0.7",
+          "size": 247288056,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "2.0.5",
-          "size": 301325955,
+          "version": "2.0.7",
+          "size": 301521827,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
