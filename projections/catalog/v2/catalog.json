@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "c38c9f89a295486b85826f053c9d8f40dc1c888bbb60660dcf664b54f290c9e9",
+  "revision": "e65c34bc6c431565d8d3511ff3cc0a0af11d8cd5c0c5bab9f4451656bc565410",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -680,10 +680,19 @@
       "slug": "donetick",
       "publisher_id": "nimi-official",
       "display_name": "Donetick",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Donetick",
+        "zh": "Donetick 家庭家务与维护排程"
+      },
+      "taglines": {
+        "en": "Know what’s due and whose turn it is",
+        "zh": "家务什么时候做，这次轮到谁"
+      },
+      "summaries": {
+        "en": "Schedule recurring chores, rotate assignments and check completion history. Turn a maintenance reminder into a task draft when you need one.",
+        "zh": "设定家务周期，安排家人轮班，查看完成记录。需要时也能把一句维护提醒整理成任务草稿。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Donetick",
@@ -716,15 +725,18 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "family",
+        "local-first"
+      ],
+      "accent_color": "#087F85",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-26T06:08:54.592Z",
+      "published_at": "2026-12-26T06:08:54.592Z",
       "blocked": false
     },
     {
