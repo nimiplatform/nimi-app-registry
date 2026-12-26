@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "6ba2473bbe8e6f9ed8546f111356059fc0667e1e30cf45061cdc83e4bd4a811c",
+  "revision": "d6212facb68de98cd59c7d21982214c1bc0335f2816639d57d09f3c5e6f996d2",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -83,15 +83,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "1.20.3",
-          "size": 655335584,
+          "version": "1.20.5",
+          "size": 652872976,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "1.20.3",
-          "size": 764641740,
+          "version": "1.20.5",
+          "size": 765899816,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -503,15 +503,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.1.2",
-          "size": 339327398,
+          "version": "0.1.3",
+          "size": 338031537,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.1.2",
-          "size": 390801634,
+          "version": "0.1.3",
+          "size": 392329437,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -657,6 +657,58 @@
       "blocked": false
     },
     {
+      "app_id": "io.github.nimiplatform.donetick",
+      "slug": "donetick",
+      "publisher_id": "nimi-official",
+      "display_name": "Donetick",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Donetick",
+        "url": "https://github.com/donetick/donetick"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.1.93",
+          "size": 157997909,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.1.93",
+          "size": 199404267,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
       "app_id": "io.github.nimiplatform.drawnix",
       "slug": "drawnix",
       "publisher_id": "nimi-official",
@@ -776,6 +828,111 @@
       "active_revision": 2,
       "updated_at": "2026-12-23T07:18:12.682Z",
       "published_at": "2026-12-23T07:18:12.682Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.glance",
+      "slug": "glance",
+      "publisher_id": "nimi-official",
+      "display_name": "Glance",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Glance",
+        "url": "https://github.com/glanceapp/glance"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.8.9",
+          "size": 135888294,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.8.9",
+          "size": 176245528,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.homebox",
+      "slug": "homebox",
+      "publisher_id": "nimi-official",
+      "display_name": "Homebox",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Homebox",
+        "url": "https://github.com/sysadminsmedia/homebox"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.27.2",
+          "size": 168027474,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.27.2",
+          "size": 210723186,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "document.ocr",
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
@@ -1358,15 +1515,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.4.24",
-          "size": 254196336,
+          "version": "0.4.28",
+          "size": 248262524,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.4.24",
-          "size": 291826745,
+          "version": "0.4.28",
+          "size": 287461818,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -1495,15 +1652,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.40.2",
-          "size": 139036314,
+          "version": "0.40.4",
+          "size": 137901599,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.40.2",
-          "size": 177447495,
+          "version": "0.40.4",
+          "size": 177684853,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -1688,11 +1845,30 @@
         "url": "https://github.com/open-pencil/open-pencil"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.18.6",
+          "size": 146279682,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.18.6",
+          "size": 186027867,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
       "capabilities": [
         "text.generate"
       ],
@@ -1866,15 +2042,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.1.5",
-          "size": 452332391,
+          "version": "0.1.7",
+          "size": 448011531,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.1.5",
-          "size": 520404692,
+          "version": "0.1.7",
+          "size": 520387924,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -2309,15 +2485,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.9.12",
-          "size": 700983930,
+          "version": "0.9.13",
+          "size": 689325934,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.9.12",
-          "size": 782628157,
+          "version": "0.9.13",
+          "size": 772753092,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -2731,15 +2907,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "1.19.9",
-          "size": 345043410,
+          "version": "1.19.10",
+          "size": 338144979,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "1.19.9",
-          "size": 378644298,
+          "version": "1.19.10",
+          "size": 373433590,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -2984,15 +3160,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "2.0.5",
-          "size": 249004956,
+          "version": "2.0.7",
+          "size": 247288056,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "2.0.5",
-          "size": 301325955,
+          "version": "2.0.7",
+          "size": 301521827,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
