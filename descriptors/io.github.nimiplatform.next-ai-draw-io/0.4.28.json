@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.next-ai-draw-io@0.4.28",
+  "publisher_submission": {
+    "pull_number": 406,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.next-ai-draw-io/0.4.28.json",
+    "head_sha": "5865e636a2df435129c8cab550cb495ff70f49e4"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-26T05:04:56.421Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.next-ai-draw-io",
+    "display_name": "Next AI Draw.io",
+    "version": "0.4.28",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/next-ai-draw-io",
+      "license": {
+        "spdx_expression": "Apache-2.0",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "edcc537d7b303d03624347d5047c36772bcc1828e1ae0208096cc94cc58de95e"
+          },
+          {
+            "path": "public/fonts/PlusJakartaSans-OFL.txt",
+            "sha256": "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99"
+          },
+          {
+            "path": "public/fonts/JetBrainsMono-OFL.txt",
+            "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.4.28",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/next-ai-draw-io/rulesets/23304758",
+      "commit_sha": "98dad4bf7af663116d810ffa4e72f8bf4faf5e4d",
+      "release_id": 497507821,
+      "release_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/tag/v0.4.28",
+      "release_notes_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/tag/v0.4.28",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 941592476,
+      "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.28.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.28/io.github.nimiplatform.next-ai-draw-io-0.4.28.candidate.json",
+      "size": 2166,
+      "sha256": "7faae52ba98cfbd3f6333dc2b09ce881d3fc39f542363ad0e955631612ea1731"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "Up to 25 MB per drawing export",
+          "path_pattern": "User-selected export destinations",
+          "purpose": "Drawing and template exports delivered through Desktop system file dialogs or explicit browser downloads"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage",
+        "export"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/next-ai-draw-io/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 941589959,
+        "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.28-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.28/io.github.nimiplatform.next-ai-draw-io-0.4.28-macos-aarch64.nimiapp",
+        "size": 248262524,
+        "sha256": "2db2778f3b45c347f7b83cc326178b13027bc7d04f2f616f238b2e5a854320a3",
+        "app_info": {
+          "asset_id": 941592279,
+          "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.28-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.28/io.github.nimiplatform.next-ai-draw-io-0.4.28-macos-aarch64.app-info.json",
+          "size": 49285,
+          "sha256": "439b05ecfca081e048b640c9b64472692eb8014ba25116d8b58ffccfd035de2e"
+        },
+        "runtime_entry": "payload/next-ai-draw-io-shell.app/Contents/MacOS/next-ai-draw-io-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/next-ai-draw-io/attestations/sha256:2db2778f3b45c347f7b83cc326178b13027bc7d04f2f616f238b2e5a854320a3"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 941590698,
+        "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.28-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.28/io.github.nimiplatform.next-ai-draw-io-0.4.28-windows-x86_64.nimiapp",
+        "size": 287461818,
+        "sha256": "b2c4f27c7d09b4264a38bb37520782010dc68a1791883a589a8ccf0caa3d754f",
+        "app_info": {
+          "asset_id": 941592365,
+          "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.28-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.28/io.github.nimiplatform.next-ai-draw-io-0.4.28-windows-x86_64.app-info.json",
+          "size": 49286,
+          "sha256": "48295972b409e89fcdf0b8323fe56a9a315d25718b7c5f2f811198eed4d8ade5"
+        },
+        "runtime_entry": "payload/next-ai-draw-io-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/next-ai-draw-io/attestations/sha256:b2c4f27c7d09b4264a38bb37520782010dc68a1791883a589a8ccf0caa3d754f"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}

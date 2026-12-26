@@ -34,15 +34,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "0.9.12",
-        "size": 700983930,
+        "version": "0.9.13",
+        "size": 689325934,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "0.9.12",
-        "size": 782628157,
+        "version": "0.9.13",
+        "size": 772753092,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -91,25 +91,25 @@
   "repository": "https://github.com/nimiplatform/presenton",
   "native_info": {
     "macos-aarch64": {
-      "version": "0.9.12",
+      "version": "0.9.13",
       "app_info": {
-        "asset_id": 878168079,
-        "asset_name": "io.github.nimiplatform.presenton-0.9.12-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.12/io.github.nimiplatform.presenton-0.9.12-macos-aarch64.app-info.json",
-        "size": 109638,
-        "sha256": "2cc436e0388527cc3472a162d82c0840480d317d3f85514f1403a3a7044bf5f8"
+        "asset_id": 940525467,
+        "asset_name": "io.github.nimiplatform.presenton-0.9.13-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.13/io.github.nimiplatform.presenton-0.9.13-macos-aarch64.app-info.json",
+        "size": 109757,
+        "sha256": "53f1bfac75dc3fac0a7361fd9db05d3bd67a38e190382c4ddf16e864467cfeab"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "0.9.12",
+      "version": "0.9.13",
       "app_info": {
-        "asset_id": 878168138,
-        "asset_name": "io.github.nimiplatform.presenton-0.9.12-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.12/io.github.nimiplatform.presenton-0.9.12-windows-x86_64.app-info.json",
-        "size": 109639,
-        "sha256": "a3d19c546b8407b3c9f2dd9dd8cff246def09e37ee3aa0477797a9ea153ed94c"
+        "asset_id": 940525573,
+        "asset_name": "io.github.nimiplatform.presenton-0.9.13-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/presenton/releases/download/v0.9.13/io.github.nimiplatform.presenton-0.9.13-windows-x86_64.app-info.json",
+        "size": 109758,
+        "sha256": "6c198bbf873042f46d7afccb9132fdaf3e01facd12693588e8f4bdd4e560d5bb"
       },
       "trust_tier": "first-party",
       "safety_declared": true

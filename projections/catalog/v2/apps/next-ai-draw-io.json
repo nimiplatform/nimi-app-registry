@@ -34,15 +34,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "0.4.24",
-        "size": 254196336,
+        "version": "0.4.28",
+        "size": 248262524,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "0.4.24",
-        "size": 291826745,
+        "version": "0.4.28",
+        "size": 287461818,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -89,25 +89,25 @@
   "repository": "https://github.com/nimiplatform/next-ai-draw-io",
   "native_info": {
     "macos-aarch64": {
-      "version": "0.4.24",
+      "version": "0.4.28",
       "app_info": {
-        "asset_id": 876776968,
-        "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.24-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.24/io.github.nimiplatform.next-ai-draw-io-0.4.24-macos-aarch64.app-info.json",
-        "size": 48055,
-        "sha256": "a56e66857f9ee9c29206e8479e00b32fd1deca9c12e0c36079f179511e88d457"
+        "asset_id": 941592279,
+        "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.28-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.28/io.github.nimiplatform.next-ai-draw-io-0.4.28-macos-aarch64.app-info.json",
+        "size": 49285,
+        "sha256": "439b05ecfca081e048b640c9b64472692eb8014ba25116d8b58ffccfd035de2e"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "0.4.24",
+      "version": "0.4.28",
       "app_info": {
-        "asset_id": 876777046,
-        "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.24-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.24/io.github.nimiplatform.next-ai-draw-io-0.4.24-windows-x86_64.app-info.json",
-        "size": 48056,
-        "sha256": "ffed7926e4c5fd2c328b68b3874ab9db31ab69de2c3536581b8410249f71dbd0"
+        "asset_id": 941592365,
+        "asset_name": "io.github.nimiplatform.next-ai-draw-io-0.4.28-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/next-ai-draw-io/releases/download/v0.4.28/io.github.nimiplatform.next-ai-draw-io-0.4.28-windows-x86_64.app-info.json",
+        "size": 49286,
+        "sha256": "48295972b409e89fcdf0b8323fe56a9a315d25718b7c5f2f811198eed4d8ade5"
       },
       "trust_tier": "first-party",
       "safety_declared": true
