@@ -688,12 +688,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.5",
-          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.5.json"
+          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.7",
+          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.7.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.5",
-          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.5.json"
+          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.7",
+          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.7.json"
         }
       }
     },

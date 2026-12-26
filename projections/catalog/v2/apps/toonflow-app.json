@@ -33,15 +33,15 @@
     ],
     "pc_target_releases": {
       "macos-aarch64": {
-        "version": "2.0.5",
-        "size": 249004956,
+        "version": "2.0.7",
+        "size": 247288056,
         "os": "macos",
         "arch": "arm64",
         "runtime_kind": "native"
       },
       "windows-x86_64": {
-        "version": "2.0.5",
-        "size": 301325955,
+        "version": "2.0.7",
+        "size": 301521827,
         "os": "windows",
         "arch": "x86_64",
         "runtime_kind": "native"
@@ -96,25 +96,25 @@
   "repository": "https://github.com/nimiplatform/Toonflow-app",
   "native_info": {
     "macos-aarch64": {
-      "version": "2.0.5",
+      "version": "2.0.7",
       "app_info": {
-        "asset_id": 881242812,
-        "asset_name": "io.github.nimiplatform.toonflow-app-2.0.5-macos-aarch64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/v2.0.5/io.github.nimiplatform.toonflow-app-2.0.5-macos-aarch64.app-info.json",
-        "size": 53817,
-        "sha256": "9b0ec4f074efbabcf52a306002db6dace8a7baf2260f3f86ef3e8fa5b749b5cb"
+        "asset_id": 941549928,
+        "asset_name": "io.github.nimiplatform.toonflow-app-2.0.7-macos-aarch64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/v2.0.7/io.github.nimiplatform.toonflow-app-2.0.7-macos-aarch64.app-info.json",
+        "size": 54125,
+        "sha256": "56b9a7c199f0deffb4ad7d0449991431e4c3407000f9914e21cf848d78b81c2d"
       },
       "trust_tier": "first-party",
       "safety_declared": true
     },
     "windows-x86_64": {
-      "version": "2.0.5",
+      "version": "2.0.7",
       "app_info": {
-        "asset_id": 881242975,
-        "asset_name": "io.github.nimiplatform.toonflow-app-2.0.5-windows-x86_64.app-info.json",
-        "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/v2.0.5/io.github.nimiplatform.toonflow-app-2.0.5-windows-x86_64.app-info.json",
-        "size": 53818,
-        "sha256": "e08afecd98f226077a989074d75a0c9e0e48229cb260ee9420f397b3aa763c1f"
+        "asset_id": 941550009,
+        "asset_name": "io.github.nimiplatform.toonflow-app-2.0.7-windows-x86_64.app-info.json",
+        "asset_url": "https://github.com/nimiplatform/Toonflow-app/releases/download/v2.0.7/io.github.nimiplatform.toonflow-app-2.0.7-windows-x86_64.app-info.json",
+        "size": 54126,
+        "sha256": "d9b940c59b1df5ce294d3e04f7cbe781e5754592711d997d9d416ff43b212732"
       },
       "trust_tier": "first-party",
       "safety_declared": true
