@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "c94bbaa81736b5c10b95588fc17de1fc074afe66ee6f38019ad9a781fc8365a3",
+  "revision": "040f3081b7b203d7930470ec295234192110c873ed92d60a280c9f0867b31be1",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -83,15 +83,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "1.20.3",
-          "size": 655335584,
+          "version": "1.20.5",
+          "size": 652872976,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "1.20.3",
-          "size": 764641740,
+          "version": "1.20.5",
+          "size": 765899816,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -561,11 +561,30 @@
         "url": "https://github.com/HKUDS/DeepTutor"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "1.6.27",
+          "size": 458296197,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "1.6.27",
+          "size": 515343046,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
       "capabilities": [
         "audio.synthesize",
         "audio.transcribe",
@@ -1313,15 +1332,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.5.0",
-          "size": 132492894,
+          "version": "0.5.1",
+          "size": 131303204,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.5.0",
-          "size": 170778794,
+          "version": "0.5.1",
+          "size": 170968992,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -1515,15 +1534,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.4.24",
-          "size": 254196336,
+          "version": "0.4.28",
+          "size": 248262524,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.4.24",
-          "size": 291826745,
+          "version": "0.4.28",
+          "size": 287461818,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -1786,15 +1805,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "1.15.3",
-          "size": 298585706,
+          "version": "1.15.4",
+          "size": 296492590,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "1.15.3",
-          "size": 353993800,
+          "version": "1.15.4",
+          "size": 354206311,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -1845,11 +1864,30 @@
         "url": "https://github.com/open-pencil/open-pencil"
       },
       "distribution_modes": [
+        "desktop",
         "hosted-web"
       ],
       "bundled_target": null,
-      "pc_targets": [],
-      "pc_target_releases": {},
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.18.6",
+          "size": 146279682,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.18.6",
+          "size": 186027867,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
       "capabilities": [
         "text.generate"
       ],
@@ -2023,15 +2061,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.1.5",
-          "size": 452332391,
+          "version": "0.1.7",
+          "size": 448011531,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.1.5",
-          "size": 520404692,
+          "version": "0.1.7",
+          "size": 520387924,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -2217,15 +2255,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "4.8.5",
-          "size": 180090387,
+          "version": "4.8.7",
+          "size": 178813202,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "4.8.5",
-          "size": 217389084,
+          "version": "4.8.7",
+          "size": 217577911,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -2466,15 +2504,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "0.9.12",
-          "size": 700983930,
+          "version": "0.9.13",
+          "size": 689325934,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "0.9.12",
-          "size": 782628157,
+          "version": "0.9.13",
+          "size": 772753092,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -2888,15 +2926,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "1.19.9",
-          "size": 345043410,
+          "version": "1.19.10",
+          "size": 338144979,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "1.19.9",
-          "size": 378644298,
+          "version": "1.19.10",
+          "size": 373433590,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"
@@ -3141,15 +3179,15 @@
       ],
       "pc_target_releases": {
         "macos-aarch64": {
-          "version": "2.0.5",
-          "size": 249004956,
+          "version": "2.0.7",
+          "size": 247288056,
           "os": "macos",
           "arch": "arm64",
           "runtime_kind": "native"
         },
         "windows-x86_64": {
-          "version": "2.0.5",
-          "size": 301325955,
+          "version": "2.0.7",
+          "size": 301521827,
           "os": "windows",
           "arch": "x86_64",
           "runtime_kind": "native"

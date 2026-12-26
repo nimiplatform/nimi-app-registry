@@ -283,12 +283,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "io.github.nimiplatform.meetily@0.5.0",
-          "path": "descriptors/io.github.nimiplatform.meetily/0.5.0.json"
+          "descriptor_id": "io.github.nimiplatform.meetily@0.5.1",
+          "path": "descriptors/io.github.nimiplatform.meetily/0.5.1.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.meetily@0.5.0",
-          "path": "descriptors/io.github.nimiplatform.meetily/0.5.0.json"
+          "descriptor_id": "io.github.nimiplatform.meetily@0.5.1",
+          "path": "descriptors/io.github.nimiplatform.meetily/0.5.1.json"
         }
       }
     },
@@ -400,12 +400,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "io.github.nimiplatform.paperless-ai@4.8.5",
-          "path": "descriptors/io.github.nimiplatform.paperless-ai/4.8.5.json"
+          "descriptor_id": "io.github.nimiplatform.paperless-ai@4.8.7",
+          "path": "descriptors/io.github.nimiplatform.paperless-ai/4.8.7.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.paperless-ai@4.8.5",
-          "path": "descriptors/io.github.nimiplatform.paperless-ai/4.8.5.json"
+          "descriptor_id": "io.github.nimiplatform.paperless-ai@4.8.7",
+          "path": "descriptors/io.github.nimiplatform.paperless-ai/4.8.7.json"
         }
       }
     },
@@ -446,12 +446,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "io.github.nimiplatform.next-ai-draw-io@0.4.24",
-          "path": "descriptors/io.github.nimiplatform.next-ai-draw-io/0.4.24.json"
+          "descriptor_id": "io.github.nimiplatform.next-ai-draw-io@0.4.28",
+          "path": "descriptors/io.github.nimiplatform.next-ai-draw-io/0.4.28.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.next-ai-draw-io@0.4.24",
-          "path": "descriptors/io.github.nimiplatform.next-ai-draw-io/0.4.24.json"
+          "descriptor_id": "io.github.nimiplatform.next-ai-draw-io@0.4.28",
+          "path": "descriptors/io.github.nimiplatform.next-ai-draw-io/0.4.28.json"
         }
       }
     },
@@ -517,12 +517,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "io.github.nimiplatform.open-notebook@1.15.3",
-          "path": "descriptors/io.github.nimiplatform.open-notebook/1.15.3.json"
+          "descriptor_id": "io.github.nimiplatform.open-notebook@1.15.4",
+          "path": "descriptors/io.github.nimiplatform.open-notebook/1.15.4.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.open-notebook@1.15.3",
-          "path": "descriptors/io.github.nimiplatform.open-notebook/1.15.3.json"
+          "descriptor_id": "io.github.nimiplatform.open-notebook@1.15.4",
+          "path": "descriptors/io.github.nimiplatform.open-notebook/1.15.4.json"
         }
       }
     },
@@ -542,12 +542,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "org.nimiplatform.sillytavern@1.19.9",
-          "path": "descriptors/org.nimiplatform.sillytavern/1.19.9.json"
+          "descriptor_id": "org.nimiplatform.sillytavern@1.19.10",
+          "path": "descriptors/org.nimiplatform.sillytavern/1.19.10.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "org.nimiplatform.sillytavern@1.19.9",
-          "path": "descriptors/org.nimiplatform.sillytavern/1.19.9.json"
+          "descriptor_id": "org.nimiplatform.sillytavern@1.19.10",
+          "path": "descriptors/org.nimiplatform.sillytavern/1.19.10.json"
         }
       }
     },
@@ -592,12 +592,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "openmontage.studio@0.1.5",
-          "path": "descriptors/openmontage.studio/0.1.5.json"
+          "descriptor_id": "openmontage.studio@0.1.7",
+          "path": "descriptors/openmontage.studio/0.1.7.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "openmontage.studio@0.1.5",
-          "path": "descriptors/openmontage.studio/0.1.5.json"
+          "descriptor_id": "openmontage.studio@0.1.7",
+          "path": "descriptors/openmontage.studio/0.1.7.json"
         }
       }
     },
@@ -638,12 +638,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "io.github.nimiplatform.anything-llm@1.20.3",
-          "path": "descriptors/io.github.nimiplatform.anything-llm/1.20.3.json"
+          "descriptor_id": "io.github.nimiplatform.anything-llm@1.20.5",
+          "path": "descriptors/io.github.nimiplatform.anything-llm/1.20.5.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.anything-llm@1.20.3",
-          "path": "descriptors/io.github.nimiplatform.anything-llm/1.20.3.json"
+          "descriptor_id": "io.github.nimiplatform.anything-llm@1.20.5",
+          "path": "descriptors/io.github.nimiplatform.anything-llm/1.20.5.json"
         }
       }
     },
@@ -663,12 +663,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "io.github.nimiplatform.presenton@0.9.12",
-          "path": "descriptors/io.github.nimiplatform.presenton/0.9.12.json"
+          "descriptor_id": "io.github.nimiplatform.presenton@0.9.13",
+          "path": "descriptors/io.github.nimiplatform.presenton/0.9.13.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.presenton@0.9.12",
-          "path": "descriptors/io.github.nimiplatform.presenton/0.9.12.json"
+          "descriptor_id": "io.github.nimiplatform.presenton@0.9.13",
+          "path": "descriptors/io.github.nimiplatform.presenton/0.9.13.json"
         }
       }
     },
@@ -688,12 +688,12 @@
       },
       "latest_admitted_release_by_target": {
         "macos-aarch64": {
-          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.5",
-          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.5.json"
+          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.7",
+          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.7.json"
         },
         "windows-x86_64": {
-          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.5",
-          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.5.json"
+          "descriptor_id": "io.github.nimiplatform.toonflow-app@2.0.7",
+          "path": "descriptors/io.github.nimiplatform.toonflow-app/2.0.7.json"
         }
       }
     },
@@ -1143,6 +1143,56 @@
         "windows-x86_64": {
           "descriptor_id": "io.github.nimiplatform.homebox@0.27.2",
           "path": "descriptors/io.github.nimiplatform.homebox/0.27.2.json"
+        }
+      }
+    },
+    "io.github.nimiplatform.open-pencil": {
+      "display_name": "OpenPencil",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "OpenPencil",
+        "url": "https://github.com/open-pencil/open-pencil"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "io.github.nimiplatform.open-pencil@0.18.6",
+          "path": "descriptors/io.github.nimiplatform.open-pencil/0.18.6.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "io.github.nimiplatform.open-pencil@0.18.6",
+          "path": "descriptors/io.github.nimiplatform.open-pencil/0.18.6.json"
+        }
+      }
+    },
+    "org.nimiplatform.deeptutor": {
+      "display_name": "DeepTutor",
+      "visibility": "public",
+      "admission_status": "approved",
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "DeepTutor",
+        "url": "https://github.com/HKUDS/DeepTutor"
+      },
+      "kill_switch": {
+        "active": false,
+        "revision": 0,
+        "reason": null
+      },
+      "latest_admitted_release_by_target": {
+        "macos-aarch64": {
+          "descriptor_id": "org.nimiplatform.deeptutor@1.6.27",
+          "path": "descriptors/org.nimiplatform.deeptutor/1.6.27.json"
+        },
+        "windows-x86_64": {
+          "descriptor_id": "org.nimiplatform.deeptutor@1.6.27",
+          "path": "descriptors/org.nimiplatform.deeptutor/1.6.27.json"
         }
       }
     }
