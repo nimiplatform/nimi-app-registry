@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "e65c34bc6c431565d8d3511ff3cc0a0af11d8cd5c0c5bab9f4451656bc565410",
+  "revision": "f8288d5249df05febf1411f4c0d13b32a58da71721482e18bf1c0f05daf37a47",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -930,10 +930,19 @@
       "slug": "homebox",
       "publisher_id": "nimi-official",
       "display_name": "Homebox",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Homebox",
+        "zh": "Homebox 家庭物品资产管理"
+      },
+      "taglines": {
+        "en": "Remember where you put it and when the warranty ends",
+        "zh": "放在哪里，保修到哪天，都能查到"
+      },
+      "summaries": {
+        "en": "Find belongings by room, tag or label. Keep photos, purchase details, warranties and maintenance history with each item.",
+        "zh": "按房间或标签查找家里的物品，把照片、购买信息、保修到期日和维修记录放在同一份档案里。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Homebox",
@@ -967,15 +976,19 @@
         "document.ocr",
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "family",
+        "local-first",
+        "image"
+      ],
+      "accent_color": "#305F49",
+      "surface_tone": "light",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-26T06:08:54.592Z",
+      "published_at": "2026-12-26T06:08:54.592Z",
       "blocked": false
     },
     {
