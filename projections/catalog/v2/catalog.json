@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "4f8cd6f6bd2dce39347069b3139692f27d018a1d5646242c6a764eeb7f10f752",
+  "revision": "2c327ee55e7e611d508a1f027351d8795a382790be9a477662b0d9cf5c02b898",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -776,6 +776,58 @@
       "active_revision": 2,
       "updated_at": "2026-12-23T07:18:12.682Z",
       "published_at": "2026-12-23T07:18:12.682Z",
+      "blocked": false
+    },
+    {
+      "app_id": "io.github.nimiplatform.glance",
+      "slug": "glance",
+      "publisher_id": "nimi-official",
+      "display_name": "Glance",
+      "names": {},
+      "taglines": {},
+      "summaries": {},
+      "default_locale": null,
+      "origin": "open-source-adapted",
+      "upstream": {
+        "name": "Glance",
+        "url": "https://github.com/glanceapp/glance"
+      },
+      "distribution_modes": [
+        "desktop"
+      ],
+      "bundled_target": null,
+      "pc_targets": [
+        "macos-aarch64",
+        "windows-x86_64"
+      ],
+      "pc_target_releases": {
+        "macos-aarch64": {
+          "version": "0.8.9",
+          "size": 135888294,
+          "os": "macos",
+          "arch": "arm64",
+          "runtime_kind": "native"
+        },
+        "windows-x86_64": {
+          "version": "0.8.9",
+          "size": 176245528,
+          "os": "windows",
+          "arch": "x86_64",
+          "runtime_kind": "native"
+        }
+      },
+      "capabilities": [
+        "text.generate"
+      ],
+      "primary_genre": null,
+      "secondary_genres": [],
+      "tag_ids": [],
+      "accent_color": null,
+      "surface_tone": null,
+      "has_storefront": false,
+      "active_revision": null,
+      "updated_at": null,
+      "published_at": null,
       "blocked": false
     },
     {
