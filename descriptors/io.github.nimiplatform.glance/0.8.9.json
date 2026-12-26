@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "descriptor_id": "io.github.nimiplatform.glance@0.8.9",
+  "publisher_submission": {
+    "pull_number": 420,
+    "path": "submissions/nimiplatform/io.github.nimiplatform.glance/0.8.9.json",
+    "head_sha": "5b3bcc6e5dbbe343ab6e5e89d9e7028edc8f03d5"
+  },
+  "admission": {
+    "ordinary_release_proof": true,
+    "trust_tier": "first-party",
+    "build_assurance": "developer-attested",
+    "dependency_assurance": {
+      "lockfile_reviewed": true,
+      "sbom_ref": null
+    },
+    "review": {
+      "decision": "approved",
+      "adjudicator_login": "snowzane",
+      "adjudicator_actor_id": 1681360,
+      "reason_code": "maintainer-authorized-desktop-release",
+      "decided_at": "2026-12-26T05:04:56.421Z"
+    }
+  },
+  "candidate": {
+    "app_id": "io.github.nimiplatform.glance",
+    "display_name": "Glance",
+    "version": "0.8.9",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/glance",
+      "license": {
+        "spdx_expression": "AGPL-3.0-only",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.8.9",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/glance/rulesets/30291591",
+      "commit_sha": "e9eb9330bab6263ee5943356aa9ea64842ad5ad2",
+      "release_id": 497208431,
+      "release_url": "https://github.com/nimiplatform/glance/releases/tag/v0.8.9",
+      "release_notes_url": "https://github.com/nimiplatform/glance/releases/tag/v0.8.9",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 940009819,
+      "asset_name": "io.github.nimiplatform.glance-0.8.9.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/glance/releases/download/v0.8.9/io.github.nimiplatform.glance-0.8.9.candidate.json",
+      "size": 2084,
+      "sha256": "f9e1ecdca9159791f8c17b7db7096aa5a6c9099b5c9fc14540c33879430c1f04"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "A few KB to a few MB depending on configuration and optional custom assets",
+          "path_pattern": "Electron userData within the Nimi host profile (glance/glance.yml)",
+          "purpose": "Local Glance dashboard configuration, backup snapshot (glance.yml.bak), and optional custom widget assets"
+        },
+        {
+          "expected_size_band": "Under 1 MB",
+          "path_pattern": "Electron userData within the Nimi host profile (Local Storage & session cookies)",
+          "purpose": "Local To-do widget tasks and selected Glance color theme preference"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform/glance/issues",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 940008281,
+        "asset_name": "io.github.nimiplatform.glance-0.8.9-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/glance/releases/download/v0.8.9/io.github.nimiplatform.glance-0.8.9-macos-aarch64.nimiapp",
+        "size": 135888294,
+        "sha256": "22c6dee85104c0062b3f82c4e01800f116d9dc2bfbc031fb275c2d6cfdf18f86",
+        "app_info": {
+          "asset_id": 940009592,
+          "asset_name": "io.github.nimiplatform.glance-0.8.9-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/glance/releases/download/v0.8.9/io.github.nimiplatform.glance-0.8.9-macos-aarch64.app-info.json",
+          "size": 60268,
+          "sha256": "38a5bd0542c2ca557f5000c3280dc586d5dd6f65d6d9394d49009ebbe3ff66b7"
+        },
+        "runtime_entry": "payload/glance-nimi-shell.app/Contents/MacOS/glance-nimi-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/glance/attestations/sha256:22c6dee85104c0062b3f82c4e01800f116d9dc2bfbc031fb275c2d6cfdf18f86"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 940008932,
+        "asset_name": "io.github.nimiplatform.glance-0.8.9-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/glance/releases/download/v0.8.9/io.github.nimiplatform.glance-0.8.9-windows-x86_64.nimiapp",
+        "size": 176245528,
+        "sha256": "70924f16122c4160c22d2f00a7fc4dac6d129a77d4a8eda3d1f408dc92628726",
+        "app_info": {
+          "asset_id": 940009712,
+          "asset_name": "io.github.nimiplatform.glance-0.8.9-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/glance/releases/download/v0.8.9/io.github.nimiplatform.glance-0.8.9-windows-x86_64.app-info.json",
+          "size": 60269,
+          "sha256": "621e5743bf2bf7b5e11a97190d8d4680970ac722822d4fdf5ff495117618437b"
+        },
+        "runtime_entry": "payload/glance-nimi-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/glance/attestations/sha256:70924f16122c4160c22d2f00a7fc4dac6d129a77d4a8eda3d1f408dc92628726"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "present",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
