@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": "5a7353396b9b82b6497056848d8e56541799f39a47a0e31b9e07bc0f3b448ce6",
+  "revision": "c38c9f89a295486b85826f053c9d8f40dc1c888bbb60660dcf664b54f290c9e9",
   "products": [
     {
       "app_id": "io.github.nimiplatform.actual",
@@ -854,10 +854,19 @@
       "slug": "glance",
       "publisher_id": "nimi-official",
       "display_name": "Glance",
-      "names": {},
-      "taglines": {},
-      "summaries": {},
-      "default_locale": null,
+      "names": {
+        "en": "Glance",
+        "zh": "Glance 个人仪表盘"
+      },
+      "taglines": {
+        "en": "Check today’s tasks and headlines in one place",
+        "zh": "看今天的安排，也看订阅的新消息"
+      },
+      "summaries": {
+        "en": "Put your calendar, tasks, feeds and bookmarks on one dashboard. Ask for a briefing from what you see or rearrange widgets with a YAML editor.",
+        "zh": "把日历、待办、订阅和书签放在同一个仪表盘。可以根据当前页面生成简报，也可以编辑 YAML 调整小组件。"
+      },
+      "default_locale": "en",
       "origin": "open-source-adapted",
       "upstream": {
         "name": "Glance",
@@ -890,15 +899,18 @@
       "capabilities": [
         "text.generate"
       ],
-      "primary_genre": null,
+      "primary_genre": "lifestyle",
       "secondary_genres": [],
-      "tag_ids": [],
-      "accent_color": null,
-      "surface_tone": null,
-      "has_storefront": false,
-      "active_revision": null,
-      "updated_at": null,
-      "published_at": null,
+      "tag_ids": [
+        "local-first",
+        "text"
+      ],
+      "accent_color": "#D8C38A",
+      "surface_tone": "dark",
+      "has_storefront": true,
+      "active_revision": 1,
+      "updated_at": "2026-12-26T06:08:54.592Z",
+      "published_at": "2026-12-26T06:08:54.592Z",
       "blocked": false
     },
     {
