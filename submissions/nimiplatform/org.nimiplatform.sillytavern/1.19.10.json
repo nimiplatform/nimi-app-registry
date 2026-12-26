@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "org.nimiplatform.sillytavern",
+    "display_name": "SillyTavern",
+    "version": "1.19.10",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/SillyTavern",
+      "license": {
+        "spdx_expression": "AGPL-3.0",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v1.19.10",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/SillyTavern/rulesets/24907492",
+      "commit_sha": "d99bdce6f95f1870133182b9f66a17aacddc9443",
+      "release_id": 497482977,
+      "release_url": "https://github.com/nimiplatform/SillyTavern/releases/tag/v1.19.10",
+      "release_notes_url": "https://github.com/nimiplatform/SillyTavern/releases/tag/v1.19.10",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 941466020,
+      "asset_name": "org.nimiplatform.sillytavern-1.19.10.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.10/org.nimiplatform.sillytavern-1.19.10.candidate.json",
+      "size": 2093,
+      "sha256": "7d4700521f6935598289771568393b8330783c70b9e4752ced16a64cae6d61fc"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume",
+      "remote.tunnel"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "text.embed",
+      "image.generate",
+      "audio.synthesize",
+      "audio.transcribe",
+      "text.decide"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "User-controlled; megabytes for text, potentially multiple gigabytes for media and indexes.",
+          "path_pattern": "~/Library/Application Support/SillyTavern-Nimi",
+          "purpose": "Character cards, Persona, chats, world books, settings, media, backups and retrieval indexes. Shared between development and local installation; independent of Nimi accounts."
+        },
+        {
+          "expected_size_band": "User-controlled; megabytes to multiple gigabytes.",
+          "path_pattern": "%APPDATA%/SillyTavern-Nimi",
+          "purpose": "Character cards, Persona, chats, world books, settings, media, backups and retrieval indexes on Windows; independent of Nimi accounts."
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "characters",
+        "chat",
+        "media",
+        "retrieval",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 941462635,
+        "asset_name": "org.nimiplatform.sillytavern-1.19.10-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.10/org.nimiplatform.sillytavern-1.19.10-macos-aarch64.nimiapp",
+        "size": 338144979,
+        "sha256": "ef675e2e29e540ccde2acd39342c259a5d5936a063626b2c149cbe648011b98d",
+        "app_info": {
+          "asset_id": 941465735,
+          "asset_name": "org.nimiplatform.sillytavern-1.19.10-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.10/org.nimiplatform.sillytavern-1.19.10-macos-aarch64.app-info.json",
+          "size": 123058,
+          "sha256": "bbde7e40691b25ebb32cd87174436ce326632201ed238d696fb0df92626bd2e3"
+        },
+        "runtime_entry": "payload/sillytavern-shell.app/Contents/MacOS/sillytavern-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/SillyTavern/attestations/sha256:ef675e2e29e540ccde2acd39342c259a5d5936a063626b2c149cbe648011b98d"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 941464224,
+        "asset_name": "org.nimiplatform.sillytavern-1.19.10-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.10/org.nimiplatform.sillytavern-1.19.10-windows-x86_64.nimiapp",
+        "size": 373433590,
+        "sha256": "1295620964bd0018aca557bbf3e874d120fa071e0becb14290221af264ce0e9f",
+        "app_info": {
+          "asset_id": 941465904,
+          "asset_name": "org.nimiplatform.sillytavern-1.19.10-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/SillyTavern/releases/download/v1.19.10/org.nimiplatform.sillytavern-1.19.10-windows-x86_64.app-info.json",
+          "size": 123059,
+          "sha256": "b8953d55793e0052341eae4ba0273db826cf8d7b0bbf1865fecdb61279d3be1a"
+        },
+        "runtime_entry": "payload/sillytavern-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/SillyTavern/attestations/sha256:1295620964bd0018aca557bbf3e874d120fa071e0becb14290221af264ce0e9f"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "absent",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "publishable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "automatic"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "image",
+            "publication_control": "not-applicable"
+          },
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "absent",
+            "machine_readable_marking": "absent",
+            "modality": "audio",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [
+        "sexual-content",
+        "violence",
+        "strong-language",
+        "unmoderated-shared-content"
+      ],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": true,
+        "sensitive_data_categories": [],
+        "telemetry": [],
+        "third_party_account": "optional",
+        "user_content_sharing": "public"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "adult"
+    }
+  }
+}
