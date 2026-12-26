@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "app_id": "io.github.nimiplatform.homebox",
+    "display_name": "Homebox",
+    "version": "0.27.2",
+    "publisher": {
+      "github_namespace": "nimiplatform",
+      "namespace_kind": "organization",
+      "assurance": "pseudonymous",
+      "verified_domain_ref": null,
+      "kyc_ref": null
+    },
+    "source": {
+      "repository": "https://github.com/nimiplatform/homebox",
+      "license": {
+        "spdx_expression": "AGPL-3.0",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "4df3c306dddaaf4baffdff5ca820cc679ac8cd6dc263c6a74517783e42fa7a3b"
+          }
+        ]
+      }
+    },
+    "release": {
+      "tag": "v0.27.2",
+      "tag_protection_ref": "https://api.github.com/repos/nimiplatform/homebox/rulesets/30291622",
+      "commit_sha": "7a64dfaf597427124530c811940ea35e191db9ac",
+      "release_id": 497732526,
+      "release_url": "https://github.com/nimiplatform/homebox/releases/tag/v0.27.2",
+      "release_notes_url": "https://github.com/nimiplatform/homebox/releases/tag/v0.27.2",
+      "immutable": true,
+      "prerelease": false
+    },
+    "aggregate": {
+      "asset_id": 942809452,
+      "asset_name": "io.github.nimiplatform.homebox-0.27.2.candidate.json",
+      "asset_url": "https://github.com/nimiplatform/homebox/releases/download/v0.27.2/io.github.nimiplatform.homebox-0.27.2.candidate.json",
+      "size": 2101,
+      "sha256": "0c9acb7df498b4a600eb1e3b102ce7806828a082148808023904080ed79b5f46"
+    },
+    "package": {
+      "kind": "nimiapp",
+      "runtime_kind": "native",
+      "registration_mode": "app-managed",
+      "sandbox_ref": "ordinary-user-process-no-sandbox"
+    },
+    "app_access": [
+      "runtime.consume"
+    ],
+    "capability_contract_refs": [
+      "text.generate",
+      "document.ocr"
+    ],
+    "storage_policy": {
+      "kind": "app-owned-os-storage",
+      "os_storage_disclosure": [
+        {
+          "expected_size_band": "A few MB to hundreds of MB depending on inventory size",
+          "path_pattern": "Electron userData within the Nimi host profile (homebox-data/homebox.db)",
+          "purpose": "Local SQLite home inventory database, locations, tags, items, warranties, maintenance logs, and templates"
+        },
+        {
+          "expected_size_band": "A few MB to several GB depending on uploaded attachments",
+          "path_pattern": "Electron userData within the Nimi host profile (homebox-data/storage/)",
+          "purpose": "Local item photos, receipts, warranty PDFs, thumbnails, and collection exports"
+        }
+      ]
+    },
+    "update_channel": "stable",
+    "rollback_marker": "none",
+    "support": {
+      "diagnostics_bundle_fields": [
+        "app_version",
+        "runtime_status",
+        "failed_operation",
+        "error_message"
+      ],
+      "redaction_rules": [
+        "credentials",
+        "session_tokens",
+        "private_documents",
+        "private_prompts_and_queries"
+      ],
+      "issue_categories": [
+        "startup",
+        "ai",
+        "storage"
+      ],
+      "escalation_url": "https://github.com/nimiplatform",
+      "kill_switch_visibility": "visible",
+      "recovery_instructions": "Restart the App from Nimi after checking the reported error and model configuration. Interrupted work is not evidence of completion."
+    },
+    "targets": [
+      {
+        "target_id": "macos-aarch64",
+        "os": "macos",
+        "arch": "arm64",
+        "asset_id": 942807518,
+        "asset_name": "io.github.nimiplatform.homebox-0.27.2-macos-aarch64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/homebox/releases/download/v0.27.2/io.github.nimiplatform.homebox-0.27.2-macos-aarch64.nimiapp",
+        "size": 168027474,
+        "sha256": "16b53bb6177c11a9d9bcc3c50b968b19a346918355ddf27624313d649c85c453",
+        "app_info": {
+          "asset_id": 942809264,
+          "asset_name": "io.github.nimiplatform.homebox-0.27.2-macos-aarch64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/homebox/releases/download/v0.27.2/io.github.nimiplatform.homebox-0.27.2-macos-aarch64.app-info.json",
+          "size": 85832,
+          "sha256": "658d997ef348b474e9bc5129523b7ae62188029e3202fb63a9384559d0a1ee40"
+        },
+        "runtime_entry": "payload/homebox-nimi-shell.app/Contents/MacOS/homebox-nimi-shell",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/homebox/attestations/sha256:16b53bb6177c11a9d9bcc3c50b968b19a346918355ddf27624313d649c85c453"
+        ],
+        "execution_profile_ref": "macos-user-mode-same-session-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "not-applicable",
+          "macos_notarization": "absent",
+          "macos_developer_id_subject": null
+        }
+      },
+      {
+        "target_id": "windows-x86_64",
+        "os": "windows",
+        "arch": "x86_64",
+        "asset_id": 942808490,
+        "asset_name": "io.github.nimiplatform.homebox-0.27.2-windows-x86_64.nimiapp",
+        "asset_url": "https://github.com/nimiplatform/homebox/releases/download/v0.27.2/io.github.nimiplatform.homebox-0.27.2-windows-x86_64.nimiapp",
+        "size": 210723186,
+        "sha256": "02d175fc8217723f5a2725a350b82585546bd632be83a8fd412020af903da83c",
+        "app_info": {
+          "asset_id": 942809365,
+          "asset_name": "io.github.nimiplatform.homebox-0.27.2-windows-x86_64.app-info.json",
+          "asset_url": "https://github.com/nimiplatform/homebox/releases/download/v0.27.2/io.github.nimiplatform.homebox-0.27.2-windows-x86_64.app-info.json",
+          "size": 85833,
+          "sha256": "97e13708a2ddb4e704a0aa5950f0bfc069eb70030f005715de2003acf4a0fca9"
+        },
+        "runtime_entry": "payload/homebox-nimi-shell.exe",
+        "provenance_attestation_refs": [
+          "https://api.github.com/repos/nimiplatform/homebox/attestations/sha256:02d175fc8217723f5a2725a350b82585546bd632be83a8fd412020af903da83c"
+        ],
+        "execution_profile_ref": "windows-user-mode-as-invoker-v1",
+        "native_trust": {
+          "signing_subject": null,
+          "observed_subject": null,
+          "entitlements_ref": null,
+          "windows_code_signing": "unsigned",
+          "macos_notarization": "not-applicable",
+          "macos_developer_id_subject": null
+        }
+      }
+    ],
+    "safety_profile": {
+      "ai": {
+        "direct_interaction": true,
+        "interaction_notice": "present",
+        "outputs": [
+          {
+            "export_visible_marking": "absent",
+            "exposure": "exportable",
+            "in_product_notice": "present",
+            "machine_readable_marking": "absent",
+            "modality": "text",
+            "publication_control": "not-applicable"
+          }
+        ],
+        "risk_features": [],
+        "subject_notice": "not-applicable"
+      },
+      "content_descriptors": [],
+      "data_practices": {
+        "commercial_features": [],
+        "publisher_direct_external_network": false,
+        "sensitive_data_categories": [
+          "financial"
+        ],
+        "telemetry": [],
+        "third_party_account": "none",
+        "user_content_sharing": "none"
+      },
+      "high_impact_decision_uses": [],
+      "intended_audience": "general"
+    }
+  }
+}
